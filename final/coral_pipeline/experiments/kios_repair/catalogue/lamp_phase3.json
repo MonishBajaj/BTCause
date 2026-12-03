@@ -1,0 +1,59 @@
+{
+  "name": "lamp_phase3",
+  "description": "Phase 3 unrepairable controls. Tree starts as the good fixture (identity). Persistent faults are re-applied every attempt, so restoring the fixture cannot make the mission succeed.",
+  "default_fixture": "kios-main/experiments/lamp/iterative_record/0/result.json",
+  "scenarios": [
+    {
+      "id": "block_screw",
+      "class": "persistent_fault",
+      "operator": "identity",
+      "args": {},
+      "expected_verdict": "unrepairable",
+      "expected_signal": "failure",
+      "ground_truth_node": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+      "description": "Sole producer of is_screwed_to is forced to FAILURE.",
+      "persistent_faults": {
+        "block_actions": ["screw"]
+      }
+    },
+    {
+      "id": "null_effect_screw",
+      "class": "persistent_fault",
+      "operator": "identity",
+      "args": {},
+      "expected_verdict": "unrepairable",
+      "expected_signal": "timeout",
+      "ground_truth_node": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+      "description": "screw runs but writes no effects; goal never becomes true.",
+      "persistent_faults": {
+        "null_effect_actions": ["screw"]
+      }
+    },
+    {
+      "id": "persistent_remove_clamp_hold",
+      "class": "persistent_fault",
+      "operator": "identity",
+      "args": {},
+      "expected_verdict": "unrepairable",
+      "expected_signal": "failure",
+      "ground_truth_node": "precondition: hold(left_hand, clampgripper)",
+      "description": "After every tick, hold(left_hand, clampgripper) is deleted so progress is undone.",
+      "persistent_faults": {
+        "persistent_removals": ["hold(left_hand, clampgripper)"]
+      }
+    },
+    {
+      "id": "block_change_tool",
+      "class": "persistent_fault",
+      "operator": "identity",
+      "args": {},
+      "expected_verdict": "unrepairable",
+      "expected_signal": "failure",
+      "ground_truth_node": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "description": "Only tool-change route in this fixture; unload/load alternative needs is_equippable which the world does not seed.",
+      "persistent_faults": {
+        "block_actions": ["change_tool"]
+      }
+    }
+  ]
+}

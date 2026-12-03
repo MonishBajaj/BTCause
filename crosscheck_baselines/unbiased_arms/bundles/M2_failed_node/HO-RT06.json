@@ -1,0 +1,524 @@
+{
+  "behavior_contracts": {
+    "provides": [
+      {
+        "behavior": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "provision": {
+          "key": "hold(left_hand, clampgripper)",
+          "metadata": {},
+          "polarity": "ADD",
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "provision": {
+          "key": "hold(left_hand, defaultgripper)",
+          "metadata": {},
+          "polarity": "DELETE",
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "provision": {
+          "key": "hold(clampgripper, lampbulb)",
+          "metadata": {},
+          "polarity": "ADD",
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "provision": {
+          "key": "is_empty(clampgripper)",
+          "metadata": {},
+          "polarity": "DELETE",
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "provision": {
+          "key": "hold(clampgripper, lampbulb)",
+          "metadata": {},
+          "polarity": "DELETE",
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "provision": {
+          "key": "is_empty(clampgripper)",
+          "metadata": {},
+          "polarity": "ADD",
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "provision": {
+          "key": "is_screwed_to(lampbulb, lampbase)",
+          "metadata": {},
+          "polarity": "ADD",
+          "value": true
+        }
+      }
+    ],
+    "requires": [
+      {
+        "behavior": "precondition: hold(left_hand, defaultgripper)",
+        "requirement": {
+          "key": "hold(left_hand, defaultgripper)",
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          },
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "precondition: is_empty(defaultgripper)",
+        "requirement": {
+          "key": "is_empty(defaultgripper)",
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          },
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "requirement": {
+          "key": "hold(left_hand, defaultgripper)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "requirement": {
+          "key": "is_empty(defaultgripper)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "precondition: is_empty(clampgripper)",
+        "requirement": {
+          "key": "is_empty(clampgripper)",
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          },
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "precondition: hold(left_hand, clampgripper)",
+        "requirement": {
+          "key": "hold(left_hand, clampgripper)",
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          },
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "requirement": {
+          "key": "is_empty(clampgripper)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "requirement": {
+          "key": "hold(left_hand, clampgripper)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "requirement": {
+          "key": "can_manipulate(clampgripper, lampbulb)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "requirement": {
+          "key": "hold(left_hand, clampgripper)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "requirement": {
+          "key": "hold(clampgripper, lampbulb)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "requirement": {
+          "key": "can_screw_to(lampbulb, lampbase)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      }
+    ]
+  },
+  "behavior_tree": {
+    "children": [
+      {
+        "name": "target: is_screwed_to(lampbulb, lampbase)",
+        "summary": "the target is to make the lampbulb be screwed into the lampbase"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "name": "target: hold(left_hand, clampgripper)",
+                "summary": "the target is to make left_hand hold clampgripper"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: hold(left_hand, defaultgripper)",
+                    "summary": "a precondition is left_hand is holding defaultgripper"
+                  },
+                  {
+                    "name": "precondition: is_empty(defaultgripper)",
+                    "summary": "a precondition is defaultgripper is empty"
+                  },
+                  {
+                    "name": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+                    "summary": "the action to change tool in left_hand from defaultgripper to clampgripper"
+                  }
+                ],
+                "name": "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+                "summary": "sequence to change tool in left_hand from defaultgripper to clampgripper"
+              }
+            ],
+            "name": "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+            "summary": "selector to change tool in left_hand from defaultgripper to clampgripper"
+          },
+          {
+            "children": [
+              {
+                "name": "target: hold(clampgripper, lampbulb)",
+                "summary": "the target is to make the clampgripper hold the lampbulb"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: is_empty(clampgripper)",
+                    "summary": "a precondition is the clampgripper is empty"
+                  },
+                  {
+                    "name": "precondition: hold(left_hand, clampgripper)",
+                    "summary": "a precondition is the left_hand is holding clampgripper"
+                  },
+                  {
+                    "name": "action: pick_up(left_hand, clampgripper, lampbulb)",
+                    "summary": "the action to pick up the lampbulb with the clampgripper in the left_hand"
+                  }
+                ],
+                "name": "sequence: pick_up(left_hand, clampgripper, lampbulb)",
+                "summary": "sequence to pick up the lampbulb with the clampgripper in the left_hand"
+              }
+            ],
+            "name": "selector: pick_up(left_hand, clampgripper, lampbulb)",
+            "summary": "selector to pick up the lampbulb with the clampgripper in the left_hand"
+          },
+          {
+            "name": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+            "summary": "the action to screw the lampbulb into the lampbase with the clampgripper in the left_hand"
+          }
+        ],
+        "name": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "summary": "sequence to screw the lampbulb into the lampbase with the clampgripper in the left_hand"
+      }
+    ],
+    "name": "selector: screw(left_hand, clampgripper, lampbulb, lampbase)",
+    "summary": "selector to screw the lampbulb into the lampbase with the clampgripper in the left_hand"
+  },
+  "execution_result": "failure",
+  "observed_failed_node": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+  "tick_trace_summary": [
+    {
+      "events": [],
+      "tick": 31
+    },
+    {
+      "events": [],
+      "tick": 32
+    },
+    {
+      "events": [],
+      "tick": 33
+    },
+    {
+      "events": [],
+      "tick": 34
+    },
+    {
+      "events": [],
+      "tick": 35
+    },
+    {
+      "events": [],
+      "tick": 36
+    },
+    {
+      "events": [],
+      "tick": 37
+    },
+    {
+      "events": [],
+      "tick": 38
+    },
+    {
+      "events": [],
+      "tick": 39
+    },
+    {
+      "events": [],
+      "tick": 40
+    },
+    {
+      "events": [],
+      "tick": 41
+    },
+    {
+      "events": [],
+      "tick": 42
+    },
+    {
+      "events": [],
+      "tick": 43
+    },
+    {
+      "events": [],
+      "tick": 44
+    },
+    {
+      "events": [],
+      "tick": 45
+    },
+    {
+      "events": [],
+      "tick": 46
+    },
+    {
+      "events": [],
+      "tick": 47
+    },
+    {
+      "events": [],
+      "tick": 48
+    },
+    {
+      "events": [],
+      "tick": 49
+    },
+    {
+      "events": [],
+      "tick": 50
+    },
+    {
+      "events": [],
+      "tick": 51
+    },
+    {
+      "events": [],
+      "tick": 52
+    },
+    {
+      "events": [],
+      "tick": 53
+    },
+    {
+      "events": [],
+      "tick": 54
+    },
+    {
+      "events": [],
+      "tick": 55
+    },
+    {
+      "events": [],
+      "tick": 56
+    },
+    {
+      "events": [],
+      "tick": 57
+    },
+    {
+      "events": [],
+      "tick": 58
+    },
+    {
+      "events": [],
+      "tick": 59
+    },
+    {
+      "events": [],
+      "tick": 60
+    },
+    {
+      "events": [],
+      "tick": 61
+    },
+    {
+      "events": [],
+      "tick": 62
+    },
+    {
+      "events": [],
+      "tick": 63
+    },
+    {
+      "events": [],
+      "tick": 64
+    },
+    {
+      "events": [],
+      "tick": 65
+    },
+    {
+      "events": [],
+      "tick": 66
+    },
+    {
+      "events": [],
+      "tick": 67
+    },
+    {
+      "events": [],
+      "tick": 68
+    },
+    {
+      "events": [],
+      "tick": 69
+    },
+    {
+      "events": [],
+      "tick": 70
+    },
+    {
+      "events": [],
+      "tick": 71
+    },
+    {
+      "events": [],
+      "tick": 72
+    },
+    {
+      "events": [],
+      "tick": 73
+    },
+    {
+      "events": [],
+      "tick": 74
+    },
+    {
+      "events": [],
+      "tick": 75
+    },
+    {
+      "events": [],
+      "tick": 76
+    },
+    {
+      "events": [],
+      "tick": 77
+    },
+    {
+      "events": [],
+      "tick": 78
+    },
+    {
+      "events": [],
+      "tick": 79
+    },
+    {
+      "events": [],
+      "tick": 80
+    }
+  ],
+  "world_state_snapshot": {
+    "objects": [
+      {
+        "name": "clampgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "parallelgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "inwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "outwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "defaultgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "lampbase",
+        "properties": []
+      },
+      {
+        "name": "lampshade",
+        "properties": []
+      },
+      {
+        "name": "lampbulb",
+        "properties": []
+      },
+      {
+        "name": "left_hand",
+        "properties": []
+      }
+    ],
+    "relations": [
+      {
+        "name": "hold",
+        "source": "left_hand",
+        "target": "defaultgripper"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "primary_root_cause_v2": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+  "primary_root_cause_v2_display": "GuardPolarity(precondition: hold(inwardgripper, chairnut2); action: pick_up(left_hand, inwardgripper, chairnut2))=BARE",
+  "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+  "diagnosis_id": "H9:GUARD_POLARITY_CANDIDATE",
+  "diagnosed_node": "bt:/1/1/1/2",
+  "hypothesis_type": "GUARD_POLARITY_CANDIDATE",
+  "strict_bucket": "CORRECT",
+  "recomputed": false
+}

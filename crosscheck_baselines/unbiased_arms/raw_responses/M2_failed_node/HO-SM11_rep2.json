@@ -1,0 +1,42 @@
+{
+  "parsed_response": {
+    "abstain": false,
+    "confidence": null,
+    "predicted_causal_subject": "action: pick_up(left_hand, parallelgripper, shaft3)",
+    "predicted_causal_variable": "is_empty(parallelgripper)",
+    "predicted_fault_type": "UNKNOWN"
+  },
+  "raw_response": "{\n  \"predicted_causal_subject\": \"action: pick_up(left_hand, parallelgripper, shaft3)\",\n  \"predicted_causal_variable\": \"is_empty(parallelgripper)\",\n  \"predicted_fault_type\": \"UNKNOWN\",\n  \"abstain\": false,\n  \"confidence\": null\n}",
+  "timestamp_utc": "2026-11-08T20:29:32.913378+00:00",
+  "trial": {
+    "abstain": false,
+    "arm": "M2_failed_node",
+    "attempt_elapsed_s": [
+      1.2720648640001855
+    ],
+    "confidence": null,
+    "elapsed_s": 1.2847,
+    "error": null,
+    "evidence_hash": "934233f7d1d874ab78dd10ec99b5744b91a2e115389e5f553e03327c78b0c9c2",
+    "model": "gpt-4o-mini",
+    "parse_success": true,
+    "predicted_causal_variable": "is_empty(parallelgripper)",
+    "predicted_fault_type": "UNKNOWN",
+    "predicted_subject": "action: pick_up(left_hand, parallelgripper, shaft3)",
+    "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+    "prompt_version": "PAPER-LLM-DX-v1",
+    "raw_response": "{\n  \"predicted_causal_subject\": \"action: pick_up(left_hand, parallelgripper, shaft3)\",\n  \"predicted_causal_variable\": \"is_empty(parallelgripper)\",\n  \"predicted_fault_type\": \"UNKNOWN\",\n  \"abstain\": false,\n  \"confidence\": null\n}",
+    "repetition": 2,
+    "response_models": [
+      "gpt-4o-mini-2024-07-18"
+    ],
+    "resumed": false,
+    "retry_count": 0,
+    "scenario_id": "HO-SM11",
+    "system_fingerprints": [
+      "fp_e0d873e413"
+    ],
+    "temperature": 0.0,
+    "trial_status": "COMPLETED"
+  }
+}

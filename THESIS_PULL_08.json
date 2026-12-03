@@ -1,0 +1,3293 @@
+{
+  "document": "THESIS_PULL_08",
+  "generated": "2026-10-19",
+  "mode": "read-only extraction; no model calls, no code changes, no reruns, no new flags",
+  "purpose": "PyBullet physics validation",
+  "configuration": {
+    "primary_harness": "coral_pipeline/physics_gear/",
+    "note": "Independent of closed_loop_120_run/diagnosis/. Scenario BT evidence under physics_gear/evidence/ was produced from comparison_120 (and one closed_loop_120) trees via run_gear.py / run_dm003.py. Lamp/Chair instrument runs live under btrace_outputs/physics/p6/.",
+    "geometry_spec": {
+      "path": "coral_pipeline/physics_gear/config/geometry.yaml",
+      "sha256": "aa9dbf77efba2e47a780d891589298bfdf1bfde609656e8d34d05706e687c605",
+      "unit": "1 yaml",
+      "label": "transcribed"
+    },
+    "selection_proposal": {
+      "path": "coral_pipeline/btrace_outputs/physics_audit/SELECTION_PROPOSAL.json",
+      "sha256": "58290fef0b1c12c3689a0eec5dd6d2d77182acfce7e8e5710c83db685a2cc0ef",
+      "unit": "1 selection json",
+      "label": "transcribed"
+    },
+    "physics_audit": {
+      "path": "coral_pipeline/btrace_outputs/physics_audit/PHYSICS_AUDIT.md",
+      "sha256": "b1bc0348195d782584a40c0093ef986cfbdb1a7a70ae198638b2fb016d363d00",
+      "unit": "1 audit md",
+      "label": "transcribed"
+    }
+  },
+  "Q1": {
+    "question": "Where PyBullet validation lives; entry point; relation to repair pipeline",
+    "modules": {
+      "package": "coral_pipeline/physics_gear/",
+      "core": [
+        {
+          "path": "coral_pipeline/physics_gear/sim.py",
+          "sha256": "9c6ac9f436de82826ea03e98578e83d8f7ee3ca6fd0036cc78aed5654e5214c8",
+          "unit": "1 module",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/physics_gear/bt_exec.py",
+          "sha256": "ac4c825325deabc6c888fba56dead28e7945626d1a805d1c4306857a2e8b4f4e",
+          "unit": "1 module",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/physics_gear/run_gear.py",
+          "sha256": "59966901ba18a2d63635fa91e0c6bdd29d4de98b24a73df7ef860c9d2b13580a",
+          "unit": "1 module",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/physics_gear/run_dm003.py",
+          "sha256": "dcdc9da640a2121b8a589ff34fa8041a8bdb0b65ce2cdb116f73e67465e2ed1f",
+          "unit": "1 module",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/physics_gear/scene.py",
+          "sha256": "48e3ed70cf880271af5050e40a9dce6510621db1366ae321ef3d211149eba47d",
+          "unit": "1 module",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/physics_gear/predicates.py",
+          "sha256": "30bebb8bd452c4196776ba8a758f537b3cdeb90ae1bf0a3b7650963163d1551d",
+          "unit": "1 module",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/physics_gear/skills.py",
+          "sha256": "fc36e9d90938036636e7398f7e04cdd13a6b078d49fa57e688f9376e54238324",
+          "unit": "1 module",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/physics_gear/spec.py",
+          "sha256": "f02d852d5dd15e4480f9df21f673d51b46e36e8b95a456a1e1547c3db4bbfe45",
+          "unit": "1 module",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/physics_gear/tools.py",
+          "sha256": "7264f12ef2146e0cea66e9e44a0b18e206a9af7943eb6fc2f4741efa689dd810",
+          "unit": "1 module",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/physics_gear/meshes.py",
+          "sha256": "4ef1d953ef680a1b7bb5ee895684d49a0333912a838119a84f7a2396df71c50f",
+          "unit": "1 module",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/physics_gear/evidence.py",
+          "sha256": "4f227914dbca2f36062072a3b9329325730042b7877cb524abd235e567ba6780",
+          "unit": "1 module",
+          "label": "transcribed"
+        }
+      ],
+      "lamp_chair_extension": [
+        {
+          "path": "coral_pipeline/physics_gear/lc/__init__.py",
+          "sha256": "87ecf82cc4f133a65a434d159611b9fd087d609557345a3922a0ae27f607538c",
+          "unit": "1 module",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/physics_gear/lc/skills.py",
+          "sha256": "c6fc6b707254034de1d830c5bd3b4a1d812eef0b790e5ab7a078dfcbd830ca3b",
+          "unit": "1 module",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/physics_gear/lc/predicates.py",
+          "sha256": "ffd4af0d002868cae632a2a053374189a4a726dc5aa032829c47129adff4081a",
+          "unit": "1 module",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/physics_gear/lc/scene.py",
+          "sha256": "42557d8178d6598681fc35da9ca54b02aa0390c1c7b30bba4fb04893d39b74be",
+          "unit": "1 module",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/physics_gear/lc/spindle.py",
+          "sha256": "b4d5f481d4985a7b235c9f8e3b2094047284ea4a4bfeb6eeaf3dd6b5d6be417f",
+          "unit": "1 module",
+          "label": "transcribed"
+        }
+      ],
+      "other_pybullet_paths_from_audit": {
+        "source": {
+          "path": "coral_pipeline/btrace_outputs/physics_audit/PHYSICS_AUDIT.md",
+          "sha256": "b1bc0348195d782584a40c0093ef986cfbdb1a7a70ae198638b2fb016d363d00",
+          "unit": "1 audit md",
+          "label": "transcribed"
+        },
+        "paths": [
+          "coral_pipeline/mock_mios/pybullet_backend.py",
+          "coral_pipeline/mock_mios/configurable_pybullet_backend.py",
+          "coral_pipeline/lamp_auto_pipeline/runner.py",
+          "coral_pipeline/tier_b_gear002/runner.py",
+          "coral_pipeline/peg_slot_demo/stage_fault*_repair_pybullet.py"
+        ],
+        "label": "transcribed"
+      }
+    },
+    "entry_points": {
+      "run_gear": {
+        "function": "run(scenario, which, seeds)",
+        "quote": {
+          "file": "coral_pipeline/physics_gear/run_gear.py",
+          "sha256": "59966901ba18a2d63635fa91e0c6bdd29d4de98b24a73df7ef860c9d2b13580a",
+          "lines": "20-58",
+          "text": "def run(scenario: Path, which: str, seeds: tuple[int, ...]) -> dict[str, Any]:\n    if which not in {\"clean\", \"faulted\"}:\n        raise RuntimeError(\"only clean or faulted; repaired trees are not run\")\n    scenario = Path(scenario)\n    spec = load_spec()\n    source = scenario / f\"{which}_tree.json\"\n    tree = json.loads(source.read_text(encoding=\"utf-8\"))\n    world_file = scenario / (\"world_initial_clean.json\" if which == \"clean\" else \"world_initial.json\")\n    world = json.loads(world_file.read_text(encoding=\"utf-8\"))\n    payload = json.loads((scenario / \"scenario.json\").read_text(encoding=\"utf-8\"))\n    loop_max = int(payload.get(\"loop_max\") or 40)\n    blocked = set((payload.get(\"runtime_faults\") or {}).get(\"block_actions\") or [])\n    label = f\"{scenario.parent.name}-{scenario.name}-{which}\"\n    run_id = label + \"-\" + datetime.now(timezone.utc).strftime(\"%Y%m%dT%H%M%SZ\")\n    root = EVIDENCE_ROOT / run_id\n    root.mkdir(parents=True, exist_ok=True)\n    shutil.copyfile(PREDICATES, root / \"predicates.py\")\n    rows = []\n    renderer = None\n    for seed in seeds:\n        rows.append(\n            _trial(\n                spec,\n                tree,\n                world,\n                source,\n                scenario,\n                which,\n                root / f\"seed_{seed}\",\n                seed,\n                loop_max,\n                blocked,\n            )\n        )\n        renderer = rows[-1][\"renderer\"]\n    write_manifest(root, _physics(spec), seeds=list(seeds), renderer=renderer or {})\n    write_summary(root, [_summary_row(row) for row in rows])\n    (root / \"result.json\").write_text(json.dumps(rows, indent=2) + \"\\n\", encoding=\"utf-8\")\n    return {\"run_id\": run_id, \"root\": str(root), \"trials\": rows}",
+          "verified_byte_exact_slice": true
+        },
+        "cli": {
+          "file": "coral_pipeline/physics_gear/run_gear.py",
+          "sha256": "59966901ba18a2d63635fa91e0c6bdd29d4de98b24a73df7ef860c9d2b13580a",
+          "lines": "189-195",
+          "text": "if __name__ == \"__main__\":\n    import sys\n\n    scenario = Path(sys.argv[1])\n    which = sys.argv[2]\n    seeds = tuple(int(item) for item in sys.argv[3].split(\",\"))\n    report = run(scenario, which, seeds)",
+          "verified_byte_exact_slice": true
+        }
+      },
+      "run_dm003": {
+        "function": "run(seeds, which)",
+        "quote": {
+          "file": "coral_pipeline/physics_gear/run_dm003.py",
+          "sha256": "dcdc9da640a2121b8a589ff34fa8041a8bdb0b65ce2cdb116f73e67465e2ed1f",
+          "lines": "18-40",
+          "text": "SCENARIO = (\n    REPO\n    / \"coral_pipeline\"\n    / \"btrace_outputs\"\n    / \"comparison_120\"\n    / \"scenarios\"\n    / \"DM003\"\n)\nCLEAN = SCENARIO / \"clean_tree.json\"\nFAULTED = SCENARIO / \"faulted_tree.json\"\nPREDICATES = Path(__file__).resolve().parent / \"predicates.py\"\nSEEDS = tuple(range(20))\nTREES = {\"clean\": CLEAN, \"faulted\": FAULTED}\n\n\ndef run(seeds: tuple[int, ...] = SEEDS, which: str = \"clean\") -> dict[str, Any]:\n    if which not in TREES:\n        raise RuntimeError(\"only clean or faulted; repaired trees are not run\")\n    spec = load_spec()\n    source = TREES[which]\n    tree = json.loads(source.read_text(encoding=\"utf-8\"))\n    run_id = f\"dm003-{which}-\" + datetime.now(timezone.utc).strftime(\"%Y%m%dT%H%M%SZ\")\n    root = EVIDENCE_ROOT / run_id",
+          "verified_byte_exact_slice": true
+        }
+      },
+      "bt_exec": {
+        "function": "run_tree(bench, skeleton, trace, loop_max=40)",
+        "quote": {
+          "file": "coral_pipeline/physics_gear/bt_exec.py",
+          "sha256": "ac4c825325deabc6c888fba56dead28e7945626d1a805d1c4306857a2e8b4f4e",
+          "lines": "39-99",
+          "text": "def run_tree(bench, skeleton: dict[str, Any], trace, *, loop_max: int = 40) -> dict[str, Any]:\n    root = build(skeleton, bench)\n    behaviour_tree = py_trees.trees.BehaviourTree(root)\n    behaviour_tree.setup()\n    keys = _predicate_keys(skeleton)\n    outcomes = []\n    final_status = \"INVALID\"\n    # D4: one BT tick is a fixed slice of simulated time.\n    #\n    # Without this a tick is between 1 and about 1600 steps depending on\n    # whether a skill commits, so a `timeout` node's \"duration\" is not a\n    # time budget at all and `loop_max` is not a horizon. With it, a tick is\n    # TICK_SECONDS of sim and both become what the corpus means by them.\n    # The slice is topped up AFTER the tick's skills have run, so a skill\n    # that already consumed more than one tick's worth of time is charged\n    # for what it used rather than padded.\n    lc_ticks = _lc()\n    tick_s = _tick_seconds()\n    steps_per_tick = max(1, int(round(tick_s * bench.hz)))\n    for tick_index in range(loop_max):\n        tick_start_step = bench.step_index\n        predicates = {key: evaluate(bench, key) for key in keys}\n        visited = []\n        for node in root.tick():\n            visited.append(_node_row(node))\n            outcome = getattr(node, \"outcome\", None)\n            if outcome is not None and outcome not in outcomes:\n                outcomes.append(outcome)\n        final_status = root.status.name\n        tip = root.tip()\n        trace.write(\n            {\n                \"tick\": tick_index,\n                \"root_status\": final_status,\n                \"tip\": None if tip is None else tip.name,\n                \"tip_status\": None if tip is None else tip.status.name,\n                \"tip_path\": [] if tip is None else _path(tip),\n                \"nodes\": visited,\n                \"predicates\": predicates,\n            }\n        )\n        if lc_ticks:\n            used = bench.step_index - tick_start_step\n            if used < steps_per_tick:\n                bench.step(steps_per_tick - used)\n        if final_status in {\"SUCCESS\", \"FAILURE\"}:\n            break\n    tip = root.tip()\n    success = final_status == \"SUCCESS\"\n    return {\n        \"success\": success,\n        \"ticks\": tick_index + 1,\n        \"tick_seconds\": tick_s if lc_ticks else None,\n        \"sim_seconds\": bench.step_index / bench.hz,\n        \"root_status\": final_status,\n        \"tip_name\": None if tip is None else tip.name,\n        \"tip_status\": None if tip is None else tip.status.name,\n        \"tip_path\": [] if tip is None else _path(tip),\n        \"failing_tick\": None if success else tick_index,\n        \"actions\": outcomes,\n    }",
+          "verified_byte_exact_slice": true
+        }
+      }
+    },
+    "inputs": {
+      "scenario_dir": "Path to a corpus scenario directory containing clean_tree.json or faulted_tree.json, world_initial(_clean).json, scenario.json",
+      "which": "clean | faulted only; repaired refused",
+      "seeds": "tuple of RNG seeds for initial pose perturbation",
+      "quote_repaired_refused": {
+        "file": "coral_pipeline/physics_gear/run_gear.py",
+        "sha256": "59966901ba18a2d63635fa91e0c6bdd29d4de98b24a73df7ef860c9d2b13580a",
+        "lines": "20-22",
+        "text": "def run(scenario: Path, which: str, seeds: tuple[int, ...]) -> dict[str, Any]:\n    if which not in {\"clean\", \"faulted\"}:\n        raise RuntimeError(\"only clean or faulted; repaired trees are not run\")",
+        "verified_byte_exact_slice": true
+      }
+    },
+    "returns": {
+      "run_gear": "{run_id, root, trials} with per-seed success/failure/ticks/... written under evidence/<run_id>/",
+      "run_tree": "{success, ticks, root_status, tip_*, actions, ...}",
+      "quote": {
+        "file": "coral_pipeline/physics_gear/run_gear.py",
+        "sha256": "59966901ba18a2d63635fa91e0c6bdd29d4de98b24a73df7ef860c9d2b13580a",
+        "lines": "89-116",
+        "text": "    result = {\n        \"scenario\": scenario.name,\n        \"corpus\": scenario.parent.name,\n        \"tree\": which,\n        \"seed\": seed,\n        \"loop_max\": loop_max,\n        \"success\": success,\n        \"failure\": failure_text,\n        \"failure_frame\": None if success or failure is None else failure.get(\"failure_frame\"),\n        \"ticks\": ticked[\"ticks\"],\n        \"failing_node\": None if success else ticked[\"tip_name\"],\n        \"failing_tick\": ticked[\"failing_tick\"],\n        \"tip_status\": ticked[\"tip_status\"],\n        \"tip_path\": ticked[\"tip_path\"],\n        \"root_status\": ticked[\"root_status\"],\n        \"motion\": motion,\n        \"jam\": bool(failure and failure.get(\"jam\")),\n        \"radial_m\": measured.get(\"radial_m\"),\n        \"tilt_deg\": measured.get(\"tilt_deg\"),\n        \"horizontal_m\": measured.get(\"horizontal_m\"),\n        \"max_transport_tilt_deg\": bench.max_transport_tilt_deg,\n        \"actions\": ticked[\"actions\"],\n        \"renderer\": bench.renderer,\n        \"scene\": scene,\n    }\n    (folder / \"result.json\").write_text(json.dumps(result, indent=2) + \"\\n\", encoding=\"utf-8\")\n    bench.close()\n    return result",
+        "verified_byte_exact_slice": true
+      }
+    },
+    "relation_to_repair_pipeline": {
+      "verbatim_from_code": "run_gear.py docstring: Run one gear scenario's clean or faulted tree. Repaired trees are not loaded.",
+      "design_only_repaired_leg": {
+        "path": "coral_pipeline/physics_gear/docs/REPAIRED_LEG.md",
+        "sha256": "94898f98114cd1df7c59188474401b296bb2a76a58be29289be1ccb4ff1417b5",
+        "unit": "1 design doc",
+        "label": "transcribed"
+      },
+      "quote_repaired_design": {
+        "file": "coral_pipeline/physics_gear/docs/REPAIRED_LEG.md",
+        "sha256": "94898f98114cd1df7c59188474401b296bb2a76a58be29289be1ccb4ff1417b5",
+        "lines": "1-23",
+        "text": "# The repaired leg in the physics harness\n\nDesign only. Nothing here has been run, and no file outside this document\nhas been changed for it.\n\n## What a leg is\n\n`p1lib.tree_episode(scenario_id, which, seed)` runs one behaviour tree in the\nbench. Today `which` is `clean` or `faulted`:\n\n| leg | tree | world | runtime_faults |\n| --- | --- | --- | --- |\n| clean | `clean_tree.json` | `world_initial_clean.json` | none, once `PG_CLEAN_NO_RUNTIME_FAULTS=1` is on |\n| faulted | `faulted_tree.json` | `world_initial.json` | the scenario's |\n\nThe repaired leg adds a third. **It is the faulted leg with the tree swapped\nfor the one the repair handed over** \u2014 same planted world, same runtime\nfaults. Changing anything else would score the repair against a different\nproblem from the one it was given.\n\n| leg | tree | world | runtime_faults |\n| --- | --- | --- | --- |\n| **repaired:ARM** | that arm's `proposal_tree.json` | the arm's own `proposal_world.json` when it exists, else `world_initial.json` | **the scenario's, always** |",
+        "verified_byte_exact_slice": true
+      },
+      "verdict": "Physics harness is invoked standalone on clean/faulted corpus trees. It does not call diagnosis/repair. A repaired leg is design-only (REPAIRED_LEG.md); no repaired runs are loaded by run_gear.py.",
+      "label": "transcribed"
+    },
+    "label": "transcribed"
+  },
+  "Q2": {
+    "question": "Exact pass/fail criteria",
+    "tree_level": {
+      "criterion": "root status SUCCESS within loop_max ticks",
+      "quote": {
+        "file": "coral_pipeline/physics_gear/bt_exec.py",
+        "sha256": "ac4c825325deabc6c888fba56dead28e7945626d1a805d1c4306857a2e8b4f4e",
+        "lines": "84-99",
+        "text": "        if final_status in {\"SUCCESS\", \"FAILURE\"}:\n            break\n    tip = root.tip()\n    success = final_status == \"SUCCESS\"\n    return {\n        \"success\": success,\n        \"ticks\": tick_index + 1,\n        \"tick_seconds\": tick_s if lc_ticks else None,\n        \"sim_seconds\": bench.step_index / bench.hz,\n        \"root_status\": final_status,\n        \"tip_name\": None if tip is None else tip.name,\n        \"tip_status\": None if tip is None else tip.status.name,\n        \"tip_path\": [] if tip is None else _path(tip),\n        \"failing_tick\": None if success else tick_index,\n        \"actions\": outcomes,\n    }",
+        "verified_byte_exact_slice": true
+      },
+      "loop_max_default": 40,
+      "timeout_decorator": {
+        "description": "Gear: fail after duration RUNNING ticks; LC: after duration sim seconds",
+        "quote": {
+          "file": "coral_pipeline/physics_gear/bt_exec.py",
+          "sha256": "ac4c825325deabc6c888fba56dead28e7945626d1a805d1c4306857a2e8b4f4e",
+          "lines": "187-221",
+          "text": "class _TickTimeout(Decorator):\n    \"\"\"Fail once the child has been RUNNING too long.\n\n    \"Too long\" is `duration` TICKS for Gear and `duration` SECONDS OF SIM\n    for Lamp/Chair. The corpus writes `\"duration\": 12` with no unit; under\n    D4 one tick is a fixed second of sim, so the two readings agree and the\n    budget means what the scenario intends. Gear keeps the tick count\n    exactly, because its tick has no fixed duration to convert.\n    \"\"\"\n\n    def __init__(self, name: str, child, duration: int, bench=None) -> None:\n        super().__init__(name=name, child=child)\n        self.duration = int(duration)\n        self.bench = bench\n        self._running_ticks = 0\n        self._started_step: int | None = None\n\n    def initialise(self) -> None:\n        self._running_ticks = 0\n        self._started_step = None\n\n    def update(self) -> py_trees.common.Status:\n        if self.decorated.status == py_trees.common.Status.RUNNING:\n            if self.bench is not None and _lc():\n                if self._started_step is None:\n                    self._started_step = self.bench.step_index\n                elapsed = (self.bench.step_index - self._started_step) / self.bench.hz\n                if elapsed > self.duration:\n                    self.decorated.stop(py_trees.common.Status.INVALID)\n                    return py_trees.common.Status.FAILURE\n                return self.decorated.status\n            self._running_ticks += 1\n            if self._running_ticks > self.duration:\n                self.decorated.stop(py_trees.common.Status.INVALID)\n                return py_trees.common.Status.FAILURE",
+          "verified_byte_exact_slice": true
+        }
+      }
+    },
+    "goal_predicates_gear": {
+      "inserted_on": {
+        "criterion": "on support, speed < settle_speed, radial <= seat_radial, tilt <= seat_tilt",
+        "quote": {
+          "file": "coral_pipeline/physics_gear/predicates.py",
+          "sha256": "30bebb8bd452c4196776ba8a758f537b3cdeb90ae1bf0a3b7650963163d1551d",
+          "lines": "116-154",
+          "text": "def inserted_on(bench, part: str, target: str) -> dict[str, Any]:\n    \"\"\"The seat check: on its support, still, within 2 mm and 5\u00b0 of the shaft axis.\"\"\"\n    spec = bench.spec[\"insert\"]\n    if part not in bench.bodies or (target not in bench.bodies and target not in bench.markers):\n        return _result(\n            False,\n            {\"part\": part, \"target\": target, \"present\": False},\n        )\n    gear_pos, gear_orn = bench.pose_of(part)\n    shaft_pos, shaft_orn = bench.pose_of(target)\n    radial, tilt = _seat_error(gear_pos, gear_orn, shaft_pos, shaft_orn)\n    linear, _ = p.getBaseVelocity(bench.bodies[part], physicsClientId=bench.client)\n    speed = math.dist(linear, (0.0, 0.0, 0.0))\n    supported = _on_support(bench, part)\n    limit_speed = float(spec[\"settle_speed_m_s\"])\n    limit_radial = float(spec[\"seat_radial_m\"])\n    limit_tilt = float(spec[\"seat_tilt_deg\"])\n    value = (\n        supported\n        and speed < limit_speed\n        and radial <= limit_radial\n        and tilt <= limit_tilt\n    )\n    return _result(\n        value,\n        {\n            \"part\": part,\n            \"target\": target,\n            \"radial_m\": radial,\n            \"tilt_deg\": tilt,\n            \"speed_m_s\": speed,\n            \"on_support\": supported,\n            \"limits\": {\n                \"radial_m\": limit_radial,\n                \"tilt_deg\": limit_tilt,\n                \"speed_m_s\": limit_speed,\n            },\n        },\n    )",
+          "verified_byte_exact_slice": true
+        },
+        "geometry_limits": {
+          "file": "coral_pipeline/physics_gear/config/geometry.yaml",
+          "sha256": "aa9dbf77efba2e47a780d891589298bfdf1bfde609656e8d34d05706e687c605",
+          "lines": "219-238",
+          "text": "insert:\n  approach_above_tip_m: 0.04\n  speed_m_s: 0.015\n  # A shaft is seated only when the pilot bottom is this far below the plate\n  # and the shaft axis at the plate is within pilot_axis_m of the hole.\n  # A rim touch with no depth is not a seat.\n  pilot_depth_m: 0.008\n  pilot_axis_m: 0.0005\n  # On a rim touch with less depth than pilot_depth_m: lift, shift toward\n  # the hole along the measured axis error, and try again. Then fail.\n  search_lift_m: 0.001\n  search_retries: 4\n  seat_depth_m: 0.008\n  seat_radial_m: 0.002\n  seat_tilt_deg: 5.0\n  hold_s: 3.0\n  settle_speed_m_s: 0.001\n  jam_force_n: 8.0\n  jam_stall_s: 0.30\n  status: ASSUMED",
+          "verified_byte_exact_slice": true
+        }
+      },
+      "hold_tool_part": {
+        "criterion": "both jaws pinch part and part not on support",
+        "quote": {
+          "file": "coral_pipeline/physics_gear/predicates.py",
+          "sha256": "30bebb8bd452c4196776ba8a758f537b3cdeb90ae1bf0a3b7650963163d1551d",
+          "lines": "63-79",
+          "text": "def hold_tool_part(bench, tool: str, part: str) -> dict[str, Any]:\n    \"\"\"Both of that tool's jaws pinch the part, and the part is off its support.\"\"\"\n    contacts = jaw_contacts(bench, tool, part) if part in bench.bodies else {}\n    both = both_jaws_pinch(contacts)\n    supported = _on_support(bench, part) if part in bench.bodies else False\n    position = list(bench.pose_of(part)[0]) if part in bench.bodies else None\n    value = tool in TOOLS and both and not supported\n    return _result(\n        value,\n        {\n            \"tool\": tool,\n            \"part\": part,\n            \"position_m\": position,\n            \"finger_contacts\": contacts,\n            \"on_support\": supported,\n        },\n    )",
+          "verified_byte_exact_slice": true
+        }
+      },
+      "hold_hand_tool": {
+        "criterion": "flange JOINT_FIXED constraint attaches tool",
+        "quote": {
+          "file": "coral_pipeline/physics_gear/predicates.py",
+          "sha256": "30bebb8bd452c4196776ba8a758f537b3cdeb90ae1bf0a3b7650963163d1551d",
+          "lines": "33-60",
+          "text": "def hold_hand_tool(bench, hand: str, tool: str) -> dict[str, Any]:\n    \"\"\"That tool body is constrained to the flange.\"\"\"\n    info = None\n    if getattr(bench, \"flange_constraint\", None) is not None and bench.held_tool == tool:\n        info = p.getConstraintInfo(bench.flange_constraint, physicsClientId=bench.client)\n    # getConstraintInfo: parent body, parent link, child body, child link.\n    parent_body = None if info is None else int(info[0])\n    parent_link = None if info is None else int(info[1])\n    child_body = None if info is None else int(info[2])\n    attached = (\n        hand == \"left_hand\"\n        and info is not None\n        and parent_body == bench.arm.robot\n        and parent_link == bench.arm.ee\n        and child_body == bench.tools[tool][\"body\"]\n    )\n    return _result(\n        attached,\n        {\n            \"hand\": hand,\n            \"tool\": tool,\n            \"held_tool\": bench.held_tool,\n            \"constraint\": None if info is None else int(bench.flange_constraint),\n            \"parent_body\": parent_body,\n            \"parent_link\": parent_link,\n            \"child_body\": child_body,\n        },\n    )",
+          "verified_byte_exact_slice": true
+        }
+      },
+      "is_empty": {
+        "criterion": "no scannable part pinched by both jaws",
+        "quote": {
+          "file": "coral_pipeline/physics_gear/predicates.py",
+          "sha256": "30bebb8bd452c4196776ba8a758f537b3cdeb90ae1bf0a3b7650963163d1551d",
+          "lines": "102-113",
+          "text": "def is_empty(bench, tool: str) -> dict[str, Any]:\n    \"\"\"No part is pinched by both of that tool's jaws.\"\"\"\n    grasped = []\n    for name in list(bench.bodies):\n        if name in TOOLS or name in {\"table\", \"gearbase\"}:\n            continue\n        if not _scannable(name):\n            continue\n        contacts = jaw_contacts(bench, tool, name)\n        if both_jaws_pinch(contacts):\n            grasped.append({\"part\": name, \"jaw_contacts\": contacts})\n    return _result(tool in TOOLS and not grasped, {\"tool\": tool, \"grasped\": grasped})",
+          "verified_byte_exact_slice": true
+        }
+      }
+    },
+    "insert_skill": {
+      "jam": {
+        "criterion": "progress < 0.4 mm over jam_stall_s while axial force >= insertion_force_limit_n after DESCENT_SEARCHES",
+        "quote": {
+          "file": "coral_pipeline/physics_gear/skills.py",
+          "sha256": "fc36e9d90938036636e7398f7e04cdd13a6b078d49fa57e688f9376e54238324",
+          "lines": "329-397",
+          "text": "def _descend(bench, gear, shaft, shaft_pos, seat_z, tip_z) -> dict[str, Any]:\n    arm = bench.arm\n    spec = bench.spec[\"insert\"]\n    limit = float(bench.spec[\"dynamics\"][\"insertion_force_limit_n\"])\n    speed = float(spec[\"speed_m_s\"])\n    stall_steps = int(float(spec[\"jam_stall_s\"]) * bench.hz)\n    orientation = grasp_orientation(0.0)\n    z = tip_z + float(spec[\"approach_above_tip_m\"])\n    floor = seat_z - 0.004\n    history: list[float] = []\n    searches = 0\n    # The gear sits off the grasp frame. Refresh the shift each step so a\n    # pad that creeps still sends the gear, not the wrist, down the shaft.\n    # Stay above the tip until the bore is over the shaft. The hole clearance\n    # is 0.5 mm, so a 3 mm miss cocks the gear on the rim.\n    waited = 0\n    while z > floor:\n        z -= speed / bench.hz\n        hand = arm.ee_position()\n        gear_at, _ = bench.pose_of(gear)\n        if z > tip_z and math.dist(gear_at[:2], shaft_pos[:2]) > 0.001:\n            z += speed / bench.hz\n            waited += 1\n            if waited > int(2.0 * bench.hz):\n                z -= speed / bench.hz\n            else:\n                target = arm.ik(\n                    [\n                        shaft_pos[0] - (gear_at[0] - hand[0]),\n                        shaft_pos[1] - (gear_at[1] - hand[1]),\n                        z,\n                    ],\n                    orientation,\n                )\n                arm.moving = True\n                arm.command(target)\n                arm.hold_grip()\n                bench.step(1)\n                continue\n        offset_xy = (gear_at[0] - hand[0], gear_at[1] - hand[1])\n        target = arm.ik(\n            [shaft_pos[0] - offset_xy[0], shaft_pos[1] - offset_xy[1], z],\n            orientation,\n        )\n        arm.moving = True\n        arm.command(target)\n        arm.hold_grip()\n        bench.step(1)\n        gear_pos, _ = bench.pose_of(gear)\n        force = _axial_force(bench, gear, shaft)\n        history.append(gear_pos[2])\n        if len(history) > stall_steps:\n            history.pop(0)\n            progress = history[0] - history[-1]\n            if progress < 0.0004 and force >= limit:\n                # C3b: a stall is a candidate wedge, not yet a jam. Lift a little\n                # and sweep the part around a small circle, then resume the\n                # descent. Fail only after DESCENT_SEARCHES attempts. The jam\n                # threshold itself is unchanged.\n                if searches < DESCENT_SEARCHES:\n                    searches += 1\n                    _contact_search(bench, gear, shaft_pos, z, orientation, searches)\n                    del history[:]\n                    continue\n                shaft_pos, shaft_orn = bench.pose_of(shaft)\n                gear_pos, gear_orn = bench.pose_of(gear)\n                radial, tilt = _seat_error(gear_pos, gear_orn, shaft_pos, shaft_orn)\n                return _fail(bench, \"jam\", radial, tilt, force)\n    return {\"action\": \"insert\", \"jam\": False, \"failure\": None, \"descended\": True}",
+          "verified_byte_exact_slice": true
+        }
+      },
+      "seat_after_release": {
+        "criterion": "after fingers open and hold_s settle: supported, speed, radial, tilt limits",
+        "quote": {
+          "file": "coral_pipeline/physics_gear/skills.py",
+          "sha256": "fc36e9d90938036636e7398f7e04cdd13a6b078d49fa57e688f9376e54238324",
+          "lines": "400-428",
+          "text": "def _settle(bench, gear, shaft) -> dict[str, Any]:\n    \"\"\"Seat is scored after the fingers are open and the part has settled.\n\n    The previous check scored the part mid-insertion, while still held.\n    \"\"\"\n    spec = bench.spec[\"insert\"]\n    steps = int(float(spec[\"hold_s\"]) * bench.hz)\n    for _ in range(steps):\n        bench.step(1)\n    gear_pos, gear_orn = bench.pose_of(gear)\n    shaft_pos, shaft_orn = bench.pose_of(shaft)\n    radial, tilt = _seat_error(gear_pos, gear_orn, shaft_pos, shaft_orn)\n    linear, _ = p.getBaseVelocity(bench.bodies[gear], physicsClientId=bench.client)\n    speed = math.dist(linear, (0.0, 0.0, 0.0))\n    supported = _on_support(bench, gear)\n    seated = (\n        supported\n        and speed < float(spec[\"settle_speed_m_s\"])\n        and radial <= float(spec[\"seat_radial_m\"])\n        and tilt <= float(spec[\"seat_tilt_deg\"])\n    )\n    if seated:\n        done = _ok(bench, radial, tilt)\n    else:\n        done = _fail(bench, \"not seated\", radial, tilt, 0.0)\n    done[\"speed_m_s\"] = speed\n    done[\"on_support\"] = supported\n    done[\"max_transport_tilt_deg\"] = bench.max_transport_tilt_deg\n    return done",
+          "verified_byte_exact_slice": true
+        }
+      }
+    },
+    "goal_predicates_lamp_chair": {
+      "is_screwed_to": {
+        "terms": "engagement, angle, axial, support, rotation, settled",
+        "quote": {
+          "file": "coral_pipeline/physics_gear/lc/predicates.py",
+          "sha256": "ffd4af0d002868cae632a2a053374189a4a726dc5aa032829c47129adff4081a",
+          "lines": "169-232",
+          "text": "# ---- is_screwed_to ---------------------------------------------------------\ndef is_screwed_to(bench, lc: dict, part: str, mate: str, *,\n                  datum: dict | None = None) -> dict[str, Any]:\n    \"\"\"True when the part is coaxial with the mate, seated at the calibrated\n    axial datum, carried by the mate and nothing else, and has been turned\n    through at least the mate's required turns.\n\n    Terms and their derivation:\n\n    * **engagement** - radial offset <= `thread_model.engagement_radial_m`\n      (0.8 mm). Derived from the thread fit: the shank sits at the pitch\n      radius in a bore `fit_clearance_m` larger, so a seated part cannot be\n      further off than that clearance plus the solver's contact margin. The\n      bound is set an order of magnitude above the fit so it tests engagement,\n      not solver noise, and still rejects a part sitting beside the mate.\n    * **angle** - axis tilt <= `thread_model.engagement_tilt_deg` (3 deg). A\n      thread cannot run down cocked; the bound is what the bore geometry\n      permits at full engagement.\n    * **axial** - distance along the mate axis from the *calibrated*\n      first-contact datum, within `engagement_axial_band_m`. The nominal seat\n      and the realised seat differ by the solver's contact offset, so the\n      datum is measured by lowering in fine steps until first contact, never\n      taken from the nominal geometry.\n    * **support** - the mate carries load and no other body does. A part\n      resting on the table at the right xy fails here.\n    * **rotation** - cumulative turns >= `turns_required`. This is the term\n      that separates a screwed joint from a part merely pushed into the hole.\n    * **settled** - linear speed < `settle_speed_m_s`. A part still moving is\n      not seated yet.\n    \"\"\"\n    from physics_gear.lc.scene import mate_frame\n    th = thread_of(lc, part, mate)\n    tm = lc[\"thread_model\"]\n    seat_pos, axis = mate_frame(bench, lc, mate)\n    pos, orn = bench.pose_of(part)\n    delta = [pos[i] - seat_pos[i] for i in range(3)]\n    axial, radial = _split(delta, axis)\n    tilt = _tilt_between(_axis_of(orn), axis)\n\n    # The nominal seat is one full engagement below the thread-start datum,\n    # in the direction the part advances.\n    nominal = -float(th[\"engagement_m\"])\n    offset = 0.0 if datum is None else float(datum.get(f\"{part}|{mate}\", 0.0))\n    axial_err = axial - (nominal + offset)\n\n    carrier = SCREW_MATES[(part, mate)][1]\n    sup = _support(bench, part, {carrier})\n    lin, _ang = _speed(bench, part)\n    turns = counter_of(bench).get(part, mate)\n\n    terms = {\n        \"engagement\": radial <= float(tm[\"engagement_radial_m\"]),\n        \"angle\": tilt <= float(tm[\"engagement_tilt_deg\"]),\n        \"axial\": abs(axial_err) <= float(tm[\"engagement_axial_band_m\"]),\n        \"support\": (sup[\"on_target_contacts\"] > 0\n                    and sup[\"off_target_contacts\"] == 0),\n        \"rotation\": turns >= float(th[\"turns_required\"]) - 1e-9,\n        \"settled\": lin < float(bench.spec[\"insert\"][\"settle_speed_m_s\"]),\n    }\n    return _result(all(terms.values()), terms, {\n        \"part\": part, \"mate\": mate, \"radial_m\": radial, \"tilt_deg\": tilt,\n        \"axial_m\": axial, \"axial_error_m\": axial_err, \"datum_offset_m\": offset,\n        \"turns\": turns, \"turns_required\": float(th[\"turns_required\"]),\n        \"speed_m_s\": lin, \"support\": sup})",
+          "verified_byte_exact_slice": true
+        }
+      },
+      "is_placed_to": {
+        "quote": {
+          "file": "coral_pipeline/physics_gear/lc/predicates.py",
+          "sha256": "ffd4af0d002868cae632a2a053374189a4a726dc5aa032829c47129adff4081a",
+          "lines": "235-249",
+          "text": "# ---- is_placed_to ----------------------------------------------------------\ndef is_placed_to(bench, lc: dict, part: str, mate: str, *,\n                 datum: dict | None = None) -> dict[str, Any]:\n    \"\"\"True when the part is seated on the mate's own feature, square to it,\n    at the calibrated axial datum, carried by the mate and nothing else.\n\n    `is_placed_to` has no rotation term - a shade dropped on a bulb is placed\n    however it is clocked - and that is the only structural difference from\n    `is_screwed_to`. Every other term is the same, for the same reasons.\n\n    The engagement bound here is the realised radial clearance of the ring on\n    the taper, not the thread fit: the shade's bore is `ring_inner_radius_m`\n    and it stops where the cone reaches that radius, so a seated shade is\n    concentric to within the solver's contact offset. The bound is\n    `place_radial_m`.",
+          "verified_byte_exact_slice": true
+        }
+      },
+      "note": "LC predicates apply when lc_enabled(); Gear predicates.py raises on unknown names"
+    },
+    "label": "transcribed"
+  },
+  "Q3": {
+    "question": "Symbolic BT/world \u2192 PyBullet mapping",
+    "scene_from_world": {
+      "module": {
+        "path": "coral_pipeline/physics_gear/scene.py",
+        "sha256": "48e3ed70cf880271af5050e40a9dce6510621db1366ae321ef3d211149eba47d",
+        "unit": "1 module",
+        "label": "transcribed"
+      },
+      "quote": {
+        "file": "coral_pipeline/physics_gear/scene.py",
+        "sha256": "48e3ed70cf880271af5050e40a9dce6510621db1366ae321ef3d211149eba47d",
+        "lines": "1-48",
+        "text": "\"\"\"Place gear objects from the initial world and geometry.yaml.\n\nThe behavior tree is not an argument and is not read. Every shaft is\nthe same stack from geometry.yaml. A shaft is fixed only when the\nworld already has it inserted in a gearbase hole. Otherwise it is\ndynamic, standing on the pilot tip. Every movable part consumes one draw\nfrom Generator(seed), in the order in geometry.yaml.\n\"\"\"\n\nfrom __future__ import annotations\n\nfrom typing import Any\n\nimport numpy as np\nimport pybullet as p\n\nfrom physics_gear.sim import Bench, grasp_orientation\nfrom physics_gear.spec import (\n    TOOL_NAMES,\n    finger_length,\n    free_peg_center_rise,\n    neck_below_peg,\n    peg_center_rise,\n)\nfrom physics_gear.tools import attach_to_flange, close_until_pinch, spawn_tools\n\nGEARS = (\"gear1\", \"gear2\", \"gear3\")\nSHAFTS = (\"shaft1\", \"shaft2\", \"shaft3\")\nHOLES = (\"gearbase_hole1\", \"gearbase_hole2\", \"gearbase_hole3\")\nCARRY = [0.50, 0.0, 0.48]\n\n\ndef build_scene(bench: Bench, world: dict[str, Any], seed: int) -> dict[str, Any]:\n    \"\"\"`bench.spec` is geometry.yaml. `world` is the initial world.\n\n    `seed` draws one xy/yaw offset per movable part. The draw is consumed\n    in a fixed order even when the part is held or already inserted.\n    \"\"\"\n    spec = bench.spec\n    hand_tool, held_part = _holds(world)\n    if hand_tool not in TOOL_NAMES:\n        raise RuntimeError(f\"world does not hold a known tool in left_hand ({hand_tool})\")\n    inserted = _inserted_shafts(world)\n    draws = initial_draws(spec, seed)\n    top = float(spec[\"table\"][\"top_z_m\"])\n    gear_z = top + float(spec[\"gear\"][\"thickness_m\"]) / 2\n    placed: dict[str, Any] = {}\n    bench.spawn_part(\"gearbase\", [0, 0, 0], fixed=True)",
+        "verified_byte_exact_slice": true
+      },
+      "holds_and_inserted": {
+        "file": "coral_pipeline/physics_gear/scene.py",
+        "sha256": "48e3ed70cf880271af5050e40a9dce6510621db1366ae321ef3d211149eba47d",
+        "lines": "112-120",
+        "text": "def _holds(world: dict[str, Any]) -> tuple[str | None, str | None]:\n    hand_tool = None\n    held_part = None\n    for relation in world.get(\"relations\") or []:\n        if relation.get(\"name\") != \"hold\":\n            continue\n        if relation.get(\"source\") == \"left_hand\":\n            hand_tool = relation.get(\"target\")\n        elif relation.get(\"source\") in TOOL_NAMES:",
+        "verified_byte_exact_slice": true
+      }
+    },
+    "tree_tick": {
+      "quote_header": {
+        "file": "coral_pipeline/physics_gear/bt_exec.py",
+        "sha256": "ac4c825325deabc6c888fba56dead28e7945626d1a805d1c4306857a2e8b4f4e",
+        "lines": "1-24",
+        "text": "\"\"\"Tick a KIOS skeleton on the physics bench.\n\nComposites match the symbolic runner: memory-free sequences and selectors,\nand inverters. An action stays RUNNING for the same three ticks\nActionNodeSim uses, runs the skill on the commit tick, then stays RUNNING\nso the next tick's target can succeed.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport logging\nfrom typing import Any\n\nimport py_trees\nimport py_trees.composites as composites\nfrom py_trees.decorators import Decorator, Inverter\n\nfrom physics_gear.predicates import evaluate\nfrom physics_gear.skills import change_tool, insert, pick_up, put_down\n\n# ActionNodeSim.tick_times_target. The effect lands on the following visit.\nTICKS_BEFORE_EFFECT = 3\n\n",
+        "verified_byte_exact_slice": true
+      },
+      "action_dispatch": {
+        "file": "coral_pipeline/physics_gear/bt_exec.py",
+        "sha256": "ac4c825325deabc6c888fba56dead28e7945626d1a805d1c4306857a2e8b4f4e",
+        "lines": "225-234",
+        "text": "def _run_skill(bench, name: str, args: list[str]) -> dict[str, Any]:\n    if name == \"pick_up\":\n        return pick_up(bench, args[2])\n    if name == \"insert\":\n        return insert(bench, args[2], args[3])\n    if name == \"change_tool\":\n        return change_tool(bench, args[1], args[2])\n    if name == \"put_down\":\n        return put_down(bench, args[1], args[2])\n    raise ValueError(f\"no physics skill for {name}\")",
+        "verified_byte_exact_slice": true
+      },
+      "condition_eval": {
+        "file": "coral_pipeline/physics_gear/bt_exec.py",
+        "sha256": "ac4c825325deabc6c888fba56dead28e7945626d1a805d1c4306857a2e8b4f4e",
+        "lines": "133-144",
+        "text": "class _Condition(py_trees.behaviour.Behaviour):\n    def __init__(self, name: str, bench) -> None:\n        super().__init__(name)\n        self.bench = bench\n        self.key = _split_name(name)[1]\n        self.reading: dict[str, Any] | None = None\n\n    def update(self) -> py_trees.common.Status:\n        self.reading = evaluate(self.bench, self.key)\n        if self.reading[\"value\"]:\n            return py_trees.common.Status.SUCCESS\n        return py_trees.common.Status.FAILURE",
+        "verified_byte_exact_slice": true
+      }
+    },
+    "skills_to_motion": {
+      "insert": {
+        "file": "coral_pipeline/physics_gear/skills.py",
+        "sha256": "fc36e9d90938036636e7398f7e04cdd13a6b078d49fa57e688f9376e54238324",
+        "lines": "72-128",
+        "text": "def insert(bench: Bench, gear: str, shaft: str) -> dict[str, Any]:\n    arm = bench.arm\n    assert arm is not None\n    start = bench.step_index\n    bench.screenshot(f\"insert_{gear}_start\")\n    if bench.record:\n        bench.record.command(\n            {\n                \"action\": \"insert\",\n                \"gear\": gear,\n                \"shaft\": shaft,\n                \"frame\": start,\n                \"force_limit_n\": bench.spec[\"dynamics\"][\"insertion_force_limit_n\"],\n            }\n        )\n    if shaft.startswith(\"gearbase_hole\"):\n        return _insert_in_hole(bench, gear, shaft, start)\n    shaft_pos, _ = bench.pose_of(shaft)\n    length = float(bench.spec[\"shaft\"][\"length_m\"])\n    tip_z = shaft_pos[2] + length / 2\n    seat_z = tip_z - float(bench.spec[\"insert\"][\"seat_depth_m\"])\n    orientation = grasp_orientation(0.0)\n    hover_z = tip_z + float(bench.spec[\"insert\"][\"approach_above_tip_m\"])\n    hover = [shaft_pos[0], shaft_pos[1], hover_z]\n    # Shaft tips sit above the lift height. Climb before translating so the\n    # gear clears the other shafts on the way to this one.\n    clear_z = max(\n        hover_z + float(bench.spec[\"gear\"][\"thickness_m\"]) + 0.015,\n        _transit_z(bench),\n    )\n    arm.hold_grip()\n    here = arm.ee_position()\n    arm.move_cartesian([here[0], here[1], clear_z], orientation, duration=0.6)\n    arm.hold_grip()\n    arm.move_cartesian([shaft_pos[0], shaft_pos[1], clear_z], orientation, duration=1.2)\n    arm.hold_grip()\n    _center_part(bench, gear, [shaft_pos[0], shaft_pos[1]], clear_z, orientation)\n    gear_at, _ = bench.pose_of(gear)\n    hand = arm.ee_position()\n    offset_xy = (gear_at[0] - hand[0], gear_at[1] - hand[1])\n    arm.move_cartesian(\n        [shaft_pos[0] - offset_xy[0], shaft_pos[1] - offset_xy[1], hover_z],\n        orientation,\n        duration=0.5,\n    )\n    _center_part(bench, gear, [shaft_pos[0], shaft_pos[1]], hover_z, orientation)\n    bench.transport_gear = None\n    outcome = _descend(bench, gear, shaft, shaft_pos, seat_z, tip_z)\n    arm.fingers(float(bench.spec[\"grasp\"][\"finger_open_m\"]))\n    bench.step(int(0.4 * bench.hz))\n    if not outcome.get(\"jam\"):\n        outcome = _settle(bench, gear, shaft)\n    bench.screenshot(f\"insert_{gear}_end\")\n    outcome[\"start_frame\"] = start\n    outcome[\"end_frame\"] = bench.step_index\n    outcome[\"max_transport_tilt_deg\"] = bench.max_transport_tilt_deg\n    return outcome",
+        "verified_byte_exact_slice": true
+      },
+      "note": "pick_up/change_tool/put_down in skills.py; LC screw/place/spindle in lc/skills.py and lc/spindle.py"
+    },
+    "sim_engine": {
+      "quote": {
+        "file": "coral_pipeline/physics_gear/sim.py",
+        "sha256": "9c6ac9f436de82826ea03e98578e83d8f7ee3ca6fd0036cc78aed5654e5214c8",
+        "lines": "1-19",
+        "text": "\"\"\"240 Hz PyBullet bench. Joint motion uses POSITION_CONTROL only.\"\"\"\n\nfrom __future__ import annotations\n\nimport json\nimport math\nfrom pathlib import Path\nfrom typing import Any\n\nimport numpy as np\nimport pybullet as p\nimport pybullet_data\n\nfrom physics_gear.evidence import TreeRecord, probe_renderer\nfrom physics_gear.meshes import ensure_meshes\nfrom physics_gear.spec import neck_below_peg\n\nHOME = (0.0, -0.4, 0.0, -2.0, 0.0, 1.7, 0.8)\nHZ = 240",
+        "verified_byte_exact_slice": true
+      },
+      "build": {
+        "file": "coral_pipeline/physics_gear/sim.py",
+        "sha256": "9c6ac9f436de82826ea03e98578e83d8f7ee3ca6fd0036cc78aed5654e5214c8",
+        "lines": "84-100",
+        "text": "    def _build(self, with_robot: bool) -> None:\n        p.resetSimulation(physicsClientId=self.client)\n        p.setAdditionalSearchPath(pybullet_data.getDataPath(), physicsClientId=self.client)\n        p.setGravity(*self.spec[\"dynamics\"][\"gravity\"], physicsClientId=self.client)\n        p.setTimeStep(1.0 / self.hz, physicsClientId=self.client)\n        p.setPhysicsEngineParameter(\n            fixedTimeStep=1.0 / self.hz,\n            numSubSteps=1,\n            numSolverIterations=80,\n            contactBreakingThreshold=0.0002,\n            physicsClientId=self.client,\n        )\n        self._table()\n        if with_robot:\n            self.arm = Arm(self)\n        else:\n            self.arm = None",
+        "verified_byte_exact_slice": true
+      }
+    },
+    "label": "transcribed"
+  },
+  "Q4": {
+    "question": "Product lines and scenario subset",
+    "product_lines": {
+      "definition_quote_source": {
+        "path": "coral_pipeline/physics_gear/docs/LAMP_CHAIR_SPEC.md",
+        "sha256": "2c9b2114915c46e946617d2483e976fa073677fb521a1ce0db6351495a033450",
+        "unit": "1 spec md",
+        "label": "transcribed"
+      },
+      "definition": "Product line is the prefix of base_tree_id before the first underscore (GEAR, LAMP, CHAIR).",
+      "quote": {
+        "file": "coral_pipeline/physics_gear/docs/LAMP_CHAIR_SPEC.md",
+        "sha256": "2c9b2114915c46e946617d2483e976fa073677fb521a1ce0db6351495a033450",
+        "lines": "12-27",
+        "text": "## 0. Sources\n\n| input | path | what is read |\n| --- | --- | --- |\n| corpus | `btrace_outputs/closed_loop_120/scenarios/<id>/` | `clean_tree`, `faulted_tree`, `world_initial_clean`, `world_initial`, `scenario`, `mutation`, `oracle`, `provenance` |\n| selection | `btrace_outputs/physics_audit/SELECTION_PROPOSAL.json` | `selected_54` |\n| prior audit | `btrace_outputs/physics_audit/PHYSICS_AUDIT.md` | what exists today; two of its claims are corrected in \u00a71.8 |\n| poses | `kios-main/experiments/dualarm/mios_memory_backups/bu1.json`, `bu3.json` | `O_T_TCP`, the field `spec.py:94` already reads |\n| bench | `physics_gear/config/geometry.yaml` | table, dynamics, jaw windows, finger geometry |\n| robot | `pybullet_data/franka_panda/panda.urdf` | joint limits |\n\nProduct line is the prefix of `base_tree_id` before the first underscore,\nthe same definition `FAMILY_x_LINE.md` uses.\n\n---\n",
+        "verified_byte_exact_slice": true
+      },
+      "closed_loop_120_counts_transcribed": {
+        "GEAR": 77,
+        "LAMP": 33,
+        "CHAIR": 28,
+        "total": 138,
+        "source": {
+          "path": "coral_pipeline/physics_gear/docs/LAMP_CHAIR_SPEC.md",
+          "sha256": "2c9b2114915c46e946617d2483e976fa073677fb521a1ce0db6351495a033450",
+          "unit": "1 spec md",
+          "label": "transcribed"
+        },
+        "label": "transcribed",
+        "unit": "scenarios"
+      }
+    },
+    "selected_54": {
+      "artifact": {
+        "path": "coral_pipeline/btrace_outputs/physics_audit/SELECTION_PROPOSAL.json",
+        "sha256": "58290fef0b1c12c3689a0eec5dd6d2d77182acfce7e8e5710c83db685a2cc0ef",
+        "unit": "1 selection json",
+        "label": "transcribed"
+      },
+      "n": {
+        "value": 54,
+        "label": "transcribed",
+        "unit": "scenarios",
+        "rows": "selected_54",
+        "columns": "count",
+        "path": "coral_pipeline/btrace_outputs/physics_audit/SELECTION_PROPOSAL.json",
+        "sha256": "58290fef0b1c12c3689a0eec5dd6d2d77182acfce7e8e5710c83db685a2cc0ef",
+        "configuration": "physics_audit SELECTION_PROPOSAL from closed_loop_120"
+      },
+      "by_line": {
+        "value": {
+          "LAMP": 18,
+          "GEAR": 18,
+          "CHAIR": 18
+        },
+        "scenario_ids": {
+          "LAMP": [
+            "ST003",
+            "ST007",
+            "ST012",
+            "DP001",
+            "DP008",
+            "DP020",
+            "SM001",
+            "SM018",
+            "SM011",
+            "RT003",
+            "RT007",
+            "RT011",
+            "IS005",
+            "IS020",
+            "IS010",
+            "DM005",
+            "DM010",
+            "DM011"
+          ],
+          "GEAR": [
+            "ST001",
+            "ST014",
+            "ST018",
+            "DP002",
+            "DP009",
+            "DP017",
+            "SM002",
+            "SM019",
+            "SM005",
+            "RT002",
+            "RT014",
+            "RT017",
+            "IS001",
+            "IS014",
+            "IS002",
+            "DM001",
+            "DM006",
+            "DM018"
+          ],
+          "CHAIR": [
+            "ST002",
+            "ST006",
+            "ST010",
+            "DP005",
+            "DP011",
+            "DP018",
+            "SM003",
+            "SM016",
+            "SM013",
+            "RT001",
+            "RT005",
+            "RT019",
+            "IS003",
+            "IS017",
+            "IS008",
+            "DM002",
+            "DM007",
+            "DM012"
+          ]
+        },
+        "label": "computed",
+        "unit": "scenarios",
+        "rows": "product_line",
+        "columns": "count",
+        "path": "coral_pipeline/btrace_outputs/physics_audit/SELECTION_PROPOSAL.json",
+        "sha256": "58290fef0b1c12c3689a0eec5dd6d2d77182acfce7e8e5710c83db685a2cc0ef",
+        "configuration": "closed_loop_120 oracle base_tree_id prefix"
+      },
+      "ids": [
+        "ST003",
+        "ST007",
+        "ST012",
+        "DP001",
+        "DP008",
+        "DP020",
+        "SM001",
+        "SM018",
+        "SM011",
+        "RT003",
+        "RT007",
+        "RT011",
+        "IS005",
+        "IS020",
+        "IS010",
+        "DM005",
+        "DM010",
+        "DM011",
+        "ST001",
+        "ST014",
+        "ST018",
+        "DP002",
+        "DP009",
+        "DP017",
+        "SM002",
+        "SM019",
+        "SM005",
+        "RT002",
+        "RT014",
+        "RT017",
+        "IS001",
+        "IS014",
+        "IS002",
+        "DM001",
+        "DM006",
+        "DM018",
+        "ST002",
+        "ST006",
+        "ST010",
+        "DP005",
+        "DP011",
+        "DP018",
+        "SM003",
+        "SM016",
+        "SM013",
+        "RT001",
+        "RT005",
+        "RT019",
+        "IS003",
+        "IS017",
+        "IS008",
+        "DM002",
+        "DM007",
+        "DM012"
+      ],
+      "ranking_rule": "Deterministic, two stages. Ranks 1-3 (the picks) are the 3-subset of the cell that maximises, in order: distinct fault types, distinct base trees, base trees not yet used anywhere in the proposal, fault types not yet used anywhere in the proposal; ties broken by the tuple of scenario_ids. Inside the head, order is new-fault-type first, then new-base-tree, then scenario_id. Ranks 4..n (the replacements, in order) are then taken greedily, minimising (fault_type count already taken in the cell, base_tree count already taken in the cell, base_tree count already taken across the proposal, fault_type count already taken across the proposal, scenario_id). Cells are processed in the order LAMP, GEAR, CHAIR x the family list, and the proposal-wide counters carry across cells in that order.",
+      "physically_reproducible_test": {
+        "statement": "A selected scenario counts as physically reproducible only if, on every seed in the declared seed set: (1) the clean base tree run on the physics bench reaches root SUCCESS and the goal predicate is true under the physics grounding; and (2) the faulted tree reaches root FAILURE at the same node as the symbolic runner - same D1B node id bt:/..., same node name, and the same first failing tick index - with no seed disagreeing.",
+        "clean_clause": "clean base tree completes on every seed",
+        "faulted_clause": "faulted tree fails at the same node as the symbolic runner, on every seed",
+        "node_identity": "bt:/<path> D1B locator plus node name; tick index from the symbolic prevalidation trace",
+        "reference_symbolic_result": "scenarios/<id>/prevalidation.json P0 and P1 evidence",
+        "applied": "later, after a physics run; this document records no physics result"
+      },
+      "how_chosen_quote": {
+        "file": "coral_pipeline/btrace_outputs/physics_audit/PHYSICS_AUDIT.md",
+        "sha256": "b1bc0348195d782584a40c0093ef986cfbdb1a7a70ae198638b2fb016d363d00",
+        "lines": "343-356",
+        "text": "### The \"physically reproducible\" test to be applied later\n\nA selected scenario counts as physically reproducible only if, on **every**\nseed in the declared seed set:\n\n1. the clean base tree run on the physics bench reaches root SUCCESS and the\n   goal predicate is true under the physics grounding; **and**\n2. the faulted tree reaches root FAILURE at the same node as the symbolic\n   runner \u2014 same D1B node id (`bt:/...`), same node name, and the same index of\n   the first failing tick \u2014 with no seed disagreeing.\n\nThe symbolic reference is `scenarios/<id>/prevalidation.json`, checks P0\n(`clean_tree_succeeds`) and P1 (`mission_fails_on_faulted_tree`). This test is\nrecorded now and applied later; this document contains no physics result.",
+        "verified_byte_exact_slice": true
+      },
+      "grid": "18 LAMP + 18 GEAR + 18 CHAIR; 3 per (line \u00d7 family) over 6 families; NEGATIVE_CONTROL excluded",
+      "label": "transcribed"
+    },
+    "supported_today_in_code": {
+      "gear_bt_harness": "run_gear.py / run_dm003.py + gear predicates/skills",
+      "lamp_chair": "lc/ package + skill/instrument matrices under physics/p6/; L3 exit condition not met; L4 loop not started (PHYSICS_LAMP_CHAIR_RESULTS.md Status table)",
+      "status_doc": {
+        "path": "coral_pipeline/physics_gear/docs/PHYSICS_LAMP_CHAIR_RESULTS.md",
+        "sha256": "46d09e33fa06003f650d2e2ec6c45389333e9bd1403bcb9da32bf7202a295f4f",
+        "unit": "1 results md",
+        "label": "transcribed"
+      }
+    },
+    "label": "transcribed"
+  },
+  "Q5": {
+    "question": "Every recorded PyBullet run (scenario BT); symbolic match",
+    "scenario_bt_runs": {
+      "n_run_dirs": {
+        "value": 69,
+        "label": "computed",
+        "unit": "evidence directories",
+        "rows": "runs",
+        "columns": "count",
+        "path": "coral_pipeline/physics_gear/evidence/",
+        "sha256": "n/a (directory)",
+        "configuration": "physics_gear evidence tree"
+      },
+      "n_canonical_scenario_tree_pairs": {
+        "value": 8,
+        "label": "computed",
+        "unit": "scenario\u00d7tree pairs",
+        "rows": "canonical",
+        "columns": "count",
+        "path": "coral_pipeline/physics_gear/evidence/",
+        "sha256": "n/a (directory)",
+        "configuration": "max n_trials then latest stamp"
+      },
+      "repaired_runs": {
+        "value": 0,
+        "note": "run_gear refuses which not in {clean,faulted}",
+        "label": "computed",
+        "unit": "runs",
+        "rows": "repaired",
+        "columns": "count",
+        "path": "coral_pipeline/physics_gear/run_gear.py",
+        "sha256": "59966901ba18a2d63635fa91e0c6bdd29d4de98b24a73df7ef860c9d2b13580a",
+        "configuration": "run_gear entry"
+      },
+      "all_run_dirs": [
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215311Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215311Z/result.json",
+          "result_sha256": "780fca0905499939a9aa671264f737a4e7b5f8c29e3d78abf7edf649b60c7d33",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215311Z/MANIFEST.json",
+          "manifest_sha256": "49da9f16a36b5561125a87b0d36d84425b0166dc94f5530489efae4cebabf385",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 1
+          },
+          "seeds": [
+            0
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215509Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215509Z/result.json",
+          "result_sha256": "1f7be5ef1f164e40307576af9e1fcfa8c750cf6923268523bf5645460ed260e8",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215509Z/MANIFEST.json",
+          "manifest_sha256": "71a3adc0e9c3e814c72c0ee234a782315cc1bbfc1707bf8b5899082085381bd0",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "friction grasp did not lift the gear": 1
+          },
+          "seeds": [
+            0
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215616Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215616Z/result.json",
+          "result_sha256": "1f7be5ef1f164e40307576af9e1fcfa8c750cf6923268523bf5645460ed260e8",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215616Z/MANIFEST.json",
+          "manifest_sha256": "7508e40592961ea94238a59b81636e4d4e02bbac72a39559e8533571ed9c05f2",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "friction grasp did not lift the gear": 1
+          },
+          "seeds": [
+            0
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215731Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215731Z/result.json",
+          "result_sha256": "1f7be5ef1f164e40307576af9e1fcfa8c750cf6923268523bf5645460ed260e8",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215731Z/MANIFEST.json",
+          "manifest_sha256": "0ccc7e507bb877083325cd091c5eb307e04790d2f6214d652120265ccc767664",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "friction grasp did not lift the gear": 1
+          },
+          "seeds": [
+            0
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215830Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215830Z/result.json",
+          "result_sha256": "4c43365fcba2ce4af913a983c8c1fa0ec2038113e5b40f2c047368566da013e2",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215830Z/MANIFEST.json",
+          "manifest_sha256": "817606dbf019cfd0ed29068a4ffab3035e2b7fc1ba782f0d320f775b36bbf22f",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 1
+          },
+          "seeds": [
+            0
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T220018Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T220018Z/result.json",
+          "result_sha256": "6b93212d96330a55bb36b7c40d522ba18f9fba7ae25716c928e8aa8b92841570",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T220018Z/MANIFEST.json",
+          "manifest_sha256": "8838cda9e3286f6f9b420bfb937342b212174bc9d56b7e2cdcd74ada4a7d49a4",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "slipped after release": 1
+          },
+          "seeds": [
+            0
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T220128Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T220128Z/result.json",
+          "result_sha256": "67993c6a2d1f63d4cbfdedffec448e946ea6f21432e3614d827f8c277521bb40",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T220128Z/MANIFEST.json",
+          "manifest_sha256": "411567a4e9fdd3fe85317c88443821a0e534ba5f4612a05d108c51ae019f4f72",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            0
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T220258Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T220258Z/result.json",
+          "result_sha256": "8aee61684e8547e5b197923ac5077331ce1cca5f16e9ef1ccf3e0bc5f8ae8c89",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T220258Z/MANIFEST.json",
+          "manifest_sha256": "9bc4b8ed8d3f9f43f31e8751cdef178a0ad2718123a6cee155468b5372d7563e",
+          "n_trials": 5,
+          "n_success": 4,
+          "pybullet_aggregate": "MIXED",
+          "failure_counts": {
+            "not seated": 1
+          },
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T222948Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T222948Z/result.json",
+          "result_sha256": "62b6a62c0a97247d14d8cbc8e58df539f2805ad94215985bbe9fe35c80e2f16f",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T222948Z/MANIFEST.json",
+          "manifest_sha256": "dd9d81bd1d6fc62043749ba367bc63d163e4529b5d996f24541d57672855eeb6",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T223150Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T223150Z/result.json",
+          "result_sha256": "9c86ad551f2af4126afd8e2c7f64badf7260a55c80249e4abf23c477d1805b5c",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T223150Z/MANIFEST.json",
+          "manifest_sha256": "0503c4b36fe289b88215c9b4001ec3c8c8cab891a030fee5f83544606490d7f7",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T223321Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T223321Z/result.json",
+          "result_sha256": "f2918f9a3bbfecd6a9e14d1da8b10e8302741e69c93d5272770def4326c832a3",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T223321Z/MANIFEST.json",
+          "manifest_sha256": "b7cee9a7ae46da64e5a4ad22170e360306dda4ad8833be8ba130ba650508b71c",
+          "n_trials": 20,
+          "n_success": 20,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T003207Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T003207Z/result.json",
+          "result_sha256": "0f07d775fd7687b815ee0c937ffd8cd0280ea87e243af3a6a9b4a9b722061b95",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T003207Z/MANIFEST.json",
+          "manifest_sha256": "d9947dc1788b60111f08e2bd5ccfd1171ff2ea8b5a015e5c0cde3f8e259cbff4",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T003334Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T003334Z/result.json",
+          "result_sha256": "45a2e1eae7dce836c2b1780d6d6ddb034d3ca5d3285178074e0acdb436825c28",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T003334Z/MANIFEST.json",
+          "manifest_sha256": "8262b67e1decfc43f6a592dbf2192baba6ccfafa87d3a2d363341be683977d0a",
+          "n_trials": 20,
+          "n_success": 20,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T011556Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T011556Z/result.json",
+          "result_sha256": "5c1b492da0b1263561ff85e09a96149b03c17e4d25ec46a0e2f858353a53346f",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T011556Z/MANIFEST.json",
+          "manifest_sha256": "952641d55f0276b5b9f7a3188b54e00a9a7f304db79b97eb1ca4bbe58d070ccb",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "behavior tree failed": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T011653Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T011653Z/result.json",
+          "result_sha256": "61aee3612d7817cba5e3ab9eab0d66cd292686e0e913dbc12a773ae6675b8a04",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T011653Z/MANIFEST.json",
+          "manifest_sha256": "8f466d49a19e20bc698a8aa19fbf05a85c45d74f3aa1908184802db49c7a60a3",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T012149Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T012149Z/result.json",
+          "result_sha256": "bc0df2c43a31b135f5c9e924bb2d814b2da85a3f8c3a4ba87f8a1fa9451aa0b9",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T012149Z/MANIFEST.json",
+          "manifest_sha256": "9974449ad696b008f15c7f62eccded4ab1cfbce427688f02011acc2d421ec04a",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T012457Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T012457Z/result.json",
+          "result_sha256": "5af66a4227138fdacf57c3deb9b7975d7cba7695b8caa6dd4d061c552237c18e",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T012457Z/MANIFEST.json",
+          "manifest_sha256": "aeedb1b722ce7ea5a658835f5982e1a742e62f53f14c2a0755e2367662650d97",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "faulted",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-faulted-20261002T003148Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-faulted-20261002T003148Z/result.json",
+          "result_sha256": "3cd8e07728730fc7b0a0747601e7278dc5f2297eeb1b523ebddce0286fe906e9",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-faulted-20261002T003148Z/MANIFEST.json",
+          "manifest_sha256": "06b9f854ab817e6a2059f7a0fa72ae396336dd875c07c62ff1e7667cd0d043a8",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "behavior tree failed": 1
+          },
+          "seeds": [
+            0
+          ],
+          "tree_sha256": "965123e9557d2948bc650ea1ae0e35e5214bbf0680de6b6e5085ac6ee5b22e59",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "faulted",
+          "run_dir": "coral_pipeline/physics_gear/evidence/dm003-faulted-20261002T003334Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/dm003-faulted-20261002T003334Z/result.json",
+          "result_sha256": "59eaed3e2c21c4e26d2b1b762b4ef4f8b2f3b61f4fff6459ef5d9fcf7464a0ab",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/dm003-faulted-20261002T003334Z/MANIFEST.json",
+          "manifest_sha256": "e78b374cfa79d1fa8b276b2e712d880c31e3f229dbf8705fccf76a37946d7a25",
+          "n_trials": 20,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "behavior tree failed": 20
+          },
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "965123e9557d2948bc650ea1ae0e35e5214bbf0680de6b6e5085ac6ee5b22e59",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T013038Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T013038Z/result.json",
+          "result_sha256": "830ad966f33f43473405ae7c629daaf057081b35650002069af76c9ac0f68cf1",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T013038Z/MANIFEST.json",
+          "manifest_sha256": "fe8a1a2ce002aacdebac8cf07ff81fd9eacce95ccfe715ca08424639b007f059",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "jaws did not lift the part": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T013235Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T013235Z/result.json",
+          "result_sha256": "2982aab295e0561fa65f0e88630b587295ee98a327d9ac0533db45c65eb5eb8f",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T013235Z/MANIFEST.json",
+          "manifest_sha256": "dd4b39abf2c2919b1582c4666bf546b7554a345e22fca6fe733ebb5da9b4a9db",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T014426Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T014426Z/result.json",
+          "result_sha256": "3f962727aa2737bc00e83c4f5555e8cf1a29aaee3a4e4d5d4daa83892a69fef6",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T014426Z/MANIFEST.json",
+          "manifest_sha256": "d9ca99a5048bafae2a2d262252cdf4f239064504e50fdb7c58031b188ab496c0",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "jaws did not lift the part": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T014552Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T014552Z/result.json",
+          "result_sha256": "36a3013ac554c1567e0b7a575f02f33603e1d9f734a639aa70edddd46a10d6d5",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T014552Z/MANIFEST.json",
+          "manifest_sha256": "498de59f953c7a8b7b102b15d4fa339b44c3624f37eb7681bad742303570ba97",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T014737Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T014737Z/result.json",
+          "result_sha256": "f359ab64204465e2c5c30b94aba090ab5174c240ef1d803c8bd5a0841d1cbf98",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T014737Z/MANIFEST.json",
+          "manifest_sha256": "9e1020e1432e5dcd41c2dec9a79abc4a3db2ae1d7773af3642edf07266e984be",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T014940Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T014940Z/result.json",
+          "result_sha256": "ee2986f4d0d1b7ba891ae068c16b2ac39205a0f0fc1e1bed1a49299cc8918542",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T014940Z/MANIFEST.json",
+          "manifest_sha256": "c5454ed8cd63d790f7e811db5944c9e02d14962bb7dd5a879291d4a83dc74a71",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T015316Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T015316Z/result.json",
+          "result_sha256": "1f9d2fe5d1ac76ad04e6f073f48d264ec7696e92ab535d0fb2bf82519c3a9a64",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T015316Z/MANIFEST.json",
+          "manifest_sha256": "edf567b008ececcf0a5eede4af72dec80e96918a2fe8d05360641ede61edaf7a",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T015710Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T015710Z/result.json",
+          "result_sha256": "093aa4c3a11982c8e7c03bc37f38aaadb9fd668de4d86caac305b1b92260af95",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T015710Z/MANIFEST.json",
+          "manifest_sha256": "abd8e73ced47d12d3946a0739904823d2ff89d320ce8d6bf34419ee215aeda89",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T020141Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T020141Z/result.json",
+          "result_sha256": "093aa4c3a11982c8e7c03bc37f38aaadb9fd668de4d86caac305b1b92260af95",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T020141Z/MANIFEST.json",
+          "manifest_sha256": "563c2b5aef1c8205faea9ae87456caf9c4ce2c09548065defb6f15616f4a093e",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T021117Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T021117Z/result.json",
+          "result_sha256": "736b6782faee0b05df7e460de543aa05c5286f6d56f565fc76619e81ba15afa5",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T021117Z/MANIFEST.json",
+          "manifest_sha256": "b2605f8e7807b5dabd590c1379b2246a07eb2582c813109ed1e0b877415e51a3",
+          "n_trials": 20,
+          "n_success": 20,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T035358Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T035358Z/result.json",
+          "result_sha256": "dde2b416f5781bc7feb6e17c771029cacc8e40ce39d6f3be297a2fa8068b40e5",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T035358Z/MANIFEST.json",
+          "manifest_sha256": "37eea5288fd7806e68eae5ad00698ed02020b0f84c86bf266d4ce7a7b04e9813",
+          "n_trials": 20,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 20
+          },
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T043016Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T043016Z/result.json",
+          "result_sha256": "47b0d2e4b03a0a82c9f4379e1638e2eef46e16b1314aee4380073f12d5327c40",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T043016Z/MANIFEST.json",
+          "manifest_sha256": "74490607c45f6a7f6b57d7213cd0502520c2498d88773cd89bad9420a10a4c71",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "jam": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T043322Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T043322Z/result.json",
+          "result_sha256": "b6490f7ef7ebb31350240fcaeb164d52e5341e1e540173eeec0029a3f0dd5774",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T043322Z/MANIFEST.json",
+          "manifest_sha256": "0f1cf68f975a48e2a7b22b65bb4378c6682fd15292948af2795d71a7d85e64c7",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "jam": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T043917Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T043917Z/result.json",
+          "result_sha256": "ffbb49f14f1137bd1a248b9a74218147edb4955b30e7e8c283b1b03d26039180",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T043917Z/MANIFEST.json",
+          "manifest_sha256": "b4883f3385dc6e2fff8c478353b566fa0c8850f3ce05c6ab0d76139bcab734c9",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T044125Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T044125Z/result.json",
+          "result_sha256": "85a842df6c1bd025d778187911643b0a8356ac063d3151dbdb999f39f379a916",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T044125Z/MANIFEST.json",
+          "manifest_sha256": "0be8d0b7ea18f12b1d5398fca9d05a43ff382c74c44e703741052d46c6bb62b6",
+          "n_trials": 20,
+          "n_success": 20,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T051734Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T051734Z/result.json",
+          "result_sha256": "239144c699d5f23e77747c8e1a99faba21928c28cac61297098f8c752a493e47",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T051734Z/MANIFEST.json",
+          "manifest_sha256": "450e13f24d973deb31bade1dc4a0a2b2477efd1cffa987eb8267774530db8ebf",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T053122Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T053122Z/result.json",
+          "result_sha256": "2ec487d86923d8afc5bd17b0c490f17b07239e5e4988efff5e754d8f4af5cb57",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T053122Z/MANIFEST.json",
+          "manifest_sha256": "3c73aeacf1e254c52d30a869f26e5d6308cd154c3fe86789918ae63b51f83589",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "faulted",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-faulted-20261002T021115Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-faulted-20261002T021115Z/result.json",
+          "result_sha256": "447949a93a6c62fd63736d3d5a581147cf3a68c1512a039e41ce11b7c96a64ea",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-faulted-20261002T021115Z/MANIFEST.json",
+          "manifest_sha256": "6d5b6d1df868f8efbe321f6667af22aa2d36e76de32433bfd52b9af7cc5eeaf9",
+          "n_trials": 20,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "behavior tree failed": 20
+          },
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "965123e9557d2948bc650ea1ae0e35e5214bbf0680de6b6e5085ac6ee5b22e59",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "faulted",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-faulted-20261002T035400Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-faulted-20261002T035400Z/result.json",
+          "result_sha256": "37e497358122eaf3b85567634a433334c715330040b5dfd5b985e8a236a78e0b",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-faulted-20261002T035400Z/MANIFEST.json",
+          "manifest_sha256": "43968f641c3665949bc526e1cb5434e2fa14ee036e7ffd979915b9238b1509b1",
+          "n_trials": 20,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "behavior tree failed": 20
+          },
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "965123e9557d2948bc650ea1ae0e35e5214bbf0680de6b6e5085ac6ee5b22e59",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "faulted",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-faulted-20261002T050644Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-faulted-20261002T050644Z/result.json",
+          "result_sha256": "2571535ae326431a8bedfdbb805b2a870b7ed28cf57497d17253121214ef4e48",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-faulted-20261002T050644Z/MANIFEST.json",
+          "manifest_sha256": "726ba6be736cf7e551c1a45d8791bec39e3a54490dbe1cd2f333fa3fbca1d129",
+          "n_trials": 20,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "behavior tree failed": 20
+          },
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "965123e9557d2948bc650ea1ae0e35e5214bbf0680de6b6e5085ac6ee5b22e59",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM014",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM014-clean-20261002T014131Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM014-clean-20261002T014131Z/result.json",
+          "result_sha256": "8e631138e3c3e0aeeefb51123e2dc5b3db8ca049ea53726bfb4d6cd60c7ee716",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM014-clean-20261002T014131Z/MANIFEST.json",
+          "manifest_sha256": "8b73c90602e2aafe578e32c219423834c2655747cbcd938cec9bac3736ccef6a",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "701a097685a66c48435421a64487690db43d7bef259461bc9f4f275cda32b4d3",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM019",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T020604Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T020604Z/result.json",
+          "result_sha256": "f41da9813d19ebad3d5a156766a7b38a72cc59e8ef9389805981b7446503c26c",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T020604Z/MANIFEST.json",
+          "manifest_sha256": "84fb3d2a52589a43c5b453097f2a1b98e6bb707ec59920c9ca1a5124fbf13719",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "3b7d9233714277f03c3861cf5869609f34aa2bf618ac0c158b22e8ab58c93507",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM019",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T023846Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T023846Z/result.json",
+          "result_sha256": "c41d2399c66de26ac90f8097775bb2d9f5c5c3eef7784973f6001883a6a57428",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T023846Z/MANIFEST.json",
+          "manifest_sha256": "0e19952dd4395650d280d9806e5b9dc7d7a6f118c9b925f161058b877b256c0c",
+          "n_trials": 20,
+          "n_success": 17,
+          "pybullet_aggregate": "MIXED",
+          "failure_counts": {
+            "not seated": 3
+          },
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "3b7d9233714277f03c3861cf5869609f34aa2bf618ac0c158b22e8ab58c93507",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM019",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T040256Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T040256Z/result.json",
+          "result_sha256": "eca0efff39d3839709afe1fa60e53d1ff1c03bcd884ad675b145b47e002bd973",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T040256Z/MANIFEST.json",
+          "manifest_sha256": "e1a7fd9be158cfc017ef2b20cb1d5602a6d8967b37fd2c68a59eadc092aec1d1",
+          "n_trials": 20,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 20
+          },
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "3b7d9233714277f03c3861cf5869609f34aa2bf618ac0c158b22e8ab58c93507",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM019",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T043017Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T043017Z/result.json",
+          "result_sha256": "f644e0225b1378d167e91e80371ed5eb68c35b0fd309a079af9cc93a94d7e064",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T043017Z/MANIFEST.json",
+          "manifest_sha256": "5dadb0cfaf28d1ba7364732a8ed8ef32b3ce900d948491e2562a332954344797",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "3b7d9233714277f03c3861cf5869609f34aa2bf618ac0c158b22e8ab58c93507",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM019",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T043322Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T043322Z/result.json",
+          "result_sha256": "64eeb9f76da936647d76c11b85bb0d0999a7a2b707d24bfd1ce7596e11c4ed85",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T043322Z/MANIFEST.json",
+          "manifest_sha256": "aeb241d5e1cc325a9f68f7f10bb0d96d40f4005039994b2250680315046dbf83",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "3b7d9233714277f03c3861cf5869609f34aa2bf618ac0c158b22e8ab58c93507",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM019",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T043918Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T043918Z/result.json",
+          "result_sha256": "fa56b290faec02ac9719500fc04e0e68aff1cf650f7ba52226d66de783a18cfe",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T043918Z/MANIFEST.json",
+          "manifest_sha256": "0f4c187180e130590205f86dda05d6db6c1810b37ae38424831d540f9bdd46f5",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "3b7d9233714277f03c3861cf5869609f34aa2bf618ac0c158b22e8ab58c93507",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM019",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T044124Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T044124Z/result.json",
+          "result_sha256": "9ead4e4e891f62549a7dd2a8b70231479f0dc3291b89ae9105f758021164bd7f",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T044124Z/MANIFEST.json",
+          "manifest_sha256": "911c746f81974fbf8b01befffe4fcc653cd43b5f50d80375bcbf2eae5c82dcde",
+          "n_trials": 20,
+          "n_success": 20,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "3b7d9233714277f03c3861cf5869609f34aa2bf618ac0c158b22e8ab58c93507",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM019",
+          "tree_input": "faulted",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM019-faulted-20261002T021338Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-faulted-20261002T021338Z/result.json",
+          "result_sha256": "cadcbb8f8d8b72a27413d1ddf2ca96c5f49a15c37cb177283a68cdf62e5f73f5",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-faulted-20261002T021338Z/MANIFEST.json",
+          "manifest_sha256": "2414c1f461e447bbfbe6547be5cd4fa695ef0b9e380854d8ff6a4a308ab8669d",
+          "n_trials": 20,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "behavior tree failed": 20
+          },
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "6675754cf3b4e5e988b6541f55f639173610d3e3af8684fcc3d3d0e31262eb1d",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM019",
+          "tree_input": "faulted",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM019-faulted-20261002T035538Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-faulted-20261002T035538Z/result.json",
+          "result_sha256": "3021aa49b5bf8d21e5185e6b69c892d9fb45bae09b1474dce425b611b3ed97d7",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-faulted-20261002T035538Z/MANIFEST.json",
+          "manifest_sha256": "634d44c5749fa0a9ef734848490cb68deb3c5dae2b0496516932ad3fd9f7ea78",
+          "n_trials": 20,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "behavior tree failed": 20
+          },
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "6675754cf3b4e5e988b6541f55f639173610d3e3af8684fcc3d3d0e31262eb1d",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DM019",
+          "tree_input": "faulted",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM019-faulted-20261002T050736Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-faulted-20261002T050736Z/result.json",
+          "result_sha256": "965a702a1939979bac14b42db37c6977beded97b4e9ebb24df41f376a57f34fd",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-faulted-20261002T050736Z/MANIFEST.json",
+          "manifest_sha256": "53d4f6b134bb5c3c388cfb281dad874a0fc138c8fe07fc14b7140601f43887d3",
+          "n_trials": 20,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "behavior tree failed": 20
+          },
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "6675754cf3b4e5e988b6541f55f639173610d3e3af8684fcc3d3d0e31262eb1d",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP002",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP002-clean-20261002T053121Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP002-clean-20261002T053121Z/result.json",
+          "result_sha256": "1c09c8d2f3124f8fbc772062eccf87a837edf8ea88a16bb0a6044e8e9142b23c",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP002-clean-20261002T053121Z/MANIFEST.json",
+          "manifest_sha256": "91d5c889afb5011ef5dba7a50e187f6c4f873a1d6c8613b732a03f54058244d5",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "01be9f160824c8b4a76b9620b5cde58b498fad606fa612527ac63afb8009c218",
+          "matched_corpus": "closed_loop_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP002",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP002-clean-20261002T053342Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP002-clean-20261002T053342Z/result.json",
+          "result_sha256": "1c09c8d2f3124f8fbc772062eccf87a837edf8ea88a16bb0a6044e8e9142b23c",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP002-clean-20261002T053342Z/MANIFEST.json",
+          "manifest_sha256": "53b525ba229da250d87d64034ca8680799af252d35321734768217ad0af8c185",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "01be9f160824c8b4a76b9620b5cde58b498fad606fa612527ac63afb8009c218",
+          "matched_corpus": "closed_loop_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP002",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP002-clean-20261002T053625Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP002-clean-20261002T053625Z/result.json",
+          "result_sha256": "78e90d140e88b9e308261d6c8cbe761b348d2e8b0845ad61582b0e17f4c40e31",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP002-clean-20261002T053625Z/MANIFEST.json",
+          "manifest_sha256": "e5b95b26bb5ab0f03d49e45a06fee68f678bc68d5e9c0b264c5d19c8588ad553",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "01be9f160824c8b4a76b9620b5cde58b498fad606fa612527ac63afb8009c218",
+          "matched_corpus": "closed_loop_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013037Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013037Z/result.json",
+          "result_sha256": "5dcdbc7884321d9990954e5ef60ae4ea4f8fdc822fed6e2911ca848f0706b493",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013037Z/MANIFEST.json",
+          "manifest_sha256": "903dbb1af97293cc004788833627ac820a744c26bda1463f615860527771be0d",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "jaws did not lift the part": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "fc6b28ff47f684bcc779a12f65ec0cad2097a065117cff641058b6d89cadfb44",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013236Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013236Z/result.json",
+          "result_sha256": "9b9bb01e4d356ed10330842d0d9ffffca387a4982894755e57c35fa6d5211a2a",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013236Z/MANIFEST.json",
+          "manifest_sha256": "ed11736c184267ff585c1559d1b4215cd3b608c0464e11da3212a1a4f8182f8b",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not at the place pose": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "fc6b28ff47f684bcc779a12f65ec0cad2097a065117cff641058b6d89cadfb44",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013423Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013423Z/result.json",
+          "result_sha256": "722e6ec87d9ecb87bf3bdaf36d9680502b497d181428e286af8b760d8040c129",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013423Z/MANIFEST.json",
+          "manifest_sha256": "8af8b947f610978772553ce1b3d0d2e5fe945b5379dd210ab6cbd63613dd3368",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not at the place pose": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "fc6b28ff47f684bcc779a12f65ec0cad2097a065117cff641058b6d89cadfb44",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013531Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013531Z/result.json",
+          "result_sha256": "e474a846c56afbfe243bc6ff73a912b3efd8b49cdf17c708a2a0fc11d7b470b4",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013531Z/MANIFEST.json",
+          "manifest_sha256": "fba6c62c8c522683ffa9425d19f0fe7131ca7310a504e2cdb381ab9ed304c13e",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "jaws did not lift the part": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "fc6b28ff47f684bcc779a12f65ec0cad2097a065117cff641058b6d89cadfb44",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013842Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013842Z/result.json",
+          "result_sha256": "6fe3a850c1317150936b19263e9224881059d20cce012fada7c4a1c682f047fb",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013842Z/MANIFEST.json",
+          "manifest_sha256": "76bc81d9ffdb4b6c5fba55b03750ecba8b5126999c33a6c92cfe420e1b39bd07",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "fc6b28ff47f684bcc779a12f65ec0cad2097a065117cff641058b6d89cadfb44",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T020605Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T020605Z/result.json",
+          "result_sha256": "4eec8cda4df6244b2c316f44e74b0b6b21cf0ff2e71826c778a3004baceb3c28",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T020605Z/MANIFEST.json",
+          "manifest_sha256": "d8cfc8596907af512cbe39d5447ae827ddf83914aa45889ad4e30cb5e6d989e9",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "fc6b28ff47f684bcc779a12f65ec0cad2097a065117cff641058b6d89cadfb44",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP007",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T014131Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T014131Z/result.json",
+          "result_sha256": "7514a21390b517f944758454f409fc8608ad2fbb483b73421b0393682246a9e3",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T014131Z/MANIFEST.json",
+          "manifest_sha256": "9c44ddcfc00e9b35f3e51ca7c77a1a9513f205a164255b093852936f386f3cf0",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "jaws did not lift the part": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "90e38e8d3ba75ce1d57ff2aaed6638634f6fad2ab2706d948f87ade2dc9c1554",
+          "matched_corpus": null,
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP007",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T014427Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T014427Z/result.json",
+          "result_sha256": "d97449d76eebd207d9602b5aa0778b441e9fa5a362440652ecde6aadea14f5ce",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T014427Z/MANIFEST.json",
+          "manifest_sha256": "169119d2caee013b0232f56329d9ecbfb39af9d964ad594fa489985acc3cd0a4",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "jaws did not lift the part": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "90e38e8d3ba75ce1d57ff2aaed6638634f6fad2ab2706d948f87ade2dc9c1554",
+          "matched_corpus": null,
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP007",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T014552Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T014552Z/result.json",
+          "result_sha256": "e50ca4d7a2c2413ece2c02bb4160a2af00bacc49182b135ad81a8e814be5fe65",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T014552Z/MANIFEST.json",
+          "manifest_sha256": "339431771d6b8cc514b8f9b82462b9c50328797380a2fd67df377775e4fdc8ea",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "jaws did not lift the part": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "90e38e8d3ba75ce1d57ff2aaed6638634f6fad2ab2706d948f87ade2dc9c1554",
+          "matched_corpus": null,
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP007",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T014738Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T014738Z/result.json",
+          "result_sha256": "45a019bf875010119edf374de279909ab1a702222d8326e9d1530aa1a7beeb27",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T014738Z/MANIFEST.json",
+          "manifest_sha256": "1a60eb3b30e6afb60e227df290b472b46c6499d6a6a724e3f18f7d6c87a3d8c4",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "jaws did not lift the part": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "90e38e8d3ba75ce1d57ff2aaed6638634f6fad2ab2706d948f87ade2dc9c1554",
+          "matched_corpus": null,
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP007",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T015111Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T015111Z/result.json",
+          "result_sha256": "c520b29e5160d4eb2e7c118d922ecf69b0117d89066e17e695cae982e7b654f8",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T015111Z/MANIFEST.json",
+          "manifest_sha256": "57245f81a6d10cf4051605ea005a6aeb1cce104ffa6709b07cf81d26df1b44a7",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "jaws did not lift the part": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "90e38e8d3ba75ce1d57ff2aaed6638634f6fad2ab2706d948f87ade2dc9c1554",
+          "matched_corpus": null,
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP007",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T015435Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T015435Z/result.json",
+          "result_sha256": "a6b8c9b1380420dd404d8b689ca77f8d045bea64de00c35845a79a6ba9cac39e",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T015435Z/MANIFEST.json",
+          "manifest_sha256": "09c69b0ec86ed7e69a98395f7a71d76c9293d7655d8d4b9de44468096f0e368d",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "90e38e8d3ba75ce1d57ff2aaed6638634f6fad2ab2706d948f87ade2dc9c1554",
+          "matched_corpus": null,
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP007",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T015838Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T015838Z/result.json",
+          "result_sha256": "3b08fdcd564fafff9ecefae9491b70541502739013c46dacf44e137f83b18192",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T015838Z/MANIFEST.json",
+          "manifest_sha256": "087ba5cd240855bbdfbdd09ec8301589029ee36320620e6787f8503802f22049",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "90e38e8d3ba75ce1d57ff2aaed6638634f6fad2ab2706d948f87ade2dc9c1554",
+          "matched_corpus": null,
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP007",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T020256Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T020256Z/result.json",
+          "result_sha256": "bba2353b9506a4f3d922b4f6f0f47fa57479bc529c8294711202bd40fbed2b15",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T020256Z/MANIFEST.json",
+          "manifest_sha256": "c191ff08c70731f0924934a513abe5bf7ce21cf1496d68d3d3954bfb1157e7db",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "90e38e8d3ba75ce1d57ff2aaed6638634f6fad2ab2706d948f87ade2dc9c1554",
+          "matched_corpus": null,
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP007",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T050910Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T050910Z/result.json",
+          "result_sha256": "2b2af8df42c65cc5eb2a88a420675bb5b24a7e5b96f85e1e1554ec49b8abf75f",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T050910Z/MANIFEST.json",
+          "manifest_sha256": "58b419057f0edf50b9f92827397dce4490a12ff4a468a758de9d947b87dfa6b8",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "90e38e8d3ba75ce1d57ff2aaed6638634f6fad2ab2706d948f87ade2dc9c1554",
+          "matched_corpus": null,
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        },
+        {
+          "scenario_id": "DP007",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T051734Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T051734Z/result.json",
+          "result_sha256": "dd2358b378ab6052594a24a038eacc792590c55b14afdba1aaacaf4c05bd4067",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T051734Z/MANIFEST.json",
+          "manifest_sha256": "78238364a006ed037325a18d88b8a08c2882303082844e571355b36ed9558f7a",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "jam": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "90e38e8d3ba75ce1d57ff2aaed6638634f6fad2ab2706d948f87ade2dc9c1554",
+          "matched_corpus": null,
+          "label": "transcribed",
+          "unit": "1 evidence run"
+        }
+      ],
+      "canonical": [
+        {
+          "scenario_id": "DM003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T044125Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T044125Z/result.json",
+          "result_sha256": "85a842df6c1bd025d778187911643b0a8356ac063d3151dbdb999f39f379a916",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T044125Z/MANIFEST.json",
+          "manifest_sha256": "0be8d0b7ea18f12b1d5398fca9d05a43ff382c74c44e703741052d46c6bb62b6",
+          "n_trials": 20,
+          "n_success": 20,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "9b42bedab3453d6deb6145a926ebda91474ab271d1e41fe673661b9738dcbacf",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run",
+          "canonical_selection_rule": "max n_trials, then latest run_dir name",
+          "symbolic_outcome": "SUCCESS",
+          "symbolic_raw": "success",
+          "symbolic_artifact": "coral_pipeline/btrace_outputs/comparison_120/scenarios/DM003/prevalidation.json",
+          "symbolic_sha256": "e6d0d568cec5a90d2937ed4484c0533cd9b7926e09dd0c931ea539ead2efdb23",
+          "symbolic_field": "runtime_summary.clean.result",
+          "oracle_base_tree_id": "GEAR_R06",
+          "product_line": "GEAR",
+          "in_selected_54": false,
+          "n_alternate_runs_same_key": 34,
+          "all_run_dirs_same_key": [
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215311Z",
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215509Z",
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215616Z",
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215731Z",
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T215830Z",
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T220018Z",
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T220128Z",
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T220258Z",
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T222948Z",
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T223150Z",
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261001T223321Z",
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T003207Z",
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T003334Z",
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T011556Z",
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T011653Z",
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T012149Z",
+            "coral_pipeline/physics_gear/evidence/dm003-clean-20261002T012457Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T013038Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T013235Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T014426Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T014552Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T014737Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T014940Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T015316Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T015710Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T020141Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T021117Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T035358Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T043016Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T043322Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T043917Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T044125Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T051734Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T053122Z"
+          ]
+        },
+        {
+          "scenario_id": "DM003",
+          "tree_input": "faulted",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM003-faulted-20261002T050644Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-faulted-20261002T050644Z/result.json",
+          "result_sha256": "2571535ae326431a8bedfdbb805b2a870b7ed28cf57497d17253121214ef4e48",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM003-faulted-20261002T050644Z/MANIFEST.json",
+          "manifest_sha256": "726ba6be736cf7e551c1a45d8791bec39e3a54490dbe1cd2f333fa3fbca1d129",
+          "n_trials": 20,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "behavior tree failed": 20
+          },
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "965123e9557d2948bc650ea1ae0e35e5214bbf0680de6b6e5085ac6ee5b22e59",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run",
+          "canonical_selection_rule": "max n_trials, then latest run_dir name",
+          "symbolic_outcome": "FAILURE",
+          "symbolic_raw": "failure",
+          "symbolic_artifact": "coral_pipeline/btrace_outputs/comparison_120/scenarios/DM003/prevalidation.json",
+          "symbolic_sha256": "e6d0d568cec5a90d2937ed4484c0533cd9b7926e09dd0c931ea539ead2efdb23",
+          "symbolic_field": "runtime_summary.faulty.result",
+          "oracle_base_tree_id": "GEAR_R06",
+          "product_line": "GEAR",
+          "in_selected_54": false,
+          "n_alternate_runs_same_key": 5,
+          "all_run_dirs_same_key": [
+            "coral_pipeline/physics_gear/evidence/dm003-faulted-20261002T003148Z",
+            "coral_pipeline/physics_gear/evidence/dm003-faulted-20261002T003334Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-faulted-20261002T021115Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-faulted-20261002T035400Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM003-faulted-20261002T050644Z"
+          ]
+        },
+        {
+          "scenario_id": "DM014",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM014-clean-20261002T014131Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM014-clean-20261002T014131Z/result.json",
+          "result_sha256": "8e631138e3c3e0aeeefb51123e2dc5b3db8ca049ea53726bfb4d6cd60c7ee716",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM014-clean-20261002T014131Z/MANIFEST.json",
+          "manifest_sha256": "8b73c90602e2aafe578e32c219423834c2655747cbcd938cec9bac3736ccef6a",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "701a097685a66c48435421a64487690db43d7bef259461bc9f4f275cda32b4d3",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run",
+          "canonical_selection_rule": "max n_trials, then latest run_dir name",
+          "symbolic_outcome": "SUCCESS",
+          "symbolic_raw": "success",
+          "symbolic_artifact": "coral_pipeline/btrace_outputs/comparison_120/scenarios/DM014/prevalidation.json",
+          "symbolic_sha256": "dbebb12cdca600a50321b6b53185d9985294b6195f59d39257ebbebe145518f1",
+          "symbolic_field": "runtime_summary.clean.result",
+          "oracle_base_tree_id": "GEAR_R12",
+          "product_line": "GEAR",
+          "in_selected_54": false,
+          "n_alternate_runs_same_key": 1,
+          "all_run_dirs_same_key": [
+            "coral_pipeline/physics_gear/evidence/scenarios-DM014-clean-20261002T014131Z"
+          ]
+        },
+        {
+          "scenario_id": "DM019",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T044124Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T044124Z/result.json",
+          "result_sha256": "9ead4e4e891f62549a7dd2a8b70231479f0dc3291b89ae9105f758021164bd7f",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T044124Z/MANIFEST.json",
+          "manifest_sha256": "911c746f81974fbf8b01befffe4fcc653cd43b5f50d80375bcbf2eae5c82dcde",
+          "n_trials": 20,
+          "n_success": 20,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "3b7d9233714277f03c3861cf5869609f34aa2bf618ac0c158b22e8ab58c93507",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run",
+          "canonical_selection_rule": "max n_trials, then latest run_dir name",
+          "symbolic_outcome": "SUCCESS",
+          "symbolic_raw": "success",
+          "symbolic_artifact": "coral_pipeline/btrace_outputs/comparison_120/scenarios/DM019/prevalidation.json",
+          "symbolic_sha256": "3f43bbee374e7bfb51bb1871c63d72d926020462eabdbdb0d9034114053cc153",
+          "symbolic_field": "runtime_summary.clean.result",
+          "oracle_base_tree_id": "GEAR_R02",
+          "product_line": "GEAR",
+          "in_selected_54": false,
+          "n_alternate_runs_same_key": 7,
+          "all_run_dirs_same_key": [
+            "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T020604Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T023846Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T040256Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T043017Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T043322Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T043918Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T044124Z"
+          ]
+        },
+        {
+          "scenario_id": "DM019",
+          "tree_input": "faulted",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DM019-faulted-20261002T050736Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-faulted-20261002T050736Z/result.json",
+          "result_sha256": "965a702a1939979bac14b42db37c6977beded97b4e9ebb24df41f376a57f34fd",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DM019-faulted-20261002T050736Z/MANIFEST.json",
+          "manifest_sha256": "53d4f6b134bb5c3c388cfb281dad874a0fc138c8fe07fc14b7140601f43887d3",
+          "n_trials": 20,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "behavior tree failed": 20
+          },
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "tree_sha256": "6675754cf3b4e5e988b6541f55f639173610d3e3af8684fcc3d3d0e31262eb1d",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run",
+          "canonical_selection_rule": "max n_trials, then latest run_dir name",
+          "symbolic_outcome": "FAILURE",
+          "symbolic_raw": "failure",
+          "symbolic_artifact": "coral_pipeline/btrace_outputs/comparison_120/scenarios/DM019/prevalidation.json",
+          "symbolic_sha256": "3f43bbee374e7bfb51bb1871c63d72d926020462eabdbdb0d9034114053cc153",
+          "symbolic_field": "runtime_summary.faulty.result",
+          "oracle_base_tree_id": "GEAR_R02",
+          "product_line": "GEAR",
+          "in_selected_54": false,
+          "n_alternate_runs_same_key": 3,
+          "all_run_dirs_same_key": [
+            "coral_pipeline/physics_gear/evidence/scenarios-DM019-faulted-20261002T021338Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM019-faulted-20261002T035538Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DM019-faulted-20261002T050736Z"
+          ]
+        },
+        {
+          "scenario_id": "DP002",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP002-clean-20261002T053625Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP002-clean-20261002T053625Z/result.json",
+          "result_sha256": "78e90d140e88b9e308261d6c8cbe761b348d2e8b0845ad61582b0e17f4c40e31",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP002-clean-20261002T053625Z/MANIFEST.json",
+          "manifest_sha256": "e5b95b26bb5ab0f03d49e45a06fee68f678bc68d5e9c0b264c5d19c8588ad553",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "not seated": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "01be9f160824c8b4a76b9620b5cde58b498fad606fa612527ac63afb8009c218",
+          "matched_corpus": "closed_loop_120",
+          "label": "transcribed",
+          "unit": "1 evidence run",
+          "canonical_selection_rule": "max n_trials, then latest run_dir name",
+          "symbolic_outcome": "SUCCESS",
+          "symbolic_raw": "success",
+          "symbolic_artifact": "coral_pipeline/btrace_outputs/closed_loop_120/scenarios/DP002/prevalidation.json",
+          "symbolic_sha256": "a8c2470775f9f86e98d656ccec75380f9a4ccc36342d777abc7894d773e64688",
+          "symbolic_field": "runtime_summary.clean.result",
+          "oracle_base_tree_id": "GEAR_R01",
+          "product_line": "GEAR",
+          "in_selected_54": true,
+          "n_alternate_runs_same_key": 3,
+          "all_run_dirs_same_key": [
+            "coral_pipeline/physics_gear/evidence/scenarios-DP002-clean-20261002T053121Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DP002-clean-20261002T053342Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DP002-clean-20261002T053625Z"
+          ]
+        },
+        {
+          "scenario_id": "DP003",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T020605Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T020605Z/result.json",
+          "result_sha256": "4eec8cda4df6244b2c316f44e74b0b6b21cf0ff2e71826c778a3004baceb3c28",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T020605Z/MANIFEST.json",
+          "manifest_sha256": "d8cfc8596907af512cbe39d5447ae827ddf83914aa45889ad4e30cb5e6d989e9",
+          "n_trials": 1,
+          "n_success": 1,
+          "pybullet_aggregate": "SUCCESS",
+          "failure_counts": {},
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "fc6b28ff47f684bcc779a12f65ec0cad2097a065117cff641058b6d89cadfb44",
+          "matched_corpus": "comparison_120",
+          "label": "transcribed",
+          "unit": "1 evidence run",
+          "canonical_selection_rule": "max n_trials, then latest run_dir name",
+          "symbolic_outcome": "SUCCESS",
+          "symbolic_raw": "success",
+          "symbolic_artifact": "coral_pipeline/btrace_outputs/comparison_120/scenarios/DP003/prevalidation.json",
+          "symbolic_sha256": "cff3d6593ff247aae9e1c69a13843f18e9c9db9dd083599ae991e0fe11facda5",
+          "symbolic_field": "runtime_summary.clean.result",
+          "oracle_base_tree_id": "GEAR_IR0",
+          "product_line": "GEAR",
+          "in_selected_54": false,
+          "n_alternate_runs_same_key": 6,
+          "all_run_dirs_same_key": [
+            "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013037Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013236Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013423Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013531Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T013842Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T020605Z"
+          ]
+        },
+        {
+          "scenario_id": "DP007",
+          "tree_input": "clean",
+          "run_dir": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T051734Z",
+          "result_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T051734Z/result.json",
+          "result_sha256": "dd2358b378ab6052594a24a038eacc792590c55b14afdba1aaacaf4c05bd4067",
+          "manifest_json": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T051734Z/MANIFEST.json",
+          "manifest_sha256": "78238364a006ed037325a18d88b8a08c2882303082844e571355b36ed9558f7a",
+          "n_trials": 1,
+          "n_success": 0,
+          "pybullet_aggregate": "FAILURE",
+          "failure_counts": {
+            "jam": 1
+          },
+          "seeds": [
+            1
+          ],
+          "tree_sha256": "90e38e8d3ba75ce1d57ff2aaed6638634f6fad2ab2706d948f87ade2dc9c1554",
+          "matched_corpus": null,
+          "label": "transcribed",
+          "unit": "1 evidence run",
+          "canonical_selection_rule": "max n_trials, then latest run_dir name",
+          "symbolic_outcome": "SUCCESS",
+          "symbolic_raw": "success",
+          "symbolic_artifact": "coral_pipeline/btrace_outputs/comparison_120/scenarios/DP007/prevalidation.json",
+          "symbolic_sha256": "132c364023088cf38fbb84744d33986720548e5cfc15f0542b4a7fab0f330592",
+          "symbolic_field": "runtime_summary.clean.result",
+          "oracle_base_tree_id": "CHAIR_R03",
+          "product_line": "CHAIR",
+          "in_selected_54": false,
+          "n_alternate_runs_same_key": 10,
+          "all_run_dirs_same_key": [
+            "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T014131Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T014427Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T014552Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T014738Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T015111Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T015435Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T015838Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T020256Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T050910Z",
+            "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T051734Z"
+          ]
+        }
+      ]
+    },
+    "non_scenario_evidence_dirs": {
+      "names": [
+        "arm-20261001T215218Z",
+        "arm-20261001T215258Z",
+        "assembly_checks",
+        "drop-20261001T213732Z",
+        "drop-20261001T214035Z",
+        "drop-20261001T214152Z",
+        "drop-20261001T214510Z",
+        "drop-20261001T214800Z",
+        "drop-20261001T214909Z",
+        "drop-20261001T214952Z",
+        "drop-20261001T215136Z",
+        "drop-20261001T220252Z",
+        "drop-20261001T223321Z",
+        "skill_checks"
+      ],
+      "note": "arm/drop/assembly/skill checks \u2014 not scenario BT trees",
+      "label": "transcribed"
+    },
+    "lamp_chair_instrument_artifacts": {
+      "n": {
+        "value": 37,
+        "label": "computed",
+        "unit": "LC_*.json files",
+        "rows": "artifacts",
+        "columns": "count",
+        "path": "coral_pipeline/btrace_outputs/physics/p6/",
+        "sha256": "n/a (directory)",
+        "configuration": "p6 LC instrument/skill outputs"
+      },
+      "artifacts": [
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_ALIGN_DIAG.json",
+          "sha256": "214ed52cc75126d5032cdd881c4e48543ddbd0d45ce6d21f3ac418be4e80b38d",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_BLOCKERS.json",
+          "sha256": "45fd4c06ead5b5862d0a5d0713c143c878ee9ff86edf01a4e9f6bb0896e6e23a",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_CARRY_REACH.json",
+          "sha256": "e55c4e4eb443ab96d8c25ec70d278a8ec258fd17b9bf85ebcd80fff555e27eeb",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_D6_CHAIRLEG2.json",
+          "sha256": "7013290eab67f11823db038b5bd6d1c50ba6dc497b67cd43d3479bb1af17eb65",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_FEED_PREFLIGHT.json",
+          "sha256": "35d53378281fc73728605c489ca67e1151bf4da75503d88a67a0e3948a0aa5c5",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_FORCE_VERIFY.json",
+          "sha256": "7d4027d39e21ca8bdd3baaead55123e7390ff299d96c86006c18a5754732d6ae",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_FULLCHAIN_80N.json",
+          "sha256": "8f71658c5a10f160119c8e554f62bed144c6a83ed53765ea8d5344f9858246cb",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_FULLCHAIN_Fclamp.json",
+          "sha256": "c4e02db079cd14060abf8ed201968c556e400285d4eb60fea5070e08aff26525",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_FULLCHAIN_diag.json",
+          "sha256": "35e144ac6c936e4e594eef01b8afdad2fc8f5c51281ca95e7e204c04dbb298b6",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_FULLCHAIN_physical.json",
+          "sha256": "8f71658c5a10f160119c8e554f62bed144c6a83ed53765ea8d5344f9858246cb",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_GRIP.json",
+          "sha256": "4efb45183b68dc8fde988c9bcbd76681f8d0f5fd0f73c7db31503c4a16a6ddc3",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_GRIP_DIAG.json",
+          "sha256": "6ac9d5688bd8d8472e4cc6342b3f21bb72fe359e3834c46bb5fe076e456496ce",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_GRIP_ENGAGE.json",
+          "sha256": "71700a61974398a1a643d6387feb2497887e462790fdf6d66cccb915ed8dbf99",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_GRIP_PREFLIGHT.json",
+          "sha256": "ac933bcc50e11fce4496310d3b2424d8ab627ff6eed23f9cbaffc4f95c29b739",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_GRIP_PREFLIGHT_torquectrl80.json",
+          "sha256": "00a510c4c794e054cf608081a131e96b5e10c5908ca9a9edc8ffecba4ed68b41",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_GRIP_PREFLIGHT_velctrl.json",
+          "sha256": "bab539bda787872f9e05099b59ee9ad65ee6c5fc00f32d554957f2ae2613f657",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_GRIP_SMOKE.json",
+          "sha256": "615fa22f8c0c01a98da743c59712b5aba8861d3e10bc10955c616a149093bda6",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_INSTR_VALIDATE.json",
+          "sha256": "49bef4a90e6d072202d6a38820acec58220f31d10720daf88258b4e4f7aa6876",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_INTERNAL_JAW.json",
+          "sha256": "78b8d99f71dc024d939d1eef24c4303fbc96b32fe5dd683d44a8a09f056da82c",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_LAMPSHADE_PROBE.json",
+          "sha256": "1889b0687dc2decd4f34e11fe4d62765dcc07e0e2b6f42a0ae4e973276b10811",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_PREDICATES.json",
+          "sha256": "91d281cf68eccef86d2ccb6156ea4a533faa72161926be358300761fe8876396",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_PREDICATES_combo.json",
+          "sha256": "a6542ec68dd9b187c19a284290463cec0d7e08ab9b398e9e5ca871e362afc15b",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_REJECT_D9.json",
+          "sha256": "3654a1c3f5ba101a9327383f60c567f84421de2c5a12fa7d4925ad48cdbb7513",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_RELEASE.json",
+          "sha256": "f8b2b5223c5aea75069a73f0248475eab97c468d8e978a91d0298cf56f0bfd80",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_RELEASE_afterD9.json",
+          "sha256": "6a138da84fc0a2685457fc4125741f42a5bd8532396559a6858a8e37c66c7e67",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_RELEASE_beforeD9.json",
+          "sha256": "f8b2b5223c5aea75069a73f0248475eab97c468d8e978a91d0298cf56f0bfd80",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_RELEASE_fixedfeed.json",
+          "sha256": "354a9af5725f82df7235537e11258e34f3a9088c2298c344b07641354588d046",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_RUNDOWN.json",
+          "sha256": "c4adfd8c7c6c7e1f64aae095ad85a2e28e5fcf5bab7d52241099155840fc3195",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_SCENE.json",
+          "sha256": "9237d542ec44a79973c7721c31ecd27648fd25ae9740fadece1b4ce7ce772b6e",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_SCREW_UNIT.json",
+          "sha256": "b74d03cae18bbb85bbfc6eb0df9ce6f65dad8363851fe0185337a714d2e5b91b",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_SCREW_UNIT_run2_no_instrument_check.json",
+          "sha256": "44fc77ab745926fac9fcdd61de3b7fbaf463355bd5fbe57d0f28db238e0f7202",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_SCREW_UNIT_run3_wrong_direction.json",
+          "sha256": "154603281a0c0d3f6c5a59e94556c16b1a756ceeb05d45baae88a8e875d920ad",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_SHARED_VERIFY.json",
+          "sha256": "1a0c4f77514345805bff98dd06bae24e20f7bebbfd7ed5cd734566bb829a08f1",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_SKILL_MATRIX.json",
+          "sha256": "b7ee19d8924b8b6467cd81dfc80e5cf1794c631d0c3ed61568195785a2d90b88",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_SKILL_RIG.json",
+          "sha256": "eb2213e17563951b6221eeec628f6b697f12c6785012a5427986908fb6b33aac",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_SPINDLE_SMOKE.json",
+          "sha256": "9d759ff660992dd5a11c828ff30cc7846d7d63d13e137f2f98ea8c8254d83571",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        },
+        {
+          "path": "coral_pipeline/btrace_outputs/physics/p6/LC_TORQUE_RERUN.json",
+          "sha256": "2ede3168917c04e048bf1d7f2b273a06d73cf3b77367d8160196791565bb845a",
+          "unit": "1 LC result json",
+          "label": "transcribed"
+        }
+      ],
+      "note": "These are skill/spindle/predicate/scene diagnostics, not closed_loop scenario BT rollouts with scenario_id clean/faulted/repaired."
+    },
+    "label": "transcribed+computed"
+  },
+  "Q6": {
+    "question": "Cross-tab symbolic outcome \u00d7 PyBullet outcome for trees run in both",
+    "method": "For each canonical (scenario_id, tree_input) with a recorded physics result.json: PyBullet outcome = SUCCESS if all seeds success, FAILURE if none, else MIXED. Symbolic outcome = prevalidation.json runtime_summary.clean|faulty.result from the corpus whose {which}_tree.json sha256 matches the evidence tree.json (comparison_120 for 7/8 pairs; closed_loop_120 for DP002 clean).",
+    "n_trees": {
+      "value": 8,
+      "label": "computed",
+      "unit": "scenario\u00d7tree pairs",
+      "rows": "trees",
+      "columns": "count",
+      "path": "coral_pipeline/physics_gear/evidence/",
+      "sha256": "n/a (directory)",
+      "configuration": "canonical max-seed runs"
+    },
+    "cross_tab": [
+      {
+        "symbolic_outcome": "SUCCESS",
+        "pybullet_outcome": "SUCCESS",
+        "n": 4,
+        "trees": [
+          "DM003:clean",
+          "DM014:clean",
+          "DM019:clean",
+          "DP003:clean"
+        ]
+      },
+      {
+        "symbolic_outcome": "SUCCESS",
+        "pybullet_outcome": "FAILURE",
+        "n": 2,
+        "trees": [
+          "DP002:clean",
+          "DP007:clean"
+        ]
+      },
+      {
+        "symbolic_outcome": "FAILURE",
+        "pybullet_outcome": "SUCCESS",
+        "n": 0,
+        "trees": []
+      },
+      {
+        "symbolic_outcome": "FAILURE",
+        "pybullet_outcome": "FAILURE",
+        "n": 2,
+        "trees": [
+          "DM003:faulted",
+          "DM019:faulted"
+        ]
+      }
+    ],
+    "cross_tab_counts": {
+      "value": {
+        "sym=FAILURE|pb=FAILURE": 2,
+        "sym=SUCCESS|pb=FAILURE": 2,
+        "sym=SUCCESS|pb=SUCCESS": 4
+      },
+      "label": "computed",
+      "unit": "trees",
+      "rows": "symbolic_outcome",
+      "columns": "pybullet_outcome",
+      "path": "coral_pipeline/physics_gear/evidence/ + prevalidation.json",
+      "sha256": "n/a (aggregate)",
+      "configuration": "canonical pairs as in Q5"
+    },
+    "per_tree": [
+      {
+        "scenario_id": "DM003",
+        "tree_input": "clean",
+        "matched_corpus": "comparison_120",
+        "symbolic": "SUCCESS",
+        "pybullet": "SUCCESS",
+        "n_success_over_n_trials": "20/20",
+        "physics_result": "coral_pipeline/physics_gear/evidence/scenarios-DM003-clean-20261002T044125Z/result.json",
+        "physics_sha256": "85a842df6c1bd025d778187911643b0a8356ac063d3151dbdb999f39f379a916",
+        "symbolic_artifact": "coral_pipeline/btrace_outputs/comparison_120/scenarios/DM003/prevalidation.json",
+        "symbolic_sha256": "e6d0d568cec5a90d2937ed4484c0533cd9b7926e09dd0c931ea539ead2efdb23"
+      },
+      {
+        "scenario_id": "DM003",
+        "tree_input": "faulted",
+        "matched_corpus": "comparison_120",
+        "symbolic": "FAILURE",
+        "pybullet": "FAILURE",
+        "n_success_over_n_trials": "0/20",
+        "physics_result": "coral_pipeline/physics_gear/evidence/scenarios-DM003-faulted-20261002T050644Z/result.json",
+        "physics_sha256": "2571535ae326431a8bedfdbb805b2a870b7ed28cf57497d17253121214ef4e48",
+        "symbolic_artifact": "coral_pipeline/btrace_outputs/comparison_120/scenarios/DM003/prevalidation.json",
+        "symbolic_sha256": "e6d0d568cec5a90d2937ed4484c0533cd9b7926e09dd0c931ea539ead2efdb23"
+      },
+      {
+        "scenario_id": "DM014",
+        "tree_input": "clean",
+        "matched_corpus": "comparison_120",
+        "symbolic": "SUCCESS",
+        "pybullet": "SUCCESS",
+        "n_success_over_n_trials": "1/1",
+        "physics_result": "coral_pipeline/physics_gear/evidence/scenarios-DM014-clean-20261002T014131Z/result.json",
+        "physics_sha256": "8e631138e3c3e0aeeefb51123e2dc5b3db8ca049ea53726bfb4d6cd60c7ee716",
+        "symbolic_artifact": "coral_pipeline/btrace_outputs/comparison_120/scenarios/DM014/prevalidation.json",
+        "symbolic_sha256": "dbebb12cdca600a50321b6b53185d9985294b6195f59d39257ebbebe145518f1"
+      },
+      {
+        "scenario_id": "DM019",
+        "tree_input": "clean",
+        "matched_corpus": "comparison_120",
+        "symbolic": "SUCCESS",
+        "pybullet": "SUCCESS",
+        "n_success_over_n_trials": "20/20",
+        "physics_result": "coral_pipeline/physics_gear/evidence/scenarios-DM019-clean-20261002T044124Z/result.json",
+        "physics_sha256": "9ead4e4e891f62549a7dd2a8b70231479f0dc3291b89ae9105f758021164bd7f",
+        "symbolic_artifact": "coral_pipeline/btrace_outputs/comparison_120/scenarios/DM019/prevalidation.json",
+        "symbolic_sha256": "3f43bbee374e7bfb51bb1871c63d72d926020462eabdbdb0d9034114053cc153"
+      },
+      {
+        "scenario_id": "DM019",
+        "tree_input": "faulted",
+        "matched_corpus": "comparison_120",
+        "symbolic": "FAILURE",
+        "pybullet": "FAILURE",
+        "n_success_over_n_trials": "0/20",
+        "physics_result": "coral_pipeline/physics_gear/evidence/scenarios-DM019-faulted-20261002T050736Z/result.json",
+        "physics_sha256": "965a702a1939979bac14b42db37c6977beded97b4e9ebb24df41f376a57f34fd",
+        "symbolic_artifact": "coral_pipeline/btrace_outputs/comparison_120/scenarios/DM019/prevalidation.json",
+        "symbolic_sha256": "3f43bbee374e7bfb51bb1871c63d72d926020462eabdbdb0d9034114053cc153"
+      },
+      {
+        "scenario_id": "DP002",
+        "tree_input": "clean",
+        "matched_corpus": "closed_loop_120",
+        "symbolic": "SUCCESS",
+        "pybullet": "FAILURE",
+        "n_success_over_n_trials": "0/1",
+        "physics_result": "coral_pipeline/physics_gear/evidence/scenarios-DP002-clean-20261002T053625Z/result.json",
+        "physics_sha256": "78e90d140e88b9e308261d6c8cbe761b348d2e8b0845ad61582b0e17f4c40e31",
+        "symbolic_artifact": "coral_pipeline/btrace_outputs/closed_loop_120/scenarios/DP002/prevalidation.json",
+        "symbolic_sha256": "a8c2470775f9f86e98d656ccec75380f9a4ccc36342d777abc7894d773e64688"
+      },
+      {
+        "scenario_id": "DP003",
+        "tree_input": "clean",
+        "matched_corpus": "comparison_120",
+        "symbolic": "SUCCESS",
+        "pybullet": "SUCCESS",
+        "n_success_over_n_trials": "1/1",
+        "physics_result": "coral_pipeline/physics_gear/evidence/scenarios-DP003-clean-20261002T020605Z/result.json",
+        "physics_sha256": "4eec8cda4df6244b2c316f44e74b0b6b21cf0ff2e71826c778a3004baceb3c28",
+        "symbolic_artifact": "coral_pipeline/btrace_outputs/comparison_120/scenarios/DP003/prevalidation.json",
+        "symbolic_sha256": "cff3d6593ff247aae9e1c69a13843f18e9c9db9dd083599ae991e0fe11facda5"
+      },
+      {
+        "scenario_id": "DP007",
+        "tree_input": "clean",
+        "matched_corpus": null,
+        "symbolic": "SUCCESS",
+        "pybullet": "FAILURE",
+        "n_success_over_n_trials": "0/1",
+        "physics_result": "coral_pipeline/physics_gear/evidence/scenarios-DP007-clean-20261002T051734Z/result.json",
+        "physics_sha256": "dd2358b378ab6052594a24a038eacc792590c55b14afdba1aaacaf4c05bd4067",
+        "symbolic_artifact": "coral_pipeline/btrace_outputs/comparison_120/scenarios/DP007/prevalidation.json",
+        "symbolic_sha256": "132c364023088cf38fbb84744d33986720548e5cfc15f0542b4a7fab0f330592"
+      }
+    ],
+    "label": "computed"
+  },
+  "Q7": {
+    "question": "Handoff of PyBullet-validated tree to real robot",
+    "searches": [
+      "grep -rn RobotInterface|real.?robot|real.?hardware|frankx|deploy.*robot in coral_pipeline/physics_gear",
+      "grep physics_gear|pybullet.?valid in coral_pipeline/lamp_auto_pipeline",
+      "lamp_auto_pipeline/runner.py execute_real_kios_in_pybullet",
+      "peg_slot_demo stage_fault*_repair_pybullet.py RobotInterface",
+      "hero_swarm_demo stage6 dry-run / not real hardware"
+    ],
+    "verdict": "not stated",
+    "findings": {
+      "physics_gear": "No RobotInterface or hardware deploy path in physics_gear.",
+      "lamp_auto_pipeline": {
+        "function": "execute_real_kios_in_pybullet",
+        "quote": {
+          "file": "coral_pipeline/lamp_auto_pipeline/runner.py",
+          "sha256": "6e7009d52ab78edc52c2e53d8a5d5aed067d12f769c422d4276c194bb72ef4cd",
+          "lines": "563-584",
+          "text": "def execute_real_kios_in_pybullet(\n    repaired_tree: Mapping[str, Any],\n    initial_world_state: Mapping[str, Any],\n    *,\n    gui: bool = False,\n    start_hold_seconds: float = 0.0,\n    final_hold_seconds: float = 0.0,\n) -> dict[str, Any]:\n    \"\"\"Execute through KIOS ActionNode/RobotCommand/MiosTaskFactory over WebSocket.\"\"\"\n    import py_trees\n    from kios_bt.bt_factory import BehaviorTreeFactory\n    from kios_bt.bt_stewardship import BehaviorTreeStewardship\n    from kios_robot.robot_interface import RobotInterface\n    from kios_world.world_interface import WorldInterface\n\n    py_trees.logging.level = py_trees.logging.Level.ERROR\n    scene, documents = _build_recorded_scene()\n    with _PyBulletServerThread(\n        gui=gui, start_hold_seconds=start_hold_seconds\n    ) as server:\n        robot = RobotInterface(\"127.0.0.1\", 12000)\n        robot.setup_scene(scene)",
+          "verified_byte_exact_slice": true
+        },
+        "note": "Uses RobotInterface('127.0.0.1', 12000) against a local PyBullet MIOS server thread \u2014 real KIOS software stack, not a physical robot."
+      },
+      "no_gate": "No code found that gates sending a tree to physical hardware on physics_gear / PyBullet validation success."
+    },
+    "label": "transcribed"
+  }
+}

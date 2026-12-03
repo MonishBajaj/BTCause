@@ -1,0 +1,43 @@
+{
+  "parsed_response": {
+    "abstain": false,
+    "confidence": null,
+    "predicted_causal_subject": "action: put_down(left_hand, outwardgripper, gear2)",
+    "predicted_causal_variable": "hold(outwardgripper, gear2)",
+    "predicted_fault_type": "UNKNOWN"
+  },
+  "raw_response": "{\n  \"predicted_causal_subject\": \"action: put_down(left_hand, outwardgripper, gear2)\",\n  \"predicted_causal_variable\": \"hold(outwardgripper, gear2)\",\n  \"predicted_fault_type\": \"UNKNOWN\",\n  \"abstain\": false,\n  \"confidence\": null\n}",
+  "timestamp_utc": "2026-11-08T20:04:14.526013+00:00",
+  "trial": {
+    "abstain": false,
+    "confidence": null,
+    "error": null,
+    "evidence_hash": "b2da1edc20d753e02e19cb1d73ccbf1513d95f44bb3ee38946164e1ff1a18716",
+    "last_usage": {
+      "completion_tokens": 67,
+      "prompt_tokens": 2366
+    },
+    "model": "gpt-4o-mini",
+    "parse_success": true,
+    "predicted_causal_variable": "hold(outwardgripper, gear2)",
+    "predicted_fault_type": "UNKNOWN",
+    "predicted_subject": "action: put_down(left_hand, outwardgripper, gear2)",
+    "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+    "prompt_version": "PAPER-LLM-DX-v1",
+    "raw_response": "{\n  \"predicted_causal_subject\": \"action: put_down(left_hand, outwardgripper, gear2)\",\n  \"predicted_causal_variable\": \"hold(outwardgripper, gear2)\",\n  \"predicted_fault_type\": \"UNKNOWN\",\n  \"abstain\": false,\n  \"confidence\": null\n}",
+    "repetition": 1,
+    "response_ids": [
+      "chatcmpl-Ei3PYUAEa3kKqNywq2TL7foX6Be6t"
+    ],
+    "response_models": [
+      "gpt-4o-mini-2024-07-18"
+    ],
+    "retry_count": 0,
+    "scenario_id": "HO-ST13",
+    "system_fingerprints": [
+      "fp_4590ff8d48"
+    ],
+    "temperature": 0.0,
+    "trial_status": "COMPLETED"
+  }
+}

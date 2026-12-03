@@ -1,0 +1,62 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "timeout: pick_bound_lampbulb",
+      "metadata": {
+        "subject": "timeout: pick_bound_lampbulb",
+        "subject_required": "timeout: pick_bound_lampbulb"
+      }
+    },
+    "primary_root_cause_v2": "timeout: pick_bound_lampbulb",
+    "primary_root_cause_v2_display": "timeout: pick_bound_lampbulb"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "equal",
+    "mapping": "norm(reported)='pick_bound_lampbulb' vs norm(planted)='pick_bound_lampbulb'",
+    "named_a_cause": true,
+    "planted": "timeout: pick_bound_lampbulb",
+    "reported": "timeout: pick_bound_lampbulb",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "equal"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "timeout: pick_bound_lampbulb",
+    "metadata": {
+      "subject": "timeout: pick_bound_lampbulb",
+      "subject_required": "timeout: pick_bound_lampbulb"
+    },
+    "node_id": "bt:/1/1/1",
+    "node_name": "timeout: pick_bound_lampbulb"
+  },
+  "primary_root_cause_v2": "timeout: pick_bound_lampbulb",
+  "primary_root_cause_v2_display": "timeout: pick_bound_lampbulb",
+  "scenario_id": "HO-DM14",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "decorator parameter subject",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "decorator_parameter_value_mismatch planted=1 correct=12 blamed=[] corrected=[]",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 1e-06,
+    "execution_s": 0.004137,
+    "n_llm_calls": 0,
+    "total_s": 0.004138
+  }
+}

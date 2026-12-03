@@ -1,0 +1,9 @@
+{
+  "formula": "138 scenarios × 3 LLM arms × 3",
+  "hard_cap": 1242,
+  "model": "gpt-4o-mini",
+  "planned_calls": 1242,
+  "reps": 3,
+  "skip_llm": false,
+  "temperature": 0.0
+}

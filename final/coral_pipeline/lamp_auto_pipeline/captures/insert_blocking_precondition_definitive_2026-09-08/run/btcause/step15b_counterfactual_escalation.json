@@ -1,0 +1,497 @@
+{
+  "analysis_available": true,
+  "results": [
+    {
+      "hypothesis_id": "H4:REACHABILITY_CANDIDATE",
+      "symbolic_result": "INTERVENTION_NOT_APPLICABLE",
+      "symbolic_validation": "INCONCLUSIVE",
+      "eligibility": {
+        "eligible": false,
+        "gates": [
+          {
+            "name": "semantic_hypothesis_exists",
+            "passed": true,
+            "detail": "H4:REACHABILITY_CANDIDATE"
+          },
+          {
+            "name": "ac1_supported",
+            "passed": true,
+            "detail": "actual-world proposition must hold"
+          },
+          {
+            "name": "not_explanandum_outcome",
+            "passed": true,
+            "detail": "role=None type=REACHABILITY_CANDIDATE"
+          },
+          {
+            "name": "symbolic_not_already_success",
+            "passed": true,
+            "detail": "use existing Phase-11 path"
+          },
+          {
+            "name": "symbolic_not_definitive_failure",
+            "passed": true,
+            "detail": "Phase-16 does not escalate symbolic FAILURE by default"
+          },
+          {
+            "name": "symbolic_unknown_or_inconclusive",
+            "passed": true,
+            "detail": "validation=INCONCLUSIVE outcome=INTERVENTION_NOT_APPLICABLE"
+          },
+          {
+            "name": "intervention_concrete",
+            "passed": false,
+            "detail": "kind=REACHABILITY_REPAIR limitations=['requires_concrete_structural_control_intervention']"
+          },
+          {
+            "name": "intervention_semantics_compatible",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "no_structural_replacement_required",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "name": "executor_supports_intervention",
+            "passed": false,
+            "detail": "REACHABILITY_REPAIR"
+          }
+        ],
+        "reason": "intervention_concrete:kind=REACHABILITY_REPAIR limitations=['requires_concrete_structural_control_intervention']"
+      },
+      "replay_attempted": false,
+      "replay_result": null,
+      "replay_outcome": null,
+      "resolved_counterfactual_status": "NOT_ELIGIBLE",
+      "evidence_method": null,
+      "assumptions": [
+        "EXECUTABLE_REPLAY_ESCALATION"
+      ],
+      "initial_state_equivalence": null,
+      "limitations": [
+        "intervention_concrete:kind=REACHABILITY_REPAIR limitations=['requires_concrete_structural_control_intervention']"
+      ],
+      "intervention_kind": "REACHABILITY_REPAIR",
+      "ac2_evidence": null,
+      "metadata": {}
+    },
+    {
+      "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+      "symbolic_result": "INTERVENTION_NOT_APPLICABLE",
+      "symbolic_validation": "INCONCLUSIVE",
+      "eligibility": {
+        "eligible": true,
+        "gates": [
+          {
+            "name": "semantic_hypothesis_exists",
+            "passed": true,
+            "detail": "H5:MISSING_BEHAVIOR_CANDIDATE"
+          },
+          {
+            "name": "ac1_supported",
+            "passed": true,
+            "detail": "actual-world proposition must hold"
+          },
+          {
+            "name": "not_explanandum_outcome",
+            "passed": true,
+            "detail": "role=None type=MISSING_BEHAVIOR_CANDIDATE"
+          },
+          {
+            "name": "symbolic_not_already_success",
+            "passed": true,
+            "detail": "use existing Phase-11 path"
+          },
+          {
+            "name": "symbolic_not_definitive_failure",
+            "passed": true,
+            "detail": "Phase-16 does not escalate symbolic FAILURE by default"
+          },
+          {
+            "name": "symbolic_unknown_or_inconclusive",
+            "passed": true,
+            "detail": "validation=INCONCLUSIVE outcome=INTERVENTION_NOT_APPLICABLE"
+          },
+          {
+            "name": "intervention_concrete",
+            "passed": true,
+            "detail": "kind=INSERT_BEHAVIOR limitations=[]"
+          },
+          {
+            "name": "intervention_semantics_compatible",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "no_structural_replacement_required",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "name": "executor_supports_intervention",
+            "passed": true,
+            "detail": "INSERT_BEHAVIOR"
+          }
+        ],
+        "reason": "eligible"
+      },
+      "replay_attempted": true,
+      "replay_result": "EXECUTION_ERROR",
+      "replay_outcome": null,
+      "resolved_counterfactual_status": "REPLAY_INCONCLUSIVE",
+      "evidence_method": null,
+      "assumptions": [
+        "EXECUTABLE_REPLAY_ESCALATION"
+      ],
+      "initial_state_equivalence": "VERIFIED",
+      "limitations": [
+        "runtime_error:IndexError:list index out of range"
+      ],
+      "intervention_kind": "INSERT_BEHAVIOR",
+      "ac2_evidence": "INCONCLUSIVE_REPLAY",
+      "metadata": {
+        "replay": {
+          "replay_validation": "EXECUTION_ERROR",
+          "mission_outcome": null,
+          "initial_state_equivalence": "VERIFIED",
+          "supported": true
+        }
+      }
+    },
+    {
+      "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+      "symbolic_result": "INTERVENTION_NOT_APPLICABLE",
+      "symbolic_validation": "INCONCLUSIVE",
+      "eligibility": {
+        "eligible": true,
+        "gates": [
+          {
+            "name": "semantic_hypothesis_exists",
+            "passed": true,
+            "detail": "H6:MISSING_BEHAVIOR_CANDIDATE"
+          },
+          {
+            "name": "ac1_supported",
+            "passed": true,
+            "detail": "actual-world proposition must hold"
+          },
+          {
+            "name": "not_explanandum_outcome",
+            "passed": true,
+            "detail": "role=None type=MISSING_BEHAVIOR_CANDIDATE"
+          },
+          {
+            "name": "symbolic_not_already_success",
+            "passed": true,
+            "detail": "use existing Phase-11 path"
+          },
+          {
+            "name": "symbolic_not_definitive_failure",
+            "passed": true,
+            "detail": "Phase-16 does not escalate symbolic FAILURE by default"
+          },
+          {
+            "name": "symbolic_unknown_or_inconclusive",
+            "passed": true,
+            "detail": "validation=INCONCLUSIVE outcome=INTERVENTION_NOT_APPLICABLE"
+          },
+          {
+            "name": "intervention_concrete",
+            "passed": true,
+            "detail": "kind=INSERT_BEHAVIOR limitations=[]"
+          },
+          {
+            "name": "intervention_semantics_compatible",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "no_structural_replacement_required",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "name": "executor_supports_intervention",
+            "passed": true,
+            "detail": "INSERT_BEHAVIOR"
+          }
+        ],
+        "reason": "eligible"
+      },
+      "replay_attempted": true,
+      "replay_result": "EXECUTION_ERROR",
+      "replay_outcome": null,
+      "resolved_counterfactual_status": "REPLAY_INCONCLUSIVE",
+      "evidence_method": null,
+      "assumptions": [
+        "EXECUTABLE_REPLAY_ESCALATION"
+      ],
+      "initial_state_equivalence": "VERIFIED",
+      "limitations": [
+        "runtime_error:IndexError:list index out of range"
+      ],
+      "intervention_kind": "INSERT_BEHAVIOR",
+      "ac2_evidence": "INCONCLUSIVE_REPLAY",
+      "metadata": {
+        "replay": {
+          "replay_validation": "EXECUTION_ERROR",
+          "mission_outcome": null,
+          "initial_state_equivalence": "VERIFIED",
+          "supported": true
+        }
+      }
+    },
+    {
+      "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+      "symbolic_result": "INTERVENTION_NOT_APPLICABLE",
+      "symbolic_validation": "INCONCLUSIVE",
+      "eligibility": {
+        "eligible": true,
+        "gates": [
+          {
+            "name": "semantic_hypothesis_exists",
+            "passed": true,
+            "detail": "H7:MISSING_BEHAVIOR_CANDIDATE"
+          },
+          {
+            "name": "ac1_supported",
+            "passed": true,
+            "detail": "actual-world proposition must hold"
+          },
+          {
+            "name": "not_explanandum_outcome",
+            "passed": true,
+            "detail": "role=None type=MISSING_BEHAVIOR_CANDIDATE"
+          },
+          {
+            "name": "symbolic_not_already_success",
+            "passed": true,
+            "detail": "use existing Phase-11 path"
+          },
+          {
+            "name": "symbolic_not_definitive_failure",
+            "passed": true,
+            "detail": "Phase-16 does not escalate symbolic FAILURE by default"
+          },
+          {
+            "name": "symbolic_unknown_or_inconclusive",
+            "passed": true,
+            "detail": "validation=INCONCLUSIVE outcome=INTERVENTION_NOT_APPLICABLE"
+          },
+          {
+            "name": "intervention_concrete",
+            "passed": true,
+            "detail": "kind=INSERT_BEHAVIOR limitations=[]"
+          },
+          {
+            "name": "intervention_semantics_compatible",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "no_structural_replacement_required",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "name": "executor_supports_intervention",
+            "passed": true,
+            "detail": "INSERT_BEHAVIOR"
+          }
+        ],
+        "reason": "eligible"
+      },
+      "replay_attempted": true,
+      "replay_result": "EXECUTION_ERROR",
+      "replay_outcome": null,
+      "resolved_counterfactual_status": "REPLAY_INCONCLUSIVE",
+      "evidence_method": null,
+      "assumptions": [
+        "EXECUTABLE_REPLAY_ESCALATION"
+      ],
+      "initial_state_equivalence": "VERIFIED",
+      "limitations": [
+        "runtime_error:IndexError:list index out of range"
+      ],
+      "intervention_kind": "INSERT_BEHAVIOR",
+      "ac2_evidence": "INCONCLUSIVE_REPLAY",
+      "metadata": {
+        "replay": {
+          "replay_validation": "EXECUTION_ERROR",
+          "mission_outcome": null,
+          "initial_state_equivalence": "VERIFIED",
+          "supported": true
+        }
+      }
+    },
+    {
+      "hypothesis_id": "H8:MISSING_BEHAVIOR_CANDIDATE",
+      "symbolic_result": "INTERVENTION_NOT_APPLICABLE",
+      "symbolic_validation": "INCONCLUSIVE",
+      "eligibility": {
+        "eligible": true,
+        "gates": [
+          {
+            "name": "semantic_hypothesis_exists",
+            "passed": true,
+            "detail": "H8:MISSING_BEHAVIOR_CANDIDATE"
+          },
+          {
+            "name": "ac1_supported",
+            "passed": true,
+            "detail": "actual-world proposition must hold"
+          },
+          {
+            "name": "not_explanandum_outcome",
+            "passed": true,
+            "detail": "role=None type=MISSING_BEHAVIOR_CANDIDATE"
+          },
+          {
+            "name": "symbolic_not_already_success",
+            "passed": true,
+            "detail": "use existing Phase-11 path"
+          },
+          {
+            "name": "symbolic_not_definitive_failure",
+            "passed": true,
+            "detail": "Phase-16 does not escalate symbolic FAILURE by default"
+          },
+          {
+            "name": "symbolic_unknown_or_inconclusive",
+            "passed": true,
+            "detail": "validation=INCONCLUSIVE outcome=INTERVENTION_NOT_APPLICABLE"
+          },
+          {
+            "name": "intervention_concrete",
+            "passed": true,
+            "detail": "kind=INSERT_BEHAVIOR limitations=[]"
+          },
+          {
+            "name": "intervention_semantics_compatible",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "no_structural_replacement_required",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "name": "executor_supports_intervention",
+            "passed": true,
+            "detail": "INSERT_BEHAVIOR"
+          }
+        ],
+        "reason": "eligible"
+      },
+      "replay_attempted": true,
+      "replay_result": "CONTRADICTS_SYMBOLIC_CAUSE",
+      "replay_outcome": "FAILURE",
+      "resolved_counterfactual_status": "RESOLVED_FAILURE_BY_REPLAY",
+      "evidence_method": null,
+      "assumptions": [
+        "EXECUTABLE_REPLAY_ESCALATION"
+      ],
+      "initial_state_equivalence": "VERIFIED",
+      "limitations": [],
+      "intervention_kind": "INSERT_BEHAVIOR",
+      "ac2_evidence": "VIOLATED_REPLAY",
+      "metadata": {
+        "replay": {
+          "replay_validation": "CONTRADICTS_SYMBOLIC_CAUSE",
+          "mission_outcome": "FAILURE",
+          "initial_state_equivalence": "VERIFIED",
+          "supported": true
+        }
+      }
+    },
+    {
+      "hypothesis_id": "H9:REACHABILITY_CANDIDATE",
+      "symbolic_result": "COUNTERFACTUAL_UNKNOWN",
+      "symbolic_validation": "INCONCLUSIVE",
+      "eligibility": {
+        "eligible": false,
+        "gates": [
+          {
+            "name": "semantic_hypothesis_exists",
+            "passed": true,
+            "detail": "H9:REACHABILITY_CANDIDATE"
+          },
+          {
+            "name": "ac1_supported",
+            "passed": true,
+            "detail": "actual-world proposition must hold"
+          },
+          {
+            "name": "not_explanandum_outcome",
+            "passed": true,
+            "detail": "role=None type=REACHABILITY_CANDIDATE"
+          },
+          {
+            "name": "symbolic_not_already_success",
+            "passed": true,
+            "detail": "use existing Phase-11 path"
+          },
+          {
+            "name": "symbolic_not_definitive_failure",
+            "passed": true,
+            "detail": "Phase-16 does not escalate symbolic FAILURE by default"
+          },
+          {
+            "name": "symbolic_unknown_or_inconclusive",
+            "passed": true,
+            "detail": "validation=INCONCLUSIVE outcome=COUNTERFACTUAL_UNKNOWN"
+          },
+          {
+            "name": "intervention_concrete",
+            "passed": false,
+            "detail": "kind=REACHABILITY_REPAIR limitations=['requires_concrete_structural_control_intervention']"
+          },
+          {
+            "name": "intervention_semantics_compatible",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "no_structural_replacement_required",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "name": "executor_supports_intervention",
+            "passed": false,
+            "detail": "REACHABILITY_REPAIR"
+          }
+        ],
+        "reason": "intervention_concrete:kind=REACHABILITY_REPAIR limitations=['requires_concrete_structural_control_intervention']"
+      },
+      "replay_attempted": false,
+      "replay_result": null,
+      "replay_outcome": null,
+      "resolved_counterfactual_status": "NOT_ELIGIBLE",
+      "evidence_method": null,
+      "assumptions": [
+        "EXECUTABLE_REPLAY_ESCALATION"
+      ],
+      "initial_state_equivalence": null,
+      "limitations": [
+        "intervention_concrete:kind=REACHABILITY_REPAIR limitations=['requires_concrete_structural_control_intervention']"
+      ],
+      "intervention_kind": "REACHABILITY_REPAIR",
+      "ac2_evidence": null,
+      "metadata": {}
+    }
+  ],
+  "metrics": {
+    "escalation_candidates": 6,
+    "escalation_eligible": 4,
+    "escalation_attempted": 4,
+    "resolved_success": 0,
+    "resolved_failure": 1,
+    "replay_inconclusive": 3,
+    "not_eligible": 2
+  },
+  "note": "Phase-16 escalation: executable replay may resolve SYMBOLIC UNKNOWN counterfactuals for AC2 evidence. Symbolic FAILURE does not escalate by default. AC1 and AC3 remain required."
+}

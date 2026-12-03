@@ -1,0 +1,8 @@
+file 'segment_01_title.mp4'
+file 'segment_02_failure.mp4'
+file 'segment_03_diagnosis.mp4'
+file 'segment_04_repair.mp4'
+file 'segment_05_worked.mp4'
+file 'segment_06_simulation.mp4'
+file 'segment_07_result.mp4'
+file 'segment_08_scope.mp4'

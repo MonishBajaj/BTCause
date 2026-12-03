@@ -1,0 +1,15 @@
+{
+  "graph_shift_detected": true,
+  "temporal_signal_detected": true,
+  "explanation_changed": true,
+  "signature_changed": true,
+  "detectable_causal_signal": true,
+  "baseline_scenario": "vh_symbolic_default",
+  "experiment_scenario": "vh_runtime_default",
+  "delta": {
+    "causal_edge_count": 143,
+    "provenance_edge_count": -11,
+    "tick_count": -1,
+    "changepoint_count": -1
+  }
+}

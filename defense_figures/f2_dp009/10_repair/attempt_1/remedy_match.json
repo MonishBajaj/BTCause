@@ -1,0 +1,7 @@
+{
+  "verdict": "differs",
+  "applied_kind": "INSERT_BEHAVIOR",
+  "applied_node_id": null,
+  "ground_truth_kind": "INSERT_SUBTREE",
+  "ground_truth_node_id": "bt:/1"
+}

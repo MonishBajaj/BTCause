@@ -1,0 +1,470 @@
+{
+  "diagnosis_id": "k1:unknown",
+  "trace_run_id": "unknown",
+  "final_status": "UNKNOWN",
+  "confirmed_root_cause": null,
+  "possible_root_causes": [
+    {
+      "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "cause_type": null,
+      "subject": "load_tool",
+      "implicated_node": null,
+      "implicated_state": null,
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {
+        "hand": "left_hand",
+        "tool": "defaultgripper"
+      },
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):14"
+      ],
+      "causal_status": "INCONCLUSIVE",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "INSERT_BEHAVIOR",
+      "validated_intervention_payload": {},
+      "repairability": "DIRECTLY_REPAIRABLE",
+      "evidence_summary": "ac_status=INCONCLUSIVE; hyp=UNTESTED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H4:MISSING_BEHAVIOR_CANDIDATE",
+      "display": "MISSING_BEHAVIOR_CANDIDATE(load_tool)",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    },
+    {
+      "hypothesis_id": "H8:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+      "cause_type": null,
+      "subject": "pick_up",
+      "implicated_node": null,
+      "implicated_state": null,
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {},
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [
+        "PRODUCER_GROUNDING_MISMATCH:precondition: hold(left_hand, defaultgripper):pick_up:hold(left_hand, defaultgripper):14"
+      ],
+      "causal_status": "INCONCLUSIVE",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "REBIND_PARAMETER",
+      "validated_intervention_payload": {},
+      "repairability": "REPAIR_HINT_ONLY",
+      "evidence_summary": "ac_status=INCONCLUSIVE; hyp=UNTESTED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H8:PARAMETER_GROUNDING_MISMATCH",
+      "display": "PARAMETER_GROUNDING_MISMATCH(pick_up)",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    },
+    {
+      "hypothesis_id": "H1:MID_RUN_STATE_LOSS",
+      "hypothesis_type": "MID_RUN_STATE_LOSS",
+      "cause_type": null,
+      "subject": "hold(left_hand, outwardgripper)",
+      "implicated_node": null,
+      "implicated_state": "hold(left_hand, outwardgripper)",
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {},
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [
+        "ESTABLISHED_STATE_LOST:hold(left_hand, outwardgripper):12->13"
+      ],
+      "causal_status": "POSSIBLE",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "MAINTAIN_STATE_OVER_INTERVAL",
+      "validated_intervention_payload": {},
+      "repairability": "REPAIR_HINT_ONLY",
+      "evidence_summary": "ac_status=ACTUAL_CAUSE; hyp=UNTESTED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H1:MID_RUN_STATE_LOSS",
+      "display": "MID_RUN_STATE_LOSS(hold(left_hand, outwardgripper))",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    },
+    {
+      "hypothesis_id": "H2:MID_RUN_STATE_LOSS",
+      "hypothesis_type": "MID_RUN_STATE_LOSS",
+      "cause_type": null,
+      "subject": "hold(outwardgripper, gear3)",
+      "implicated_node": null,
+      "implicated_state": "hold(outwardgripper, gear3)",
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {},
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [
+        "ESTABLISHED_STATE_LOST:hold(outwardgripper, gear3):12->13"
+      ],
+      "causal_status": "POSSIBLE",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "MAINTAIN_STATE_OVER_INTERVAL",
+      "validated_intervention_payload": {},
+      "repairability": "REPAIR_HINT_ONLY",
+      "evidence_summary": "ac_status=ACTUAL_CAUSE; hyp=UNTESTED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H2:MID_RUN_STATE_LOSS",
+      "display": "MID_RUN_STATE_LOSS(hold(outwardgripper, gear3))",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    },
+    {
+      "hypothesis_id": "H9:STATE_REQUIREMENT_FAILURE",
+      "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+      "cause_type": null,
+      "subject": "hold(left_hand, defaultgripper)",
+      "implicated_node": null,
+      "implicated_state": "hold(left_hand, defaultgripper)",
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {},
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):14"
+      ],
+      "causal_status": "POSSIBLE",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "STATE_INITIALIZATION_REPAIR",
+      "validated_intervention_payload": {},
+      "repairability": "REPAIR_HINT_ONLY",
+      "evidence_summary": "ac_status=ACTUAL_CAUSE; hyp=UNTESTED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H9:STATE_REQUIREMENT_FAILURE",
+      "display": "STATE_REQUIREMENT_FAILURE(hold(left_hand, defaultgripper))",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    },
+    {
+      "hypothesis_id": "H11:MEMORY_RECHECK_CANDIDATE",
+      "hypothesis_type": "MEMORY_RECHECK_CANDIDATE",
+      "cause_type": null,
+      "subject": "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+      "implicated_node": null,
+      "implicated_state": null,
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {},
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [],
+      "causal_status": "POSSIBLE",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "SET_SEQUENCE_MEMORY",
+      "validated_intervention_payload": {},
+      "repairability": "DIRECTLY_REPAIRABLE",
+      "evidence_summary": "ac_status=ACTUAL_CAUSE; hyp=UNTESTED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H11:MEMORY_RECHECK_CANDIDATE",
+      "display": "MEMORY_RECHECK_CANDIDATE(sequence: change_tool(left_hand, defaultgripper, clampgripper))",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    },
+    {
+      "hypothesis_id": "H7:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+      "cause_type": null,
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "implicated_node": null,
+      "implicated_state": null,
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {
+        "hand": "left_hand",
+        "tool2": "defaultgripper"
+      },
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [
+        "PRODUCER_GROUNDING_MISMATCH:precondition: hold(left_hand, defaultgripper):change_tool:hold(left_hand, defaultgripper):14"
+      ],
+      "causal_status": "POSSIBLE_UNCONFIRMED",
+      "btrace_causal_status": "NOT_ACTUAL_CAUSE",
+      "guidance_reason": "SYMBOLIC_CAUSAL_TEST_NOT_CONFIRMED_NO_EXECUTABLE_CONTRADICTION",
+      "validated_intervention_kind": "REBIND_PARAMETER",
+      "validated_intervention_payload": {},
+      "repairability": "DIRECTLY_REPAIRABLE",
+      "evidence_summary": "ac_status=NOT_ACTUAL_CAUSE; hyp=UNTESTED",
+      "limitations": [
+        "AC2 causal confirmation not established; not a confirmed root cause."
+      ],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H7:PARAMETER_GROUNDING_MISMATCH",
+      "display": "PARAMETER_GROUNDING_MISMATCH(action: change_tool(left_hand, defaultgripper, clampgripper).tool2; producer_executed_grounding)",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    }
+  ],
+  "excluded_root_causes": [],
+  "failed_execution_node": {
+    "name": "precondition: hold(left_hand, defaultgripper)",
+    "identifier": null,
+    "node_type": "precondition",
+    "status": "FAILURE",
+    "summary": null,
+    "tick": 14,
+    "structural_path": null,
+    "raw": {
+      "node_name": "precondition: hold(left_hand, defaultgripper)",
+      "node_type": "Condition",
+      "status": "FAILURE",
+      "bt_path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "node_id": "bt:/1/0/1/0/1/0",
+      "halt_reason": null,
+      "halted_by": null,
+      "prior_status": null
+    },
+    "provenance": "RUNTIME_EXECUTION"
+  },
+  "limitations": [
+    "BTRACE final diagnosis abstained (UNKNOWN / NO_REPLAY_CONFIRMED_ROOT / MULTIPLE)."
+  ],
+  "provenance": [
+    "BTRACE_DIAGNOSIS",
+    "K1_ADAPTER"
+  ],
+  "schema_version": "k1.1.0",
+  "primary_root_cause_v2": "MULTIPLE",
+  "validation_class": "UNRESOLVED",
+  "causal_guidance_available": true,
+  "metadata": {
+    "scenario_id": "unknown",
+    "cause_type": "MULTIPLE",
+    "note": "failed_execution_node is RUNTIME_EXECUTION context only; causal authority is confirmed_root_cause / possible_root_causes."
+  },
+  "structural_interventions": [
+    {
+      "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+      "intervention_kind": "INSERT_BEHAVIOR",
+      "causal_status": "INCONCLUSIVE",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "confidence_class": "UNCONFIRMED",
+        "derived_locator": "D2",
+        "derived_locator_detail": {
+          "canonical_unit": "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+          "canonical_unit_node_id": "bt:/1/0/1/0",
+          "requirement": "hold(left_hand, defaultgripper)"
+        }
+      },
+      "subject": "load_tool",
+      "binding": {
+        "hand": "left_hand",
+        "tool": "defaultgripper"
+      },
+      "structural_target": {
+        "parent_name": "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+        "child_index": 0,
+        "insertion_before": "precondition: hold(left_hand, defaultgripper)",
+        "insertion_before_node_id": "bt:/1/0/1/0/1/0",
+        "insertion_before_bt_path": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "hypothesis_id": "H8:PARAMETER_GROUNDING_MISMATCH",
+      "intervention_kind": "REBIND_PARAMETER",
+      "causal_status": "INCONCLUSIVE",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "validation_source": "hypothesis_evidence",
+        "confidence_class": "UNCONFIRMED"
+      },
+      "subject": "pick_up",
+      "parameter_target": {
+        "localization": "producer_executed_grounding"
+      }
+    },
+    {
+      "hypothesis_id": "H1:MID_RUN_STATE_LOSS",
+      "intervention_kind": "MAINTAIN_STATE_OVER_INTERVAL",
+      "causal_status": "POSSIBLE",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "validation_source": "escalation_validation",
+        "confidence_class": "UNCONFIRMED"
+      },
+      "subject": "hold(left_hand, outwardgripper)",
+      "structural_target": {
+        "node_id": "bt:/1/1/1/1",
+        "bt_path": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "hypothesis_id": "H2:MID_RUN_STATE_LOSS",
+      "intervention_kind": "MAINTAIN_STATE_OVER_INTERVAL",
+      "causal_status": "POSSIBLE",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "validation_source": "escalation_validation",
+        "confidence_class": "UNCONFIRMED"
+      },
+      "subject": "hold(outwardgripper, gear3)",
+      "structural_target": {
+        "node_id": "bt:/1/2",
+        "bt_path": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "hypothesis_id": "H9:STATE_REQUIREMENT_FAILURE",
+      "intervention_kind": "STATE_INITIALIZATION_REPAIR",
+      "causal_status": "POSSIBLE",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "validation_source": "escalation_validation",
+        "confidence_class": "UNCONFIRMED"
+      },
+      "subject": "hold(left_hand, defaultgripper)"
+    },
+    {
+      "hypothesis_id": "H11:MEMORY_RECHECK_CANDIDATE",
+      "intervention_kind": "SET_SEQUENCE_MEMORY",
+      "causal_status": "POSSIBLE",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "validation_source": "escalation_validation",
+        "confidence_class": "UNCONFIRMED"
+      },
+      "subject": "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+      "structural_target": {
+        "node_id": "bt:/1/0/1/0/1",
+        "bt_path": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "hypothesis_id": "H7:PARAMETER_GROUNDING_MISMATCH",
+      "intervention_kind": "REBIND_PARAMETER",
+      "causal_status": "POSSIBLE_UNCONFIRMED",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "validation_source": "escalation_validation",
+        "confidence_class": "UNCONFIRMED"
+      },
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "binding": {
+        "hand": "left_hand",
+        "tool2": "defaultgripper"
+      },
+      "structural_target": {
+        "node_id": "bt:/1/0/1/0/1/2",
+        "bt_path": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          2
+        ]
+      },
+      "parameter_target": {
+        "localization": "producer_executed_grounding",
+        "parameter_name": "tool2",
+        "current_value": "clampgripper",
+        "proposed_value": "defaultgripper"
+      }
+    }
+  ],
+  "remedy_pairing": null
+}

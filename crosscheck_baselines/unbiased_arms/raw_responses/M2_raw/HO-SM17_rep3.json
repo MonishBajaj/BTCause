@@ -1,0 +1,42 @@
+{
+  "parsed_response": {
+    "abstain": false,
+    "confidence": 0.7,
+    "predicted_causal_subject": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+    "predicted_causal_variable": null,
+    "predicted_fault_type": "UNKNOWN"
+  },
+  "raw_response": "{\n  \"predicted_causal_subject\": \"action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)\",\n  \"predicted_causal_variable\": null,\n  \"predicted_fault_type\": \"UNKNOWN\",\n  \"abstain\": false,\n  \"confidence\": 0.7\n}",
+  "timestamp_utc": "2026-11-08T20:31:17.695991+00:00",
+  "trial": {
+    "abstain": false,
+    "arm": "M2_raw",
+    "attempt_elapsed_s": [
+      1.419523878000291
+    ],
+    "confidence": 0.7,
+    "elapsed_s": 1.4349,
+    "error": null,
+    "evidence_hash": "c39b3ba527295a312e3dbba76a1fe4a7fc40342a02d33b4818777b91399e22fc",
+    "model": "gpt-4o-mini",
+    "parse_success": true,
+    "predicted_causal_variable": null,
+    "predicted_fault_type": "UNKNOWN",
+    "predicted_subject": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+    "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+    "prompt_version": "PAPER-LLM-DX-v1-raw",
+    "raw_response": "{\n  \"predicted_causal_subject\": \"action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)\",\n  \"predicted_causal_variable\": null,\n  \"predicted_fault_type\": \"UNKNOWN\",\n  \"abstain\": false,\n  \"confidence\": 0.7\n}",
+    "repetition": 3,
+    "response_models": [
+      "gpt-4o-mini-2024-07-18"
+    ],
+    "resumed": false,
+    "retry_count": 0,
+    "scenario_id": "HO-SM17",
+    "system_fingerprints": [
+      "fp_65ae270b29"
+    ],
+    "temperature": 0.0,
+    "trial_status": "COMPLETED"
+  }
+}

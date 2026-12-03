@@ -1,0 +1,48 @@
+{
+  "summary": "selector to insert the gear3 into the shaft3 with the outwardgripper in the left_hand",
+  "name": "selector: insert(left_hand, outwardgripper, gear3, shaft3)",
+  "children": [
+    {
+      "summary": "the target is to make the gear3 be inserted into the shaft3",
+      "name": "target: is_inserted_to(gear3, shaft3)"
+    },
+    {
+      "summary": "sequence to insert the gear3 into the shaft3 with the outwardgripper in the left_hand",
+      "name": "sequence: insert(left_hand, outwardgripper, gear3, shaft3)",
+      "children": [
+        {
+          "summary": "selector to pick up the gear3 with the outwardgripper in the left_hand",
+          "name": "selector: pick_up(left_hand, outwardgripper, gear3)",
+          "children": [
+            {
+              "summary": "the target is to make the outwardgripper hold the gear3",
+              "name": "target: hold(outwardgripper, gear3)"
+            },
+            {
+              "summary": "sequence to pick up the gear3 with the outwardgripper in the left_hand",
+              "name": "sequence: pick_up(left_hand, outwardgripper, gear3)",
+              "children": [
+                {
+                  "summary": "a precondition is the outwardgripper is empty",
+                  "name": "precondition: is_empty(outwardgripper)"
+                },
+                {
+                  "summary": "a precondition is the left_hand is holding outwardgripper",
+                  "name": "precondition: hold(left_hand, outwardgripper)"
+                },
+                {
+                  "summary": "the action to pick up the gear3 with the outwardgripper in the left_hand",
+                  "name": "action: pick_up(left_hand, outwardgripper, gear3)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "summary": "the action to insert the gear3 into the shaft3 with the outwardgripper in the left_hand",
+          "name": "action: insert(left_hand, outwardgripper, gear3, shaft3)"
+        }
+      ]
+    }
+  ]
+}

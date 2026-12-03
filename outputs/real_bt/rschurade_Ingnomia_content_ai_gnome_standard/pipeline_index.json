@@ -1,0 +1,20 @@
+{
+  "bt_file": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace/btcpp_final/rschurade_Ingnomia_content_ai_gnome_standard.xml",
+  "bt_stem": "rschurade_Ingnomia_content_ai_gnome_standard",
+  "run_timestamp": "2026-05-11T02:55:55.688998+00:00",
+  "ticks": 60,
+  "node_count": 6,
+  "injected_failures": [],
+  "outputs": {
+    "step1": "step1_tick_capture.json",
+    "step2": "step2_temporal.json",
+    "step3": "step3_causal_graph.json",
+    "step4": "step4_causality.json",
+    "step5": "step5_explanation.json",
+    "llm_report": "llm_report.md",
+    "step6": "step6_merit.json",
+    "step7_replay_json": "step7_replay.json",
+    "step7_replay_html": "step7_replay.html",
+    "validation": "ground_truth_validation.json"
+  }
+}

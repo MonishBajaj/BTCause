@@ -1,0 +1,38 @@
+\documentclass[tikz,border=10pt]{standalone}
+\usepackage{newtxtext,newtxmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,patterns,calc}
+\definecolor{MYBLUE}{RGB}{226,243,250}
+\newcommand{\btrace}{BTCause}
+\begin{document}
+\begin{tikzpicture}[
+  font=\scriptsize,
+  nd/.style={draw, rounded corners=1.2pt, align=center, fill=black!5,
+             inner xsep=3pt, inner ysep=3pt, text width=2.6cm},
+  failnd/.style={nd, pattern=north east lines, pattern color=black!55},
+  conf/.style={draw, rounded corners=1.2pt, align=center, fill=black!12, line width=1pt,
+                inner xsep=3pt, inner ysep=3pt, text width=3.4cm},
+  kiosnd/.style={draw, rounded corners=1.2pt, align=center, fill=MYBLUE,
+                 inner xsep=3pt, inner ysep=3pt, text width=3.0cm},
+  succnd/.style={draw, rounded corners=1.2pt, align=center, fill=black!12, line width=1pt,
+                 inner xsep=3pt, inner ysep=3pt, text width=2.2cm},
+  stg/.style={font=\bfseries\scriptsize, align=center, text width=2.8cm},
+  side/.style={font=\tiny\itshape, align=center, text=black!55, text width=3.0cm},
+  >={Latex[length=1.6mm]}, semithick,
+  node distance=5mm and 9mm
+]
+\node[failnd] (pre) {precondition:\\hold(left\_hand,\\parallelgripper)\\\textbf{FAILURE}};
+\node[conf, right=of pre] (diag) {\btrace{} confirms: precondition\\node should not be present\\{\bfseries suggests: REMOVE\_NODE}};
+\node[kiosnd, right=of diag] (repaired) {KIOS repairs:\\change\_tool $\to$ pick\_up $\to$ screw\\{\scriptsize(precondition removed)}};
+\node[succnd, right=of repaired] (succ) {Re-execution:\\\textbf{SUCCESS}};
+\node[side, below=6mm of diag] (h1) {also tested: State(hold(left\_hand,\\parallelgripper))=FALSE (ruled out)};
+\draw[->] (pre) -- (diag);
+\draw[->] (diag) -- (repaired);
+\draw[->] (repaired) -- (succ);
+\draw[densely dotted, black!45] (diag.south) -- (h1.north);
+\node[stg, above=2mm of pre] {1. It failed};
+\node[stg, above=2mm of diag] {2. \btrace{} diagnosed and suggested a fix};
+\node[stg, above=2mm of repaired] {3. KIOS repaired it};
+\node[stg, above=2mm of succ] {4. It worked};
+\end{tikzpicture}
+\end{document}

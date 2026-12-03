@@ -1,0 +1,18 @@
+{
+  "holdout_id": "HO12",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "mutation_operator": "identity",
+  "mutation_args": {},
+  "mutation_meta": {
+    "operator": "identity"
+  },
+  "runtime_faults": {
+    "persistent_removals": [
+      {
+        "key": "hold(outwardgripper, gear2)"
+      }
+    ]
+  },
+  "fault_mutation": "identity:{}",
+  "oracle_reversal": "Run without persistent_removals"
+}

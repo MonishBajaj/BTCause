@@ -1,0 +1,58 @@
+[
+  {
+    "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+    "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+    "kind": "INSERT_BEHAVIOR",
+    "node_id": null,
+    "repairability": "DIRECTLY_REPAIRABLE",
+    "subject": "load_tool"
+  },
+  {
+    "hypothesis_id": "H8:PARAMETER_GROUNDING_MISMATCH",
+    "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+    "kind": "REBIND_PARAMETER",
+    "node_id": null,
+    "repairability": "REPAIR_HINT_ONLY",
+    "subject": "pick_up"
+  },
+  {
+    "hypothesis_id": "H1:MID_RUN_STATE_LOSS",
+    "hypothesis_type": "MID_RUN_STATE_LOSS",
+    "kind": "MAINTAIN_STATE_OVER_INTERVAL",
+    "node_id": "bt:/1/1/1/1",
+    "repairability": "REPAIR_HINT_ONLY",
+    "subject": "hold(left_hand, outwardgripper)"
+  },
+  {
+    "hypothesis_id": "H2:MID_RUN_STATE_LOSS",
+    "hypothesis_type": "MID_RUN_STATE_LOSS",
+    "kind": "MAINTAIN_STATE_OVER_INTERVAL",
+    "node_id": "bt:/1/2",
+    "repairability": "REPAIR_HINT_ONLY",
+    "subject": "hold(outwardgripper, gear3)"
+  },
+  {
+    "hypothesis_id": "H9:STATE_REQUIREMENT_FAILURE",
+    "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+    "kind": "STATE_INITIALIZATION_REPAIR",
+    "node_id": null,
+    "repairability": "REPAIR_HINT_ONLY",
+    "subject": "hold(left_hand, defaultgripper)"
+  },
+  {
+    "hypothesis_id": "H11:MEMORY_RECHECK_CANDIDATE",
+    "hypothesis_type": "MEMORY_RECHECK_CANDIDATE",
+    "kind": "SET_SEQUENCE_MEMORY",
+    "node_id": "bt:/1/0/1/0/1",
+    "repairability": "DIRECTLY_REPAIRABLE",
+    "subject": "sequence: change_tool(left_hand, defaultgripper, clampgripper)"
+  },
+  {
+    "hypothesis_id": "H7:PARAMETER_GROUNDING_MISMATCH",
+    "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+    "kind": "REBIND_PARAMETER",
+    "node_id": "bt:/1/0/1/0/1/2",
+    "repairability": "DIRECTLY_REPAIRABLE",
+    "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)"
+  }
+]

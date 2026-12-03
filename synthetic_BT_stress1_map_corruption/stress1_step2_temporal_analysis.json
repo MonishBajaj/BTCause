@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-03T18:50:56.003677+00:00",
+    "scenario": "stress1_latent_map_corruption_delayed_failure",
+    "ticks": 90,
+    "llm_enabled": false
+  },
+  "patterns": [],
+  "changepoints": [
+    {
+      "tick": 5,
+      "magnitude": 0.0,
+      "before_mean": 0.0,
+      "after_mean": 0.0
+    },
+    {
+      "tick": 10,
+      "magnitude": 1.6666666666666667,
+      "before_mean": 0.0,
+      "after_mean": 1.6666666666666667
+    },
+    {
+      "tick": 15,
+      "magnitude": 2.3333333333333335,
+      "before_mean": 2.3333333333333335,
+      "after_mean": 0.0
+    },
+    {
+      "tick": 20,
+      "magnitude": 0.3333333333333333,
+      "before_mean": 0.0,
+      "after_mean": 0.3333333333333333
+    },
+    {
+      "tick": 25,
+      "magnitude": 0.6666666666666667,
+      "before_mean": 0.3333333333333333,
+      "after_mean": 1.0
+    },
+    {
+      "tick": 30,
+      "magnitude": 0.3333333333333333,
+      "before_mean": 0.3333333333333333,
+      "after_mean": 0.0
+    },
+    {
+      "tick": 35,
+      "magnitude": 0.0,
+      "before_mean": 0.0,
+      "after_mean": 0.0
+    },
+    {
+      "tick": 50,
+      "magnitude": 0.3333333333333333,
+      "before_mean": 0.0,
+      "after_mean": 0.3333333333333333
+    },
+    {
+      "tick": 60,
+      "magnitude": 0.6666666666666666,
+      "before_mean": 0.6666666666666666,
+      "after_mean": 0.0
+    },
+    {
+      "tick": 65,
+      "magnitude": 0.6666666666666666,
+      "before_mean": 0.0,
+      "after_mean": 0.6666666666666666
+    },
+    {
+      "tick": 70,
+      "magnitude": 0.0,
+      "before_mean": 0.0,
+      "after_mean": 0.0
+    },
+    {
+      "tick": 75,
+      "magnitude": 0.0,
+      "before_mean": 0.0,
+      "after_mean": 0.0
+    },
+    {
+      "tick": 80,
+      "magnitude": 0.6666666666666666,
+      "before_mean": 0.6666666666666666,
+      "after_mean": 0.0
+    }
+  ]
+}

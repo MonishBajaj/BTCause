@@ -1,0 +1,206 @@
+{
+  "constants": {
+    "W_STRUCTURAL": 0.7,
+    "W_HISTORICAL": 0.3,
+    "TIE_EPSILON": 0.01
+  },
+  "cases": [
+    {
+      "case": "A_success_rate",
+      "criterion": "higher success_rate (1st)",
+      "TIE_EPSILON": 0.01,
+      "card_p": {
+        "bt_id": "card_p_high_rate",
+        "structural": 1.0,
+        "historical": 0.72,
+        "combined": 0.9159999999999999,
+        "success_rate": 0.72,
+        "history_len": 10,
+        "math": "combined = 0.7*1.000000 + 0.3*0.720000 = 0.916000"
+      },
+      "card_q": {
+        "bt_id": "card_q_low_rate",
+        "structural": 1.0,
+        "historical": 0.7,
+        "combined": 0.9099999999999999,
+        "success_rate": 0.7,
+        "history_len": 10,
+        "math": "combined = 0.7*1.000000 + 0.3*0.700000 = 0.910000"
+      },
+      "combined_abs_diff": 0.006000000000000005,
+      "epsilon_check_passed": true,
+      "tie_band_size": 2,
+      "pick_tie_winner_direct": "card_p_high_rate",
+      "find_best_match_stability": {
+        "n_orderings": 2,
+        "winners": [
+          "card_p_high_rate",
+          "card_p_high_rate"
+        ],
+        "unique_winners": [
+          "card_p_high_rate"
+        ],
+        "stable_across_orders": true,
+        "expected_winner": "card_p_high_rate"
+      },
+      "passed": true
+    },
+    {
+      "case": "B_history_length",
+      "criterion": "more execution_history entries (2nd)",
+      "TIE_EPSILON": 0.01,
+      "card_r": {
+        "bt_id": "card_r_short_hist",
+        "structural": 1.0,
+        "historical": 0.5,
+        "combined": 0.85,
+        "success_rate": 0.5,
+        "history_len": 2,
+        "math": "combined = 0.7*1.000000 + 0.3*0.500000 = 0.850000"
+      },
+      "card_s": {
+        "bt_id": "card_s_long_hist",
+        "structural": 1.0,
+        "historical": 0.5,
+        "combined": 0.85,
+        "success_rate": 0.5,
+        "history_len": 10,
+        "math": "combined = 0.7*1.000000 + 0.3*0.500000 = 0.850000"
+      },
+      "combined_abs_diff": 0.0,
+      "epsilon_check_passed": true,
+      "tie_band_size": 2,
+      "pick_tie_winner_direct": "card_s_long_hist",
+      "find_best_match_stability": {
+        "n_orderings": 2,
+        "winners": [
+          "card_s_long_hist",
+          "card_s_long_hist"
+        ],
+        "unique_winners": [
+          "card_s_long_hist"
+        ],
+        "stable_across_orders": true,
+        "expected_winner": "card_s_long_hist"
+      },
+      "passed": true
+    },
+    {
+      "case": "C_bt_id",
+      "criterion": "lexicographically smallest bt_id (3rd / fallback)",
+      "TIE_EPSILON": 0.01,
+      "card_t": {
+        "bt_id": "aaa_tie_card",
+        "structural": 1.0,
+        "historical": 0.5,
+        "combined": 0.85,
+        "success_rate": 0.5,
+        "history_len": 4,
+        "math": "combined = 0.7*1.000000 + 0.3*0.500000 = 0.850000"
+      },
+      "card_u": {
+        "bt_id": "zzz_tie_card",
+        "structural": 1.0,
+        "historical": 0.5,
+        "combined": 0.85,
+        "success_rate": 0.5,
+        "history_len": 4,
+        "math": "combined = 0.7*1.000000 + 0.3*0.500000 = 0.850000"
+      },
+      "combined_abs_diff": 0.0,
+      "epsilon_check_passed": true,
+      "tie_band_size": 2,
+      "pick_tie_winner_direct": "aaa_tie_card",
+      "find_best_match_stability": {
+        "n_orderings": 12,
+        "winners": [
+          "aaa_tie_card",
+          "aaa_tie_card",
+          "aaa_tie_card",
+          "aaa_tie_card",
+          "aaa_tie_card",
+          "aaa_tie_card",
+          "aaa_tie_card",
+          "aaa_tie_card",
+          "aaa_tie_card",
+          "aaa_tie_card",
+          "aaa_tie_card",
+          "aaa_tie_card"
+        ],
+        "unique_winners": [
+          "aaa_tie_card"
+        ],
+        "stable_across_orders": true,
+        "expected_winner": "aaa_tie_card"
+      },
+      "passed": true
+    },
+    {
+      "case": "negative_XZ_not_a_tie",
+      "criterion": "combined_score gap alone (no multi-card tie-break)",
+      "TIE_EPSILON": 0.01,
+      "card_x": {
+        "bt_id": "tree_x_high",
+        "structural": 1.0,
+        "historical": 0.8,
+        "combined": 0.94,
+        "success_rate": 0.8,
+        "history_len": 5,
+        "math": "combined = 0.7*1.000000 + 0.3*0.800000 = 0.940000"
+      },
+      "card_z": {
+        "bt_id": "tree_z_mid",
+        "structural": 1.0,
+        "historical": 0.4,
+        "combined": 0.82,
+        "success_rate": 0.4,
+        "history_len": 5,
+        "math": "combined = 0.7*1.000000 + 0.3*0.400000 = 0.820000"
+      },
+      "combined_abs_diff": 0.12,
+      "epsilon_check_outside_tie": true,
+      "tie_band_size": 1,
+      "tie_band_ids": [
+        "tree_x_high"
+      ],
+      "winner": "tree_x_high",
+      "won_by_combined_score_not_tiebreak": true,
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "summary_table": [
+    {
+      "case": "A_success_rate",
+      "combined_abs_diff": 0.006000000000000005,
+      "within_or_outside_epsilon": "WITHIN (<=)",
+      "tie_band_size": 2,
+      "winner": "card_p_high_rate",
+      "passed": true
+    },
+    {
+      "case": "B_history_length",
+      "combined_abs_diff": 0.0,
+      "within_or_outside_epsilon": "WITHIN (<=)",
+      "tie_band_size": 2,
+      "winner": "card_s_long_hist",
+      "passed": true
+    },
+    {
+      "case": "C_bt_id",
+      "combined_abs_diff": 0.0,
+      "within_or_outside_epsilon": "WITHIN (<=)",
+      "tie_band_size": 2,
+      "winner": "aaa_tie_card",
+      "passed": true
+    },
+    {
+      "case": "negative_XZ_not_a_tie",
+      "combined_abs_diff": 0.12,
+      "within_or_outside_epsilon": "OUTSIDE (>)",
+      "tie_band_size": 1,
+      "winner": "tree_x_high",
+      "passed": true
+    }
+  ]
+}

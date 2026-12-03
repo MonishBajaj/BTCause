@@ -1,0 +1,273 @@
+selector
+    sequence
+        cond IsIn(cutlets,microwave)
+        cond IsSwitchedOn(computer)
+    sequence
+        selector
+            sequence
+                cond IsSwitchedOff(computer)
+                cond IsIn(cutlets,microwave)
+                cond IsLeftHandEmpty(self)
+                cond IsNear(self,computer)
+            sequence
+                sequence
+                    cond IsSwitchedOff(computer)
+                    cond IsIn(cutlets,microwave)
+                    cond IsStanding(self)
+                    cond IsLeftHandEmpty(self)
+                act Walk(computer)
+        act SwitchOn(computer)
+    sequence
+        selector
+            sequence
+                cond IsSwitchedOff(computer)
+                cond IsIn(cutlets,microwave)
+                cond IsStanding(self)
+                cond IsLeftHandEmpty(self)
+            sequence
+                sequence
+                    cond IsStanding(self)
+                    cond IsIn(cutlets,microwave)
+                    cond IsNear(self,microwave)
+                    cond IsSwitchedOff(computer)
+                    cond IsOpen(microwave)
+                    cond IsLeftHandEmpty(self)
+                act Close(microwave)
+            sequence
+                sequence
+                    cond IsStanding(self)
+                    cond IsIn(cutlets,microwave)
+                    cond IsNear(self,microwave)
+                    cond IsSwitchedOff(computer)
+                    cond IsClose(microwave)
+                    cond IsLeftHandEmpty(self)
+                act Open(microwave)
+            sequence
+                sequence
+                    cond IsStanding(self)
+                    cond IsIn(cutlets,microwave)
+                    cond IsNear(self,microwave)
+                    cond IsSwitchedOff(computer)
+                    cond IsLeftHandEmpty(self)
+                    cond IsSwitchedOn(microwave)
+                act SwitchOff(microwave)
+            sequence
+                sequence
+                    cond IsStanding(self)
+                    cond IsLeftHolding(self,cutlets)
+                    cond IsNear(self,microwave)
+                    cond IsSwitchedOff(computer)
+                    cond IsOpen(microwave)
+                act LeftPutIn(cutlets,microwave)
+            sequence
+                sequence
+                    cond IsStanding(self)
+                    cond IsNear(self,microwave)
+                    cond IsSwitchedOff(computer)
+                    cond IsOpen(microwave)
+                    cond IsRightHolding(self,cutlets)
+                    cond IsLeftHandEmpty(self)
+                act RightPutIn(cutlets,microwave)
+            sequence
+                sequence
+                    cond IsSwitchedOff(computer)
+                    cond IsIn(cutlets,microwave)
+                    cond IsStanding(self)
+                    cond IsLeftHandEmpty(self)
+                act Walk(computer)
+            sequence
+                sequence
+                    cond IsSwitchedOff(computer)
+                    cond IsIn(cutlets,microwave)
+                    cond IsStanding(self)
+                    cond IsLeftHandEmpty(self)
+                act Walk(cutlets)
+            sequence
+                sequence
+                    cond IsSwitchedOff(computer)
+                    cond IsIn(cutlets,microwave)
+                    cond IsStanding(self)
+                    cond IsLeftHandEmpty(self)
+                act Walk(microwave)
+        act Walk(computer)
+    sequence
+        selector
+            sequence
+                cond IsStanding(self)
+                cond IsLeftHolding(self,cutlets)
+                cond IsNear(self,microwave)
+                cond IsSwitchedOff(computer)
+                cond IsOpen(microwave)
+            sequence
+                sequence
+                    cond IsSwitchedOff(computer)
+                    cond IsLeftHolding(self,cutlets)
+                    cond IsOpen(microwave)
+                    cond IsStanding(self)
+                act Walk(microwave)
+        act LeftPutIn(cutlets,microwave)
+    sequence
+        selector
+            sequence
+                cond IsSwitchedOff(computer)
+                cond IsLeftHolding(self,cutlets)
+                cond IsOpen(microwave)
+                cond IsStanding(self)
+            sequence
+                sequence
+                    cond IsStanding(self)
+                    cond IsNear(self,cutlets)
+                    cond IsSwitchedOff(computer)
+                    cond IsOpen(microwave)
+                    cond IsLeftHandEmpty(self)
+                act LeftGrab(cutlets)
+            sequence
+                sequence
+                    cond IsSwitchedOff(computer)
+                    cond IsLeftHolding(self,cutlets)
+                    cond IsOpen(microwave)
+                    cond IsStanding(self)
+                act Walk(computer)
+            sequence
+                sequence
+                    cond IsSwitchedOff(computer)
+                    cond IsLeftHolding(self,cutlets)
+                    cond IsOpen(microwave)
+                    cond IsStanding(self)
+                act Walk(cutlets)
+            sequence
+                sequence
+                    cond IsSwitchedOff(computer)
+                    cond IsLeftHolding(self,cutlets)
+                    cond IsOpen(microwave)
+                    cond IsStanding(self)
+                act Walk(microwave)
+        act Walk(microwave)
+    sequence
+        selector
+            sequence
+                cond IsStanding(self)
+                cond IsNear(self,cutlets)
+                cond IsSwitchedOff(computer)
+                cond IsOpen(microwave)
+                cond IsLeftHandEmpty(self)
+            sequence
+                sequence
+                    cond IsStanding(self)
+                    cond IsNear(self,cutlets)
+                    cond IsSwitchedOff(computer)
+                    cond IsOpen(microwave)
+                    cond IsRightHandEmpty(self)
+                    cond IsLeftHandEmpty(self)
+                act RightGrab(cutlets)
+            sequence
+                sequence
+                    cond IsSwitchedOff(computer)
+                    cond IsOpen(microwave)
+                    cond IsStanding(self)
+                    cond IsLeftHandEmpty(self)
+                act Walk(cutlets)
+        act LeftGrab(cutlets)
+    sequence
+        selector
+            sequence
+                cond IsSwitchedOff(computer)
+                cond IsOpen(microwave)
+                cond IsStanding(self)
+                cond IsLeftHandEmpty(self)
+            sequence
+                sequence
+                    cond IsStanding(self)
+                    cond IsNear(self,microwave)
+                    cond IsSwitchedOff(computer)
+                    cond IsClose(microwave)
+                    cond IsLeftHandEmpty(self)
+                act Open(microwave)
+            sequence
+                sequence
+                    cond IsStanding(self)
+                    cond IsNear(self,computer)
+                    cond IsSwitchedOn(computer)
+                    cond IsOpen(microwave)
+                    cond IsLeftHandEmpty(self)
+                act SwitchOff(computer)
+            sequence
+                sequence
+                    cond IsStanding(self)
+                    cond IsNear(self,microwave)
+                    cond IsSwitchedOff(computer)
+                    cond IsOpen(microwave)
+                    cond IsLeftHandEmpty(self)
+                    cond IsSwitchedOn(microwave)
+                act SwitchOff(microwave)
+            sequence
+                sequence
+                    cond IsStanding(self)
+                    cond IsNear(self,microwave)
+                    cond IsSwitchedOff(computer)
+                    cond IsOpen(microwave)
+                    cond IsRightHolding(self,cutlets)
+                    cond IsLeftHandEmpty(self)
+                act RightPutIn(cutlets,microwave)
+            sequence
+                sequence
+                    cond IsSwitchedOff(computer)
+                    cond IsOpen(microwave)
+                    cond IsStanding(self)
+                    cond IsLeftHandEmpty(self)
+                act Walk(computer)
+            sequence
+                sequence
+                    cond IsSwitchedOff(computer)
+                    cond IsOpen(microwave)
+                    cond IsStanding(self)
+                    cond IsLeftHandEmpty(self)
+                act Walk(cutlets)
+            sequence
+                sequence
+                    cond IsSwitchedOff(computer)
+                    cond IsOpen(microwave)
+                    cond IsStanding(self)
+                    cond IsLeftHandEmpty(self)
+                act Walk(microwave)
+        act Walk(cutlets)
+    sequence
+        selector
+            sequence
+                cond IsStanding(self)
+                cond IsNear(self,microwave)
+                cond IsSwitchedOff(computer)
+                cond IsClose(microwave)
+                cond IsLeftHandEmpty(self)
+            sequence
+                sequence
+                    cond IsStanding(self)
+                    cond IsNear(self,microwave)
+                    cond IsSwitchedOff(computer)
+                    cond IsClose(microwave)
+                    cond IsLeftHandEmpty(self)
+                    cond IsSwitchedOn(microwave)
+                act SwitchOff(microwave)
+            sequence
+                sequence
+                    cond IsStanding(self)
+                    cond IsNear(self,microwave)
+                    cond IsSwitchedOff(computer)
+                    cond IsClose(microwave)
+                    cond IsLeftHandEmpty(self)
+                act SwitchOn(microwave)
+            sequence
+                sequence
+                    cond IsSwitchedOff(computer)
+                    cond IsClose(microwave)
+                    cond IsStanding(self)
+                    cond IsLeftHandEmpty(self)
+                act Walk(microwave)
+        act Open(microwave)
+    sequence
+        sequence
+            cond IsSwitchedOff(computer)
+            cond IsClose(microwave)
+            cond IsStanding(self)
+            cond IsLeftHandEmpty(self)
+        act Walk(microwave)

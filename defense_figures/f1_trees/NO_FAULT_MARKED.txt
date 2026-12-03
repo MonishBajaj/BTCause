@@ -1,0 +1,1 @@
+render_svgs.py and export_ho120_thesis.render_png have no option that draws a planted fault as a dashed deleted branch. No *_fault_marked.png was produced. The red outline on a failed node is the highlight argument those functions already take.

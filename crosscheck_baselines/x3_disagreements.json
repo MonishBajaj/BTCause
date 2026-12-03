@@ -1,0 +1,12 @@
+{
+  "bundle_canonical_diffs": [],
+  "majority": [],
+  "per_run": [
+    {
+      "fresh": "action: change_tool(left_hand, inwardgripper, outwardgripper)",
+      "rep": 2,
+      "scenario": "HO-NC01",
+      "stored": "action: pick_up(left_hand, outwardgripper, lampshade)"
+    }
+  ]
+}

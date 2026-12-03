@@ -1,0 +1,171 @@
+{
+  "checksum": {
+    "controls": {
+      "combined_match": true,
+      "frozen_utc": "2026-11-02T16:20:08+00:00",
+      "hashed_files": [
+        "clean_tree.json",
+        "faulted_tree.json",
+        "tree_diff.json",
+        "mutation.json",
+        "oracle.json",
+        "ground_truth_remedy.json",
+        "world_initial.json",
+        "scenario.json"
+      ],
+      "label": "heldout_paper_controls",
+      "manifest_combined_hash": "c074790f51857f75dc794d249ad0d060e0e223591ebbce681806554e3b0c0705",
+      "manifest_git_commit": "0388504494e256750dafab2ba916ce2b3ec029f4",
+      "manifest_n_scenarios": 18,
+      "manifest_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/heldout_paper/controls/FREEZE_MANIFEST.json",
+      "mismatch_ids": [],
+      "missing_files_sample": [],
+      "n_missing_files": 0,
+      "n_per_scenario_mismatches": 0,
+      "n_scenarios_hashed": 18,
+      "recomputed_combined_hash": "c074790f51857f75dc794d249ad0d060e0e223591ebbce681806554e3b0c0705"
+    },
+    "heldout120": {
+      "combined_match": true,
+      "frozen_utc": "2026-11-01T22:25:15+00:00",
+      "hashed_files": [
+        "clean_tree.json",
+        "faulted_tree.json",
+        "tree_diff.json",
+        "mutation.json",
+        "oracle.json",
+        "ground_truth_remedy.json",
+        "world_initial.json",
+        "scenario.json"
+      ],
+      "label": "heldout120",
+      "manifest_combined_hash": "5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601",
+      "manifest_git_commit": "90ebb671fc2d39e602ca1ba0be922e51361df1c8",
+      "manifest_n_scenarios": 120,
+      "manifest_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace_outputs/heldout120/FREEZE_MANIFEST.json",
+      "mismatch_ids": [],
+      "missing_files_sample": [],
+      "n_missing_files": 0,
+      "n_per_scenario_mismatches": 0,
+      "n_scenarios_hashed": 120,
+      "recomputed_combined_hash": "5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601"
+    }
+  },
+  "code": {
+    "answer_key": "per-scenario oracle.json (oracle_causal_subject / expected_causal_subject / fault_family)",
+    "baseline_selection_rules": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace_outputs/closed_loop_120_baselines/BASELINE_SELECTION_RULES.md",
+    "diff_baselines": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/heldout_paper/scripts/frozen_run_baselines.py.diff",
+    "diff_m2": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/heldout_paper/scripts/frozen_run_m2.py.diff",
+    "frozen_run_baselines": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/heldout_paper/scripts/frozen_run_baselines.py",
+    "frozen_run_m2": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/heldout_paper/scripts/frozen_run_m2.py",
+    "m2_model": "gpt-4o-mini",
+    "m2_module": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/experiments/paper_evaluation_redesign/run_m2_llm_diagnosis.py",
+    "m2_prompt_file_matches_module": true,
+    "m2_prompt_id": "PAPER-LLM-DX-v1",
+    "m2_prompt_template_txt": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/heldout_paper/baselines/M2_PROMPT_TEMPLATE.txt",
+    "m2_reps": 3,
+    "m2_temperature": 0.0,
+    "original_run_baselines": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace_outputs/closed_loop_120_baselines/runners/run_baselines.py",
+    "original_run_m2": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace_outputs/closed_loop_120_baselines/runners/run_m2.py",
+    "p3_rediag": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/heldout_paper/scripts/p3_rediag.py",
+    "rediagnose": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace_outputs/final/rediagnose.py",
+    "s1_diagnosis": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/heldout_paper/scripts/s1_diagnosis.py",
+    "s2_s4_tables": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/heldout_paper/scripts/s2_s4_tables.py",
+    "s3_controls": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/heldout_paper/scripts/s3_controls.py",
+    "scorer_diag_score": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace_outputs/final/diag_score.py",
+    "scorer_paper_match_001": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/experiments/paper_evaluation_redesign/paper_match_001.py"
+  },
+  "corpus": {
+    "controls_n": 18,
+    "families": {
+      "DECORATOR_MEMORY": 20,
+      "DEPENDENCY": 20,
+      "INITIAL_STATE": 20,
+      "RUNTIME": 20,
+      "SEMANTIC": 20,
+      "STRUCTURAL": 20
+    },
+    "ho120_n": 120
+  },
+  "flags18": {
+    "controls_FLAGS_AT_RUN": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/heldout_paper/raw/controls_btcause/diagnosis/new18/FLAGS_AT_RUN.json",
+    "env_set_sha256": "9f4e76aa4985981fa4964908dc32432e7ead6e96a0809c30dd28c33d211fdf9a",
+    "file_sha256": "e1ad640c468677c7c1c8b8b0805a7a2def7ce108781eba77bb5fb9951c723e02",
+    "ho18_FLAGS_AT_RUN": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace_outputs/heldout120/v1_2_18flag/diagnosis/ho18/FLAGS_AT_RUN.json",
+    "n_flags_on": 71,
+    "path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace_outputs/final/arms/frozen/scenarios/DM006/D1/attempt_1/flags.json"
+  },
+  "git": {
+    "coral_pipeline_head": "3ad92f3ba32561260897a9a960b7869dd438ff48",
+    "diff_vs_tag_outside_experiment": [],
+    "protocol_commit": "90ebb671fc2d39e602ca1ba0be922e51361df1c8",
+    "tag_btcause_frozen_ho": "90ebb671fc2d39e602ca1ba0be922e51361df1c8",
+    "tag_matches_protocol": true
+  },
+  "missing_core_for_stop": {},
+  "notes": [
+    "M0/B1 stored outputs exist for the 120 faulty scenarios only.",
+    "The 18 held-out healthy controls have stored M2 and BTCause; M0/B1 will be recomputed in X2.",
+    "Scoring entry point for baselines: paper_match_001.score_diagnosis (BTRACE-SCORE-003 strict + loose).",
+    "Scoring entry point for BTCause: final/diag_score.score_one -> cl120_lib.score_diagnosis (same SCORE-003, oracle with mutation site)."
+  ],
+  "pythonhashseed": "0",
+  "stored_outputs": {
+    "HO-120": {
+      "BTCause_step16": {
+        "missing": [],
+        "n": 120
+      },
+      "M0_M1_B1_B1P_B2_methods_json": {
+        "missing": [],
+        "n": 120
+      },
+      "M2_evidence_bundles": 120,
+      "M2_m2_json": {
+        "missing": [],
+        "n": 120
+      },
+      "M2_raw_responses": 360,
+      "causal_gaps_step9": {
+        "missing": [],
+        "n": 120
+      },
+      "tick_capture_step1": {
+        "missing": [],
+        "n": 120
+      }
+    },
+    "controls_HO-NC": {
+      "BTCause_step16": {
+        "missing": [],
+        "n": 18
+      },
+      "M0_B1_methods_json": {
+        "missing_count": 18,
+        "missing_note": "never produced; baselines ran only on the 120 faulty scenarios",
+        "n": 0
+      },
+      "M2_evidence_bundles": 18,
+      "M2_m2_json": {
+        "missing": [],
+        "n": 18
+      },
+      "M2_raw_responses": 54,
+      "causal_gaps_step9": {
+        "missing": [],
+        "n": 18
+      },
+      "tick_capture_step1": {
+        "missing": [],
+        "n": 18
+      }
+    }
+  },
+  "stored_score_tables": {
+    "BASELINES": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/heldout_paper/step2/BASELINES.json",
+    "CONTROLS": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/heldout_paper/step3/CONTROLS.json",
+    "DIAGNOSIS_18FLAG": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/heldout_paper/step1/DIAGNOSIS_18FLAG.json",
+    "PER_FAMILY_TYPE": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/heldout_paper/step4/PER_FAMILY_TYPE.json"
+  },
+  "utc": "2026-11-08T19:59:18.110332+00:00"
+}

@@ -1,0 +1,62 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "precondition: hold(left_hand, inwardgripper)",
+      "metadata": {
+        "subject": "precondition: hold(left_hand, inwardgripper)",
+        "subject_required": "precondition: hold(left_hand, inwardgripper)"
+      }
+    },
+    "primary_root_cause_v2": "precondition: hold(left_hand, inwardgripper)",
+    "primary_root_cause_v2_display": "precondition: hold(left_hand, inwardgripper)"
+  },
+  "identity": {
+    "loose_bucket": "WRONG",
+    "loose_reason": "no text match",
+    "mapping": "norm(reported)='hold(left_hand, inwardgripper)' vs norm(planted)='hold(left_hand, parallelgripper)'",
+    "named_a_cause": true,
+    "planted": "hold(left_hand, parallelgripper)",
+    "reported": "precondition: hold(left_hand, inwardgripper)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "WRONG",
+    "strict_reason": "no identity match"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "precondition: hold(left_hand, inwardgripper)",
+    "metadata": {
+      "subject": "precondition: hold(left_hand, inwardgripper)",
+      "subject_required": "precondition: hold(left_hand, inwardgripper)"
+    },
+    "node_id": "bt:/1/0/1/0|bt:/1/0/1/1/1/0",
+    "node_name": "precondition: hold(left_hand, inwardgripper)"
+  },
+  "primary_root_cause_v2": "precondition: hold(left_hand, inwardgripper)",
+  "primary_root_cause_v2_display": "precondition: hold(left_hand, inwardgripper)",
+  "scenario_id": "HO-IS07",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no initial-state match",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no initial-state match",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 1e-06,
+    "execution_s": 0.000914,
+    "n_llm_calls": 0,
+    "total_s": 0.000915
+  }
+}

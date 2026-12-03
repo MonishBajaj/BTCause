@@ -1,0 +1,18 @@
+{
+  "holdout_id": "HO14",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "mutation_operator": "identity",
+  "mutation_args": {},
+  "mutation_meta": {
+    "operator": "identity"
+  },
+  "runtime_faults": {
+    "block_actions": [
+      {
+        "action": "place"
+      }
+    ]
+  },
+  "fault_mutation": "identity:{}",
+  "oracle_reversal": "Run without block_actions"
+}

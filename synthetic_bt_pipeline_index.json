@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-03T16:36:19.958649+00:00",
+    "scenario": "synthetic_sequence_with_blocked_sibling",
+    "ticks": 30,
+    "llm_enabled": false
+  },
+  "outputs": {
+    "step0_metadata": "synthetic_bt_step0_metadata.json",
+    "step1_tick_capture": "synthetic_bt_step1_tick_capture.json",
+    "step2_temporal_analysis": "synthetic_bt_step2_temporal_analysis.json",
+    "step3_causal_graph": "synthetic_bt_step3_causal_graph.json",
+    "step4_causality_testing": "synthetic_bt_step4_causality_testing.json",
+    "step5_explanation": "synthetic_bt_step5_explanation.json",
+    "step6_merit": "synthetic_bt_step6_merit.json",
+    "step7_replay_json": "synthetic_bt_step7_replay.json",
+    "step7_replay_html": "synthetic_bt_step7_replay.html",
+    "pipeline_index": "synthetic_bt_pipeline_index.json"
+  },
+  "summary": {
+    "tick_records_count": 30,
+    "patterns_count": 5,
+    "changepoints_count": 2,
+    "failure_nodes_count": 2,
+    "causality_results_count": 2,
+    "confirmed_causes_count": 1,
+    "mission_outcome": "FAILURE",
+    "root_cause": {
+      "node_name": "PlanPath",
+      "tick": 10,
+      "responsibility": 1.0,
+      "mechanism": "structural_block",
+      "counterfactual": "When PlanPath is set to SUCCESS from tick 10, the mission outcome changes to SUCCESS."
+    },
+    "merit_composite": 1.0
+  }
+}

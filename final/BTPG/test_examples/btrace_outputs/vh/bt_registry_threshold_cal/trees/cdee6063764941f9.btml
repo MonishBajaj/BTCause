@@ -1,0 +1,430 @@
+selector
+    sequence
+        cond IsIn(condimentshaker,kitchencabinet)
+        cond IsClose(kitchencabinet)
+        cond IsOn(book,desk)
+    sequence
+        selector
+            sequence
+                cond IsIn(condimentshaker,kitchencabinet)
+                cond IsNear(self,desk)
+                cond IsLeftHolding(self,book)
+                cond IsClose(kitchencabinet)
+            sequence
+                sequence
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsLeftHolding(self,book)
+                    cond IsClose(kitchencabinet)
+                    cond IsStanding(self)
+                act Walk(desk)
+        act LeftPut(book,desk)
+    sequence
+        selector
+            sequence
+                cond IsIn(condimentshaker,kitchencabinet)
+                cond IsLeftHolding(self,book)
+                cond IsClose(kitchencabinet)
+                cond IsStanding(self)
+            sequence
+                sequence
+                    cond IsNear(self,book)
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                    cond IsClose(kitchencabinet)
+                act LeftGrab(book)
+            sequence
+                sequence
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsLeftHolding(self,book)
+                    cond IsClose(kitchencabinet)
+                    cond IsStanding(self)
+                act Walk(book)
+            sequence
+                sequence
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsLeftHolding(self,book)
+                    cond IsClose(kitchencabinet)
+                    cond IsStanding(self)
+                act Walk(condimentshaker)
+            sequence
+                sequence
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsLeftHolding(self,book)
+                    cond IsClose(kitchencabinet)
+                    cond IsStanding(self)
+                act Walk(desk)
+            sequence
+                sequence
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsLeftHolding(self,book)
+                    cond IsClose(kitchencabinet)
+                    cond IsStanding(self)
+                act Walk(kitchencabinet)
+        act Walk(desk)
+    sequence
+        selector
+            sequence
+                cond IsNear(self,book)
+                cond IsIn(condimentshaker,kitchencabinet)
+                cond IsLeftHandEmpty(self)
+                cond IsStanding(self)
+                cond IsClose(kitchencabinet)
+            sequence
+                sequence
+                    cond IsRightHandEmpty(self)
+                    cond IsNear(self,book)
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                    cond IsClose(kitchencabinet)
+                act RightGrab(book)
+            sequence
+                sequence
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsClose(kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                act Walk(book)
+        act LeftGrab(book)
+    sequence
+        selector
+            sequence
+                cond IsIn(condimentshaker,kitchencabinet)
+                cond IsClose(kitchencabinet)
+                cond IsLeftHandEmpty(self)
+                cond IsStanding(self)
+            sequence
+                sequence
+                    cond IsNear(self,kitchencabinet)
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                    cond IsOpen(kitchencabinet)
+                act Close(kitchencabinet)
+            sequence
+                sequence
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsLeftHolding(self,condimentshaker)
+                    cond IsStanding(self)
+                    cond IsClose(kitchencabinet)
+                    cond IsNear(self,desk)
+                act LeftPut(condimentshaker,desk)
+            sequence
+                sequence
+                    cond IsNear(self,kitchencabinet)
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsLeftHolding(self,condimentshaker)
+                    cond IsStanding(self)
+                    cond IsClose(kitchencabinet)
+                act LeftPut(condimentshaker,kitchencabinet)
+            sequence
+                sequence
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsClose(kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                act Walk(book)
+            sequence
+                sequence
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsClose(kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                act Walk(condimentshaker)
+            sequence
+                sequence
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsClose(kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                act Walk(desk)
+            sequence
+                sequence
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsClose(kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                act Walk(kitchencabinet)
+        act Walk(book)
+    sequence
+        selector
+            sequence
+                cond IsNear(self,kitchencabinet)
+                cond IsIn(condimentshaker,kitchencabinet)
+                cond IsLeftHandEmpty(self)
+                cond IsStanding(self)
+                cond IsOpen(kitchencabinet)
+            sequence
+                sequence
+                    cond IsLeftHolding(self,book)
+                    cond IsNear(self,kitchencabinet)
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsStanding(self)
+                    cond IsOpen(kitchencabinet)
+                act LeftPut(book,kitchencabinet)
+            sequence
+                sequence
+                    cond IsNear(self,kitchencabinet)
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsLeftHolding(self,condimentshaker)
+                    cond IsStanding(self)
+                    cond IsOpen(kitchencabinet)
+                act LeftPut(condimentshaker,kitchencabinet)
+            sequence
+                sequence
+                    cond IsNear(self,kitchencabinet)
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                    cond IsOpen(kitchencabinet)
+                    cond IsRightHolding(self,book)
+                act RightPut(book,kitchencabinet)
+            sequence
+                sequence
+                    cond IsNear(self,kitchencabinet)
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                    cond IsOpen(kitchencabinet)
+                    cond IsRightHolding(self,condimentshaker)
+                act RightPut(condimentshaker,kitchencabinet)
+            sequence
+                sequence
+                    cond IsLeftHolding(self,book)
+                    cond IsNear(self,kitchencabinet)
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsStanding(self)
+                    cond IsOpen(kitchencabinet)
+                act LeftPutIn(book,kitchencabinet)
+            sequence
+                sequence
+                    cond IsOpen(kitchencabinet)
+                    cond IsStanding(self)
+                    cond IsNear(self,kitchencabinet)
+                    cond IsLeftHolding(self,condimentshaker)
+                act LeftPutIn(condimentshaker,kitchencabinet)
+            sequence
+                sequence
+                    cond IsNear(self,kitchencabinet)
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                    cond IsOpen(kitchencabinet)
+                    cond IsRightHolding(self,book)
+                act RightPutIn(book,kitchencabinet)
+            sequence
+                sequence
+                    cond IsNear(self,kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                    cond IsOpen(kitchencabinet)
+                    cond IsRightHolding(self,condimentshaker)
+                act RightPutIn(condimentshaker,kitchencabinet)
+            sequence
+                sequence
+                    cond IsIn(condimentshaker,kitchencabinet)
+                    cond IsOpen(kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                act Walk(kitchencabinet)
+        act Close(kitchencabinet)
+    sequence
+        selector
+            sequence
+                cond IsOpen(kitchencabinet)
+                cond IsLeftHolding(self,condimentshaker)
+                cond IsNear(self,kitchencabinet)
+                cond IsStanding(self)
+            sequence
+                sequence
+                    cond IsOpen(kitchencabinet)
+                    cond IsStanding(self)
+                    cond IsLeftHolding(self,condimentshaker)
+                act Walk(kitchencabinet)
+        act LeftPutIn(condimentshaker,kitchencabinet)
+    sequence
+        selector
+            sequence
+                cond IsOpen(kitchencabinet)
+                cond IsLeftHolding(self,condimentshaker)
+                cond IsStanding(self)
+            sequence
+                sequence
+                    cond IsOpen(kitchencabinet)
+                    cond IsNear(self,condimentshaker)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                act LeftGrab(condimentshaker)
+            sequence
+                sequence
+                    cond IsOpen(kitchencabinet)
+                    cond IsStanding(self)
+                    cond IsLeftHolding(self,condimentshaker)
+                act Walk(book)
+            sequence
+                sequence
+                    cond IsOpen(kitchencabinet)
+                    cond IsStanding(self)
+                    cond IsLeftHolding(self,condimentshaker)
+                act Walk(condimentshaker)
+            sequence
+                sequence
+                    cond IsOpen(kitchencabinet)
+                    cond IsStanding(self)
+                    cond IsLeftHolding(self,condimentshaker)
+                act Walk(desk)
+            sequence
+                sequence
+                    cond IsOpen(kitchencabinet)
+                    cond IsStanding(self)
+                    cond IsLeftHolding(self,condimentshaker)
+                act Walk(kitchencabinet)
+        act Walk(kitchencabinet)
+    sequence
+        selector
+            sequence
+                cond IsOpen(kitchencabinet)
+                cond IsNear(self,condimentshaker)
+                cond IsLeftHandEmpty(self)
+                cond IsStanding(self)
+            sequence
+                sequence
+                    cond IsRightHandEmpty(self)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                    cond IsOpen(kitchencabinet)
+                    cond IsNear(self,condimentshaker)
+                act RightGrab(condimentshaker)
+            sequence
+                sequence
+                    cond IsOpen(kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                act Walk(condimentshaker)
+        act LeftGrab(condimentshaker)
+    sequence
+        selector
+            sequence
+                cond IsOpen(kitchencabinet)
+                cond IsLeftHandEmpty(self)
+                cond IsStanding(self)
+            sequence
+                sequence
+                    cond IsNear(self,kitchencabinet)
+                    cond IsClose(kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                act Open(kitchencabinet)
+            sequence
+                sequence
+                    cond IsOpen(kitchencabinet)
+                    cond IsLeftHolding(self,book)
+                    cond IsNear(self,desk)
+                    cond IsStanding(self)
+                act LeftPut(book,desk)
+            sequence
+                sequence
+                    cond IsOpen(kitchencabinet)
+                    cond IsLeftHolding(self,book)
+                    cond IsNear(self,kitchencabinet)
+                    cond IsStanding(self)
+                act LeftPut(book,kitchencabinet)
+            sequence
+                sequence
+                    cond IsOpen(kitchencabinet)
+                    cond IsLeftHolding(self,book)
+                    cond IsNear(self,kitchencabinet)
+                    cond IsStanding(self)
+                act LeftPutIn(book,kitchencabinet)
+            sequence
+                sequence
+                    cond IsNear(self,kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                    cond IsOpen(kitchencabinet)
+                    cond IsRightHolding(self,book)
+                act RightPutIn(book,kitchencabinet)
+            sequence
+                sequence
+                    cond IsNear(self,kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                    cond IsOpen(kitchencabinet)
+                    cond IsRightHolding(self,condimentshaker)
+                act RightPutIn(condimentshaker,kitchencabinet)
+            sequence
+                sequence
+                    cond IsOpen(kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                act Walk(book)
+            sequence
+                sequence
+                    cond IsOpen(kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                act Walk(condimentshaker)
+            sequence
+                sequence
+                    cond IsOpen(kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                act Walk(desk)
+            sequence
+                sequence
+                    cond IsOpen(kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                act Walk(kitchencabinet)
+        act Walk(condimentshaker)
+    sequence
+        selector
+            sequence
+                cond IsLeftHandEmpty(self)
+                cond IsClose(kitchencabinet)
+                cond IsNear(self,kitchencabinet)
+                cond IsStanding(self)
+            sequence
+                sequence
+                    cond IsLeftHolding(self,book)
+                    cond IsClose(kitchencabinet)
+                    cond IsNear(self,kitchencabinet)
+                    cond IsStanding(self)
+                act LeftPut(book,kitchencabinet)
+            sequence
+                sequence
+                    cond IsLeftHolding(self,condimentshaker)
+                    cond IsClose(kitchencabinet)
+                    cond IsNear(self,kitchencabinet)
+                    cond IsStanding(self)
+                act LeftPut(condimentshaker,kitchencabinet)
+            sequence
+                sequence
+                    cond IsNear(self,kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                    cond IsRightHolding(self,book)
+                    cond IsClose(kitchencabinet)
+                act RightPut(book,kitchencabinet)
+            sequence
+                sequence
+                    cond IsNear(self,kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                    cond IsClose(kitchencabinet)
+                    cond IsRightHolding(self,condimentshaker)
+                act RightPut(condimentshaker,kitchencabinet)
+            sequence
+                sequence
+                    cond IsClose(kitchencabinet)
+                    cond IsLeftHandEmpty(self)
+                    cond IsStanding(self)
+                act Walk(kitchencabinet)
+        act Open(kitchencabinet)
+    sequence
+        sequence
+            cond IsClose(kitchencabinet)
+            cond IsLeftHandEmpty(self)
+            cond IsStanding(self)
+        act Walk(kitchencabinet)

@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-03T18:50:56.003677+00:00",
+    "scenario": "stress1_latent_map_corruption_delayed_failure",
+    "ticks": 90,
+    "llm_enabled": false
+  },
+  "merit": {
+    "temporal_accuracy": 0.9666666666666667,
+    "causal_consistency": 1.0,
+    "composite": 0.9833333333333334,
+    "details": {
+      "temporal_accuracy": {
+        "root_tick_accuracy": 1.0,
+        "node_count_accuracy": 1.0,
+        "changepoint_alignment": 1.0,
+        "depth_accuracy": 0.6666666666666667,
+        "type_accuracy": 1.0
+      },
+      "causal_consistency": {
+        "edge_f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "responsibility_accuracy": 1.0,
+        "root_cause_validity": 1.0
+      }
+    }
+  }
+}

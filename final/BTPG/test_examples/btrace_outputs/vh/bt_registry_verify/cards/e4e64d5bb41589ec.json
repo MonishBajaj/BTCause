@@ -1,0 +1,66 @@
+{
+  "bt_id": "e4e64d5bb41589ec",
+  "domain_id": "vh_symbolic",
+  "btml_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/vh/bt_registry_verify/trees/e4e64d5bb41589ec.btml",
+  "goal_predicates": [
+    "IsClose(microwave)",
+    "IsIn(cutlets,microwave)",
+    "IsSwitchedOn(computer)",
+    "IsSwitchedOn(tv)"
+  ],
+  "node_signature": [
+    "Close(microwave)",
+    "IsClose(microwave)",
+    "IsIn(cutlets,microwave)",
+    "IsLeftHandEmpty(self)",
+    "IsLeftHolding(self,cutlets)",
+    "IsNear(self,computer)",
+    "IsNear(self,cutlets)",
+    "IsNear(self,microwave)",
+    "IsNear(self,tv)",
+    "IsOpen(microwave)",
+    "IsRightHandEmpty(self)",
+    "IsRightHolding(self,cutlets)",
+    "IsStanding(self)",
+    "IsSwitchedOff(computer)",
+    "IsSwitchedOff(tv)",
+    "IsSwitchedOn(computer)",
+    "IsSwitchedOn(microwave)",
+    "IsSwitchedOn(tv)",
+    "LeftGrab(cutlets)",
+    "LeftPutIn(cutlets,microwave)",
+    "Open(microwave)",
+    "RightGrab(cutlets)",
+    "RightPutIn(cutlets,microwave)",
+    "SwitchOff(computer)",
+    "SwitchOff(microwave)",
+    "SwitchOff(tv)",
+    "SwitchOn(computer)",
+    "SwitchOn(microwave)",
+    "SwitchOn(tv)",
+    "Walk(computer)",
+    "Walk(cutlets)",
+    "Walk(microwave)",
+    "Walk(tv)"
+  ],
+  "nl_description": "IsSwitchedOn_tv & IsSwitchedOn_computer & IsIn_cutlets_microwave & IsClose_microwave ",
+  "execution_history": [
+    {
+      "run_id": "b9edccd6d3fe4b6aad0894bade3aeba6",
+      "outcome": "SUCCESS",
+      "root_cause": null,
+      "merit_score": null,
+      "timestamp": "2026-07-30T10:38:43.161440+00:00"
+    },
+    {
+      "run_id": "913a365b2efe41edb4da51514da96e9d",
+      "outcome": "SUCCESS",
+      "root_cause": null,
+      "merit_score": null,
+      "timestamp": "2026-07-30T10:38:45.810057+00:00"
+    }
+  ],
+  "success_rate": 1.0,
+  "created_at": "2026-07-30T10:38:42.954011+00:00",
+  "updated_at": "2026-07-30T10:38:45.810063+00:00"
+}

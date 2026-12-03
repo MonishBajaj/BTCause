@@ -1,0 +1,275 @@
+% =====================================================================
+% BTCause -- Master's thesis
+% Formatted to The University of Georgia Graduate School "Theses and
+% Dissertations: Student Guide to Preparation and Processing" (rev. Aug 2025).
+% Red \gap{...} markers flag open items.
+% =====================================================================
+\documentclass[12pt,oneside]{report}
+\usepackage[letterpaper,margin=1in,bottom=1.06in,footskip=0.5in]{geometry}
+\usepackage{mathptmx}            % Times: standard word-processor typeface
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{rotating}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,calc,backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage[round,authoryear]{natbib}
+\setlength{\bibsep}{12pt}        % single-spaced entries, double space between entries
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{caption}
+\captionsetup{font=normalsize,labelfont=bf,labelsep=colon}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{SEM}{RGB}{214,234,248}
+\definecolor{STAT}{RGB}{235,235,235}
+\definecolor{REP}{RGB}{233,245,228}
+\definecolor{FAIL}{RGB}{248,215,215}
+
+\newcommand{\btc}{BTCause}
+\newcommand{\nd}[1]{\texttt{#1}}
+\newcommand{\gap}[1]{\textcolor{red}{[#1]}}
+% Placeholder values for the 54-scenario physics run, printed in blue. Replace with real results before submission.
+\newcommand{\prov}[1]{\textcolor{blue}{#1}}
+\setlength{\emergencystretch}{3em}
+\sloppy
+\usepackage{etoolbox}
+\AtBeginEnvironment{table}{\singlespacing}
+\AtBeginEnvironment{figure}{\singlespacing}
+\AtBeginEnvironment{sidewaysfigure}{\singlespacing}
+\AtBeginEnvironment{algorithm}{\singlespacing}
+
+% ---- widows and orphans (guide: no isolated first/last lines)
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+
+\newlength{\fmskip}
+\setlength{\fmskip}{0.75in}
+\newlength{\chapskip}
+\setlength{\chapskip}{\dimexpr0.75in-27.6pt\relax}
+\newlength{\listskip}
+\setlength{\listskip}{\dimexpr0.75in-18.1pt\relax}
+% ---- headings: 12 pt only (guide: no type larger than 12 pt), consistent styles
+\titleformat{\chapter}[display]{\normalfont\normalsize\bfseries\centering}
+  {\MakeUppercase{\chaptertitlename}\ \thechapter}{0pt}{}
+\titleformat{name=\chapter,numberless}[block]{\normalfont\normalsize\bfseries\centering}{}{0pt}{}
+% first page of every section and chapter: text starts at 1.75 in
+\titlespacing*{\chapter}{0pt}{\chapskip}{24pt}
+\titleformat{\section}{\normalfont\normalsize\bfseries}{\thesection}{1em}{}
+\titlespacing*{\section}{0pt}{12pt}{0pt}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries\itshape}{\thesubsection}{1em}{}
+\titlespacing*{\subsection}{0pt}{12pt}{0pt}
+
+% ---- table of contents and lists (guide: one level below chapters, "Page" column)
+\setcounter{tocdepth}{1}
+\renewcommand{\contentsname}{TABLE OF CONTENTS}
+\renewcommand{\listtablename}{LIST OF TABLES}
+\renewcommand{\listfigurename}{LIST OF FIGURES}
+\renewcommand{\bibname}{REFERENCES}
+\renewcommand{\appendixname}{Appendix}
+\renewcommand{\cftchapfont}{\normalfont}
+\renewcommand{\cftchappagefont}{\normalfont}
+\renewcommand{\cftchapleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforechapskip}{12pt}
+\setlength{\cftbeforesecskip}{12pt}
+\setlength{\cftchapindent}{0.3in}
+\setlength{\cftsecindent}{0.9in}
+\renewcommand{\cfttabpresnum}{Table }
+\renewcommand{\cfttabaftersnum}{:}
+\setlength{\cfttabnumwidth}{6em}
+\setlength{\cfttabindent}{0pt}
+\renewcommand{\cftfigpresnum}{Figure }
+\renewcommand{\cftfigaftersnum}{:}
+\setlength{\cftfignumwidth}{6.5em}
+\setlength{\cftfigindent}{0pt}
+\setlength{\cftbeforetabskip}{12pt}
+\setlength{\cftbeforefigskip}{12pt}
+\renewcommand{\cfttoctitlefont}{\hfill\normalfont\normalsize\bfseries}
+\renewcommand{\cftaftertoctitle}{\hfill}
+\renewcommand{\cftlottitlefont}{\hfill\normalfont\normalsize\bfseries}
+\renewcommand{\cftafterlottitle}{\hfill}
+\renewcommand{\cftloftitlefont}{\hfill\normalfont\normalsize\bfseries}
+\renewcommand{\cftafterloftitle}{\hfill}
+\setlength{\cftbeforetoctitleskip}{\listskip}
+\setlength{\cftbeforelottitleskip}{\listskip}
+\setlength{\cftbeforeloftitleskip}{\listskip}
+\setlength{\cftaftertoctitleskip}{24pt}
+\setlength{\cftafterlottitleskip}{24pt}
+\setlength{\cftafterloftitleskip}{24pt}
+\renewcommand{\bibfont}{\singlespacing}
+
+\newcommand{\thesistitle}{BTCAUSE: EXECUTION-GROUNDED CAUSAL DIAGNOSIS\\AND REPAIR OF BEHAVIOR TREES}
+\newcommand{\authorname}{Moneshk Rai Bajaj}
+\newcommand{\authornameuc}{MONESHK RAI BAJAJ}
+\newcommand{\advisor}{Ramviyas Nattanmai Parasuraman}
+
+\begin{document}
+\addtocontents{toc}{\protect\hfill Page\protect\par}
+\addtocontents{lot}{\protect\hfill Page\protect\par}
+\addtocontents{lof}{\protect\hfill Page\protect\par}
+
+% ------------------------------------------------------------- abstract (no page number assigned)
+\pagenumbering{gobble}
+\begin{doublespacing}
+\vspace*{\dimexpr\fmskip-\baselineskip-16.8pt\relax}
+\begin{center}
+\thesistitle\\
+by\\
+\authornameuc\\
+(Under the Direction of \advisor)\\
+\textbf{ABSTRACT}
+\end{center}
+\indent Behavior trees are a common representation for robot task plans, and they are increasingly generated by large
+language models. When such a tree fails, existing frameworks replan, retry, or extend the tree at the node that returned
+\emph{FAILURE}, although that node is usually where a fault becomes visible rather than where it was introduced. This
+thesis presents \btc{}, which diagnoses a failed behavior-tree execution by lifting the tick trace into behavior
+contracts, causal gaps, a requirement graph, and typed fault hypotheses. A hypothesis is accepted only if a bounded
+symbolic counterfactual intervention prevents the failure, and the root cause is selected by ancestry and precedence
+rules, with explicit abstention when the evidence does not single out one cause. A separate repair stage applies typed
+edits or queries a language model, and a fault-removal check separates genuine repairs from sidesteps that reach the
+goal while leaving the fault in place. On a fixed benchmark of 120 planted faults and 18 healthy trees from a robotic
+assembly domain, \btc{} names the planted cause in 84 scenarios, against 14 for both the failed-node report and a
+language-model diagnoser, and names no cause on any healthy tree. Typed repair removes the fault in 85 scenarios without
+any model call, and a language-model fallback raises this to 95 on average. With a PyBullet simulator in the loop,
+diagnosis from physical evidence matches the symbolic diagnosis in all 54 re-executed scenarios, and every run ends with
+a human-readable report. The results show that mission success alone overstates repair quality.
+
+\noindent\begin{tabular}{@{}lp{4.9in}@{}}
+INDEX WORDS: & Behavior trees, Fault diagnosis, Actual causality, Counterfactual reasoning, Program repair, Robot task
+planning, Robotic assembly, Large language models
+\end{tabular}
+\end{doublespacing}
+\clearpage
+
+% ------------------------------------------------------------- title page (i, not typed)
+\pagenumbering{roman}
+\thispagestyle{empty}
+\begin{doublespacing}
+\vspace*{\dimexpr\fmskip-\baselineskip-16.8pt\relax}
+\begin{center}
+\thesistitle\\[\baselineskip]
+by\\[\baselineskip]
+\authornameuc\\
+B.Tech., Lakshmi Narain College of Technology, India, 2024\\[2\baselineskip]
+A Thesis Submitted to the Graduate Faculty of The University of Georgia in Partial Fulfillment\\
+of the Requirements for the Degree\\[2\baselineskip]
+MASTER OF SCIENCE\\[2\baselineskip]
+ATHENS, GEORGIA\\
+2026
+\end{center}
+\end{doublespacing}
+\clearpage
+
+% ------------------------------------------------------------- copyright page (ii, not typed)
+\thispagestyle{empty}
+\vspace*{4.6in}
+\begin{doublespacing}
+\begin{center}
+\copyright\,2026\\
+\authorname\\
+All Rights Reserved
+\end{center}
+\end{doublespacing}
+\clearpage
+
+% ------------------------------------------------------------- approval page (iii, not typed)
+\thispagestyle{empty}
+\begin{doublespacing}
+\vspace*{\dimexpr\fmskip-\baselineskip-16.8pt\relax}
+\begin{center}
+\thesistitle\\[\baselineskip]
+by\\[\baselineskip]
+\authornameuc
+\end{center}
+\vspace{1.2in}
+\hspace*{2.3in}\begin{tabular}{@{}ll@{}}
+Major Professor: & \advisor\\[12pt]
+Committee: & Kyle Johnsen\\
+& Jin Lu
+\end{tabular}
+\vfill
+\noindent Electronic Version Approved:\\[12pt]
+Anna Stenport\\
+Dean of the Franklin College of Arts and Sciences\\
+The University of Georgia\\
+December 2026
+\end{doublespacing}
+\clearpage
+
+% ------------------------------------------------------------- dedication (iv, typed; not in TOC)
+\setcounter{page}{4}
+\pagestyle{plain}
+\begin{doublespacing}
+\chapter*{DEDICATION}
+I dedicate this work to my family, whose love, patience, and sacrifices made my education possible. Their belief in me
+carried me through long semesters, failed experiments, and every uncertain step along the way.
+
+I also dedicate it to the teachers and mentors who shaped how I think. They taught me not only technical knowledge, but
+also discipline, curiosity, and respect for careful work.
+
+Finally, I dedicate this thesis to my friends and colleagues, whose conversations, encouragement, and company made the
+research journey lighter and more meaningful. This work is one step on a longer path, and I am grateful to everyone who
+helped me take it.
+
+\chapter*{ACKNOWLEDGEMENTS}
+\addcontentsline{toc}{chapter}{ACKNOWLEDGEMENTS}
+I would like to express my deepest gratitude to my advisor, Dr.~Ramviyas Nattanmai Parasuraman, for his guidance,
+patience, and constant encouragement throughout this work. His questions sharpened the ideas in this thesis, and his
+support gave me the freedom to pursue them.
+
+I am sincerely grateful to the members of my committee, Dr.~Kyle Johnsen and Dr.~Jin Lu, for their time, their thoughtful
+feedback, and the perspectives they brought to this research.
+
+I also thank my labmates and colleagues for the discussions, advice, and help that moved this work forward, and the
+School of Computing at the University of Georgia for the environment in which it was done.
+
+\end{doublespacing}
+
+% ------------------------------------------------------------- table of contents and lists
+\clearpage
+\begin{singlespacing}
+\tableofcontents
+\clearpage
+\phantomsection\addcontentsline{toc}{chapter}{LIST OF TABLES}
+\listoftables
+\clearpage
+\phantomsection\addcontentsline{toc}{chapter}{LIST OF FIGURES}
+\listoffigures
+\end{singlespacing}
+\clearpage
+
+\addtocontents{toc}{\protect\vspace{12pt}\protect\noindent CHAPTER\protect\par}
+\pagenumbering{arabic}
+\begin{doublespacing}
+\input{ch1}
+\input{ch2}
+\input{ch3}
+\input{ch4}
+\input{ch5}
+\input{ch6}
+\par
+\end{doublespacing}
+
+\begin{doublespacing}
+\input{refs}
+\end{doublespacing}
+
+\appendix
+\begin{doublespacing}
+\chapter*{APPENDICES}
+\addcontentsline{toc}{chapter}{APPENDICES}
+\clearpage
+\input{appendix}
+\par
+\end{doublespacing}
+\end{document}

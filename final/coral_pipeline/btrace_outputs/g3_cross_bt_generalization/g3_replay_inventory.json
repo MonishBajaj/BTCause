@@ -1,0 +1,98 @@
+[
+  {
+    "scenario_id": "g2_chair_01",
+    "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+    "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+    "intervention": null,
+    "outcome": "CORRECT_CONFIRMED",
+    "correct": true
+  },
+  {
+    "scenario_id": "g2_chair_02",
+    "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+    "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+    "intervention": null,
+    "outcome": "CORRECT_CONFIRMED",
+    "correct": true
+  },
+  {
+    "scenario_id": "g2_chair_03",
+    "validation_class": "UNRESOLVED",
+    "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+    "intervention": null,
+    "outcome": "CORRECT_CONFIRMED",
+    "correct": true
+  },
+  {
+    "scenario_id": "g2_chair_04",
+    "validation_class": "UNRESOLVED",
+    "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+    "intervention": null,
+    "outcome": "WRONG_AVAILABLE",
+    "correct": false
+  },
+  {
+    "scenario_id": "g2_gear_01",
+    "validation_class": "UNRESOLVED",
+    "replay_status": null,
+    "intervention": null,
+    "outcome": "CORRECT_CONFIRMED",
+    "correct": true
+  },
+  {
+    "scenario_id": "g2_gear_02",
+    "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+    "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+    "intervention": null,
+    "outcome": "CORRECT_CONFIRMED",
+    "correct": true
+  },
+  {
+    "scenario_id": "g2_gear_03",
+    "validation_class": "UNRESOLVED",
+    "replay_status": null,
+    "intervention": null,
+    "outcome": "HEALTHY_UNKNOWN",
+    "correct": false
+  },
+  {
+    "scenario_id": "g2_gear_04",
+    "validation_class": "UNRESOLVED",
+    "replay_status": null,
+    "intervention": null,
+    "outcome": "HEALTHY_UNKNOWN",
+    "correct": false
+  },
+  {
+    "scenario_id": "g2_place_01",
+    "validation_class": "UNRESOLVED",
+    "replay_status": null,
+    "intervention": null,
+    "outcome": "HEALTHY_UNKNOWN",
+    "correct": false
+  },
+  {
+    "scenario_id": "g2_place_02",
+    "validation_class": "UNRESOLVED",
+    "replay_status": null,
+    "intervention": null,
+    "outcome": "HEALTHY_UNKNOWN",
+    "correct": false
+  },
+  {
+    "scenario_id": "g2_place_03",
+    "validation_class": "UNRESOLVED",
+    "replay_status": null,
+    "intervention": null,
+    "outcome": "CORRECT_CONFIRMED",
+    "correct": true
+  },
+  {
+    "scenario_id": "g2_place_04",
+    "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+    "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+    "intervention": null,
+    "outcome": "CORRECT_CONFIRMED",
+    "correct": true
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "graph_shift_detected": false,
+  "temporal_signal_detected": false,
+  "explanation_changed": false,
+  "signature_changed": false,
+  "detectable_causal_signal": false,
+  "baseline_scenario": "vh_symbolic_default",
+  "experiment_scenario": "vh_remove_isopen_fridge",
+  "delta": {
+    "causal_edge_count": 0,
+    "provenance_edge_count": 0,
+    "tick_count": 0,
+    "changepoint_count": 0
+  },
+  "fault_effectiveness_warning": "Fault was configured but did not affect execution."
+}

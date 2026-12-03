@@ -1,0 +1,4769 @@
+{
+  "btcause_also_correct_in_union": 10,
+  "llm_diagnoser": {
+    "calls": 360,
+    "completion_tokens_counted": 19569,
+    "evidence_bundles": "heldout_paper/baselines/runs/m2_llm/evidence_bundles/",
+    "model": "gpt-4o-mini",
+    "prompt_id": "PAPER-LLM-DX-v1",
+    "prompt_template": "heldout_paper/baselines/M2_PROMPT_TEMPLATE.txt",
+    "prompt_tokens_counted": 868479,
+    "raw_responses": "heldout_paper/baselines/runs/m2_llm/raw_responses/ (360 files)",
+    "reps": 3,
+    "temperature": 0.0,
+    "tokenizer": "cl100k_base (o200k_base unavailable in this tiktoken; an approximation)",
+    "usd": 0.142
+  },
+  "methods": {
+    "B1": {
+      "loose": {
+        "accuracy": 0.125,
+        "buckets": {
+          "CORRECT": 15,
+          "MULTIPLE": 0,
+          "UNKNOWN": 31,
+          "WRONG": 74
+        },
+        "committed": 89,
+        "correct": 15,
+        "precision": 0.1685
+      },
+      "name": "earliest gap",
+      "strict": {
+        "accuracy": 0.0833,
+        "buckets": {
+          "CORRECT": 10,
+          "MULTIPLE": 0,
+          "UNKNOWN": 31,
+          "WRONG": 79
+        },
+        "committed": 89,
+        "correct": 10,
+        "precision": 0.1124
+      }
+    },
+    "B1P": {
+      "loose": {
+        "accuracy": 0.125,
+        "buckets": {
+          "CORRECT": 15,
+          "MULTIPLE": 0,
+          "UNKNOWN": 31,
+          "WRONG": 74
+        },
+        "committed": 89,
+        "correct": 15,
+        "precision": 0.1685
+      },
+      "name": "earliest-gap predicate variant",
+      "strict": {
+        "accuracy": 0.0833,
+        "buckets": {
+          "CORRECT": 10,
+          "MULTIPLE": 0,
+          "UNKNOWN": 31,
+          "WRONG": 79
+        },
+        "committed": 89,
+        "correct": 10,
+        "precision": 0.1124
+      }
+    },
+    "B2": {
+      "loose": {
+        "accuracy": 0.0,
+        "buckets": {
+          "CORRECT": 0,
+          "MULTIPLE": 0,
+          "UNKNOWN": 120,
+          "WRONG": 0
+        },
+        "committed": 0,
+        "correct": 0,
+        "precision": null
+      },
+      "name": "parameter mismatch",
+      "strict": {
+        "accuracy": 0.0,
+        "buckets": {
+          "CORRECT": 0,
+          "MULTIPLE": 0,
+          "UNKNOWN": 120,
+          "WRONG": 0
+        },
+        "committed": 0,
+        "correct": 0,
+        "precision": null
+      }
+    },
+    "BTCause": {
+      "loose": {
+        "accuracy": 0.6417,
+        "buckets": {
+          "CORRECT": 77,
+          "MULTIPLE": 11,
+          "UNKNOWN": 17,
+          "WRONG": 15
+        },
+        "committed": 92,
+        "correct": 77,
+        "precision": 0.837
+      },
+      "name": "BTCause",
+      "strict": {
+        "accuracy": 0.7583,
+        "buckets": {
+          "CORRECT": 91,
+          "MULTIPLE": 11,
+          "UNKNOWN": 17,
+          "WRONG": 1
+        },
+        "committed": 92,
+        "correct": 91,
+        "precision": 0.9891
+      }
+    },
+    "M0": {
+      "loose": {
+        "accuracy": 0.2417,
+        "buckets": {
+          "CORRECT": 29,
+          "MULTIPLE": 0,
+          "UNKNOWN": 0,
+          "WRONG": 91
+        },
+        "committed": 120,
+        "correct": 29,
+        "precision": 0.2417
+      },
+      "name": "failed node",
+      "strict": {
+        "accuracy": 0.1167,
+        "buckets": {
+          "CORRECT": 14,
+          "MULTIPLE": 0,
+          "UNKNOWN": 0,
+          "WRONG": 106
+        },
+        "committed": 120,
+        "correct": 14,
+        "precision": 0.1167
+      }
+    },
+    "M1": {
+      "loose": {
+        "accuracy": 0.0,
+        "buckets": {
+          "CORRECT": 0,
+          "MULTIPLE": 0,
+          "UNKNOWN": 117,
+          "WRONG": 3
+        },
+        "committed": 3,
+        "correct": 0,
+        "precision": 0.0
+      },
+      "name": "status but-for",
+      "strict": {
+        "accuracy": 0.0,
+        "buckets": {
+          "CORRECT": 0,
+          "MULTIPLE": 0,
+          "UNKNOWN": 117,
+          "WRONG": 3
+        },
+        "committed": 3,
+        "correct": 0,
+        "precision": 0.0
+      }
+    },
+    "M2": {
+      "loose": {
+        "accuracy": 0.2417,
+        "buckets": {
+          "CORRECT": 29,
+          "MULTIPLE": 0,
+          "UNKNOWN": 0,
+          "WRONG": 91
+        },
+        "committed": 120,
+        "correct": 29,
+        "precision": 0.2417
+      },
+      "name": "LLM diagnoser",
+      "strict": {
+        "accuracy": 0.1167,
+        "buckets": {
+          "CORRECT": 14,
+          "MULTIPLE": 0,
+          "UNKNOWN": 0,
+          "WRONG": 106
+        },
+        "committed": 120,
+        "correct": 14,
+        "precision": 0.1167
+      }
+    }
+  },
+  "paired_btcause_vs_failed_node": {
+    "both_correct": 10,
+    "btcause_only_correct": 81,
+    "btcause_only_ids": [
+      "HO-DM01",
+      "HO-DM02",
+      "HO-DM03",
+      "HO-DM04",
+      "HO-DM05",
+      "HO-DM06",
+      "HO-DM07",
+      "HO-DM08",
+      "HO-DM09",
+      "HO-DM10",
+      "HO-DM16",
+      "HO-DM17",
+      "HO-DM18",
+      "HO-DM19",
+      "HO-DM20",
+      "HO-DP01",
+      "HO-DP02",
+      "HO-DP03",
+      "HO-DP04",
+      "HO-DP05",
+      "HO-DP06",
+      "HO-DP07",
+      "HO-DP08",
+      "HO-DP09",
+      "HO-DP10",
+      "HO-DP11",
+      "HO-DP12",
+      "HO-DP13",
+      "HO-DP14",
+      "HO-IS01",
+      "HO-IS03",
+      "HO-IS05",
+      "HO-IS06",
+      "HO-IS07",
+      "HO-IS08",
+      "HO-IS10",
+      "HO-IS11",
+      "HO-IS12",
+      "HO-IS13",
+      "HO-IS14",
+      "HO-IS15",
+      "HO-IS16",
+      "HO-IS17",
+      "HO-IS18",
+      "HO-IS19",
+      "HO-IS20",
+      "HO-RT01",
+      "HO-RT02",
+      "HO-RT03",
+      "HO-RT04",
+      "HO-SM01",
+      "HO-SM02",
+      "HO-SM03",
+      "HO-SM04",
+      "HO-SM05",
+      "HO-SM11",
+      "HO-SM12",
+      "HO-SM13",
+      "HO-SM14",
+      "HO-SM15",
+      "HO-SM16",
+      "HO-SM17",
+      "HO-SM18",
+      "HO-SM19",
+      "HO-SM20",
+      "HO-ST01",
+      "HO-ST02",
+      "HO-ST03",
+      "HO-ST04",
+      "HO-ST05",
+      "HO-ST06",
+      "HO-ST07",
+      "HO-ST08",
+      "HO-ST09",
+      "HO-ST10",
+      "HO-ST11",
+      "HO-ST12",
+      "HO-ST13",
+      "HO-ST14",
+      "HO-ST15",
+      "HO-ST16"
+    ],
+    "exact_mcnemar_p": 1.0997423112559616e-19,
+    "failed_node_only_correct": 4,
+    "failed_node_only_ids": [
+      "HO-RT17",
+      "HO-RT18",
+      "HO-RT19",
+      "HO-RT20"
+    ],
+    "neither": 25
+  },
+  "per_scenario": {
+    "HO-DM01": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "GuardPolarity(inverter: flip_hold(left_hand, clampgripper); action: pick_up(left_hand, clampgripper, shaft1))=INVERTED",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM02": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "GuardPolarity(inverter: flip_hold(left_hand, outwardgripper); action: pick_up(left_hand, outwardgripper, gear2))=INVERTED",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM03": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "GuardPolarity(inverter: flip_hold(left_hand, clampgripper); action: pick_up(left_hand, clampgripper, lampbulb))=INVERTED",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM04": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "GuardPolarity(inverter: flip_hold(left_hand, inwardgripper); action: pick_up(left_hand, inwardgripper, chairnut1))=INVERTED",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM05": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "GuardPolarity(inverter: flip_hold(left_hand, defaultgripper); action: pick_up(left_hand, defaultgripper, chairleg1))=INVERTED",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM06": {
+      "B1": {
+        "claim": "precondition: hold(clampgripper, shaft1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(clampgripper, shaft1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "GuardPolarity(precondition: hold(clampgripper, shaft1); action: pick_up(left_hand, clampgripper, shaft1))=BARE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(clampgripper, shaft1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(clampgripper, shaft1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM07": {
+      "B1": {
+        "claim": "precondition: hold(clampgripper, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(clampgripper, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "GuardPolarity(precondition: hold(clampgripper, lampbulb); action: pick_up(left_hand, clampgripper, lampbulb))=BARE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(clampgripper, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(clampgripper, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM08": {
+      "B1": {
+        "claim": "precondition: hold(clampgripper, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(clampgripper, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "GuardPolarity(precondition: hold(clampgripper, lampbulb); action: pick_up(left_hand, clampgripper, lampbulb))=BARE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(clampgripper, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(clampgripper, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM09": {
+      "B1": {
+        "claim": "precondition: hold(inwardgripper, chairnut1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(inwardgripper, chairnut1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "GuardPolarity(precondition: hold(inwardgripper, chairnut1); action: pick_up(left_hand, inwardgripper, chairnut1))=BARE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(inwardgripper, chairnut1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(inwardgripper, chairnut1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM10": {
+      "B1": {
+        "claim": "precondition: hold(inwardgripper, chairnut2)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(inwardgripper, chairnut2)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "GuardPolarity(precondition: hold(inwardgripper, chairnut2); action: pick_up(left_hand, inwardgripper, chairnut2))=BARE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(inwardgripper, chairnut2)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(inwardgripper, chairnut2)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM11": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "timeout: pick_bound_shaft1",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "timeout: pick_bound_shaft1",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM12": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "timeout: pick_bound_gear3",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "timeout: pick_bound_gear3",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM13": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "timeout: pick_bound_lampshade",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "timeout: pick_bound_lampshade",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM14": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "timeout: pick_bound_lampbulb",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "timeout: pick_bound_lampbulb",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM15": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "timeout: pick_bound_chairleg2",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "timeout: pick_bound_chairleg2",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM16": {
+      "B1": {
+        "claim": "precondition: is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Memory(sequence: insert(left_hand, outwardgripper, gear2, shaft2); action: pick_up(left_hand, outwardgripper, gear2))=FALSE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM17": {
+      "B1": {
+        "claim": "precondition: is_empty(clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "is_empty(clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Memory(sequence: screw(left_hand, clampgripper, lampbulb, lampbase); action: pick_up(left_hand, clampgripper, lampbulb))=FALSE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: is_empty(clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: is_empty(clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM18": {
+      "B1": {
+        "claim": "precondition: is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Memory(sequence: place(left_hand, outwardgripper, lampshade, lampbulb); action: pick_up(left_hand, outwardgripper, lampshade))=FALSE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM19": {
+      "B1": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Memory(sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand); action: pick_up(left_hand, inwardgripper, chairnut1))=FALSE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DM20": {
+      "B1": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Memory(sequence: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1); action: pick_up(left_hand, inwardgripper, chairnut1))=FALSE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DP01": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, parallelgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Present(change_tool)=FALSE",
+        "loose": "WRONG",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DP02": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Present(change_tool)=FALSE",
+        "loose": "WRONG",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DP03": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Present(change_tool)=FALSE",
+        "loose": "WRONG",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DP04": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Present(change_tool)=FALSE",
+        "loose": "WRONG",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DP05": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Present(change_tool)=FALSE",
+        "loose": "WRONG",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DP06": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Present(change_tool)=FALSE",
+        "loose": "WRONG",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DP07": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Present(change_tool)=FALSE",
+        "loose": "WRONG",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DP08": {
+      "B1": {
+        "claim": "precondition: is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Present(put_down)=FALSE",
+        "loose": "WRONG",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DP09": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Present(change_tool)=FALSE",
+        "loose": "WRONG",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DP10": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Present(change_tool)=FALSE",
+        "loose": "WRONG",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DP11": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Present(change_tool)=FALSE",
+        "loose": "WRONG",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DP12": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Present(change_tool)=FALSE",
+        "loose": "WRONG",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DP13": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Present(change_tool)=FALSE",
+        "loose": "WRONG",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DP14": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Present(change_tool)=FALSE",
+        "loose": "WRONG",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-DP15": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      }
+    },
+    "HO-DP16": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      }
+    },
+    "HO-DP17": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      }
+    },
+    "HO-DP18": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, inwardgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "NodePresence(precondition: hold(left_hand, inwardgripper))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      }
+    },
+    "HO-DP19": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      }
+    },
+    "HO-DP20": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, clampgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "NodePresence(precondition: hold(left_hand, clampgripper))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      }
+    },
+    "HO-IS01": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(hold(left_hand, inwardgripper))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS02": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "MULTIPLE",
+        "loose": "MULTIPLE",
+        "strict": "MULTIPLE"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS03": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(hold(left_hand, outwardgripper))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS04": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "MULTIPLE",
+        "loose": "MULTIPLE",
+        "strict": "MULTIPLE"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS05": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(hold(left_hand, inwardgripper))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS06": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(hold(left_hand, parallelgripper))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS07": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(hold(left_hand, parallelgripper))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS08": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(hold(left_hand, parallelgripper))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS09": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "MULTIPLE",
+        "loose": "MULTIPLE",
+        "strict": "MULTIPLE"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS10": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(hold(left_hand, parallelgripper))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS11": {
+      "B1": {
+        "claim": "precondition: is_empty(clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "is_empty(clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(is_empty(clampgripper))=FALSE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: is_empty(clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: is_empty(clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS12": {
+      "B1": {
+        "claim": "precondition: is_empty(defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "is_empty(defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(is_empty(defaultgripper))=FALSE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: is_empty(defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: is_empty(defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS13": {
+      "B1": {
+        "claim": "precondition: is_empty(parallelgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "is_empty(parallelgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(is_empty(parallelgripper))=FALSE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: is_empty(parallelgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: is_empty(parallelgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS14": {
+      "B1": {
+        "claim": "precondition: is_empty(clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "is_empty(clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(is_empty(clampgripper))=FALSE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: is_empty(clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: is_empty(clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS15": {
+      "B1": {
+        "claim": "precondition: is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(is_empty(outwardgripper))=FALSE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS16": {
+      "B1": {
+        "claim": "precondition: is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(is_empty(outwardgripper))=FALSE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: is_empty(outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS17": {
+      "B1": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(is_empty(inwardgripper))=FALSE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS18": {
+      "B1": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(is_empty(inwardgripper))=FALSE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS19": {
+      "B1": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(is_empty(inwardgripper))=FALSE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-IS20": {
+      "B1": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "State(is_empty(inwardgripper))=FALSE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: is_empty(inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT01": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "BehaviorOutcome(action: insert(left_hand, outwardgripper, gear2, shaft2))=FAILURE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: insert(left_hand, outwardgripper, gear2, shaft2)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "action: insert(left_hand, outwardgripper, gear2, shaft2)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M2": {
+        "claim": "action: insert(left_hand, outwardgripper, gear2, shaft2)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT02": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "BehaviorOutcome(action: place(left_hand, outwardgripper, lampshade, lampbulb))=FAILURE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M2": {
+        "claim": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT03": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "BehaviorOutcome(action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1))=FAILURE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M2": {
+        "claim": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT04": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "BehaviorOutcome(action: change_tool(left_hand, clampgripper, inwardgripper))=FAILURE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: change_tool(left_hand, clampgripper, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: change_tool(left_hand, clampgripper, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT05": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "action: change_tool(left_hand, clampgripper, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: change_tool(left_hand, clampgripper, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT06": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M0": {
+        "claim": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT07": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT08": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT09": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "MULTIPLE",
+        "loose": "MULTIPLE",
+        "strict": "MULTIPLE"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT10": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "MULTIPLE",
+        "loose": "MULTIPLE",
+        "strict": "MULTIPLE"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT11": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "MULTIPLE",
+        "loose": "MULTIPLE",
+        "strict": "MULTIPLE"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT12": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "MULTIPLE",
+        "loose": "MULTIPLE",
+        "strict": "MULTIPLE"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT13": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "MULTIPLE",
+        "loose": "MULTIPLE",
+        "strict": "MULTIPLE"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT14": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "MULTIPLE",
+        "loose": "MULTIPLE",
+        "strict": "MULTIPLE"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT15": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "MULTIPLE",
+        "loose": "MULTIPLE",
+        "strict": "MULTIPLE"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT16": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "MULTIPLE",
+        "loose": "MULTIPLE",
+        "strict": "MULTIPLE"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-RT17": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      }
+    },
+    "HO-RT18": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "action: pick_up(left_hand, outwardgripper, gear3)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: pick_up(left_hand, outwardgripper, gear3)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      }
+    },
+    "HO-RT19": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      }
+    },
+    "HO-RT20": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      }
+    },
+    "HO-SM01": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Parameter(hold,arg1)=parallelgripper",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM02": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, outwardgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Parameter(hold,arg1)=outwardgripper",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM03": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, inwardgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Parameter(hold,arg1)=inwardgripper",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM04": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, clampgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Parameter(hold,arg1)=clampgripper",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM05": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Parameter(hold,arg1)=parallelgripper",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM06": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM07": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, parallelgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, parallelgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM08": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM09": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM10": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM11": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Parameter(pick_up,tool)=parallelgripper",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: pick_up(left_hand, parallelgripper, shaft3)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: pick_up(left_hand, parallelgripper, shaft3)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM12": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Parameter(pick_up,tool)=clampgripper",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: pick_up(left_hand, clampgripper, lampshade)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: pick_up(left_hand, clampgripper, lampshade)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM13": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Parameter(pick_up,tool)=parallelgripper",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: pick_up(left_hand, parallelgripper, lampbulb)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: pick_up(left_hand, parallelgripper, lampbulb)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM14": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Parameter(pick_up,tool)=clampgripper",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: pick_up(left_hand, clampgripper, chairnut1)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: pick_up(left_hand, clampgripper, chairnut1)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM15": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Parameter(pick_up,tool)=inwardgripper",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: pick_up(left_hand, inwardgripper, chairleg1)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: pick_up(left_hand, inwardgripper, chairleg1)",
+        "loose": "CORRECT",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM16": {
+      "B1": {
+        "claim": "action: put_down(left_hand, defaultgripper, shaft3)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(defaultgripper, shaft3)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "BehaviorSelection(action: put_down(left_hand, defaultgripper, shaft3))=action: put_down(left_hand, defaultgripper, shaft3)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: put_down(left_hand, defaultgripper, shaft3)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: put_down(left_hand, defaultgripper, shaft3)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM17": {
+      "B1": {
+        "claim": "action: put_down(left_hand, outwardgripper, compoundgear)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(outwardgripper, compoundgear)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "BehaviorSelection(action: put_down(left_hand, outwardgripper, compoundgear))=action: put_down(left_hand, outwardgripper, compoundgear)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: put_down(left_hand, outwardgripper, compoundgear)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: put_down(left_hand, outwardgripper, compoundgear)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM18": {
+      "B1": {
+        "claim": "action: put_down(left_hand, outwardgripper, lampshade)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(outwardgripper, lampshade)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "BehaviorSelection(action: put_down(left_hand, outwardgripper, lampshade))=action: put_down(left_hand, outwardgripper, lampshade)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: put_down(left_hand, outwardgripper, lampshade)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: put_down(left_hand, outwardgripper, lampshade)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM19": {
+      "B1": {
+        "claim": "action: put_down(left_hand, inwardgripper, chairnut1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(inwardgripper, chairnut1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "BehaviorSelection(action: put_down(left_hand, inwardgripper, chairnut1))=action: put_down(left_hand, inwardgripper, chairnut1)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: put_down(left_hand, inwardgripper, chairnut1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: put_down(left_hand, inwardgripper, chairnut1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-SM20": {
+      "B1": {
+        "claim": "action: put_down(left_hand, inwardgripper, chairnut2)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(inwardgripper, chairnut2)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "BehaviorSelection(action: put_down(left_hand, inwardgripper, chairnut2))=action: put_down(left_hand, inwardgripper, chairnut2)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: put_down(left_hand, inwardgripper, chairnut2)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: put_down(left_hand, inwardgripper, chairnut2)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST01": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Order(action: change_tool(left_hand, clampgripper, outwardgripper))",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST02": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Order(action: change_tool(left_hand, inwardgripper, clampgripper))",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST03": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Order(action: change_tool(left_hand, parallelgripper, outwardgripper))",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST04": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Order(action: change_tool(left_hand, clampgripper, defaultgripper))",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, defaultgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST05": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Order(selector: pick_up(left_hand, clampgripper, shaft1))",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST06": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Order(selector: pick_up(left_hand, clampgripper, lampbulb))",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST07": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Order(selector: pick_up(left_hand, outwardgripper, lampshade))",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, outwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST08": {
+      "B1": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "Order(selector: pick_up(left_hand, inwardgripper, chairnut2))",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(left_hand, inwardgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST09": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "ControlFlowType(sequence: change_tool(left_hand, outwardgripper, clampgripper))=Sequence",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "target: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "target: hold(left_hand, clampgripper)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST10": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "ControlFlowType(sequence: pick_up(left_hand, clampgripper, lampbulb))=Sequence",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "target: hold(clampgripper, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "target: hold(clampgripper, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST11": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "ControlFlowType(sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand))=Sequence",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "target: is_screwed_to(chairnut1, chairseatbolt1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "target: is_screwed_to(chairnut1, chairseatbolt1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST12": {
+      "B1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B1P": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "ControlFlowType(sequence: pick_up(left_hand, defaultgripper, chairleg1))=Sequence",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "target: hold(defaultgripper, chairleg1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "target: hold(defaultgripper, chairleg1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST13": {
+      "B1": {
+        "claim": "action: put_down(left_hand, outwardgripper, gear2)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(outwardgripper, gear2)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "NodePresence(action: put_down(left_hand, outwardgripper, gear2))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: put_down(left_hand, outwardgripper, gear2)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: put_down(left_hand, outwardgripper, gear2)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST14": {
+      "B1": {
+        "claim": "action: put_down(left_hand, outwardgripper, gear3)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(outwardgripper, gear3)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "NodePresence(action: put_down(left_hand, outwardgripper, gear3))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: put_down(left_hand, outwardgripper, gear3)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: put_down(left_hand, outwardgripper, gear3)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST15": {
+      "B1": {
+        "claim": "action: put_down(left_hand, clampgripper, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(clampgripper, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "NodePresence(action: put_down(left_hand, clampgripper, lampbulb))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: put_down(left_hand, clampgripper, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: put_down(left_hand, clampgripper, lampbulb)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST16": {
+      "B1": {
+        "claim": "action: put_down(left_hand, inwardgripper, chairnut1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B1P": {
+        "claim": "hold(inwardgripper, chairnut1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "NodePresence(action: put_down(left_hand, inwardgripper, chairnut1))=TRUE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "action: put_down(left_hand, inwardgripper, chairnut1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "action: put_down(left_hand, inwardgripper, chairnut1)",
+        "loose": "WRONG",
+        "strict": "WRONG"
+      }
+    },
+    "HO-ST17": {
+      "B1": {
+        "claim": "precondition: hold(outwardgripper, gear3)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B1P": {
+        "claim": "hold(outwardgripper, gear3)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "GuardPolarity(precondition: hold(outwardgripper, gear3); action: pick_up(left_hand, outwardgripper, gear3))=BARE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(outwardgripper, gear3)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(outwardgripper, gear3)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      }
+    },
+    "HO-ST18": {
+      "B1": {
+        "claim": "precondition: hold(outwardgripper, gear3)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B1P": {
+        "claim": "hold(outwardgripper, gear3)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "GuardPolarity(precondition: hold(outwardgripper, gear3); action: pick_up(left_hand, outwardgripper, gear3))=BARE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(outwardgripper, gear3)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(outwardgripper, gear3)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      }
+    },
+    "HO-ST19": {
+      "B1": {
+        "claim": "precondition: hold(outwardgripper, lampshade)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B1P": {
+        "claim": "hold(outwardgripper, lampshade)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "GuardPolarity(precondition: hold(outwardgripper, lampshade); action: pick_up(left_hand, outwardgripper, lampshade))=BARE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(outwardgripper, lampshade)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(outwardgripper, lampshade)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      }
+    },
+    "HO-ST20": {
+      "B1": {
+        "claim": "precondition: hold(inwardgripper, chairnut1)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B1P": {
+        "claim": "hold(inwardgripper, chairnut1)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "B2": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "BTCause": {
+        "claim": "GuardPolarity(precondition: hold(inwardgripper, chairnut1); action: pick_up(left_hand, inwardgripper, chairnut1))=BARE",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M0": {
+        "claim": "precondition: hold(inwardgripper, chairnut1)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      },
+      "M1": {
+        "claim": "UNKNOWN",
+        "loose": "UNKNOWN",
+        "strict": "UNKNOWN"
+      },
+      "M2": {
+        "claim": "precondition: hold(inwardgripper, chairnut1)",
+        "loose": "CORRECT",
+        "strict": "CORRECT"
+      }
+    }
+  },
+  "union_ids": [
+    "HO-DP15",
+    "HO-DP16",
+    "HO-DP17",
+    "HO-DP18",
+    "HO-DP19",
+    "HO-DP20",
+    "HO-RT17",
+    "HO-RT18",
+    "HO-RT19",
+    "HO-RT20",
+    "HO-ST17",
+    "HO-ST18",
+    "HO-ST19",
+    "HO-ST20"
+  ],
+  "union_not_btcause": [
+    "HO-RT17",
+    "HO-RT18",
+    "HO-RT19",
+    "HO-RT20"
+  ],
+  "union_of_baseline_correct": 14
+}

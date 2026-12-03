@@ -1,0 +1,6 @@
+{
+  "scenario_name": "vh_block_walk_microwave",
+  "fault_type": "block_action",
+  "action": "Walk(microwave)",
+  "expected_root_cause": "Walk(microwave)"
+}

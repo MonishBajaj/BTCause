@@ -1,0 +1,5 @@
+{
+  "label": "VALIDATED_ON_DIAGNOSED_CAUSE",
+  "attempt": 1,
+  "reason": "gates A-E, faulted replay and V3 all passed"
+}

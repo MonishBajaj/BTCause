@@ -1,0 +1,36 @@
+{
+  "parsed_response": {
+    "abstain": false,
+    "confidence": 0.9,
+    "predicted_causal_subject": "action: put_down(left_hand, outwardgripper, gear2)",
+    "predicted_causal_variable": "hold(outwardgripper, gear2)",
+    "predicted_fault_type": "PRECONDITION_VIOLATION"
+  },
+  "raw_response": "{\n  \"predicted_causal_subject\": \"action: put_down(left_hand, outwardgripper, gear2)\",\n  \"predicted_causal_variable\": \"hold(outwardgripper, gear2)\",\n  \"predicted_fault_type\": \"PRECONDITION_VIOLATION\",\n  \"abstain\": false,\n  \"confidence\": 0.9\n}",
+  "timestamp_utc": "2026-11-08T20:16:40.038892+00:00",
+  "trial": {
+    "abstain": false,
+    "confidence": 0.9,
+    "error": null,
+    "evidence_hash": "b2da1edc20d753e02e19cb1d73ccbf1513d95f44bb3ee38946164e1ff1a18716",
+    "model": "gpt-4o",
+    "parse_success": true,
+    "predicted_causal_variable": "hold(outwardgripper, gear2)",
+    "predicted_fault_type": "PRECONDITION_VIOLATION",
+    "predicted_subject": "action: put_down(left_hand, outwardgripper, gear2)",
+    "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+    "prompt_version": "PAPER-LLM-DX-v1",
+    "raw_response": "{\n  \"predicted_causal_subject\": \"action: put_down(left_hand, outwardgripper, gear2)\",\n  \"predicted_causal_variable\": \"hold(outwardgripper, gear2)\",\n  \"predicted_fault_type\": \"PRECONDITION_VIOLATION\",\n  \"abstain\": false,\n  \"confidence\": 0.9\n}",
+    "repetition": 3,
+    "response_models": [
+      "gpt-4o-2024-08-06"
+    ],
+    "retry_count": 0,
+    "scenario_id": "HO-ST13",
+    "system_fingerprints": [
+      "fp_f89046aead"
+    ],
+    "temperature": 0.0,
+    "trial_status": "COMPLETED"
+  }
+}

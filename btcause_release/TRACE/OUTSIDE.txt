@@ -1,0 +1,1 @@
+/home/user/user/.cache/matplotlib/fontlist-v3.11.0.json

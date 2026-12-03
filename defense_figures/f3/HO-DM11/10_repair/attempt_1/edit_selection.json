@@ -1,0 +1,59 @@
+{
+  "selector_status": "selected",
+  "n_candidates": 1,
+  "n_qualifying": 1,
+  "applicable_edit_exists": true,
+  "chosen": {
+    "kind": "SET_DECORATOR_PARAMETER",
+    "node_id": "bt:/1/1/1",
+    "role": "possible",
+    "hypothesis_id": "H2:DECORATOR_PARAMETER",
+    "rank": 1,
+    "world_direct": false
+  },
+  "blocking_reason": null,
+  "other_blocking_reasons": [
+    "kind_has_no_applier"
+  ],
+  "candidates": [
+    {
+      "rank": 1,
+      "role": "possible",
+      "hypothesis_id": "H2:DECORATOR_PARAMETER",
+      "hypothesis_type": "DECORATOR_PARAMETER",
+      "subject": "timeout: pick_bound_shaft1",
+      "kind": "SET_DECORATOR_PARAMETER",
+      "repairability": "DIRECTLY_REPAIRABLE",
+      "node_id": "bt:/1/1/1",
+      "bt_path": [
+        1,
+        1,
+        1
+      ],
+      "world_direct": false,
+      "applier_in_CHECKS": false,
+      "applier_reachable_by_selector": false,
+      "payload_fields_present": [
+        "bt_path",
+        "causal_status",
+        "hypothesis_id",
+        "intervention_kind",
+        "node_id",
+        "provenance",
+        "schema_version",
+        "structural_target",
+        "subject"
+      ],
+      "payload_fields_missing": [],
+      "qualifies": true,
+      "selector_reason": null,
+      "blocking_reasons": [
+        "value_underdetermined",
+        "kind_has_no_applier"
+      ],
+      "primary_blocking_reason": "value_underdetermined"
+    }
+  ],
+  "direct_edit_applied": true,
+  "direct_edit_status": "selected"
+}

@@ -1,0 +1,204 @@
+{
+  "behavior_tree": {
+    "children": [
+      {
+        "name": "target: is_screwed_to(chairnut2, chairseatbolt2)",
+        "summary": "the target is to make the chairnut2 be screwed into the chairseatbolt2"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "name": "target: hold(left_hand, inwardgripper)",
+                "summary": "the target is to make left_hand hold inwardgripper"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: hold(left_hand, outwardgripper)",
+                    "summary": "a precondition is left_hand is holding outwardgripper"
+                  },
+                  {
+                    "name": "precondition: is_empty(outwardgripper)",
+                    "summary": "a precondition is outwardgripper is empty"
+                  },
+                  {
+                    "name": "action: change_tool(left_hand, outwardgripper, inwardgripper)",
+                    "summary": "the action to change tool in left_hand from outwardgripper to inwardgripper"
+                  }
+                ],
+                "name": "sequence: change_tool(left_hand, outwardgripper, inwardgripper)",
+                "summary": "sequence to change tool in left_hand from outwardgripper to inwardgripper"
+              }
+            ],
+            "name": "selector: change_tool(left_hand, outwardgripper, inwardgripper)",
+            "summary": "selector to change tool in left_hand from outwardgripper to inwardgripper"
+          },
+          {
+            "children": [
+              {
+                "name": "target: hold(inwardgripper, chairnut2)",
+                "summary": "the target is to make the inwardgripper hold the chairnut2"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: hold(inwardgripper, chairnut2)",
+                    "summary": "bare guard"
+                  },
+                  {
+                    "name": "precondition: is_empty(inwardgripper)",
+                    "summary": "a precondition is the inwardgripper is empty"
+                  },
+                  {
+                    "name": "precondition: hold(left_hand, inwardgripper)",
+                    "summary": "a precondition is the left_hand is holding inwardgripper"
+                  },
+                  {
+                    "name": "action: pick_up(left_hand, inwardgripper, chairnut2)",
+                    "summary": "the action to pick up the chairnut2 with the inwardgripper in the left_hand"
+                  }
+                ],
+                "name": "sequence: pick_up(left_hand, inwardgripper, chairnut2)",
+                "summary": "sequence to pick up the chairnut2 with the inwardgripper in the left_hand"
+              }
+            ],
+            "name": "selector: pick_up(left_hand, inwardgripper, chairnut2)",
+            "summary": "selector to pick up the chairnut2 with the inwardgripper in the left_hand"
+          },
+          {
+            "name": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+            "summary": "the action to screw the chairnut2 into the chairseatbolt2 with the inwardgripper in the left_hand"
+          }
+        ],
+        "name": "sequence: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+        "summary": "sequence to screw the chairnut2 into the chairseatbolt2 with the inwardgripper in the left_hand"
+      }
+    ],
+    "name": "selector: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+    "summary": "selector to screw the chairnut2 into the chairseatbolt2 with the inwardgripper in the left_hand"
+  },
+  "execution_result": "failure",
+  "tick_trace_summary": [
+    {
+      "events": [],
+      "tick": 0
+    },
+    {
+      "events": [],
+      "tick": 1
+    },
+    {
+      "events": [],
+      "tick": 2
+    },
+    {
+      "events": [],
+      "tick": 3
+    },
+    {
+      "events": [],
+      "tick": 4
+    }
+  ],
+  "world_state_snapshot": {
+    "objects": [
+      {
+        "name": "clampgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "parallelgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "inwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "outwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "defaultgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "chairnut1",
+        "properties": []
+      },
+      {
+        "name": "chairnut2",
+        "properties": []
+      },
+      {
+        "name": "chairseat",
+        "properties": []
+      },
+      {
+        "name": "chairseatbolt1",
+        "properties": []
+      },
+      {
+        "name": "chairseatbolt2",
+        "properties": []
+      },
+      {
+        "name": "chairseatconnector",
+        "properties": []
+      },
+      {
+        "name": "chairseatthread1",
+        "properties": []
+      },
+      {
+        "name": "chairseatthread2",
+        "properties": []
+      },
+      {
+        "name": "chairback",
+        "properties": []
+      },
+      {
+        "name": "chairleg1",
+        "properties": []
+      },
+      {
+        "name": "chairleg2",
+        "properties": []
+      },
+      {
+        "name": "left_hand",
+        "properties": []
+      }
+    ],
+    "relations": [
+      {
+        "name": "hold",
+        "source": "left_hand",
+        "target": "outwardgripper"
+      },
+      {
+        "name": "is_inserted_to",
+        "source": "chairback",
+        "target": "chairseatconnector"
+      },
+      {
+        "name": "is_screwed_to",
+        "source": "chairnut1",
+        "target": "chairseatbolt1"
+      }
+    ]
+  }
+}

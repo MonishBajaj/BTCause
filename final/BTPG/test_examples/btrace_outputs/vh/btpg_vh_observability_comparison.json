@@ -1,0 +1,15 @@
+{
+  "graph_shift_detected": true,
+  "temporal_signal_detected": true,
+  "explanation_changed": true,
+  "signature_changed": true,
+  "detectable_causal_signal": true,
+  "baseline_scenario": "vh_symbolic_default",
+  "experiment_scenario": "vh_remove_isopen_microwave_t3",
+  "delta": {
+    "causal_edge_count": 0,
+    "provenance_edge_count": -11,
+    "tick_count": -7,
+    "changepoint_count": -2
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "inferred_outcome": "SUCCESS",
+  "confidence": 0.9,
+  "evidence": [
+    "13 key(s) became true; 10 reverted later.",
+    "Achievement timeline has 32 entries (9 actions, 21 conditions).",
+    "Inferred 7 high-confidence goal candidate(s) from records.",
+    "No mission-relevant terminal failures; achievement evidence present."
+  ],
+  "warnings": [],
+  "btrace_mission_outcome": "SUCCESS",
+  "achievement_count": 32
+}

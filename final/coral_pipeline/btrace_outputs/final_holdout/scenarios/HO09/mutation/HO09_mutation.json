@@ -1,0 +1,23 @@
+{
+  "holdout_id": "HO09",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "mutation_operator": "insert_precondition",
+  "mutation_args": {
+    "parent_name_contains": "sequence: insert(shaft1, gearbase_hole1, clampgripper, left_hand)",
+    "name": "precondition: hold(left_hand, parallelgripper)",
+    "summary": "injected parallelgripper guard on gear insert",
+    "index": 0
+  },
+  "mutation_meta": {
+    "operator": "insert_precondition",
+    "parent_name": "sequence: insert(shaft1, gearbase_hole1, clampgripper, left_hand)",
+    "inserted_name": "precondition: hold(left_hand, parallelgripper)",
+    "index": 0,
+    "path": [
+      1
+    ]
+  },
+  "runtime_faults": {},
+  "fault_mutation": "insert_precondition:{\"index\": 0, \"name\": \"precondition: hold(left_hand, parallelgripper)\", \"parent_name_contains\": \"sequence: insert(shaft1, gearbase_hole1, clampgripper, left_hand)\", \"summary\": \"injected parallelgripper guard on gear insert\"}",
+  "oracle_reversal": "Remove injected precondition node"
+}

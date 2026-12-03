@@ -1,0 +1,46 @@
+{
+ "job": "IS003__faulted__s0",
+ "name": "faulted",
+ "video": "faulted.mp4",
+ "trace_sha256": "d46a520b353eba51490b9ea16a0e31448c8b4509b9c594cccbfa9bdcc36b9137",
+ "twin_hash": "d46a520b353eba51490b9ea16a0e31448c8b4509b9c594cccbfa9bdcc36b9137",
+ "hash_match": true,
+ "success": false,
+ "status": "ok",
+ "events": [
+  {
+   "event": "start",
+   "tick": 0
+  },
+  {
+   "event": "manifest",
+   "tick": 0
+  },
+  {
+   "event": "end",
+   "tick": 0
+  }
+ ],
+ "n_actions": 0,
+ "manifest_tick": 0,
+ "snapshots": [
+  "snapshots/faulted_00_0000_start_overview.png",
+  "snapshots/faulted_00_0000_start_closeup.png",
+  "snapshots/faulted_01_0000_manifest_overview.png",
+  "snapshots/faulted_01_0000_manifest_closeup.png",
+  "snapshots/faulted_02_0000_end_overview.png",
+  "snapshots/faulted_02_0000_end_closeup.png"
+ ],
+ "execution_png": "faulted_execution.png",
+ "fail_node": "bt:/1/0/1/0",
+ "statuses": {
+  "bt:/0": "FAILURE",
+  "bt:/1/0/0": "FAILURE",
+  "bt:/1/0/1/0": "FAILURE",
+  "bt:/1/0/1": "FAILURE",
+  "bt:/1/0": "FAILURE",
+  "bt:/1": "FAILURE",
+  "bt:/": "FAILURE"
+ },
+ "trace_file": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace_outputs/physics/tlb/scenarios/IS003/media/_rows/traces/IS003__faulted__s0.json.gz"
+}

@@ -1,0 +1,998 @@
+{
+  "n": 138,
+  "unlisted_ops": [
+    {
+      "scenario_id": "DM006",
+      "operator": "remove_inverter",
+      "project_rule": "some inverter has left_behind as a direct child"
+    },
+    {
+      "scenario_id": "DM007",
+      "operator": "remove_inverter",
+      "project_rule": "some inverter has left_behind as a direct child"
+    },
+    {
+      "scenario_id": "DM008",
+      "operator": "remove_inverter",
+      "project_rule": "some inverter has left_behind as a direct child"
+    },
+    {
+      "scenario_id": "DM009",
+      "operator": "remove_inverter",
+      "project_rule": "some inverter has left_behind as a direct child"
+    },
+    {
+      "scenario_id": "DM010",
+      "operator": "remove_inverter",
+      "project_rule": "some inverter has left_behind as a direct child"
+    }
+  ],
+  "rows": [
+    {
+      "scenario_id": "DM001",
+      "audit_removed": true,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=inverter: flip_hold(left_hand, outwardgripper) present=False wrapped=False"
+    },
+    {
+      "scenario_id": "DM002",
+      "audit_removed": true,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=inverter: flip_hold(left_hand, defaultgripper) present=False wrapped=False"
+    },
+    {
+      "scenario_id": "DM003",
+      "audit_removed": true,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=inverter: flip_hold(left_hand, clampgripper) present=False wrapped=False"
+    },
+    {
+      "scenario_id": "DM004",
+      "audit_removed": true,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=inverter: flip_hold(left_hand, outwardgripper) present=False wrapped=False"
+    },
+    {
+      "scenario_id": "DM005",
+      "audit_removed": true,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=inverter: flip_hold(left_hand, clampgripper) present=False wrapped=False"
+    },
+    {
+      "scenario_id": "DM006",
+      "audit_removed": true,
+      "audit_rule": "remove_inverter_unlisted",
+      "unlisted": true,
+      "detail": "precondition: hold(defaultgripper, shaft3)"
+    },
+    {
+      "scenario_id": "DM007",
+      "audit_removed": true,
+      "audit_rule": "remove_inverter_unlisted",
+      "unlisted": true,
+      "detail": "precondition: hold(inwardgripper, chairnut2)"
+    },
+    {
+      "scenario_id": "DM008",
+      "audit_removed": true,
+      "audit_rule": "remove_inverter_unlisted",
+      "unlisted": true,
+      "detail": "precondition: hold(defaultgripper, shaft3)"
+    },
+    {
+      "scenario_id": "DM009",
+      "audit_removed": true,
+      "audit_rule": "remove_inverter_unlisted",
+      "unlisted": true,
+      "detail": "precondition: hold(parallelgripper, gear1)"
+    },
+    {
+      "scenario_id": "DM010",
+      "audit_removed": true,
+      "audit_rule": "remove_inverter_unlisted",
+      "unlisted": true,
+      "detail": "precondition: hold(outwardgripper, lampshade)"
+    },
+    {
+      "scenario_id": "DM011",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "DM012",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "DM013",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "DM014",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "DM015",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "DM016",
+      "audit_removed": true,
+      "audit_rule": "decorator_or_memory",
+      "unlisted": false,
+      "detail": "memory"
+    },
+    {
+      "scenario_id": "DM017",
+      "audit_removed": true,
+      "audit_rule": "decorator_or_memory",
+      "unlisted": false,
+      "detail": "memory"
+    },
+    {
+      "scenario_id": "DM018",
+      "audit_removed": true,
+      "audit_rule": "decorator_or_memory",
+      "unlisted": false,
+      "detail": "memory"
+    },
+    {
+      "scenario_id": "DM019",
+      "audit_removed": true,
+      "audit_rule": "decorator_or_memory",
+      "unlisted": false,
+      "detail": "memory"
+    },
+    {
+      "scenario_id": "DM020",
+      "audit_removed": true,
+      "audit_rule": "decorator_or_memory",
+      "unlisted": false,
+      "detail": "memory"
+    },
+    {
+      "scenario_id": "DP001",
+      "audit_removed": true,
+      "audit_rule": "delete_subtree",
+      "unlisted": false,
+      "detail": "action: change_tool(left_hand, defaultgripper, clampgripper)"
+    },
+    {
+      "scenario_id": "DP002",
+      "audit_removed": true,
+      "audit_rule": "delete_subtree",
+      "unlisted": false,
+      "detail": "action: change_tool(left_hand, outwardgripper, clampgripper)"
+    },
+    {
+      "scenario_id": "DP003",
+      "audit_removed": true,
+      "audit_rule": "delete_subtree",
+      "unlisted": false,
+      "detail": "action: change_tool(left_hand, clampgripper, outwardgripper)"
+    },
+    {
+      "scenario_id": "DP004",
+      "audit_removed": true,
+      "audit_rule": "delete_subtree",
+      "unlisted": false,
+      "detail": "action: change_tool(left_hand, clampgripper, outwardgripper)"
+    },
+    {
+      "scenario_id": "DP005",
+      "audit_removed": true,
+      "audit_rule": "delete_subtree",
+      "unlisted": false,
+      "detail": "action: change_tool(left_hand, clampgripper, inwardgripper)"
+    },
+    {
+      "scenario_id": "DP006",
+      "audit_removed": true,
+      "audit_rule": "delete_subtree",
+      "unlisted": false,
+      "detail": "action: change_tool(left_hand, defaultgripper, clampgripper)"
+    },
+    {
+      "scenario_id": "DP007",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "DP008",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "DP009",
+      "audit_removed": false,
+      "audit_rule": "delete_subtree",
+      "unlisted": false,
+      "detail": "selector: change_tool(left_hand, clampgripper, outwardgripper)"
+    },
+    {
+      "scenario_id": "DP010",
+      "audit_removed": true,
+      "audit_rule": "delete_subtree",
+      "unlisted": false,
+      "detail": "selector: change_tool(left_hand, outwardgripper, parallelgripper)"
+    },
+    {
+      "scenario_id": "DP011",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "DP012",
+      "audit_removed": true,
+      "audit_rule": "delete_subtree",
+      "unlisted": false,
+      "detail": "selector: change_tool(left_hand, defaultgripper, outwardgripper)"
+    },
+    {
+      "scenario_id": "DP013",
+      "audit_removed": true,
+      "audit_rule": "delete_subtree",
+      "unlisted": false,
+      "detail": "selector: change_tool(left_hand, inwardgripper, outwardgripper)"
+    },
+    {
+      "scenario_id": "DP014",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "DP015",
+      "audit_removed": true,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=precondition: hold(left_hand, outwardgripper) present=False wrapped=False"
+    },
+    {
+      "scenario_id": "DP016",
+      "audit_removed": true,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=precondition: hold(left_hand, inwardgripper) present=False wrapped=False"
+    },
+    {
+      "scenario_id": "DP017",
+      "audit_removed": true,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=precondition: hold(left_hand, inwardgripper) present=False wrapped=False"
+    },
+    {
+      "scenario_id": "DP018",
+      "audit_removed": true,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=precondition: hold(left_hand, parallelgripper) present=False wrapped=False"
+    },
+    {
+      "scenario_id": "DP019",
+      "audit_removed": true,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=precondition: hold(left_hand, clampgripper) present=False wrapped=False"
+    },
+    {
+      "scenario_id": "DP020",
+      "audit_removed": true,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=precondition: hold(left_hand, clampgripper) present=False wrapped=False"
+    },
+    {
+      "scenario_id": "IS001",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "wrong_initial_hold"
+    },
+    {
+      "scenario_id": "IS002",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "wrong_initial_hold"
+    },
+    {
+      "scenario_id": "IS003",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "wrong_initial_hold"
+    },
+    {
+      "scenario_id": "IS004",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "wrong_initial_hold"
+    },
+    {
+      "scenario_id": "IS005",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "wrong_initial_hold"
+    },
+    {
+      "scenario_id": "IS006",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "wrong_initial_hold"
+    },
+    {
+      "scenario_id": "IS007",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "wrong_initial_hold"
+    },
+    {
+      "scenario_id": "IS008",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "wrong_initial_hold"
+    },
+    {
+      "scenario_id": "IS009",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "wrong_initial_hold"
+    },
+    {
+      "scenario_id": "IS010",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "wrong_initial_hold"
+    },
+    {
+      "scenario_id": "IS011",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "remove_initial_predicate"
+    },
+    {
+      "scenario_id": "IS012",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "remove_initial_predicate"
+    },
+    {
+      "scenario_id": "IS013",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "remove_initial_predicate"
+    },
+    {
+      "scenario_id": "IS014",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "remove_initial_predicate"
+    },
+    {
+      "scenario_id": "IS015",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "remove_initial_predicate"
+    },
+    {
+      "scenario_id": "IS016",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "remove_initial_predicate"
+    },
+    {
+      "scenario_id": "IS017",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "remove_initial_predicate"
+    },
+    {
+      "scenario_id": "IS018",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "remove_initial_predicate"
+    },
+    {
+      "scenario_id": "IS019",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "remove_initial_predicate"
+    },
+    {
+      "scenario_id": "IS020",
+      "audit_removed": true,
+      "audit_rule": "initial_state_reversed",
+      "unlisted": false,
+      "detail": "remove_initial_predicate"
+    },
+    {
+      "scenario_id": "NC001",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC002",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC003",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC004",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC005",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC006",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC007",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC008",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC009",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC010",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC011",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC012",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC013",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC014",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC015",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC016",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC017",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "NC018",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT001",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT002",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT003",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT004",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT005",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT006",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT007",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT008",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT009",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT010",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT011",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT012",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT013",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT014",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT015",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT016",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT017",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT018",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT019",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "RT020",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "SM001",
+      "audit_removed": true,
+      "audit_rule": "substituted_parameter",
+      "unlisted": false,
+      "detail": "fault_value=clampgripper cleared=True"
+    },
+    {
+      "scenario_id": "SM002",
+      "audit_removed": true,
+      "audit_rule": "substituted_parameter",
+      "unlisted": false,
+      "detail": "fault_value=parallelgripper cleared=True"
+    },
+    {
+      "scenario_id": "SM003",
+      "audit_removed": true,
+      "audit_rule": "substituted_parameter",
+      "unlisted": false,
+      "detail": "fault_value=inwardgripper cleared=True"
+    },
+    {
+      "scenario_id": "SM004",
+      "audit_removed": true,
+      "audit_rule": "substituted_parameter",
+      "unlisted": false,
+      "detail": "fault_value=inwardgripper cleared=True"
+    },
+    {
+      "scenario_id": "SM005",
+      "audit_removed": true,
+      "audit_rule": "substituted_parameter",
+      "unlisted": false,
+      "detail": "fault_value=clampgripper cleared=True"
+    },
+    {
+      "scenario_id": "SM006",
+      "audit_removed": false,
+      "audit_rule": "substituted_parameter",
+      "unlisted": false,
+      "detail": "fault_value=parallelgripper cleared=False"
+    },
+    {
+      "scenario_id": "SM007",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "SM008",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "SM009",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "SM010",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "SM011",
+      "audit_removed": true,
+      "audit_rule": "substituted_parameter",
+      "unlisted": false,
+      "detail": "fault_value=clampgripper cleared=True"
+    },
+    {
+      "scenario_id": "SM012",
+      "audit_removed": true,
+      "audit_rule": "substituted_parameter",
+      "unlisted": false,
+      "detail": "fault_value=parallelgripper cleared=True"
+    },
+    {
+      "scenario_id": "SM013",
+      "audit_removed": true,
+      "audit_rule": "substituted_parameter",
+      "unlisted": false,
+      "detail": "fault_value=outwardgripper cleared=True"
+    },
+    {
+      "scenario_id": "SM014",
+      "audit_removed": true,
+      "audit_rule": "substituted_parameter",
+      "unlisted": false,
+      "detail": "fault_value=defaultgripper cleared=True"
+    },
+    {
+      "scenario_id": "SM015",
+      "audit_removed": true,
+      "audit_rule": "substituted_parameter",
+      "unlisted": false,
+      "detail": "fault_value=parallelgripper cleared=True"
+    },
+    {
+      "scenario_id": "SM016",
+      "audit_removed": true,
+      "audit_rule": "replace_action",
+      "unlisted": false,
+      "detail": "action: put_down(left_hand, inwardgripper, chairnut1)"
+    },
+    {
+      "scenario_id": "SM017",
+      "audit_removed": true,
+      "audit_rule": "replace_action",
+      "unlisted": false,
+      "detail": "action: put_down(left_hand, clampgripper, shaft1)"
+    },
+    {
+      "scenario_id": "SM018",
+      "audit_removed": true,
+      "audit_rule": "replace_action",
+      "unlisted": false,
+      "detail": "action: put_down(left_hand, clampgripper, lampbulb)"
+    },
+    {
+      "scenario_id": "SM019",
+      "audit_removed": true,
+      "audit_rule": "replace_action",
+      "unlisted": false,
+      "detail": "action: put_down(left_hand, outwardgripper, gear2)"
+    },
+    {
+      "scenario_id": "SM020",
+      "audit_removed": true,
+      "audit_rule": "replace_action",
+      "unlisted": false,
+      "detail": "action: put_down(left_hand, outwardgripper, gear2)"
+    },
+    {
+      "scenario_id": "ST001",
+      "audit_removed": true,
+      "audit_rule": "reorder",
+      "unlisted": false,
+      "detail": "selector: change_tool(left_hand, outwardgripper, clampgripper) before selector: pick_up(left_hand, clampgripper, shaft1)"
+    },
+    {
+      "scenario_id": "ST002",
+      "audit_removed": true,
+      "audit_rule": "reorder",
+      "unlisted": false,
+      "detail": "selector: change_tool(left_hand, defaultgripper, inwardgripper) before selector: pick_up(left_hand, inwardgripper, chairnut1)"
+    },
+    {
+      "scenario_id": "ST003",
+      "audit_removed": true,
+      "audit_rule": "reorder",
+      "unlisted": false,
+      "detail": "selector: change_tool(left_hand, defaultgripper, clampgripper) before selector: pick_up(left_hand, clampgripper, lampbulb)"
+    },
+    {
+      "scenario_id": "ST004",
+      "audit_removed": true,
+      "audit_rule": "reorder",
+      "unlisted": false,
+      "detail": "selector: change_tool(left_hand, outwardgripper, clampgripper) before selector: pick_up(left_hand, clampgripper, shaft1)"
+    },
+    {
+      "scenario_id": "ST005",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "ST006",
+      "audit_removed": true,
+      "audit_rule": "misplacement",
+      "unlisted": false,
+      "detail": "moved=selector: pick_up(left_hand, inwardgripper, chairnut1) parent=sequence: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+    },
+    {
+      "scenario_id": "ST007",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "ST008",
+      "audit_removed": true,
+      "audit_rule": "misplacement",
+      "unlisted": false,
+      "detail": "moved=selector: pick_up(left_hand, outwardgripper, gear3) parent=sequence: insert(left_hand, outwardgripper, gear3, shaft3)"
+    },
+    {
+      "scenario_id": "ST009",
+      "audit_removed": false,
+      "audit_rule": "no_proposal",
+      "unlisted": false,
+      "detail": ""
+    },
+    {
+      "scenario_id": "ST010",
+      "audit_removed": true,
+      "audit_rule": "control_flow_restored",
+      "unlisted": false,
+      "detail": "selector"
+    },
+    {
+      "scenario_id": "ST011",
+      "audit_removed": true,
+      "audit_rule": "control_flow_restored",
+      "unlisted": false,
+      "detail": "selector"
+    },
+    {
+      "scenario_id": "ST012",
+      "audit_removed": true,
+      "audit_rule": "control_flow_restored",
+      "unlisted": false,
+      "detail": "selector"
+    },
+    {
+      "scenario_id": "ST013",
+      "audit_removed": true,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=action: put_down(left_hand, defaultgripper, chairleg2) present=False wrapped=False"
+    },
+    {
+      "scenario_id": "ST014",
+      "audit_removed": true,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=action: put_down(left_hand, clampgripper, shaft1) present=False wrapped=False"
+    },
+    {
+      "scenario_id": "ST015",
+      "audit_removed": true,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=action: put_down(left_hand, outwardgripper, gear2) present=False wrapped=False"
+    },
+    {
+      "scenario_id": "ST016",
+      "audit_removed": true,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=action: put_down(left_hand, clampgripper, lampbulb) present=False wrapped=False"
+    },
+    {
+      "scenario_id": "ST017",
+      "audit_removed": false,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=precondition: hold(inwardgripper, chairnut2) present=True wrapped=True"
+    },
+    {
+      "scenario_id": "ST018",
+      "audit_removed": false,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=precondition: hold(defaultgripper, shaft3) present=True wrapped=True"
+    },
+    {
+      "scenario_id": "ST019",
+      "audit_removed": false,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=precondition: hold(parallelgripper, gear1) present=True wrapped=True"
+    },
+    {
+      "scenario_id": "ST020",
+      "audit_removed": false,
+      "audit_rule": "inserted_node",
+      "unlisted": false,
+      "detail": "name=precondition: hold(outwardgripper, lampshade) present=True wrapped=True"
+    }
+  ]
+}

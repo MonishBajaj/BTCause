@@ -1,0 +1,1099 @@
+{
+  "analysis_available": true,
+  "results": [
+    {
+      "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+      "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+      "intervention_type": "STATE_REPAIR",
+      "intervention_applied": true,
+      "initial_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "final_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true,
+        "hold(left_hand, outwardgripper)": true
+      },
+      "changed_state_variables": {
+        "hold(left_hand, outwardgripper)": {
+          "before": null,
+          "after": true,
+          "existed": false
+        }
+      },
+      "affected_behaviors": [],
+      "counterfactual_root_status": "UNKNOWN",
+      "counterfactual_outcome": "COUNTERFACTUAL_UNKNOWN",
+      "unresolved_requirements": [],
+      "unknown_nodes": [
+        "selector: pick_up(left_hand, outwardgripper, lampshade)",
+        "action: pick_up(left_hand, outwardgripper, lampshade)",
+        "sequence: place(left_hand, outwardgripper, lampshade, lampbulb)",
+        "sequence: pick_up(left_hand, outwardgripper, lampshade)",
+        "selector: place(left_hand, outwardgripper, lampshade, lampbulb)"
+      ],
+      "method": "SYMBOLIC_STRUCTURAL_REPAIR",
+      "evidence_strength": "UNKNOWN_DOWNSTREAM",
+      "limitations": [
+        "state_repair_does_not_identify_producer",
+        "UNKNOWN_DOWNSTREAM"
+      ],
+      "counterfactual_validation": "INCONCLUSIVE",
+      "evaluation_mode": "CONSERVATIVE",
+      "assumptions": [],
+      "symbolically_executed": [],
+      "execution_status": null,
+      "structural_root_status": "UNKNOWN",
+      "insertion_before": null,
+      "required_effect": "hold(left_hand, outwardgripper)",
+      "observed_binding": {},
+      "counterfactual_binding": {},
+      "counterfactual_order": null,
+      "consumed_by_hp": false,
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "hypothesis_id": "H3:REACHABILITY_CANDIDATE",
+      "hypothesis_type": "REACHABILITY_CANDIDATE",
+      "intervention_type": "SYMBOLIC_REACHABILITY_REPAIR",
+      "intervention_applied": false,
+      "initial_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "final_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "changed_state_variables": {},
+      "affected_behaviors": [],
+      "counterfactual_root_status": null,
+      "counterfactual_outcome": "INTERVENTION_NOT_APPLICABLE",
+      "unresolved_requirements": [
+        {
+          "key": "is_empty(left_hand)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "hold(?hand, left_hand)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "can_manipulate(left_hand, outwardgripper)",
+          "status": "UNSATISFIED"
+        }
+      ],
+      "unknown_nodes": [],
+      "method": "SYMBOLIC_STATE",
+      "evidence_strength": "UNSUPPORTED",
+      "limitations": [
+        "REQUIREMENTS_NOT_SATISFIED"
+      ],
+      "counterfactual_validation": "INCONCLUSIVE",
+      "evaluation_mode": "CONSERVATIVE",
+      "assumptions": [],
+      "symbolically_executed": [],
+      "execution_status": "NOT_EXECUTABLE",
+      "structural_root_status": null,
+      "insertion_before": null,
+      "required_effect": null,
+      "observed_binding": {},
+      "counterfactual_binding": {},
+      "counterfactual_order": null,
+      "consumed_by_hp": false,
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "intervention_type": "InsertAndExecuteBehavior",
+      "intervention_applied": false,
+      "initial_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "final_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "changed_state_variables": {},
+      "affected_behaviors": [],
+      "counterfactual_root_status": null,
+      "counterfactual_outcome": "INTERVENTION_NOT_APPLICABLE",
+      "unresolved_requirements": [
+        {
+          "key": "hold(?hand, left_hand)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "is_empty(left_hand)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "can_manipulate(left_hand, outwardgripper)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "is_placed_to(outwardgripper, ?part2)",
+          "status": "UNSATISFIED"
+        }
+      ],
+      "unknown_nodes": [],
+      "method": "SYMBOLIC_STATE",
+      "evidence_strength": "UNSUPPORTED",
+      "limitations": [
+        "REQUIREMENTS_NOT_SATISFIED"
+      ],
+      "counterfactual_validation": "INCONCLUSIVE",
+      "evaluation_mode": "CONSERVATIVE",
+      "assumptions": [],
+      "symbolically_executed": [],
+      "execution_status": "NOT_EXECUTABLE",
+      "structural_root_status": null,
+      "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+      "required_effect": "hold(left_hand, outwardgripper)",
+      "observed_binding": {},
+      "counterfactual_binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "counterfactual_order": null,
+      "consumed_by_hp": false,
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "intervention_type": "InsertAndExecuteBehavior",
+      "intervention_applied": false,
+      "initial_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "final_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "changed_state_variables": {},
+      "affected_behaviors": [],
+      "counterfactual_root_status": null,
+      "counterfactual_outcome": "INTERVENTION_NOT_APPLICABLE",
+      "unresolved_requirements": [
+        {
+          "key": "hold(?hand, left_hand)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "is_empty(left_hand)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "is_inserted_to(outwardgripper, ?part2)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "can_manipulate(left_hand, outwardgripper)",
+          "status": "UNSATISFIED"
+        }
+      ],
+      "unknown_nodes": [],
+      "method": "SYMBOLIC_STATE",
+      "evidence_strength": "UNSUPPORTED",
+      "limitations": [
+        "REQUIREMENTS_NOT_SATISFIED"
+      ],
+      "counterfactual_validation": "INCONCLUSIVE",
+      "evaluation_mode": "CONSERVATIVE",
+      "assumptions": [],
+      "symbolically_executed": [],
+      "execution_status": "NOT_EXECUTABLE",
+      "structural_root_status": null,
+      "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+      "required_effect": "hold(left_hand, outwardgripper)",
+      "observed_binding": {},
+      "counterfactual_binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "counterfactual_order": null,
+      "consumed_by_hp": false,
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "intervention_type": "InsertAndExecuteBehavior",
+      "intervention_applied": false,
+      "initial_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "final_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "changed_state_variables": {},
+      "affected_behaviors": [],
+      "counterfactual_root_status": null,
+      "counterfactual_outcome": "INTERVENTION_NOT_APPLICABLE",
+      "unresolved_requirements": [
+        {
+          "key": "hold(?hand, left_hand)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "is_empty(left_hand)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "is_screwed_to(outwardgripper, ?part2)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "can_manipulate(left_hand, outwardgripper)",
+          "status": "UNSATISFIED"
+        }
+      ],
+      "unknown_nodes": [],
+      "method": "SYMBOLIC_STATE",
+      "evidence_strength": "UNSUPPORTED",
+      "limitations": [
+        "REQUIREMENTS_NOT_SATISFIED"
+      ],
+      "counterfactual_validation": "INCONCLUSIVE",
+      "evaluation_mode": "CONSERVATIVE",
+      "assumptions": [],
+      "symbolically_executed": [],
+      "execution_status": "NOT_EXECUTABLE",
+      "structural_root_status": null,
+      "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+      "required_effect": "hold(left_hand, outwardgripper)",
+      "observed_binding": {},
+      "counterfactual_binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "counterfactual_order": null,
+      "consumed_by_hp": false,
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "intervention_type": "InsertAndExecuteBehavior",
+      "intervention_applied": false,
+      "initial_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "final_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "changed_state_variables": {},
+      "affected_behaviors": [],
+      "counterfactual_root_status": null,
+      "counterfactual_outcome": "INTERVENTION_NOT_APPLICABLE",
+      "unresolved_requirements": [],
+      "unknown_nodes": [],
+      "method": "SYMBOLIC_STATE",
+      "evidence_strength": "UNSUPPORTED",
+      "limitations": [
+        "PARTIALLY_GROUNDED",
+        "COUNTERFACTUAL_REQUIRES_MULTI_STEP_REPAIR"
+      ],
+      "counterfactual_validation": "INCONCLUSIVE",
+      "evaluation_mode": "CONSERVATIVE",
+      "assumptions": [],
+      "symbolically_executed": [],
+      "execution_status": "NOT_EXECUTABLE",
+      "structural_root_status": null,
+      "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+      "required_effect": "hold(left_hand, outwardgripper)",
+      "observed_binding": {},
+      "counterfactual_binding": {
+        "hand": "left_hand",
+        "tool": "outwardgripper"
+      },
+      "counterfactual_order": null,
+      "consumed_by_hp": false,
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "hypothesis_id": "H8:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "intervention_type": "InsertAndExecuteBehavior",
+      "intervention_applied": true,
+      "initial_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "final_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": false,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true,
+        "hold(left_hand, outwardgripper)": true
+      },
+      "changed_state_variables": {
+        "hold(left_hand, outwardgripper)": {
+          "before": null,
+          "after": true,
+          "existed": false
+        },
+        "hold(left_hand, inwardgripper)": {
+          "before": true,
+          "after": false,
+          "existed": true
+        }
+      },
+      "affected_behaviors": [
+        "change_tool"
+      ],
+      "counterfactual_root_status": "UNKNOWN",
+      "counterfactual_outcome": "COUNTERFACTUAL_UNKNOWN",
+      "unresolved_requirements": [],
+      "unknown_nodes": [
+        "selector: pick_up(left_hand, outwardgripper, lampshade)",
+        "action: pick_up(left_hand, outwardgripper, lampshade)",
+        "sequence: place(left_hand, outwardgripper, lampshade, lampbulb)",
+        "sequence: pick_up(left_hand, outwardgripper, lampshade)",
+        "selector: place(left_hand, outwardgripper, lampshade, lampbulb)"
+      ],
+      "method": "SYMBOLIC_STRUCTURAL_REPAIR",
+      "evidence_strength": "UNKNOWN_DOWNSTREAM",
+      "limitations": [
+        "UNKNOWN_DOWNSTREAM"
+      ],
+      "counterfactual_validation": "INCONCLUSIVE",
+      "evaluation_mode": "CONSERVATIVE",
+      "assumptions": [],
+      "symbolically_executed": [
+        "change_tool"
+      ],
+      "execution_status": "EXECUTED_SYMBOLICALLY",
+      "structural_root_status": "UNKNOWN",
+      "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+      "required_effect": "hold(left_hand, outwardgripper)",
+      "observed_binding": {},
+      "counterfactual_binding": {
+        "hand": "left_hand",
+        "tool2": "outwardgripper",
+        "tool1": "inwardgripper"
+      },
+      "counterfactual_order": null,
+      "consumed_by_hp": false,
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false
+    }
+  ],
+  "contract_simulation": [
+    {
+      "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+      "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+      "intervention_type": "STATE_REPAIR",
+      "intervention_applied": true,
+      "initial_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "final_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true,
+        "hold(left_hand, outwardgripper)": true,
+        "hold(outwardgripper, lampshade)": false,
+        "is_placed_to(lampshade, lampbulb)": true
+      },
+      "changed_state_variables": {
+        "hold(left_hand, outwardgripper)": {
+          "before": null,
+          "after": true,
+          "existed": false
+        },
+        "hold(outwardgripper, lampshade)": {
+          "before": true,
+          "after": false,
+          "existed": true
+        },
+        "is_empty(outwardgripper)": {
+          "before": false,
+          "after": true,
+          "existed": true
+        },
+        "is_placed_to(lampshade, lampbulb)": {
+          "before": null,
+          "after": true,
+          "existed": false
+        }
+      },
+      "affected_behaviors": [
+        "action: pick_up(left_hand, outwardgripper, lampshade)",
+        "action: place(left_hand, outwardgripper, lampshade, lampbulb)"
+      ],
+      "counterfactual_root_status": "SUCCESS",
+      "counterfactual_outcome": "MISSION_SUCCESS",
+      "unresolved_requirements": [],
+      "unknown_nodes": [],
+      "method": "SYMBOLIC_STRUCTURAL_REPAIR",
+      "evidence_strength": "CONTRACT_SIMULATION",
+      "limitations": [
+        "state_repair_does_not_identify_producer"
+      ],
+      "counterfactual_validation": "PREVENTS_FAILURE",
+      "evaluation_mode": "CONTRACT_SIMULATION",
+      "assumptions": [
+        "SUCCESSFUL_CONTRACT_EXECUTION",
+        "SUCCESSFUL_CONTRACT_EXECUTION"
+      ],
+      "symbolically_executed": [
+        "action: pick_up(left_hand, outwardgripper, lampshade)",
+        "action: place(left_hand, outwardgripper, lampshade, lampbulb)"
+      ],
+      "execution_status": null,
+      "structural_root_status": "SUCCESS",
+      "insertion_before": null,
+      "required_effect": "hold(left_hand, outwardgripper)",
+      "observed_binding": {},
+      "counterfactual_binding": {},
+      "counterfactual_order": null,
+      "consumed_by_hp": false,
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "hypothesis_id": "H3:REACHABILITY_CANDIDATE",
+      "hypothesis_type": "REACHABILITY_CANDIDATE",
+      "intervention_type": "SYMBOLIC_REACHABILITY_REPAIR",
+      "intervention_applied": false,
+      "initial_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "final_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "changed_state_variables": {},
+      "affected_behaviors": [],
+      "counterfactual_root_status": null,
+      "counterfactual_outcome": "INTERVENTION_NOT_APPLICABLE",
+      "unresolved_requirements": [
+        {
+          "key": "is_empty(left_hand)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "hold(?hand, left_hand)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "can_manipulate(left_hand, outwardgripper)",
+          "status": "UNSATISFIED"
+        }
+      ],
+      "unknown_nodes": [],
+      "method": "SYMBOLIC_STATE",
+      "evidence_strength": "UNSUPPORTED",
+      "limitations": [
+        "REQUIREMENTS_NOT_SATISFIED"
+      ],
+      "counterfactual_validation": "INCONCLUSIVE",
+      "evaluation_mode": "CONTRACT_SIMULATION",
+      "assumptions": [],
+      "symbolically_executed": [],
+      "execution_status": "NOT_EXECUTABLE",
+      "structural_root_status": null,
+      "insertion_before": null,
+      "required_effect": null,
+      "observed_binding": {},
+      "counterfactual_binding": {},
+      "counterfactual_order": null,
+      "consumed_by_hp": false,
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "intervention_type": "InsertAndExecuteBehavior",
+      "intervention_applied": false,
+      "initial_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "final_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "changed_state_variables": {},
+      "affected_behaviors": [],
+      "counterfactual_root_status": null,
+      "counterfactual_outcome": "INTERVENTION_NOT_APPLICABLE",
+      "unresolved_requirements": [
+        {
+          "key": "hold(?hand, left_hand)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "is_empty(left_hand)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "can_manipulate(left_hand, outwardgripper)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "is_placed_to(outwardgripper, ?part2)",
+          "status": "UNSATISFIED"
+        }
+      ],
+      "unknown_nodes": [],
+      "method": "SYMBOLIC_STATE",
+      "evidence_strength": "UNSUPPORTED",
+      "limitations": [
+        "REQUIREMENTS_NOT_SATISFIED"
+      ],
+      "counterfactual_validation": "INCONCLUSIVE",
+      "evaluation_mode": "CONTRACT_SIMULATION",
+      "assumptions": [],
+      "symbolically_executed": [],
+      "execution_status": "NOT_EXECUTABLE",
+      "structural_root_status": null,
+      "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+      "required_effect": "hold(left_hand, outwardgripper)",
+      "observed_binding": {},
+      "counterfactual_binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "counterfactual_order": null,
+      "consumed_by_hp": false,
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "intervention_type": "InsertAndExecuteBehavior",
+      "intervention_applied": false,
+      "initial_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "final_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "changed_state_variables": {},
+      "affected_behaviors": [],
+      "counterfactual_root_status": null,
+      "counterfactual_outcome": "INTERVENTION_NOT_APPLICABLE",
+      "unresolved_requirements": [
+        {
+          "key": "hold(?hand, left_hand)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "is_empty(left_hand)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "is_inserted_to(outwardgripper, ?part2)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "can_manipulate(left_hand, outwardgripper)",
+          "status": "UNSATISFIED"
+        }
+      ],
+      "unknown_nodes": [],
+      "method": "SYMBOLIC_STATE",
+      "evidence_strength": "UNSUPPORTED",
+      "limitations": [
+        "REQUIREMENTS_NOT_SATISFIED"
+      ],
+      "counterfactual_validation": "INCONCLUSIVE",
+      "evaluation_mode": "CONTRACT_SIMULATION",
+      "assumptions": [],
+      "symbolically_executed": [],
+      "execution_status": "NOT_EXECUTABLE",
+      "structural_root_status": null,
+      "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+      "required_effect": "hold(left_hand, outwardgripper)",
+      "observed_binding": {},
+      "counterfactual_binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "counterfactual_order": null,
+      "consumed_by_hp": false,
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "intervention_type": "InsertAndExecuteBehavior",
+      "intervention_applied": false,
+      "initial_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "final_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "changed_state_variables": {},
+      "affected_behaviors": [],
+      "counterfactual_root_status": null,
+      "counterfactual_outcome": "INTERVENTION_NOT_APPLICABLE",
+      "unresolved_requirements": [
+        {
+          "key": "hold(?hand, left_hand)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "is_empty(left_hand)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "is_screwed_to(outwardgripper, ?part2)",
+          "status": "UNSATISFIED"
+        },
+        {
+          "key": "can_manipulate(left_hand, outwardgripper)",
+          "status": "UNSATISFIED"
+        }
+      ],
+      "unknown_nodes": [],
+      "method": "SYMBOLIC_STATE",
+      "evidence_strength": "UNSUPPORTED",
+      "limitations": [
+        "REQUIREMENTS_NOT_SATISFIED"
+      ],
+      "counterfactual_validation": "INCONCLUSIVE",
+      "evaluation_mode": "CONTRACT_SIMULATION",
+      "assumptions": [],
+      "symbolically_executed": [],
+      "execution_status": "NOT_EXECUTABLE",
+      "structural_root_status": null,
+      "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+      "required_effect": "hold(left_hand, outwardgripper)",
+      "observed_binding": {},
+      "counterfactual_binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "counterfactual_order": null,
+      "consumed_by_hp": false,
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "intervention_type": "InsertAndExecuteBehavior",
+      "intervention_applied": false,
+      "initial_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "final_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "changed_state_variables": {},
+      "affected_behaviors": [],
+      "counterfactual_root_status": null,
+      "counterfactual_outcome": "INTERVENTION_NOT_APPLICABLE",
+      "unresolved_requirements": [],
+      "unknown_nodes": [],
+      "method": "SYMBOLIC_STATE",
+      "evidence_strength": "UNSUPPORTED",
+      "limitations": [
+        "PARTIALLY_GROUNDED",
+        "COUNTERFACTUAL_REQUIRES_MULTI_STEP_REPAIR"
+      ],
+      "counterfactual_validation": "INCONCLUSIVE",
+      "evaluation_mode": "CONTRACT_SIMULATION",
+      "assumptions": [],
+      "symbolically_executed": [],
+      "execution_status": "NOT_EXECUTABLE",
+      "structural_root_status": null,
+      "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+      "required_effect": "hold(left_hand, outwardgripper)",
+      "observed_binding": {},
+      "counterfactual_binding": {
+        "hand": "left_hand",
+        "tool": "outwardgripper"
+      },
+      "counterfactual_order": null,
+      "consumed_by_hp": false,
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "hypothesis_id": "H8:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "intervention_type": "InsertAndExecuteBehavior",
+      "intervention_applied": true,
+      "initial_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": true,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true
+      },
+      "final_state": {
+        "is_empty(clampgripper)": true,
+        "is_empty(parallelgripper)": true,
+        "is_empty(inwardgripper)": true,
+        "is_empty(outwardgripper)": true,
+        "is_empty(defaultgripper)": true,
+        "hold(left_hand, inwardgripper)": false,
+        "is_screwed_to(lampbulb, lampbase)": true,
+        "can_screw_to(lampbulb, lampbase)": true,
+        "can_manipulate(outwardgripper, lampshade)": true,
+        "can_place_to(lampshade, lampbulb)": true,
+        "can_manipulate(clampgripper, lampbulb)": true,
+        "hold(left_hand, outwardgripper)": true,
+        "hold(outwardgripper, lampshade)": false,
+        "is_placed_to(lampshade, lampbulb)": true
+      },
+      "changed_state_variables": {
+        "hold(left_hand, outwardgripper)": {
+          "before": null,
+          "after": true,
+          "existed": false
+        },
+        "hold(left_hand, inwardgripper)": {
+          "before": true,
+          "after": false,
+          "existed": true
+        },
+        "hold(outwardgripper, lampshade)": {
+          "before": true,
+          "after": false,
+          "existed": true
+        },
+        "is_empty(outwardgripper)": {
+          "before": false,
+          "after": true,
+          "existed": true
+        },
+        "is_placed_to(lampshade, lampbulb)": {
+          "before": null,
+          "after": true,
+          "existed": false
+        }
+      },
+      "affected_behaviors": [
+        "change_tool",
+        "action: pick_up(left_hand, outwardgripper, lampshade)",
+        "action: place(left_hand, outwardgripper, lampshade, lampbulb)"
+      ],
+      "counterfactual_root_status": "SUCCESS",
+      "counterfactual_outcome": "MISSION_SUCCESS",
+      "unresolved_requirements": [],
+      "unknown_nodes": [],
+      "method": "SYMBOLIC_STRUCTURAL_REPAIR",
+      "evidence_strength": "CONTRACT_SIMULATION",
+      "limitations": [],
+      "counterfactual_validation": "PREVENTS_FAILURE",
+      "evaluation_mode": "CONTRACT_SIMULATION",
+      "assumptions": [
+        "SUCCESSFUL_CONTRACT_EXECUTION",
+        "SUCCESSFUL_CONTRACT_EXECUTION"
+      ],
+      "symbolically_executed": [
+        "change_tool",
+        "action: pick_up(left_hand, outwardgripper, lampshade)",
+        "action: place(left_hand, outwardgripper, lampshade, lampbulb)"
+      ],
+      "execution_status": "EXECUTED_SYMBOLICALLY",
+      "structural_root_status": "SUCCESS",
+      "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+      "required_effect": "hold(left_hand, outwardgripper)",
+      "observed_binding": {},
+      "counterfactual_binding": {
+        "hand": "left_hand",
+        "tool2": "outwardgripper",
+        "tool1": "inwardgripper"
+      },
+      "counterfactual_order": null,
+      "consumed_by_hp": false,
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false
+    }
+  ],
+  "metrics": {
+    "hypotheses_evaluated": 7,
+    "hypotheses_supported": 2,
+    "hypotheses_prevent_failure": 0,
+    "hypotheses_do_not_prevent_failure": 0,
+    "hypotheses_inconclusive": 7,
+    "hypotheses_unsupported": 0,
+    "by_hypothesis_type": {
+      "STATE_REQUIREMENT_FAILURE": 1,
+      "REACHABILITY_CANDIDATE": 1,
+      "MISSING_BEHAVIOR_CANDIDATE": 5
+    },
+    "by_validation": {
+      "INCONCLUSIVE": 7
+    },
+    "direct_repairs": 0,
+    "contract_simulations": 2,
+    "multi_step_simulations": 0,
+    "unknown_downstream_count": 2,
+    "state_variables_changed": 3,
+    "behaviors_symbolically_executed": 1
+  },
+  "consumed_by_hp": false,
+  "causal_status": "UNTESTED",
+  "note": "Semantic counterfactuals are not HP actual causes. PREVENTS_FAILURE does not imply is_actual_cause."
+}

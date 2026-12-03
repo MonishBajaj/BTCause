@@ -1,0 +1,74 @@
+{
+  "primary_root_cause": {
+    "cause_id": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+    "display": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+    "cause_type": "BEHAVIOR_EXECUTION",
+    "actual_proposition": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+    "counterfactual_repair": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=SUCCESS",
+    "why_it_matters": "Behavior execution failure is a validated mechanism on the path to mission failure.",
+    "validation_method": "MULTI_STEP_CONTRACT_SIMULATION",
+    "replay_status": "UNSUPPORTED",
+    "execution_validation": "UNSUPPORTED",
+    "validation_class": "MULTI_STEP_SYMBOLIC_VALIDATED",
+    "confidence": "MULTI_STEP_SYMBOLIC_VALIDATED",
+    "minimality": "singleton",
+    "responsibility": 0.5,
+    "causal_position": "PROXIMATE",
+    "selection_eligibility": "ELIGIBLE",
+    "member_cause_ids": [
+      "semantic:H2:BEHAVIOR_EXECUTION_FAILURE"
+    ],
+    "provenance": [
+      "SEMANTIC_HP",
+      "PHASE11",
+      "MULTI_STEP_CONTRACT_SIMULATION"
+    ],
+    "ancestry": [],
+    "descendants": [],
+    "metadata": {
+      "legacy_source": false,
+      "semantic_source": true,
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+      "node_name": null,
+      "replay_outcome": null,
+      "subject_observed": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "node_id": "bt:/1/0/1/2",
+      "bt_path": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "causal_disambiguation": {
+        "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+        "cause_id": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+        "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+        "causal_correspondence": "NONE",
+        "intervention_target_correspondence": "DIRECT",
+        "self_abnormality_removed": null,
+        "peer_abnormality_persists": false,
+        "stronger_peer_persists": false,
+        "root_authority": "NONE",
+        "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+        "trace_evidence": [
+          "provenance=TRACE",
+          "provenance=OBSERVED_STATE"
+        ],
+        "replay_evidence": {
+          "replay_validation": "UNSUPPORTED",
+          "replay_outcome": null,
+          "intervention_kind": "REMOVE_EXECUTION_FAULT"
+        },
+        "projection_relationship": "INDEPENDENT",
+        "metadata": {}
+      }
+    }
+  },
+  "primary_root_cause_v2": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+  "primary_root_cause_v2_display": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+  "alternative_actual_causes": [],
+  "intermediate_causes": [],
+  "co_root_causes": [],
+  "upstream_causes": []
+}

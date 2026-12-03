@@ -1,0 +1,146 @@
+{
+  "abstain": false,
+  "diagnosis_id": "H8:WRONG_INITIAL_STATE",
+  "diagnosis_scored": {
+    "cause_type": "STATE",
+    "primary_root_cause": {
+      "actual_proposition": "State(hold(left_hand, inwardgripper))=TRUE",
+      "ancestry": [],
+      "causal_position": "UPSTREAM",
+      "cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+      "cause_type": "STATE",
+      "confidence": "REPLAY_CONFIRMED",
+      "counterfactual_repair": "State(hold(left_hand, inwardgripper))=FALSE",
+      "descendants": [],
+      "display": "State(hold(left_hand, inwardgripper))=TRUE",
+      "execution_validation": "CONFIRMED",
+      "member_cause_ids": [
+        "semantic:H8:WRONG_INITIAL_STATE"
+      ],
+      "metadata": {
+        "causal_disambiguation": {
+          "authority_reason": "replay_confirmed_with_trace_support",
+          "causal_correspondence": "INDIRECT",
+          "cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+          "hypothesis_id": "H8:WRONG_INITIAL_STATE",
+          "intervention_class": "ROOT_CAUSAL_INTERVENTION",
+          "intervention_target_correspondence": "DIRECT",
+          "metadata": {},
+          "peer_abnormality_persists": false,
+          "projection_relationship": "INDEPENDENT",
+          "replay_evidence": {
+            "intervention_kind": "STATE_INITIALIZATION_REPAIR",
+            "replay_outcome": "SUCCESS",
+            "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE"
+          },
+          "root_authority": "ROOT",
+          "self_abnormality_removed": null,
+          "stronger_peer_persists": false,
+          "trace_evidence": [
+            "causal_gap=UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+            "provenance=OBSERVED_STATE",
+            "provenance=TRACE"
+          ]
+        },
+        "hypothesis_id": "H8:WRONG_INITIAL_STATE",
+        "legacy_source": false,
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "semantic_source": true,
+        "subject": "hold(left_hand, inwardgripper)",
+        "subject_observed": "hold(left_hand, inwardgripper)"
+      },
+      "minimality": "singleton",
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "MULTI_STEP_CONTRACT_SIMULATION"
+      ],
+      "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+      "responsibility": 1.0,
+      "selection_eligibility": "ELIGIBLE",
+      "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+      "validation_method": "MULTI_STEP_CONTRACT_SIMULATION",
+      "why_it_matters": "Required state was false and carried the failure between upstream mechanism and proximate event."
+    },
+    "primary_root_cause_v2": "semantic:H8:WRONG_INITIAL_STATE",
+    "primary_root_cause_v2_display": "State(hold(left_hand, inwardgripper))=TRUE"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "planted substring of reported",
+    "mapping": "norm(reported)='state(hold(left_hand, inwardgripper))=true' vs norm(planted)='hold(left_hand, inwardgripper)'",
+    "named_a_cause": true,
+    "planted": "hold(left_hand, inwardgripper)",
+    "reported": "State(hold(left_hand, inwardgripper))=TRUE",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "planted substring of reported"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "State(hold(left_hand, inwardgripper))=TRUE",
+    "metadata": {
+      "causal_disambiguation": {
+        "authority_reason": "replay_confirmed_with_trace_support",
+        "causal_correspondence": "INDIRECT",
+        "cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+        "hypothesis_id": "H8:WRONG_INITIAL_STATE",
+        "intervention_class": "ROOT_CAUSAL_INTERVENTION",
+        "intervention_target_correspondence": "DIRECT",
+        "metadata": {},
+        "peer_abnormality_persists": false,
+        "projection_relationship": "INDEPENDENT",
+        "replay_evidence": {
+          "intervention_kind": "STATE_INITIALIZATION_REPAIR",
+          "replay_outcome": "SUCCESS",
+          "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE"
+        },
+        "root_authority": "ROOT",
+        "self_abnormality_removed": null,
+        "stronger_peer_persists": false,
+        "trace_evidence": [
+          "causal_gap=UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+          "provenance=OBSERVED_STATE",
+          "provenance=TRACE"
+        ]
+      },
+      "hypothesis_id": "H8:WRONG_INITIAL_STATE",
+      "legacy_source": false,
+      "node_name": null,
+      "replay_outcome": "SUCCESS",
+      "semantic_source": true,
+      "subject": "hold(left_hand, inwardgripper)",
+      "subject_observed": "hold(left_hand, inwardgripper)"
+    },
+    "node_id": null,
+    "node_name": "State(hold(left_hand, inwardgripper))=TRUE"
+  },
+  "primary_root_cause_v2": "semantic:H8:WRONG_INITIAL_STATE",
+  "primary_root_cause_v2_display": "State(hold(left_hand, inwardgripper))=TRUE",
+  "scenario_id": "HO-IS01",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "initial state subject",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "initial state subject",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 0.266996,
+    "execution_s": 0.010821,
+    "load_s": 0.002744,
+    "n_llm_calls": 0,
+    "total_s": 0.280561
+  }
+}

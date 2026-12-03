@@ -1,0 +1,71 @@
+{
+ "job": "DM005__faulted__s0",
+ "name": "faulted",
+ "video": "faulted.mp4",
+ "trace_sha256": "c50bc87d56c88c74150d718a6b61c45b05ab3e5872eea124b432fa38a889e77b",
+ "twin_hash": "c50bc87d56c88c74150d718a6b61c45b05ab3e5872eea124b432fa38a889e77b",
+ "hash_match": true,
+ "success": false,
+ "status": "ok",
+ "events": [
+  {
+   "event": "start",
+   "tick": 0
+  },
+  {
+   "event": "skill1_put_down_ok",
+   "tick": 3
+  },
+  {
+   "event": "skill2_change_tool_ok",
+   "tick": 7
+  },
+  {
+   "event": "manifest",
+   "tick": 8
+  },
+  {
+   "event": "end",
+   "tick": 8
+  }
+ ],
+ "n_actions": 2,
+ "manifest_tick": 8,
+ "snapshots": [
+  "snapshots/faulted_00_0000_start_overview.png",
+  "snapshots/faulted_00_0000_start_closeup.png",
+  "snapshots/faulted_01_0003_skill1_put_down_ok_overview.png",
+  "snapshots/faulted_01_0003_skill1_put_down_ok_closeup.png",
+  "snapshots/faulted_02_0007_skill2_change_tool_ok_overview.png",
+  "snapshots/faulted_02_0007_skill2_change_tool_ok_closeup.png",
+  "snapshots/faulted_03_0008_manifest_overview.png",
+  "snapshots/faulted_03_0008_manifest_closeup.png",
+  "snapshots/faulted_04_0008_end_overview.png",
+  "snapshots/faulted_04_0008_end_closeup.png"
+ ],
+ "execution_png": "faulted_execution.png",
+ "fail_node": "bt:/1/1/1/1/0",
+ "statuses": {
+  "bt:/0": "FAILURE",
+  "bt:/1/0/0": "SUCCESS",
+  "bt:/1/0/1/0": "SUCCESS",
+  "bt:/1/0/1/1/0": "SUCCESS",
+  "bt:/1/0/1/1/1/0": "SUCCESS",
+  "bt:/1/0/1/1/1/1": "SUCCESS",
+  "bt:/1/0/1/1/1/2": "RUNNING",
+  "bt:/1/0/1/1/1": "RUNNING",
+  "bt:/1/0/1/1": "SUCCESS",
+  "bt:/1/0/1": "RUNNING",
+  "bt:/1/0": "SUCCESS",
+  "bt:/1": "FAILURE",
+  "bt:/": "FAILURE",
+  "bt:/1/0/1/2": "RUNNING",
+  "bt:/1/1/0": "FAILURE",
+  "bt:/1/1/1/0": "SUCCESS",
+  "bt:/1/1/1/1/0": "SUCCESS",
+  "bt:/1/1/1/1": "FAILURE",
+  "bt:/1/1/1": "FAILURE",
+  "bt:/1/1": "FAILURE"
+ },
+ "trace_file": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace_outputs/physics/tlb54/scenarios/DM005/media/_rows/traces/DM005__faulted__s0.json.gz"
+}

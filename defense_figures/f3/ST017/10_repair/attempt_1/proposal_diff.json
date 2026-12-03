@@ -1,0 +1,25 @@
+{
+  "identical": false,
+  "structurally_same": false,
+  "node_count_before": 17,
+  "node_count_after": 18,
+  "removed": [],
+  "added": [
+    {
+      "node_id": "bt:/1/1/1/2/0",
+      "name": "precondition: hold(inwardgripper, chairnut2)"
+    }
+  ],
+  "changed": [
+    {
+      "node_id": "bt:/1/1/1/2",
+      "before": {
+        "name": "precondition: hold(inwardgripper, chairnut2)"
+      },
+      "after": {
+        "name": "inverter: guard_polarity"
+      }
+    }
+  ],
+  "name_multiset_same": false
+}

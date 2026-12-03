@@ -1,0 +1,7 @@
+{
+  "verdict": "differs",
+  "applied_kind": "WRAP_INVERTER",
+  "applied_node_id": "bt:/1/1/1/2",
+  "ground_truth_kind": "REMOVE_NODE",
+  "ground_truth_node_id": "bt:/1/1/1/2"
+}

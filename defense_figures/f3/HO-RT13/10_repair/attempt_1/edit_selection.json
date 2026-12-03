@@ -1,0 +1,279 @@
+{
+  "selector_status": "none",
+  "n_candidates": 7,
+  "n_qualifying": 3,
+  "applicable_edit_exists": false,
+  "chosen": null,
+  "blocking_reason": "multiple_applicable_none_selected",
+  "other_blocking_reasons": [
+    "kind_has_no_applier",
+    "payload_incomplete"
+  ],
+  "candidates": [
+    {
+      "rank": 1,
+      "role": "possible",
+      "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "load_tool",
+      "kind": "INSERT_BEHAVIOR",
+      "repairability": "DIRECTLY_REPAIRABLE",
+      "node_id": null,
+      "bt_path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "world_direct": false,
+      "applier_in_CHECKS": true,
+      "applier_reachable_by_selector": true,
+      "payload_fields_present": [
+        "binding",
+        "causal_status",
+        "child_index",
+        "hypothesis_id",
+        "insertion_before",
+        "insertion_before_bt_path",
+        "insertion_before_node_id",
+        "intervention_kind",
+        "parent_name",
+        "provenance",
+        "schema_version",
+        "structural_target",
+        "subject"
+      ],
+      "payload_fields_missing": [],
+      "qualifies": true,
+      "selector_reason": null,
+      "blocking_reasons": [],
+      "primary_blocking_reason": null
+    },
+    {
+      "rank": 2,
+      "role": "possible",
+      "hypothesis_id": "H8:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+      "subject": "pick_up",
+      "kind": "REBIND_PARAMETER",
+      "repairability": "REPAIR_HINT_ONLY",
+      "node_id": null,
+      "bt_path": null,
+      "world_direct": false,
+      "applier_in_CHECKS": true,
+      "applier_reachable_by_selector": false,
+      "payload_fields_present": [
+        "causal_status",
+        "hypothesis_id",
+        "intervention_kind",
+        "localization",
+        "parameter_target",
+        "provenance",
+        "schema_version",
+        "subject"
+      ],
+      "payload_fields_missing": [
+        "parameter_name",
+        "proposed_value"
+      ],
+      "qualifies": false,
+      "selector_reason": "repairability=REPAIR_HINT_ONLY",
+      "blocking_reasons": [
+        "kind_has_no_applier",
+        "payload_incomplete"
+      ],
+      "primary_blocking_reason": "kind_has_no_applier"
+    },
+    {
+      "rank": 3,
+      "role": "possible",
+      "hypothesis_id": "H1:MID_RUN_STATE_LOSS",
+      "hypothesis_type": "MID_RUN_STATE_LOSS",
+      "subject": "hold(left_hand, outwardgripper)",
+      "kind": "MAINTAIN_STATE_OVER_INTERVAL",
+      "repairability": "REPAIR_HINT_ONLY",
+      "node_id": "bt:/1/1/1/1",
+      "bt_path": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "world_direct": false,
+      "applier_in_CHECKS": false,
+      "applier_reachable_by_selector": false,
+      "payload_fields_present": [
+        "bt_path",
+        "causal_status",
+        "hypothesis_id",
+        "intervention_kind",
+        "node_id",
+        "provenance",
+        "schema_version",
+        "structural_target",
+        "subject"
+      ],
+      "payload_fields_missing": [],
+      "qualifies": false,
+      "selector_reason": "repairability=REPAIR_HINT_ONLY",
+      "blocking_reasons": [
+        "value_underdetermined",
+        "kind_has_no_applier"
+      ],
+      "primary_blocking_reason": "value_underdetermined"
+    },
+    {
+      "rank": 4,
+      "role": "possible",
+      "hypothesis_id": "H2:MID_RUN_STATE_LOSS",
+      "hypothesis_type": "MID_RUN_STATE_LOSS",
+      "subject": "hold(outwardgripper, gear3)",
+      "kind": "MAINTAIN_STATE_OVER_INTERVAL",
+      "repairability": "REPAIR_HINT_ONLY",
+      "node_id": "bt:/1/2",
+      "bt_path": [
+        1,
+        2
+      ],
+      "world_direct": false,
+      "applier_in_CHECKS": false,
+      "applier_reachable_by_selector": false,
+      "payload_fields_present": [
+        "bt_path",
+        "causal_status",
+        "hypothesis_id",
+        "intervention_kind",
+        "node_id",
+        "provenance",
+        "schema_version",
+        "structural_target",
+        "subject"
+      ],
+      "payload_fields_missing": [],
+      "qualifies": false,
+      "selector_reason": "repairability=REPAIR_HINT_ONLY",
+      "blocking_reasons": [
+        "value_underdetermined",
+        "kind_has_no_applier"
+      ],
+      "primary_blocking_reason": "value_underdetermined"
+    },
+    {
+      "rank": 5,
+      "role": "possible",
+      "hypothesis_id": "H9:STATE_REQUIREMENT_FAILURE",
+      "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+      "subject": "hold(left_hand, defaultgripper)",
+      "kind": "STATE_INITIALIZATION_REPAIR",
+      "repairability": "REPAIR_HINT_ONLY",
+      "node_id": null,
+      "bt_path": null,
+      "world_direct": false,
+      "applier_in_CHECKS": false,
+      "applier_reachable_by_selector": false,
+      "payload_fields_present": [
+        "causal_status",
+        "hypothesis_id",
+        "intervention_kind",
+        "provenance",
+        "schema_version",
+        "subject"
+      ],
+      "payload_fields_missing": [],
+      "qualifies": false,
+      "selector_reason": "repairability=REPAIR_HINT_ONLY",
+      "blocking_reasons": [
+        "target_is_world_not_tree",
+        "kind_has_no_applier"
+      ],
+      "primary_blocking_reason": "target_is_world_not_tree"
+    },
+    {
+      "rank": 6,
+      "role": "possible",
+      "hypothesis_id": "H11:MEMORY_RECHECK_CANDIDATE",
+      "hypothesis_type": "MEMORY_RECHECK_CANDIDATE",
+      "subject": "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+      "kind": "SET_SEQUENCE_MEMORY",
+      "repairability": "DIRECTLY_REPAIRABLE",
+      "node_id": "bt:/1/0/1/0/1",
+      "bt_path": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "world_direct": false,
+      "applier_in_CHECKS": true,
+      "applier_reachable_by_selector": false,
+      "payload_fields_present": [
+        "bt_path",
+        "causal_status",
+        "hypothesis_id",
+        "intervention_kind",
+        "node_id",
+        "provenance",
+        "schema_version",
+        "structural_target",
+        "subject"
+      ],
+      "payload_fields_missing": [],
+      "qualifies": true,
+      "selector_reason": null,
+      "blocking_reasons": [
+        "kind_has_no_applier"
+      ],
+      "primary_blocking_reason": "kind_has_no_applier"
+    },
+    {
+      "rank": 7,
+      "role": "possible",
+      "hypothesis_id": "H7:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "kind": "REBIND_PARAMETER",
+      "repairability": "DIRECTLY_REPAIRABLE",
+      "node_id": "bt:/1/0/1/0/1/2",
+      "bt_path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "world_direct": false,
+      "applier_in_CHECKS": true,
+      "applier_reachable_by_selector": false,
+      "payload_fields_present": [
+        "binding",
+        "bt_path",
+        "causal_status",
+        "current_value",
+        "hypothesis_id",
+        "intervention_kind",
+        "localization",
+        "node_id",
+        "parameter_name",
+        "parameter_target",
+        "proposed_value",
+        "provenance",
+        "schema_version",
+        "structural_target",
+        "subject"
+      ],
+      "payload_fields_missing": [],
+      "qualifies": true,
+      "selector_reason": null,
+      "blocking_reasons": [
+        "kind_has_no_applier"
+      ],
+      "primary_blocking_reason": "kind_has_no_applier"
+    }
+  ],
+  "direct_edit_applied": false,
+  "direct_edit_status": "none"
+}

@@ -1,0 +1,52 @@
+{
+  "children": [
+    {
+      "name": "target: is_screwed_to(lampbulb, lampbase)",
+      "summary": "check the target that lampbulb is screwed to lampbase"
+    },
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "name": "target: hold(outwardgripper, lampshade)",
+              "summary": "the target is to make the outwardgripper hold the lampshade"
+            },
+            {
+              "children": [
+                {
+                  "name": "precondition: is_empty(outwardgripper)",
+                  "summary": "check the precondition that the outwardgripper is empty"
+                },
+                {
+                  "name": "precondition: hold(left_hand, outwardgripper)",
+                  "summary": "check the precondition that the left_hand is holding outwardgripper"
+                },
+                {
+                  "name": "action: pick_up(left_hand, outwardgripper, lampshade)",
+                  "summary": "the action to pick up the lampshade with the outwardgripper in the left_hand"
+                }
+              ],
+              "name": "sequence: pick_up(left_hand, outwardgripper, lampshade)",
+              "summary": "sequence to pick up the lampshade with the outwardgripper in the left_hand"
+            }
+          ],
+          "name": "selector: pick_up(left_hand, outwardgripper, lampshade)",
+          "summary": "selector to pick up the lampshade with the outwardgripper in the left_hand"
+        },
+        {
+          "name": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+          "summary": "the action to place the lampshade into the lampbulb with the outwardgripper in the left_hand"
+        },
+        {
+          "name": "action: screw(left_hand, outwardgripper, lampbulb, lampbase)",
+          "summary": "the action to screw the lampbulb into the lampbase with the outwardgripper in the left_hand"
+        }
+      ],
+      "name": "sequence: screw(left_hand, outwardgripper, lampbulb, lampbase)",
+      "summary": "sequence to screw the lampbulb to the lampbase"
+    }
+  ],
+  "name": "selector: screw(left_hand, outwardgripper, lampbulb, lampbase)",
+  "summary": "selector to screw the lampbulb to the lampbase"
+}

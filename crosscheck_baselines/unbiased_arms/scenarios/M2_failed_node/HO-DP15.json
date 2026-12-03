@@ -1,0 +1,200 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "precondition: hold(left_hand, parallelgripper)",
+      "metadata": {
+        "subject": "precondition: hold(left_hand, parallelgripper)",
+        "subject_required": "precondition: hold(left_hand, parallelgripper)"
+      }
+    },
+    "primary_root_cause_v2": "precondition: hold(left_hand, parallelgripper)",
+    "primary_root_cause_v2_display": "precondition: hold(left_hand, parallelgripper)"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "equal",
+    "mapping": "norm(reported)='hold(left_hand, parallelgripper)' vs norm(planted)='hold(left_hand, parallelgripper)'",
+    "named_a_cause": true,
+    "planted": "precondition: hold(left_hand, parallelgripper)",
+    "reported": "precondition: hold(left_hand, parallelgripper)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "equal"
+  },
+  "method": "M2_failed_node",
+  "primary_root_cause": {
+    "display": "precondition: hold(left_hand, parallelgripper)",
+    "metadata": {
+      "subject": "precondition: hold(left_hand, parallelgripper)",
+      "subject_required": "precondition: hold(left_hand, parallelgripper)"
+    },
+    "node_id": "bt:/1/0",
+    "node_name": "precondition: hold(left_hand, parallelgripper)"
+  },
+  "primary_root_cause_v2": "precondition: hold(left_hand, parallelgripper)",
+  "primary_root_cause_v2_display": "precondition: hold(left_hand, parallelgripper)",
+  "scenario_id": "HO-DP15",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "blocking subject",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "blocking subject",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_detail": {
+    "aggregation": {
+      "abstention_count": 0,
+      "aggregated_abstain": false,
+      "aggregated_label": "RESOLVED",
+      "consistency_class": "3/3 SAME",
+      "modal_prediction": "precondition: hold(left_hand, parallelgripper)",
+      "repetition_predictions": [
+        "precondition: hold(left_hand, parallelgripper)",
+        "precondition: hold(left_hand, parallelgripper)",
+        "precondition: hold(left_hand, parallelgripper)"
+      ],
+      "unique_mode_exists": true,
+      "unique_semantic_predictions": [
+        "hold(left_hand, parallelgripper)"
+      ]
+    },
+    "n_gaps": null,
+    "trials": [
+      {
+        "abstain": false,
+        "arm": "M2_failed_node",
+        "attempt_elapsed_s": [
+          1.7874231099999633
+        ],
+        "confidence": null,
+        "elapsed_s": 1.8045,
+        "error": null,
+        "evidence_hash": "65bf4b7a8eea5256bfff510eabf40ec86d01cbff48c1ffc5901d34ee1a0c1a99",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "precondition: hold(left_hand, parallelgripper)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "precondition: hold(left_hand, parallelgripper)",
+        "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+        "prompt_version": "PAPER-LLM-DX-v1",
+        "repetition": 1,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-DP15",
+        "system_fingerprints": [
+          "fp_4590ff8d48"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_failed_node",
+        "attempt_elapsed_s": [
+          1.6284679379996305
+        ],
+        "confidence": null,
+        "elapsed_s": 1.6396,
+        "error": null,
+        "evidence_hash": "65bf4b7a8eea5256bfff510eabf40ec86d01cbff48c1ffc5901d34ee1a0c1a99",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "precondition: hold(left_hand, parallelgripper)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "precondition: hold(left_hand, parallelgripper)",
+        "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+        "prompt_version": "PAPER-LLM-DX-v1",
+        "repetition": 2,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-DP15",
+        "system_fingerprints": [
+          "fp_4590ff8d48"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_failed_node",
+        "attempt_elapsed_s": [
+          1.5458674709998377
+        ],
+        "confidence": null,
+        "elapsed_s": 1.5791,
+        "error": null,
+        "evidence_hash": "65bf4b7a8eea5256bfff510eabf40ec86d01cbff48c1ffc5901d34ee1a0c1a99",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "precondition: hold(left_hand, parallelgripper)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "precondition: hold(left_hand, parallelgripper)",
+        "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+        "prompt_version": "PAPER-LLM-DX-v1",
+        "repetition": 3,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-DP15",
+        "system_fingerprints": [
+          "fp_4590ff8d48"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      }
+    ]
+  },
+  "selection_rule": "PAPER-LLM-DX-v1 / gpt-4o-mini / temp 0.0 / 3 reps / modal",
+  "timing": {
+    "diagnose_if_3way_parallel_s": 1.8045,
+    "diagnose_s": 5.0232,
+    "execution_s": 0.000882,
+    "n_llm_calls": 3,
+    "per_trial_s": [
+      1.8045,
+      1.6396,
+      1.5791
+    ],
+    "total_s": 5.024082
+  }
+}

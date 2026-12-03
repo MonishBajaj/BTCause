@@ -1,0 +1,99 @@
+{
+  "bt_file": "C:\\Users\\LibraryUser\\Desktop\\RE-BT-Espresso-main\\coral_pipeline\\btrace\\btcpp_final\\abhiramg2021_RoboJackets_rj_training_bringup_behavior_trees_navigate.xml",
+  "tick_records_count": 1,
+  "tick_records": [
+    {
+      "tick": 0,
+      "node_events": [
+        {
+          "node_name": "Sequence",
+          "node_type": "Sequence",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "ComputePathToPose",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Sequence",
+          "composite_type": "Sequence",
+          "children": [
+            "ComputePathToPose",
+            "FollowPath"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    }
+  ],
+  "visitor_records": [
+    {
+      "tick_id": 0,
+      "node_id": "Sequence",
+      "node_name": "Sequence",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1777422782.453626,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 0,
+      "node_id": "ComputePathToPose",
+      "node_name": "ComputePathToPose",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1777422782.453626,
+      "bb_snapshot": {},
+      "parent_id": "Sequence"
+    },
+    {
+      "tick_id": 0,
+      "node_id": "FollowPath",
+      "node_name": "FollowPath",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1777422782.453626,
+      "bb_snapshot": {},
+      "parent_id": "Sequence"
+    }
+  ],
+  "structure_map": {
+    "ComputePathToPose": {
+      "node_name": "ComputePathToPose",
+      "tick": -1,
+      "node_type": "Action",
+      "depth": 1,
+      "child_index": 0,
+      "sibling_count": 2,
+      "parent_name": "Sequence",
+      "parent_type": "Sequence",
+      "blackboard_reads": [],
+      "blackboard_writes": []
+    },
+    "FollowPath": {
+      "node_name": "FollowPath",
+      "tick": -1,
+      "node_type": "Action",
+      "depth": 1,
+      "child_index": 1,
+      "sibling_count": 2,
+      "parent_name": "Sequence",
+      "parent_type": "Sequence",
+      "blackboard_reads": [],
+      "blackboard_writes": []
+    }
+  }
+}

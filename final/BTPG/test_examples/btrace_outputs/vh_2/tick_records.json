@@ -1,0 +1,107 @@
+[
+  {
+    "tick": 0,
+    "node_events": [
+      {
+        "node_name": "Walk(microwave)",
+        "node_type": "Action",
+        "status": "RUNNING"
+      }
+    ],
+    "control_flow": [],
+    "blackboard_state": {
+      "IsRightHandEmpty(self)": true,
+      "IsClose(fridge)": true,
+      "IsSwitchedOff(toaster)": true,
+      "IsClose(cabinet)": true,
+      "IsClose(kitchencabinet)": true,
+      "IsSwitchedOff(lightswitch)": true,
+      "IsSwitchedOff(computer)": true,
+      "IsClose(dishwasher)": true,
+      "IsSwitchedOff(coffeemaker)": true,
+      "IsSwitchedOff(tablelamp)": true,
+      "IsSwitchedOff(stove)": true,
+      "IsClose(stove)": true,
+      "IsLeftHandEmpty(self)": true,
+      "IsClose(microwave)": true,
+      "IsSwitchedOff(tv)": true,
+      "IsStanding(self)": true,
+      "IsSwitchedOff(microwave)": true,
+      "IsSwitchedOff(dishwasher)": true,
+      "IsClose(garbagecan)": true,
+      "IsSwitchedOff(faucet)": true,
+      "__decision_signature__": [
+        "Walk(microwave)",
+        "RUNNING"
+      ]
+    },
+    "blackboard_updates": [],
+    "blackboard_reads": [
+      {
+        "node_name": "Walk(microwave)",
+        "key": "IsStanding(self)"
+      }
+    ]
+  },
+  {
+    "tick": 1,
+    "node_events": [
+      {
+        "node_name": "Open(microwave)",
+        "node_type": "Action",
+        "status": "RUNNING"
+      }
+    ],
+    "control_flow": [],
+    "blackboard_state": {
+      "IsSwitchedOff(toaster)": true,
+      "IsRightHandEmpty(self)": true,
+      "IsClose(fridge)": true,
+      "IsClose(cabinet)": true,
+      "IsClose(kitchencabinet)": true,
+      "IsSwitchedOff(lightswitch)": true,
+      "IsSwitchedOff(computer)": true,
+      "IsNear(self,microwave)": true,
+      "IsClose(dishwasher)": true,
+      "IsSwitchedOff(faucet)": true,
+      "IsSwitchedOff(tablelamp)": true,
+      "IsSwitchedOff(stove)": true,
+      "IsClose(stove)": true,
+      "IsLeftHandEmpty(self)": true,
+      "IsSwitchedOff(tv)": true,
+      "IsClose(microwave)": true,
+      "IsStanding(self)": true,
+      "IsSwitchedOff(microwave)": true,
+      "IsSwitchedOff(dishwasher)": true,
+      "IsClose(garbagecan)": true,
+      "IsSwitchedOff(coffeemaker)": true,
+      "__decision_signature__": [
+        "Open(microwave)",
+        "RUNNING"
+      ]
+    },
+    "blackboard_updates": [
+      {
+        "tick": 1,
+        "key": "IsNear(self,microwave)",
+        "new_value": true,
+        "old_value": null,
+        "writer_node": "Walk(microwave)"
+      }
+    ],
+    "blackboard_reads": [
+      {
+        "node_name": "Open(microwave)",
+        "key": "IsNear(self,microwave)"
+      },
+      {
+        "node_name": "Open(microwave)",
+        "key": "IsLeftHandEmpty(self)"
+      },
+      {
+        "node_name": "Open(microwave)",
+        "key": "IsClose(microwave)"
+      }
+    ]
+  }
+]

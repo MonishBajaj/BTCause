@@ -1,0 +1,31 @@
+{
+  "all_yes": true,
+  "checks": {
+    "E1": "YES",
+    "E10": "YES",
+    "E11": "YES",
+    "E12": "YES",
+    "E13": "YES",
+    "E14": "YES",
+    "E15": "YES",
+    "E16": "YES",
+    "E17": "YES",
+    "E18": "YES",
+    "E19": "YES",
+    "E2": "YES",
+    "E20": "YES",
+    "E21": "YES",
+    "E22": "YES",
+    "E23": "YES",
+    "E24": "YES",
+    "E25": "YES",
+    "E3": "YES",
+    "E4": "YES",
+    "E5": "YES",
+    "E6": "YES",
+    "E7": "YES",
+    "E8": "YES",
+    "E9": "YES"
+  },
+  "verdict": "E5_E2E_SYNTHESIS_READY_FOR_PAPER_INTEGRATION"
+}

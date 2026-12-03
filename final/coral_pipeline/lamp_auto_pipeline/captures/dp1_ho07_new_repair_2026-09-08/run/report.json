@@ -1,0 +1,649 @@
+{
+  "input": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace_outputs/final_holdout/scenarios/HO07/faulty/HO07_faulty.json",
+  "out_dir": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/dp1_ho07_new_repair_2026-09-08/run",
+  "status": "STOPPED",
+  "pybullet_capture": {
+    "gui": true,
+    "start_hold_seconds": 3.0,
+    "final_hold_seconds": 3.0
+  },
+  "contract_coverage": {
+    "passed": true,
+    "node_count": 10,
+    "semantic_contract_count": 6,
+    "structural_semantics_count": 4,
+    "covered_semantic_nodes": [
+      "target: is_placed_to(lampshade, lampbulb)",
+      "target: hold(outwardgripper, lampshade)",
+      "precondition: is_empty(outwardgripper)",
+      "precondition: hold(left_hand, outwardgripper)",
+      "action: pick_up(left_hand, outwardgripper, lampshade)",
+      "action: place(left_hand, outwardgripper, lampshade, lampbulb)"
+    ],
+    "covered_structural_nodes": [
+      "selector: place(left_hand, outwardgripper, lampshade, lampbulb)",
+      "sequence: place(left_hand, outwardgripper, lampshade, lampbulb)",
+      "selector: pick_up(left_hand, outwardgripper, lampshade)",
+      "sequence: pick_up(left_hand, outwardgripper, lampshade)"
+    ],
+    "uncovered_nodes": []
+  },
+  "symbolic_execution": {
+    "result": "failure",
+    "summary": "Behavior tree tick returns failure. The reason could be: A condition failed and an action to satisfy it is not present; An action node failed and no alternative is available; the node is against the definition in domain knowledge; The tree is not well-structured.",
+    "final_node": {
+      "summary": "a precondition is the left_hand is holding outwardgripper",
+      "identifier": 3,
+      "name": "precondition: hold(left_hand, outwardgripper)",
+      "conditions": [
+        {
+          "object_name": "left_hand",
+          "property_name": "hold",
+          "property_value": "outwardgripper",
+          "status": true
+        }
+      ]
+    },
+    "world_state": {
+      "objects": [
+        {
+          "name": "clampgripper",
+          "properties": [
+            "is_empty"
+          ]
+        },
+        {
+          "name": "parallelgripper",
+          "properties": [
+            "is_empty"
+          ]
+        },
+        {
+          "name": "inwardgripper",
+          "properties": [
+            "is_empty"
+          ]
+        },
+        {
+          "name": "outwardgripper",
+          "properties": [
+            "is_empty"
+          ]
+        },
+        {
+          "name": "defaultgripper",
+          "properties": [
+            "is_empty"
+          ]
+        },
+        {
+          "name": "lampbase",
+          "properties": []
+        },
+        {
+          "name": "lampshade",
+          "properties": []
+        },
+        {
+          "name": "lampbulb",
+          "properties": []
+        },
+        {
+          "name": "cube",
+          "properties": []
+        },
+        {
+          "name": "designring",
+          "properties": []
+        },
+        {
+          "name": "left_hand",
+          "properties": []
+        }
+      ],
+      "constraints": [
+        {
+          "source": "lampbulb",
+          "name": "can_screw_to",
+          "target": "lampbase"
+        },
+        {
+          "source": "outwardgripper",
+          "name": "can_manipulate",
+          "target": "lampshade"
+        },
+        {
+          "source": "lampshade",
+          "name": "can_place_to",
+          "target": "lampbulb"
+        },
+        {
+          "source": "clampgripper",
+          "name": "can_manipulate",
+          "target": "lampbulb"
+        }
+      ],
+      "relations": [
+        {
+          "source": "left_hand",
+          "name": "hold",
+          "target": "inwardgripper"
+        },
+        {
+          "source": "lampbulb",
+          "name": "is_screwed_to",
+          "target": "lampbase"
+        }
+      ]
+    }
+  },
+  "diagnosis": {
+    "diagnosis_id": "k1:lamp_auto_pipeline",
+    "trace_run_id": "coral_pipeline/lamp_auto_pipeline/captures/dp1_ho07_new_repair_2026-09-08/run/btcause",
+    "final_status": "CONFIRMED",
+    "confirmed_root_cause": {
+      "hypothesis_id": "H8:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "cause_type": "BT_STRUCTURE",
+      "subject": "change_tool",
+      "implicated_node": null,
+      "implicated_state": null,
+      "observed_value": "Present(change_tool)=FALSE",
+      "counterfactual_value": "Present(change_tool)=TRUE",
+      "binding": {
+        "hand": "left_hand",
+        "tool2": "outwardgripper",
+        "tool1": "inwardgripper"
+      },
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, outwardgripper):pick_up:hold(left_hand, outwardgripper):0"
+      ],
+      "causal_status": "CONFIRMED",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "INSERT_BEHAVIOR",
+      "validated_intervention_payload": {},
+      "repairability": "DIRECTLY_REPAIRABLE",
+      "evidence_summary": "confidence=REPLAY_CONFIRMED; validation_class=EXECUTABLE_REPLAY_CONFIRMED; execution_validation=CONFIRMED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "MULTI_STEP_CONTRACT_SIMULATION"
+      ],
+      "cause_id": "semantic:H8:MISSING_BEHAVIOR_CANDIDATE",
+      "display": "Present(change_tool)=FALSE",
+      "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+      "execution_validation": "CONFIRMED",
+      "selection_eligibility": "ELIGIBLE",
+      "actual_proposition": "Present(change_tool)=FALSE",
+      "counterfactual_repair": "Present(change_tool)=TRUE"
+    },
+    "possible_root_causes": [
+      {
+        "hypothesis_id": "H3:REACHABILITY_CANDIDATE",
+        "hypothesis_type": "REACHABILITY_CANDIDATE",
+        "cause_type": null,
+        "subject": "pick_up",
+        "implicated_node": null,
+        "implicated_state": null,
+        "observed_value": null,
+        "counterfactual_value": null,
+        "binding": {
+          "tool": "left_hand",
+          "part": "outwardgripper"
+        },
+        "producer": null,
+        "consumer": null,
+        "supporting_gap_ids": [
+          "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+          "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, outwardgripper):pick_up:hold(left_hand, outwardgripper):0"
+        ],
+        "causal_status": "INCONCLUSIVE",
+        "btrace_causal_status": null,
+        "guidance_reason": null,
+        "validated_intervention_kind": "REACHABILITY_REPAIR",
+        "validated_intervention_payload": {},
+        "repairability": "REPAIR_HINT_ONLY",
+        "evidence_summary": "ac_status=INCONCLUSIVE; hyp=UNTESTED",
+        "limitations": [],
+        "provenance": [
+          "BTRACE_DIAGNOSIS",
+          "SEMANTIC_HYPOTHESIS"
+        ],
+        "cause_id": "hypothesis:H3:REACHABILITY_CANDIDATE",
+        "display": "REACHABILITY_CANDIDATE(pick_up)",
+        "replay_status": null,
+        "execution_validation": null,
+        "selection_eligibility": null,
+        "actual_proposition": null,
+        "counterfactual_repair": null
+      },
+      {
+        "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "cause_type": null,
+        "subject": "detach",
+        "implicated_node": null,
+        "implicated_state": null,
+        "observed_value": null,
+        "counterfactual_value": null,
+        "binding": {
+          "tool": "left_hand",
+          "part1": "outwardgripper"
+        },
+        "producer": null,
+        "consumer": null,
+        "supporting_gap_ids": [
+          "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+          "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, outwardgripper):pick_up:hold(left_hand, outwardgripper):0"
+        ],
+        "causal_status": "INCONCLUSIVE",
+        "btrace_causal_status": null,
+        "guidance_reason": null,
+        "validated_intervention_kind": "INSERT_BEHAVIOR",
+        "validated_intervention_payload": {},
+        "repairability": "DIRECTLY_REPAIRABLE",
+        "evidence_summary": "ac_status=INCONCLUSIVE; hyp=UNTESTED",
+        "limitations": [],
+        "provenance": [
+          "BTRACE_DIAGNOSIS",
+          "SEMANTIC_HYPOTHESIS"
+        ],
+        "cause_id": "hypothesis:H4:MISSING_BEHAVIOR_CANDIDATE",
+        "display": "MISSING_BEHAVIOR_CANDIDATE(detach)",
+        "replay_status": null,
+        "execution_validation": null,
+        "selection_eligibility": null,
+        "actual_proposition": null,
+        "counterfactual_repair": null
+      },
+      {
+        "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "cause_type": null,
+        "subject": "pull",
+        "implicated_node": null,
+        "implicated_state": null,
+        "observed_value": null,
+        "counterfactual_value": null,
+        "binding": {
+          "tool": "left_hand",
+          "part1": "outwardgripper"
+        },
+        "producer": null,
+        "consumer": null,
+        "supporting_gap_ids": [
+          "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+          "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, outwardgripper):pick_up:hold(left_hand, outwardgripper):0"
+        ],
+        "causal_status": "INCONCLUSIVE",
+        "btrace_causal_status": null,
+        "guidance_reason": null,
+        "validated_intervention_kind": "INSERT_BEHAVIOR",
+        "validated_intervention_payload": {},
+        "repairability": "DIRECTLY_REPAIRABLE",
+        "evidence_summary": "ac_status=INCONCLUSIVE; hyp=UNTESTED",
+        "limitations": [],
+        "provenance": [
+          "BTRACE_DIAGNOSIS",
+          "SEMANTIC_HYPOTHESIS"
+        ],
+        "cause_id": "hypothesis:H5:MISSING_BEHAVIOR_CANDIDATE",
+        "display": "MISSING_BEHAVIOR_CANDIDATE(pull)",
+        "replay_status": null,
+        "execution_validation": null,
+        "selection_eligibility": null,
+        "actual_proposition": null,
+        "counterfactual_repair": null
+      },
+      {
+        "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "cause_type": null,
+        "subject": "unscrew",
+        "implicated_node": null,
+        "implicated_state": null,
+        "observed_value": null,
+        "counterfactual_value": null,
+        "binding": {
+          "tool": "left_hand",
+          "part1": "outwardgripper"
+        },
+        "producer": null,
+        "consumer": null,
+        "supporting_gap_ids": [
+          "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+          "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, outwardgripper):pick_up:hold(left_hand, outwardgripper):0"
+        ],
+        "causal_status": "INCONCLUSIVE",
+        "btrace_causal_status": null,
+        "guidance_reason": null,
+        "validated_intervention_kind": "INSERT_BEHAVIOR",
+        "validated_intervention_payload": {},
+        "repairability": "DIRECTLY_REPAIRABLE",
+        "evidence_summary": "ac_status=INCONCLUSIVE; hyp=UNTESTED",
+        "limitations": [],
+        "provenance": [
+          "BTRACE_DIAGNOSIS",
+          "SEMANTIC_HYPOTHESIS"
+        ],
+        "cause_id": "hypothesis:H6:MISSING_BEHAVIOR_CANDIDATE",
+        "display": "MISSING_BEHAVIOR_CANDIDATE(unscrew)",
+        "replay_status": null,
+        "execution_validation": null,
+        "selection_eligibility": null,
+        "actual_proposition": null,
+        "counterfactual_repair": null
+      },
+      {
+        "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+        "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+        "cause_type": null,
+        "subject": "hold(left_hand, outwardgripper)",
+        "implicated_node": null,
+        "implicated_state": "hold(left_hand, outwardgripper)",
+        "observed_value": null,
+        "counterfactual_value": null,
+        "binding": {},
+        "producer": null,
+        "consumer": null,
+        "supporting_gap_ids": [
+          "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+          "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0"
+        ],
+        "causal_status": "POSSIBLE",
+        "btrace_causal_status": null,
+        "guidance_reason": null,
+        "validated_intervention_kind": "STATE_INITIALIZATION_REPAIR",
+        "validated_intervention_payload": {},
+        "repairability": "REPAIR_HINT_ONLY",
+        "evidence_summary": "ac_status=ACTUAL_CAUSE; hyp=UNTESTED",
+        "limitations": [],
+        "provenance": [
+          "BTRACE_DIAGNOSIS",
+          "SEMANTIC_HYPOTHESIS"
+        ],
+        "cause_id": "hypothesis:H1:STATE_REQUIREMENT_FAILURE",
+        "display": "STATE_REQUIREMENT_FAILURE(hold(left_hand, outwardgripper))",
+        "replay_status": null,
+        "execution_validation": null,
+        "selection_eligibility": null,
+        "actual_proposition": null,
+        "counterfactual_repair": null
+      },
+      {
+        "hypothesis_id": "H8:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "cause_type": null,
+        "subject": "change_tool",
+        "implicated_node": null,
+        "implicated_state": null,
+        "observed_value": null,
+        "counterfactual_value": null,
+        "binding": {
+          "hand": "left_hand",
+          "tool2": "outwardgripper",
+          "tool1": "inwardgripper"
+        },
+        "producer": null,
+        "consumer": null,
+        "supporting_gap_ids": [
+          "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+          "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, outwardgripper):pick_up:hold(left_hand, outwardgripper):0"
+        ],
+        "causal_status": "POSSIBLE",
+        "btrace_causal_status": null,
+        "guidance_reason": null,
+        "validated_intervention_kind": "INSERT_BEHAVIOR",
+        "validated_intervention_payload": {},
+        "repairability": "DIRECTLY_REPAIRABLE",
+        "evidence_summary": "ac_status=ACTUAL_CAUSE; hyp=UNTESTED",
+        "limitations": [],
+        "provenance": [
+          "BTRACE_DIAGNOSIS",
+          "SEMANTIC_HYPOTHESIS"
+        ],
+        "cause_id": "hypothesis:H8:MISSING_BEHAVIOR_CANDIDATE",
+        "display": "MISSING_BEHAVIOR_CANDIDATE(change_tool)",
+        "replay_status": null,
+        "execution_validation": null,
+        "selection_eligibility": null,
+        "actual_proposition": null,
+        "counterfactual_repair": null
+      }
+    ],
+    "excluded_root_causes": [],
+    "failed_execution_node": {
+      "name": "precondition: hold(left_hand, outwardgripper)",
+      "identifier": 3,
+      "node_type": "precondition",
+      "status": null,
+      "summary": "a precondition is the left_hand is holding outwardgripper",
+      "tick": null,
+      "structural_path": null,
+      "raw": {
+        "summary": "a precondition is the left_hand is holding outwardgripper",
+        "identifier": 3,
+        "name": "precondition: hold(left_hand, outwardgripper)",
+        "conditions": [
+          {
+            "object_name": "left_hand",
+            "property_name": "hold",
+            "property_value": "outwardgripper",
+            "status": true
+          }
+        ]
+      },
+      "provenance": "RUNTIME_EXECUTION"
+    },
+    "limitations": [],
+    "provenance": [
+      "BTRACE_DIAGNOSIS",
+      "K1_ADAPTER"
+    ],
+    "schema_version": "k1.1.0",
+    "primary_root_cause_v2": "semantic:H8:MISSING_BEHAVIOR_CANDIDATE",
+    "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+    "causal_guidance_available": true,
+    "metadata": {
+      "scenario_id": "lamp_auto_pipeline",
+      "cause_type": "BT_STRUCTURE",
+      "note": "failed_execution_node is RUNTIME_EXECUTION context only; causal authority is confirmed_root_cause / possible_root_causes."
+    },
+    "structural_interventions": [
+      {
+        "hypothesis_id": "H8:MISSING_BEHAVIOR_CANDIDATE",
+        "intervention_kind": "INSERT_BEHAVIOR",
+        "causal_status": "CONFIRMED",
+        "schema_version": "p8.1.0",
+        "provenance": {
+          "replay_validated": true,
+          "oracle_accessed": false,
+          "validation_source": "executable_replay",
+          "confidence_class": "CONFIRMED"
+        },
+        "subject": "change_tool",
+        "binding": {
+          "hand": "left_hand",
+          "tool2": "outwardgripper",
+          "tool1": "inwardgripper"
+        },
+        "structural_target": {
+          "parent_name": "sequence: pick_up(left_hand, outwardgripper, lampshade)",
+          "child_index": 1,
+          "insertion_before": "precondition: hold(left_hand, outwardgripper)"
+        }
+      },
+      {
+        "hypothesis_id": "H3:REACHABILITY_CANDIDATE",
+        "intervention_kind": "REACHABILITY_REPAIR",
+        "causal_status": "INCONCLUSIVE",
+        "schema_version": "p8.1.0",
+        "provenance": {
+          "replay_validated": false,
+          "oracle_accessed": false,
+          "confidence_class": "UNCONFIRMED"
+        },
+        "subject": "pick_up",
+        "binding": {
+          "tool": "left_hand",
+          "part": "outwardgripper"
+        }
+      },
+      {
+        "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "intervention_kind": "INSERT_BEHAVIOR",
+        "causal_status": "INCONCLUSIVE",
+        "schema_version": "p8.1.0",
+        "provenance": {
+          "replay_validated": false,
+          "oracle_accessed": false,
+          "validation_source": "escalation_validation",
+          "confidence_class": "UNCONFIRMED"
+        },
+        "subject": "detach",
+        "binding": {
+          "tool": "left_hand",
+          "part1": "outwardgripper"
+        }
+      },
+      {
+        "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "intervention_kind": "INSERT_BEHAVIOR",
+        "causal_status": "INCONCLUSIVE",
+        "schema_version": "p8.1.0",
+        "provenance": {
+          "replay_validated": false,
+          "oracle_accessed": false,
+          "validation_source": "escalation_validation",
+          "confidence_class": "UNCONFIRMED"
+        },
+        "subject": "pull",
+        "binding": {
+          "tool": "left_hand",
+          "part1": "outwardgripper"
+        }
+      },
+      {
+        "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+        "intervention_kind": "INSERT_BEHAVIOR",
+        "causal_status": "INCONCLUSIVE",
+        "schema_version": "p8.1.0",
+        "provenance": {
+          "replay_validated": false,
+          "oracle_accessed": false,
+          "validation_source": "escalation_validation",
+          "confidence_class": "UNCONFIRMED"
+        },
+        "subject": "unscrew",
+        "binding": {
+          "tool": "left_hand",
+          "part1": "outwardgripper"
+        }
+      },
+      {
+        "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+        "intervention_kind": "STATE_INITIALIZATION_REPAIR",
+        "causal_status": "POSSIBLE",
+        "schema_version": "p8.1.0",
+        "provenance": {
+          "replay_validated": true,
+          "oracle_accessed": false,
+          "validation_source": "executable_replay",
+          "confidence_class": "UNCONFIRMED"
+        },
+        "subject": "hold(left_hand, outwardgripper)"
+      }
+    ]
+  },
+  "kios_repair": {
+    "status": "REPAIR_GENERATED",
+    "repair_run_id": "8e6ae35519e84c09924bb3183a9e85bb",
+    "metadata": {
+      "diagnosis_id": "k1:lamp_auto_pipeline",
+      "final_status": "CONFIRMED",
+      "guidance_status": "CONFIRMED",
+      "forwarded_hypothesis_ids": [
+        "H8:MISSING_BEHAVIOR_CANDIDATE"
+      ],
+      "causal_statuses": {
+        "H8:MISSING_BEHAVIOR_CANDIDATE": "CONFIRMED"
+      },
+      "intervention_types": {
+        "H8:MISSING_BEHAVIOR_CANDIDATE": "INSERT_BEHAVIOR"
+      },
+      "excluded_count": 0,
+      "repair_mode": "BTRACE_ASSISTED_KIOS",
+      "prompt_fingerprint": "4ab1b0d19dc6c1986d7882a1b601f04bb2c1088ef27f8976a601ad7c890efad2"
+    }
+  },
+  "stop": {
+    "stage": "action_support",
+    "message": "PyBullet execution refused: action: pick_up(left_hand, outwardgripper, lampshade): binding/object tuple is not end-to-end confirmed; action: place(left_hand, outwardgripper, lampshade, lampbulb): action is not in confirmed PyBullet set; action: screw(left_hand, outwardgripper, lampbulb, lampbase): binding/object tuple is not end-to-end confirmed",
+    "details": {
+      "passed": false,
+      "supported_actions": [],
+      "rejected_actions": [
+        {
+          "name": "action: pick_up(left_hand, outwardgripper, lampshade)",
+          "reason": "binding/object tuple is not end-to-end confirmed",
+          "expected_args": [
+            "left_hand",
+            "clampgripper",
+            "lampbulb"
+          ],
+          "actual_args": [
+            "left_hand",
+            "outwardgripper",
+            "lampshade"
+          ]
+        },
+        {
+          "name": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+          "reason": "action is not in confirmed PyBullet set",
+          "confirmed_actions": [
+            "change_tool",
+            "pick_up",
+            "screw"
+          ]
+        },
+        {
+          "name": "action: screw(left_hand, outwardgripper, lampbulb, lampbase)",
+          "reason": "binding/object tuple is not end-to-end confirmed",
+          "expected_args": [
+            "left_hand",
+            "clampgripper",
+            "lampbulb",
+            "lampbase"
+          ],
+          "actual_args": [
+            "left_hand",
+            "outwardgripper",
+            "lampbulb",
+            "lampbase"
+          ]
+        }
+      ],
+      "confirmed_physical_objects": [
+        "lampbase",
+        "lampbulb"
+      ],
+      "confirmed_tools": [
+        "clampgripper",
+        "defaultgripper"
+      ]
+    }
+  }
+}

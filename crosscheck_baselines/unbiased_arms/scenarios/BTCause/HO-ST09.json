@@ -1,0 +1,152 @@
+{
+  "abstain": false,
+  "diagnosis_id": "H1:CONTROL_FLOW_SUBSTITUTION_CANDIDATE",
+  "diagnosis_scored": {
+    "cause_type": "BT_CONTROL_FLOW",
+    "primary_root_cause": {
+      "actual_proposition": "ControlFlowType(sequence: change_tool(left_hand, outwardgripper, clampgripper))=Sequence",
+      "ancestry": [],
+      "causal_position": "UPSTREAM",
+      "cause_id": "semantic:H1:CONTROL_FLOW_SUBSTITUTION_CANDIDATE",
+      "cause_type": "BT_CONTROL_FLOW",
+      "confidence": "INCONCLUSIVE",
+      "counterfactual_repair": "ControlFlowType(sequence: change_tool(left_hand, outwardgripper, clampgripper))=Fallback",
+      "descendants": [],
+      "display": "ControlFlowType(sequence: change_tool(left_hand, outwardgripper, clampgripper))=Sequence",
+      "execution_validation": "NOT_ATTEMPTED",
+      "member_cause_ids": [
+        "semantic:H1:CONTROL_FLOW_SUBSTITUTION_CANDIDATE"
+      ],
+      "metadata": {
+        "bt_path": [
+          1,
+          0
+        ],
+        "causal_disambiguation": {
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "causal_correspondence": "NONE",
+          "cause_id": "semantic:H1:CONTROL_FLOW_SUBSTITUTION_CANDIDATE",
+          "hypothesis_id": "H1:CONTROL_FLOW_SUBSTITUTION_CANDIDATE",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "intervention_target_correspondence": "DIRECT",
+          "metadata": {},
+          "peer_abnormality_persists": false,
+          "projection_relationship": "INDEPENDENT",
+          "replay_evidence": {
+            "intervention_kind": "REPLACE_CONTROL_NODE",
+            "replay_outcome": "SUCCESS",
+            "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN"
+          },
+          "root_authority": "NONE",
+          "self_abnormality_removed": null,
+          "stronger_peer_persists": false,
+          "trace_evidence": [
+            "provenance=TRACE"
+          ]
+        },
+        "hypothesis_id": "H1:CONTROL_FLOW_SUBSTITUTION_CANDIDATE",
+        "legacy_source": false,
+        "node_id": "bt:/1/0",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "semantic_source": true,
+        "subject": "sequence: change_tool(left_hand, outwardgripper, clampgripper)",
+        "subject_observed": "sequence: change_tool(left_hand, outwardgripper, clampgripper)"
+      },
+      "minimality": "singleton",
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "responsibility": 1.0,
+      "selection_eligibility": "ELIGIBLE",
+      "validation_class": "UNRESOLVED",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "why_it_matters": "Control-flow/ordering prevents a necessary producer from enabling a consumer."
+    },
+    "primary_root_cause_v2": "semantic:H1:CONTROL_FLOW_SUBSTITUTION_CANDIDATE",
+    "primary_root_cause_v2_display": "ControlFlowType(sequence: change_tool(left_hand, outwardgripper, clampgripper))=Sequence"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "planted substring of reported",
+    "mapping": "norm(reported)='controlflowtype(sequence: change_tool(left_hand, outwardgripper, clampgripper))=sequence' vs norm(planted)='change_tool(left_hand, outwardgripper, clampgripper)'",
+    "named_a_cause": true,
+    "planted": "selector: change_tool(left_hand, outwardgripper, clampgripper)",
+    "reported": "ControlFlowType(sequence: change_tool(left_hand, outwardgripper, clampgripper))=Sequence",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "planted substring of reported"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "ControlFlowType(sequence: change_tool(left_hand, outwardgripper, clampgripper))=Sequence",
+    "metadata": {
+      "bt_path": [
+        1,
+        0
+      ],
+      "causal_disambiguation": {
+        "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+        "causal_correspondence": "NONE",
+        "cause_id": "semantic:H1:CONTROL_FLOW_SUBSTITUTION_CANDIDATE",
+        "hypothesis_id": "H1:CONTROL_FLOW_SUBSTITUTION_CANDIDATE",
+        "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+        "intervention_target_correspondence": "DIRECT",
+        "metadata": {},
+        "peer_abnormality_persists": false,
+        "projection_relationship": "INDEPENDENT",
+        "replay_evidence": {
+          "intervention_kind": "REPLACE_CONTROL_NODE",
+          "replay_outcome": "SUCCESS",
+          "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN"
+        },
+        "root_authority": "NONE",
+        "self_abnormality_removed": null,
+        "stronger_peer_persists": false,
+        "trace_evidence": [
+          "provenance=TRACE"
+        ]
+      },
+      "hypothesis_id": "H1:CONTROL_FLOW_SUBSTITUTION_CANDIDATE",
+      "legacy_source": false,
+      "node_id": "bt:/1/0",
+      "node_name": null,
+      "replay_outcome": "SUCCESS",
+      "semantic_source": true,
+      "subject": "sequence: change_tool(left_hand, outwardgripper, clampgripper)",
+      "subject_observed": "sequence: change_tool(left_hand, outwardgripper, clampgripper)"
+    },
+    "node_id": "bt:/1/0|bt:/1/0/1",
+    "node_name": "ControlFlowType(sequence: change_tool(left_hand, outwardgripper, clampgripper))=Sequence"
+  },
+  "primary_root_cause_v2": "semantic:H1:CONTROL_FLOW_SUBSTITUTION_CANDIDATE",
+  "primary_root_cause_v2_display": "ControlFlowType(sequence: change_tool(left_hand, outwardgripper, clampgripper))=Sequence",
+  "scenario_id": "HO-ST09",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "control flow subject",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "control flow subject",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 0.028229,
+    "execution_s": 0.00109,
+    "load_s": 0.000309,
+    "n_llm_calls": 0,
+    "total_s": 0.029628
+  }
+}

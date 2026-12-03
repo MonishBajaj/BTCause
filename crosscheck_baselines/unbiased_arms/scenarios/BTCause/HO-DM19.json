@@ -1,0 +1,150 @@
+{
+  "abstain": false,
+  "diagnosis_id": "H7:MEMORY_RECHECK_CANDIDATE",
+  "diagnosis_scored": {
+    "cause_type": "UNKNOWN",
+    "primary_root_cause": {
+      "actual_proposition": "Memory(sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand); action: pick_up(left_hand, inwardgripper, chairnut1))=FALSE",
+      "ancestry": [],
+      "causal_position": "UPSTREAM",
+      "cause_id": "semantic:H7:MEMORY_RECHECK_CANDIDATE",
+      "cause_type": "UNKNOWN",
+      "confidence": "INCONCLUSIVE",
+      "counterfactual_repair": "Memory(sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand); action: pick_up(left_hand, inwardgripper, chairnut1))=TRUE",
+      "descendants": [],
+      "display": "Memory(sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand); action: pick_up(left_hand, inwardgripper, chairnut1))=FALSE",
+      "execution_validation": "NOT_ATTEMPTED",
+      "member_cause_ids": [
+        "semantic:H7:MEMORY_RECHECK_CANDIDATE"
+      ],
+      "metadata": {
+        "bt_path": [
+          1
+        ],
+        "causal_disambiguation": {
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "causal_correspondence": "NONE",
+          "cause_id": "semantic:H7:MEMORY_RECHECK_CANDIDATE",
+          "hypothesis_id": "H7:MEMORY_RECHECK_CANDIDATE",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "intervention_target_correspondence": "DIRECT",
+          "metadata": {},
+          "peer_abnormality_persists": false,
+          "projection_relationship": "INDEPENDENT",
+          "replay_evidence": {
+            "intervention_kind": "SET_SEQUENCE_MEMORY",
+            "replay_outcome": "SUCCESS",
+            "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN"
+          },
+          "root_authority": "NONE",
+          "self_abnormality_removed": null,
+          "stronger_peer_persists": false,
+          "trace_evidence": [
+            "provenance=TRACE"
+          ]
+        },
+        "hypothesis_id": "H7:MEMORY_RECHECK_CANDIDATE",
+        "legacy_source": false,
+        "node_id": "bt:/1",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "semantic_source": true,
+        "subject": "sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand)",
+        "subject_observed": "sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand)"
+      },
+      "minimality": "singleton",
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "responsibility": 1.0,
+      "selection_eligibility": "ELIGIBLE",
+      "validation_class": "UNRESOLVED",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "why_it_matters": "Validated admissible actual cause under the current evidence ledger."
+    },
+    "primary_root_cause_v2": "semantic:H7:MEMORY_RECHECK_CANDIDATE",
+    "primary_root_cause_v2_display": "Memory(sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand); action: pick_up(left_hand, inwardgripper, chairnut1))=FALSE"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "planted substring of reported",
+    "mapping": "norm(reported)='memory(sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand); action: pick_up(left_hand, inwardgripper, chairnut1))=false' vs norm(planted)='screw(chairnut1, chairseatbolt1, inwardgripper, left_hand)'",
+    "named_a_cause": true,
+    "planted": "sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand)",
+    "reported": "Memory(sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand); action: pick_up(left_hand, inwardgripper, chairnut1))=FALSE",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "planted substring of reported"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "Memory(sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand); action: pick_up(left_hand, inwardgripper, chairnut1))=FALSE",
+    "metadata": {
+      "bt_path": [
+        1
+      ],
+      "causal_disambiguation": {
+        "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+        "causal_correspondence": "NONE",
+        "cause_id": "semantic:H7:MEMORY_RECHECK_CANDIDATE",
+        "hypothesis_id": "H7:MEMORY_RECHECK_CANDIDATE",
+        "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+        "intervention_target_correspondence": "DIRECT",
+        "metadata": {},
+        "peer_abnormality_persists": false,
+        "projection_relationship": "INDEPENDENT",
+        "replay_evidence": {
+          "intervention_kind": "SET_SEQUENCE_MEMORY",
+          "replay_outcome": "SUCCESS",
+          "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN"
+        },
+        "root_authority": "NONE",
+        "self_abnormality_removed": null,
+        "stronger_peer_persists": false,
+        "trace_evidence": [
+          "provenance=TRACE"
+        ]
+      },
+      "hypothesis_id": "H7:MEMORY_RECHECK_CANDIDATE",
+      "legacy_source": false,
+      "node_id": "bt:/1",
+      "node_name": null,
+      "replay_outcome": "SUCCESS",
+      "semantic_source": true,
+      "subject": "sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand)",
+      "subject_observed": "sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand)"
+    },
+    "node_id": "bt:/1",
+    "node_name": "Memory(sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand); action: pick_up(left_hand, inwardgripper, chairnut1))=FALSE"
+  },
+  "primary_root_cause_v2": "semantic:H7:MEMORY_RECHECK_CANDIDATE",
+  "primary_root_cause_v2_display": "Memory(sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand); action: pick_up(left_hand, inwardgripper, chairnut1))=FALSE",
+  "scenario_id": "HO-DM19",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "memory substitution",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "memory substitution",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 0.818593,
+    "execution_s": 0.010507,
+    "load_s": 0.00066,
+    "n_llm_calls": 0,
+    "total_s": 0.82976
+  }
+}

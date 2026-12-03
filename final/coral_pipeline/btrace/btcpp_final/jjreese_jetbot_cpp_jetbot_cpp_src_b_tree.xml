@@ -1,0 +1,8 @@
+ <root main_tree_to_execute = "MainTree" >
+     <BehaviorTree ID="MainTree">
+        <Sequence name="root_sequence">
+            <Motor_Wrapper_Node name="Motor_Wrapper_Node"/>
+        </Sequence>
+     </BehaviorTree>
+ </root>
+

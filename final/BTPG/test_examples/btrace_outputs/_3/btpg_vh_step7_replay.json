@@ -1,0 +1,1038 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-14T02:21:44.484197+00:00",
+    "scenario": "btpg_virtualhome_symbolic",
+    "goal_str": "IsSwitchedOn_tv & IsSwitchedOn_computer & IsIn_cutlets_microwave & IsClose_microwave ",
+    "btml_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/tree.btml",
+    "tick_records_count": 12,
+    "llm_enabled": false,
+    "headless": true,
+    "structure_map_event_coverage": {
+      "matched_node_events": 11,
+      "total_node_events": 12,
+      "ratio": 0.9166666666666666,
+      "unique_missing_names": 1
+    },
+    "phase4b_fault": {
+      "fault_type": "remove_predicate",
+      "tick": 3,
+      "predicate": "IsOpen(fridge)",
+      "scenario_name": "vh_remove_isopen_fridge"
+    },
+    "phase4b_fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isopen_fridge.json",
+    "phase4b_fault_application": {
+      "fault_applied": false,
+      "fault_application_tick": 3,
+      "fault_effect": "no_op_missing_predicate",
+      "fault_message": "Predicate 'IsOpen(fridge)' not present in symbolic state after transition 3; remove_predicate had no effect."
+    }
+  },
+  "tree_structure": [
+    {
+      "name": "IsClose(microwave) & IsIn(cutlets,microwave) & IsSwitchedOn(computer) & IsSwitchedOn(tv)",
+      "parent": null,
+      "type": "Condition",
+      "depth": 0,
+      "child_index": 0
+    },
+    {
+      "name": "Sequence",
+      "parent": null,
+      "type": "Sequence",
+      "depth": 2,
+      "child_index": 0
+    },
+    {
+      "name": "IsLeftHandEmpty(self)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 0
+    },
+    {
+      "name": "IsNear(self,microwave)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 0
+    },
+    {
+      "name": "IsSwitchedOn(microwave)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 0
+    },
+    {
+      "name": "IsSwitchedOn(tv)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 0
+    },
+    {
+      "name": "Close(microwave)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "IsLeftHolding(self,cutlets)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "IsNear(self,computer)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "IsOpen(microwave)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "IsSwitchedOff(tv)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "LeftGrab(cutlets)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "LeftPutIn(cutlets,microwave)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "Open(microwave)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "RightGrab(cutlets)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "RightPutIn(cutlets,microwave)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "SwitchOff(computer)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "SwitchOff(microwave)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "SwitchOff(tv)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "SwitchOn(computer)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "SwitchOn(microwave)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "SwitchOn(tv)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "Walk(computer)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "Walk(cutlets)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "Walk(microwave)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "Walk(tv)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    },
+    {
+      "name": "IsRightHolding(self,cutlets)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 2
+    },
+    {
+      "name": "IsSwitchedOff(computer)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 2
+    },
+    {
+      "name": "IsClose(microwave)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 3
+    },
+    {
+      "name": "IsNear(self,cutlets)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 4
+    },
+    {
+      "name": "IsStanding(self)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 4
+    },
+    {
+      "name": "IsIn(cutlets,microwave)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 5
+    },
+    {
+      "name": "IsNear(self,tv)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 5
+    },
+    {
+      "name": "IsSwitchedOn(computer)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 5
+    },
+    {
+      "name": "IsRightHandEmpty(self)",
+      "parent": "Sequence",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 6
+    }
+  ],
+  "frames": [
+    {
+      "tick": 0,
+      "nodes": {
+        "Walk(microwave)": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [
+        {
+          "node_name": "Walk(microwave)",
+          "key": "IsStanding(self)"
+        }
+      ],
+      "blackboard_state": {
+        "IsSwitchedOff(stove)": true,
+        "IsClose(fridge)": true,
+        "IsSwitchedOff(tv)": true,
+        "IsClose(microwave)": true,
+        "IsClose(dishwasher)": true,
+        "IsClose(stove)": true,
+        "IsSwitchedOff(microwave)": true,
+        "IsClose(garbagecan)": true,
+        "IsSwitchedOff(tablelamp)": true,
+        "IsLeftHandEmpty(self)": true,
+        "IsSwitchedOff(lightswitch)": true,
+        "IsSwitchedOff(dishwasher)": true,
+        "IsSwitchedOff(faucet)": true,
+        "IsSwitchedOff(toaster)": true,
+        "IsSwitchedOff(computer)": true,
+        "IsStanding(self)": true,
+        "IsSwitchedOff(coffeemaker)": true,
+        "IsClose(cabinet)": true,
+        "IsRightHandEmpty(self)": true,
+        "IsClose(kitchencabinet)": true,
+        "__decision_signature__": [
+          "Walk(microwave)",
+          "RUNNING"
+        ]
+      }
+    },
+    {
+      "tick": 1,
+      "nodes": {
+        "Open(microwave)": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 1,
+          "key": "IsNear(self,microwave)",
+          "new_value": true,
+          "old_value": null,
+          "writer_node": "Walk(microwave)"
+        }
+      ],
+      "blackboard_reads": [
+        {
+          "node_name": "Open(microwave)",
+          "key": "IsClose(microwave)"
+        },
+        {
+          "node_name": "Open(microwave)",
+          "key": "IsLeftHandEmpty(self)"
+        },
+        {
+          "node_name": "Open(microwave)",
+          "key": "IsNear(self,microwave)"
+        }
+      ],
+      "blackboard_state": {
+        "IsSwitchedOff(stove)": true,
+        "IsNear(self,microwave)": true,
+        "IsClose(fridge)": true,
+        "IsSwitchedOff(tv)": true,
+        "IsClose(microwave)": true,
+        "IsClose(dishwasher)": true,
+        "IsClose(stove)": true,
+        "IsSwitchedOff(microwave)": true,
+        "IsSwitchedOff(tablelamp)": true,
+        "IsClose(garbagecan)": true,
+        "IsLeftHandEmpty(self)": true,
+        "IsSwitchedOff(dishwasher)": true,
+        "IsSwitchedOff(lightswitch)": true,
+        "IsSwitchedOff(faucet)": true,
+        "IsSwitchedOff(toaster)": true,
+        "IsSwitchedOff(computer)": true,
+        "IsStanding(self)": true,
+        "IsSwitchedOff(coffeemaker)": true,
+        "IsClose(cabinet)": true,
+        "IsRightHandEmpty(self)": true,
+        "IsClose(kitchencabinet)": true,
+        "__decision_signature__": [
+          "Open(microwave)",
+          "RUNNING"
+        ]
+      }
+    },
+    {
+      "tick": 2,
+      "nodes": {
+        "Walk(cutlets)": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 2,
+          "key": "IsOpen(microwave)",
+          "new_value": true,
+          "old_value": null,
+          "writer_node": "Open(microwave)"
+        },
+        {
+          "tick": 2,
+          "key": "IsClose(microwave)",
+          "new_value": null,
+          "old_value": true,
+          "writer_node": "Open(microwave)"
+        }
+      ],
+      "blackboard_reads": [
+        {
+          "node_name": "Walk(cutlets)",
+          "key": "IsStanding(self)"
+        }
+      ],
+      "blackboard_state": {
+        "IsSwitchedOff(stove)": true,
+        "IsNear(self,microwave)": true,
+        "IsClose(fridge)": true,
+        "IsSwitchedOff(tv)": true,
+        "IsClose(dishwasher)": true,
+        "IsClose(stove)": true,
+        "IsSwitchedOff(microwave)": true,
+        "IsSwitchedOff(tablelamp)": true,
+        "IsClose(garbagecan)": true,
+        "IsLeftHandEmpty(self)": true,
+        "IsSwitchedOff(dishwasher)": true,
+        "IsSwitchedOff(lightswitch)": true,
+        "IsOpen(microwave)": true,
+        "IsSwitchedOff(faucet)": true,
+        "IsSwitchedOff(toaster)": true,
+        "IsSwitchedOff(computer)": true,
+        "IsStanding(self)": true,
+        "IsSwitchedOff(coffeemaker)": true,
+        "IsClose(cabinet)": true,
+        "IsRightHandEmpty(self)": true,
+        "IsClose(kitchencabinet)": true,
+        "__decision_signature__": [
+          "Walk(cutlets)",
+          "RUNNING"
+        ]
+      }
+    },
+    {
+      "tick": 3,
+      "nodes": {
+        "LeftGrab(cutlets)": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 3,
+          "key": "IsNear(self,cutlets)",
+          "new_value": true,
+          "old_value": null,
+          "writer_node": "Walk(cutlets)"
+        },
+        {
+          "tick": 3,
+          "key": "IsNear(self,microwave)",
+          "new_value": null,
+          "old_value": true,
+          "writer_node": "Walk(cutlets)"
+        }
+      ],
+      "blackboard_reads": [
+        {
+          "node_name": "LeftGrab(cutlets)",
+          "key": "IsLeftHandEmpty(self)"
+        },
+        {
+          "node_name": "LeftGrab(cutlets)",
+          "key": "IsNear(self,cutlets)"
+        }
+      ],
+      "blackboard_state": {
+        "IsSwitchedOff(stove)": true,
+        "IsClose(fridge)": true,
+        "IsSwitchedOff(tv)": true,
+        "IsClose(dishwasher)": true,
+        "IsClose(stove)": true,
+        "IsSwitchedOff(microwave)": true,
+        "IsSwitchedOff(tablelamp)": true,
+        "IsClose(garbagecan)": true,
+        "IsLeftHandEmpty(self)": true,
+        "IsSwitchedOff(dishwasher)": true,
+        "IsSwitchedOff(lightswitch)": true,
+        "IsOpen(microwave)": true,
+        "IsSwitchedOff(faucet)": true,
+        "IsSwitchedOff(toaster)": true,
+        "IsSwitchedOff(computer)": true,
+        "IsNear(self,cutlets)": true,
+        "IsSwitchedOff(coffeemaker)": true,
+        "IsStanding(self)": true,
+        "IsClose(cabinet)": true,
+        "IsRightHandEmpty(self)": true,
+        "IsClose(kitchencabinet)": true,
+        "__decision_signature__": [
+          "LeftGrab(cutlets)",
+          "RUNNING"
+        ]
+      }
+    },
+    {
+      "tick": 4,
+      "nodes": {
+        "Walk(microwave)": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 4,
+          "key": "IsLeftHandFull(self)",
+          "new_value": true,
+          "old_value": null,
+          "writer_node": "LeftGrab(cutlets)"
+        },
+        {
+          "tick": 4,
+          "key": "IsLeftHolding(self,cutlets)",
+          "new_value": true,
+          "old_value": null,
+          "writer_node": "LeftGrab(cutlets)"
+        },
+        {
+          "tick": 4,
+          "key": "IsLeftHandEmpty(self)",
+          "new_value": null,
+          "old_value": true,
+          "writer_node": "LeftGrab(cutlets)"
+        }
+      ],
+      "blackboard_reads": [
+        {
+          "node_name": "Walk(microwave)",
+          "key": "IsStanding(self)"
+        }
+      ],
+      "blackboard_state": {
+        "IsSwitchedOff(stove)": true,
+        "IsClose(fridge)": true,
+        "IsLeftHolding(self,cutlets)": true,
+        "IsSwitchedOff(tv)": true,
+        "IsClose(dishwasher)": true,
+        "IsLeftHandFull(self)": true,
+        "IsSwitchedOff(microwave)": true,
+        "IsClose(stove)": true,
+        "IsSwitchedOff(tablelamp)": true,
+        "IsClose(garbagecan)": true,
+        "IsSwitchedOff(dishwasher)": true,
+        "IsSwitchedOff(lightswitch)": true,
+        "IsOpen(microwave)": true,
+        "IsSwitchedOff(faucet)": true,
+        "IsSwitchedOff(toaster)": true,
+        "IsSwitchedOff(computer)": true,
+        "IsNear(self,cutlets)": true,
+        "IsSwitchedOff(coffeemaker)": true,
+        "IsStanding(self)": true,
+        "IsClose(cabinet)": true,
+        "IsRightHandEmpty(self)": true,
+        "IsClose(kitchencabinet)": true,
+        "__decision_signature__": [
+          "Walk(microwave)",
+          "RUNNING"
+        ]
+      }
+    },
+    {
+      "tick": 5,
+      "nodes": {
+        "LeftPutIn(cutlets,microwave)": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 5,
+          "key": "IsNear(self,microwave)",
+          "new_value": true,
+          "old_value": null,
+          "writer_node": "Walk(microwave)"
+        },
+        {
+          "tick": 5,
+          "key": "IsNear(self,cutlets)",
+          "new_value": null,
+          "old_value": true,
+          "writer_node": "Walk(microwave)"
+        }
+      ],
+      "blackboard_reads": [
+        {
+          "node_name": "LeftPutIn(cutlets,microwave)",
+          "key": "IsOpen(microwave)"
+        },
+        {
+          "node_name": "LeftPutIn(cutlets,microwave)",
+          "key": "IsLeftHolding(self,cutlets)"
+        },
+        {
+          "node_name": "LeftPutIn(cutlets,microwave)",
+          "key": "IsNear(self,microwave)"
+        }
+      ],
+      "blackboard_state": {
+        "IsSwitchedOff(stove)": true,
+        "IsNear(self,microwave)": true,
+        "IsClose(fridge)": true,
+        "IsLeftHolding(self,cutlets)": true,
+        "IsSwitchedOff(tv)": true,
+        "IsClose(dishwasher)": true,
+        "IsLeftHandFull(self)": true,
+        "IsSwitchedOff(microwave)": true,
+        "IsClose(stove)": true,
+        "IsSwitchedOff(tablelamp)": true,
+        "IsClose(garbagecan)": true,
+        "IsSwitchedOff(dishwasher)": true,
+        "IsSwitchedOff(lightswitch)": true,
+        "IsOpen(microwave)": true,
+        "IsSwitchedOff(faucet)": true,
+        "IsSwitchedOff(toaster)": true,
+        "IsSwitchedOff(computer)": true,
+        "IsStanding(self)": true,
+        "IsSwitchedOff(coffeemaker)": true,
+        "IsClose(cabinet)": true,
+        "IsRightHandEmpty(self)": true,
+        "IsClose(kitchencabinet)": true,
+        "__decision_signature__": [
+          "LeftPutIn(cutlets,microwave)",
+          "RUNNING"
+        ]
+      }
+    },
+    {
+      "tick": 6,
+      "nodes": {
+        "Close(microwave)": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 6,
+          "key": "IsIn(cutlets,microwave)",
+          "new_value": true,
+          "old_value": null,
+          "writer_node": "LeftPutIn(cutlets,microwave)"
+        },
+        {
+          "tick": 6,
+          "key": "IsLeftHandEmpty(self)",
+          "new_value": true,
+          "old_value": null,
+          "writer_node": "LeftPutIn(cutlets,microwave)"
+        },
+        {
+          "tick": 6,
+          "key": "IsLeftHolding(self,cutlets)",
+          "new_value": null,
+          "old_value": true,
+          "writer_node": "LeftPutIn(cutlets,microwave)"
+        }
+      ],
+      "blackboard_reads": [
+        {
+          "node_name": "Close(microwave)",
+          "key": "IsLeftHandEmpty(self)"
+        },
+        {
+          "node_name": "Close(microwave)",
+          "key": "IsOpen(microwave)"
+        },
+        {
+          "node_name": "Close(microwave)",
+          "key": "IsNear(self,microwave)"
+        }
+      ],
+      "blackboard_state": {
+        "IsSwitchedOff(stove)": true,
+        "IsNear(self,microwave)": true,
+        "IsClose(fridge)": true,
+        "IsSwitchedOff(tv)": true,
+        "IsClose(dishwasher)": true,
+        "IsLeftHandFull(self)": true,
+        "IsSwitchedOff(microwave)": true,
+        "IsClose(stove)": true,
+        "IsIn(cutlets,microwave)": true,
+        "IsSwitchedOff(tablelamp)": true,
+        "IsClose(garbagecan)": true,
+        "IsLeftHandEmpty(self)": true,
+        "IsSwitchedOff(dishwasher)": true,
+        "IsSwitchedOff(lightswitch)": true,
+        "IsOpen(microwave)": true,
+        "IsSwitchedOff(faucet)": true,
+        "IsSwitchedOff(toaster)": true,
+        "IsSwitchedOff(computer)": true,
+        "IsStanding(self)": true,
+        "IsSwitchedOff(coffeemaker)": true,
+        "IsClose(cabinet)": true,
+        "IsRightHandEmpty(self)": true,
+        "IsClose(kitchencabinet)": true,
+        "__decision_signature__": [
+          "Close(microwave)",
+          "RUNNING"
+        ]
+      }
+    },
+    {
+      "tick": 7,
+      "nodes": {
+        "Walk(tv)": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 7,
+          "key": "IsClose(microwave)",
+          "new_value": true,
+          "old_value": null,
+          "writer_node": "Close(microwave)"
+        },
+        {
+          "tick": 7,
+          "key": "IsOpen(microwave)",
+          "new_value": null,
+          "old_value": true,
+          "writer_node": "Close(microwave)"
+        }
+      ],
+      "blackboard_reads": [
+        {
+          "node_name": "Walk(tv)",
+          "key": "IsStanding(self)"
+        }
+      ],
+      "blackboard_state": {
+        "IsSwitchedOff(stove)": true,
+        "IsNear(self,microwave)": true,
+        "IsClose(fridge)": true,
+        "IsSwitchedOff(tv)": true,
+        "IsClose(microwave)": true,
+        "IsClose(dishwasher)": true,
+        "IsLeftHandFull(self)": true,
+        "IsSwitchedOff(microwave)": true,
+        "IsClose(stove)": true,
+        "IsIn(cutlets,microwave)": true,
+        "IsSwitchedOff(tablelamp)": true,
+        "IsClose(garbagecan)": true,
+        "IsLeftHandEmpty(self)": true,
+        "IsSwitchedOff(dishwasher)": true,
+        "IsSwitchedOff(lightswitch)": true,
+        "IsSwitchedOff(faucet)": true,
+        "IsSwitchedOff(toaster)": true,
+        "IsSwitchedOff(computer)": true,
+        "IsStanding(self)": true,
+        "IsSwitchedOff(coffeemaker)": true,
+        "IsClose(cabinet)": true,
+        "IsRightHandEmpty(self)": true,
+        "IsClose(kitchencabinet)": true,
+        "__decision_signature__": [
+          "Walk(tv)",
+          "RUNNING"
+        ]
+      }
+    },
+    {
+      "tick": 8,
+      "nodes": {
+        "SwitchOn(tv)": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 8,
+          "key": "IsNear(self,tv)",
+          "new_value": true,
+          "old_value": null,
+          "writer_node": "Walk(tv)"
+        },
+        {
+          "tick": 8,
+          "key": "IsNear(self,microwave)",
+          "new_value": null,
+          "old_value": true,
+          "writer_node": "Walk(tv)"
+        }
+      ],
+      "blackboard_reads": [
+        {
+          "node_name": "SwitchOn(tv)",
+          "key": "IsLeftHandEmpty(self)"
+        },
+        {
+          "node_name": "SwitchOn(tv)",
+          "key": "IsNear(self,tv)"
+        },
+        {
+          "node_name": "SwitchOn(tv)",
+          "key": "IsSwitchedOff(tv)"
+        }
+      ],
+      "blackboard_state": {
+        "IsSwitchedOff(stove)": true,
+        "IsClose(fridge)": true,
+        "IsSwitchedOff(tv)": true,
+        "IsClose(microwave)": true,
+        "IsClose(dishwasher)": true,
+        "IsLeftHandFull(self)": true,
+        "IsSwitchedOff(microwave)": true,
+        "IsClose(stove)": true,
+        "IsIn(cutlets,microwave)": true,
+        "IsSwitchedOff(tablelamp)": true,
+        "IsClose(garbagecan)": true,
+        "IsLeftHandEmpty(self)": true,
+        "IsSwitchedOff(dishwasher)": true,
+        "IsSwitchedOff(lightswitch)": true,
+        "IsSwitchedOff(faucet)": true,
+        "IsSwitchedOff(toaster)": true,
+        "IsSwitchedOff(computer)": true,
+        "IsStanding(self)": true,
+        "IsSwitchedOff(coffeemaker)": true,
+        "IsNear(self,tv)": true,
+        "IsClose(cabinet)": true,
+        "IsRightHandEmpty(self)": true,
+        "IsClose(kitchencabinet)": true,
+        "__decision_signature__": [
+          "SwitchOn(tv)",
+          "RUNNING"
+        ]
+      }
+    },
+    {
+      "tick": 9,
+      "nodes": {
+        "Walk(computer)": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 9,
+          "key": "IsSwitchedOn(tv)",
+          "new_value": true,
+          "old_value": null,
+          "writer_node": "SwitchOn(tv)"
+        },
+        {
+          "tick": 9,
+          "key": "IsSwitchedOff(tv)",
+          "new_value": null,
+          "old_value": true,
+          "writer_node": "SwitchOn(tv)"
+        }
+      ],
+      "blackboard_reads": [
+        {
+          "node_name": "Walk(computer)",
+          "key": "IsStanding(self)"
+        }
+      ],
+      "blackboard_state": {
+        "IsSwitchedOff(stove)": true,
+        "IsClose(fridge)": true,
+        "IsClose(microwave)": true,
+        "IsClose(dishwasher)": true,
+        "IsLeftHandFull(self)": true,
+        "IsSwitchedOff(microwave)": true,
+        "IsClose(stove)": true,
+        "IsIn(cutlets,microwave)": true,
+        "IsSwitchedOn(tv)": true,
+        "IsSwitchedOff(tablelamp)": true,
+        "IsClose(garbagecan)": true,
+        "IsLeftHandEmpty(self)": true,
+        "IsSwitchedOff(dishwasher)": true,
+        "IsSwitchedOff(lightswitch)": true,
+        "IsSwitchedOff(faucet)": true,
+        "IsSwitchedOff(toaster)": true,
+        "IsSwitchedOff(computer)": true,
+        "IsStanding(self)": true,
+        "IsSwitchedOff(coffeemaker)": true,
+        "IsNear(self,tv)": true,
+        "IsClose(cabinet)": true,
+        "IsRightHandEmpty(self)": true,
+        "IsClose(kitchencabinet)": true,
+        "__decision_signature__": [
+          "Walk(computer)",
+          "RUNNING"
+        ]
+      }
+    },
+    {
+      "tick": 10,
+      "nodes": {
+        "SwitchOn(computer)": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 10,
+          "key": "IsNear(self,computer)",
+          "new_value": true,
+          "old_value": null,
+          "writer_node": "Walk(computer)"
+        },
+        {
+          "tick": 10,
+          "key": "IsNear(self,tv)",
+          "new_value": null,
+          "old_value": true,
+          "writer_node": "Walk(computer)"
+        }
+      ],
+      "blackboard_reads": [
+        {
+          "node_name": "SwitchOn(computer)",
+          "key": "IsLeftHandEmpty(self)"
+        },
+        {
+          "node_name": "SwitchOn(computer)",
+          "key": "IsNear(self,computer)"
+        },
+        {
+          "node_name": "SwitchOn(computer)",
+          "key": "IsSwitchedOff(computer)"
+        }
+      ],
+      "blackboard_state": {
+        "IsSwitchedOff(stove)": true,
+        "IsClose(fridge)": true,
+        "IsClose(microwave)": true,
+        "IsClose(dishwasher)": true,
+        "IsLeftHandFull(self)": true,
+        "IsSwitchedOff(microwave)": true,
+        "IsClose(stove)": true,
+        "IsIn(cutlets,microwave)": true,
+        "IsSwitchedOn(tv)": true,
+        "IsSwitchedOff(tablelamp)": true,
+        "IsClose(garbagecan)": true,
+        "IsLeftHandEmpty(self)": true,
+        "IsNear(self,computer)": true,
+        "IsSwitchedOff(dishwasher)": true,
+        "IsSwitchedOff(lightswitch)": true,
+        "IsSwitchedOff(faucet)": true,
+        "IsSwitchedOff(toaster)": true,
+        "IsSwitchedOff(computer)": true,
+        "IsStanding(self)": true,
+        "IsSwitchedOff(coffeemaker)": true,
+        "IsClose(cabinet)": true,
+        "IsRightHandEmpty(self)": true,
+        "IsClose(kitchencabinet)": true,
+        "__decision_signature__": [
+          "SwitchOn(computer)",
+          "RUNNING"
+        ]
+      }
+    },
+    {
+      "tick": 11,
+      "nodes": {
+        "IsClose(microwave) & IsIn(cutlets,microwave) & IsSwitchedOn(computer) & IsSwitchedOn(tv)": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 11,
+          "key": "IsSwitchedOn(computer)",
+          "new_value": true,
+          "old_value": null,
+          "writer_node": "SwitchOn(computer)"
+        },
+        {
+          "tick": 11,
+          "key": "IsSwitchedOff(computer)",
+          "new_value": null,
+          "old_value": true,
+          "writer_node": "SwitchOn(computer)"
+        }
+      ],
+      "blackboard_reads": [
+        {
+          "node_name": "IsClose(microwave) & IsIn(cutlets,microwave) & IsSwitchedOn(computer) & IsSwitchedOn(tv)",
+          "key": "IsClose(microwave)"
+        },
+        {
+          "node_name": "IsClose(microwave) & IsIn(cutlets,microwave) & IsSwitchedOn(computer) & IsSwitchedOn(tv)",
+          "key": "IsSwitchedOn(tv)"
+        },
+        {
+          "node_name": "IsClose(microwave) & IsIn(cutlets,microwave) & IsSwitchedOn(computer) & IsSwitchedOn(tv)",
+          "key": "IsIn(cutlets,microwave)"
+        },
+        {
+          "node_name": "IsClose(microwave) & IsIn(cutlets,microwave) & IsSwitchedOn(computer) & IsSwitchedOn(tv)",
+          "key": "IsSwitchedOn(computer)"
+        }
+      ],
+      "blackboard_state": {
+        "IsSwitchedOff(stove)": true,
+        "IsClose(fridge)": true,
+        "IsClose(microwave)": true,
+        "IsClose(dishwasher)": true,
+        "IsLeftHandFull(self)": true,
+        "IsSwitchedOff(microwave)": true,
+        "IsClose(stove)": true,
+        "IsIn(cutlets,microwave)": true,
+        "IsSwitchedOn(computer)": true,
+        "IsSwitchedOn(tv)": true,
+        "IsSwitchedOff(tablelamp)": true,
+        "IsClose(garbagecan)": true,
+        "IsLeftHandEmpty(self)": true,
+        "IsNear(self,computer)": true,
+        "IsSwitchedOff(dishwasher)": true,
+        "IsSwitchedOff(lightswitch)": true,
+        "IsSwitchedOff(faucet)": true,
+        "IsSwitchedOff(toaster)": true,
+        "IsStanding(self)": true,
+        "IsSwitchedOff(coffeemaker)": true,
+        "IsClose(cabinet)": true,
+        "IsRightHandEmpty(self)": true,
+        "IsClose(kitchencabinet)": true,
+        "__decision_signature__": [
+          "IsClose(microwave) & IsIn(cutlets,microwave) & IsSwitchedOn(computer) & IsSwitchedOn(tv)",
+          "SUCCESS"
+        ]
+      }
+    }
+  ],
+  "root_cause": null,
+  "causal_chain": [],
+  "responsibility": {},
+  "merit_composite": 1.0,
+  "chain_ordering": {
+    "topological_order": [],
+    "propagation_depth": {},
+    "downstream_chain": {}
+  },
+  "frame_count": 12,
+  "max_tick": 11,
+  "mission_outcome": "SUCCESS",
+  "changepoints": [
+    {
+      "tick": 5,
+      "magnitude": 0.0,
+      "before_mean": 3.3333333333333335,
+      "after_mean": 3.3333333333333335
+    },
+    {
+      "tick": 10,
+      "magnitude": 0.0,
+      "before_mean": 3.0,
+      "after_mean": 3.0
+    }
+  ]
+}

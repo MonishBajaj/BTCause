@@ -1,0 +1,199 @@
+{
+  "diagnosis_id": "k1:unknown",
+  "trace_run_id": "unknown",
+  "final_status": "CONFIRMED",
+  "confirmed_root_cause": {
+    "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+    "hypothesis_type": "BEHAVIOR_EXECUTION_FAILURE",
+    "cause_type": "BEHAVIOR_EXECUTION",
+    "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+    "implicated_node": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+    "implicated_state": null,
+    "observed_value": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+    "counterfactual_value": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=SUCCESS",
+    "binding": {},
+    "producer": null,
+    "consumer": null,
+    "supporting_gap_ids": [],
+    "causal_status": "INCONCLUSIVE",
+    "btrace_causal_status": null,
+    "guidance_reason": null,
+    "validated_intervention_kind": "REMOVE_EXECUTION_FAULT",
+    "validated_intervention_payload": {},
+    "repairability": "COUNTERFACTUAL_ONLY",
+    "evidence_summary": "confidence=MULTI_STEP_SYMBOLIC_VALIDATED; validation_class=MULTI_STEP_SYMBOLIC_VALIDATED; execution_validation=UNSUPPORTED",
+    "limitations": [],
+    "provenance": [
+      "BTRACE_DIAGNOSIS",
+      "SEMANTIC_HP",
+      "PHASE11",
+      "MULTI_STEP_CONTRACT_SIMULATION"
+    ],
+    "cause_id": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+    "display": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+    "replay_status": "UNSUPPORTED",
+    "execution_validation": "UNSUPPORTED",
+    "selection_eligibility": "ELIGIBLE",
+    "actual_proposition": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+    "counterfactual_repair": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=SUCCESS"
+  },
+  "possible_root_causes": [
+    {
+      "hypothesis_id": "H1:BEHAVIOR_EFFECT_FAILURE",
+      "hypothesis_type": "BEHAVIOR_EFFECT_FAILURE",
+      "cause_type": null,
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "implicated_node": null,
+      "implicated_state": null,
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {},
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [
+        "EXPECTED_EFFECT_MISSING:action: change_tool(left_hand, defaultgripper, clampgripper):hold(left_hand, clampgripper):3",
+        "EXPECTED_EFFECT_MISSING:action: change_tool(left_hand, defaultgripper, clampgripper):hold(left_hand, defaultgripper):3"
+      ],
+      "causal_status": "INCONCLUSIVE",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "REMOVE_EFFECT_FAULT",
+      "validated_intervention_payload": {},
+      "repairability": "COUNTERFACTUAL_ONLY",
+      "evidence_summary": "ac_status=INCONCLUSIVE; hyp=UNTESTED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H1:BEHAVIOR_EFFECT_FAILURE",
+      "display": "BEHAVIOR_EFFECT_FAILURE(action: change_tool(left_hand, defaultgripper, clampgripper))",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    },
+    {
+      "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+      "hypothesis_type": "BEHAVIOR_EXECUTION_FAILURE",
+      "cause_type": null,
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "implicated_node": null,
+      "implicated_state": null,
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {},
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [],
+      "causal_status": "POSSIBLE",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "REMOVE_EXECUTION_FAULT",
+      "validated_intervention_payload": {},
+      "repairability": "COUNTERFACTUAL_ONLY",
+      "evidence_summary": "ac_status=ACTUAL_CAUSE; hyp=UNTESTED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H2:BEHAVIOR_EXECUTION_FAILURE",
+      "display": "BEHAVIOR_EXECUTION_FAILURE(action: change_tool(left_hand, defaultgripper, clampgripper))",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    }
+  ],
+  "excluded_root_causes": [],
+  "failed_execution_node": {
+    "name": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+    "identifier": null,
+    "node_type": "action",
+    "status": "FAILURE",
+    "summary": null,
+    "tick": 80,
+    "structural_path": null,
+    "raw": {
+      "node_name": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "node_type": "Action",
+      "status": "FAILURE",
+      "bt_path": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "node_id": "bt:/1/0/1/2",
+      "halt_reason": null,
+      "halted_by": null,
+      "prior_status": null
+    },
+    "provenance": "RUNTIME_EXECUTION"
+  },
+  "limitations": [
+    "Confirmed cause has COUNTERFACTUAL_ONLY intervention; not a deployable KIOS tree edit."
+  ],
+  "provenance": [
+    "BTRACE_DIAGNOSIS",
+    "K1_ADAPTER"
+  ],
+  "schema_version": "k1.1.0",
+  "primary_root_cause_v2": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+  "validation_class": "MULTI_STEP_SYMBOLIC_VALIDATED",
+  "causal_guidance_available": true,
+  "metadata": {
+    "scenario_id": "unknown",
+    "cause_type": "BEHAVIOR_EXECUTION",
+    "note": "failed_execution_node is RUNTIME_EXECUTION context only; causal authority is confirmed_root_cause / possible_root_causes."
+  },
+  "structural_interventions": [
+    {
+      "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+      "intervention_kind": "REMOVE_EXECUTION_FAULT",
+      "causal_status": "INCONCLUSIVE",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "confidence_class": "UNCONFIRMED"
+      },
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "structural_target": {
+        "node_id": "bt:/1/0/1/2",
+        "bt_path": [
+          1,
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "hypothesis_id": "H1:BEHAVIOR_EFFECT_FAILURE",
+      "intervention_kind": "REMOVE_EFFECT_FAULT",
+      "causal_status": "INCONCLUSIVE",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "validation_source": "escalation_validation",
+        "confidence_class": "UNCONFIRMED"
+      },
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "structural_target": {
+        "node_id": "bt:/1/0/1/2",
+        "bt_path": [
+          1,
+          0,
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  "remedy_pairing": null
+}

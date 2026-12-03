@@ -1,0 +1,42 @@
+{
+  "parsed_response": {
+    "abstain": false,
+    "confidence": 0.8,
+    "predicted_causal_subject": "precondition: hold(outwardgripper, compoundgear)",
+    "predicted_causal_variable": null,
+    "predicted_fault_type": "UNSATISFIED_REQUIREMENT"
+  },
+  "raw_response": "{\n  \"predicted_causal_subject\": \"precondition: hold(outwardgripper, compoundgear)\",\n  \"predicted_causal_variable\": null,\n  \"predicted_fault_type\": \"UNSATISFIED_REQUIREMENT\",\n  \"abstain\": false,\n  \"confidence\": 0.8\n}",
+  "timestamp_utc": "2026-11-08T20:33:21.404074+00:00",
+  "trial": {
+    "abstain": false,
+    "arm": "M2_gaps",
+    "attempt_elapsed_s": [
+      2.2705740480000713
+    ],
+    "confidence": 0.8,
+    "elapsed_s": 2.2977,
+    "error": null,
+    "evidence_hash": "fecd9332e3820e6751df558e171f01fb1aec15f29f35cbaf6a827c2ba47c9727",
+    "model": "gpt-4o-mini",
+    "parse_success": true,
+    "predicted_causal_variable": null,
+    "predicted_fault_type": "UNSATISFIED_REQUIREMENT",
+    "predicted_subject": "precondition: hold(outwardgripper, compoundgear)",
+    "prompt_hash": "c0ffc968564ef43a4579278bb8acf445368eaa0d144c8f668806368d3d2024fa",
+    "prompt_version": "PAPER-LLM-DX-v1-gaps",
+    "raw_response": "{\n  \"predicted_causal_subject\": \"precondition: hold(outwardgripper, compoundgear)\",\n  \"predicted_causal_variable\": null,\n  \"predicted_fault_type\": \"UNSATISFIED_REQUIREMENT\",\n  \"abstain\": false,\n  \"confidence\": 0.8\n}",
+    "repetition": 3,
+    "response_models": [
+      "gpt-4o-mini-2024-07-18"
+    ],
+    "resumed": false,
+    "retry_count": 0,
+    "scenario_id": "HO-NC03",
+    "system_fingerprints": [
+      "fp_f3e96e7d97"
+    ],
+    "temperature": 0.0,
+    "trial_status": "COMPLETED"
+  }
+}

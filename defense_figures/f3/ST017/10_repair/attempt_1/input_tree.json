@@ -1,0 +1,80 @@
+{
+  "summary": "selector to screw the chairnut2 into the chairseatbolt2 with the inwardgripper in the left_hand",
+  "name": "selector: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+  "children": [
+    {
+      "summary": "the target is to make the chairnut2 be screwed into the chairseatbolt2",
+      "name": "target: is_screwed_to(chairnut2, chairseatbolt2)"
+    },
+    {
+      "summary": "sequence to screw the chairnut2 into the chairseatbolt2 with the inwardgripper in the left_hand",
+      "name": "sequence: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+      "children": [
+        {
+          "summary": "selector to change tool in left_hand from outwardgripper to inwardgripper",
+          "name": "selector: change_tool(left_hand, outwardgripper, inwardgripper)",
+          "children": [
+            {
+              "summary": "the target is to make left_hand hold inwardgripper",
+              "name": "target: hold(left_hand, inwardgripper)"
+            },
+            {
+              "summary": "sequence to change tool in left_hand from outwardgripper to inwardgripper",
+              "name": "sequence: change_tool(left_hand, outwardgripper, inwardgripper)",
+              "children": [
+                {
+                  "summary": "a precondition is left_hand is holding outwardgripper",
+                  "name": "precondition: hold(left_hand, outwardgripper)"
+                },
+                {
+                  "summary": "a precondition is outwardgripper is empty",
+                  "name": "precondition: is_empty(outwardgripper)"
+                },
+                {
+                  "summary": "the action to change tool in left_hand from outwardgripper to inwardgripper",
+                  "name": "action: change_tool(left_hand, outwardgripper, inwardgripper)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "summary": "selector to pick up the chairnut2 with the inwardgripper in the left_hand",
+          "name": "selector: pick_up(left_hand, inwardgripper, chairnut2)",
+          "children": [
+            {
+              "summary": "the target is to make the inwardgripper hold the chairnut2",
+              "name": "target: hold(inwardgripper, chairnut2)"
+            },
+            {
+              "summary": "sequence to pick up the chairnut2 with the inwardgripper in the left_hand",
+              "name": "sequence: pick_up(left_hand, inwardgripper, chairnut2)",
+              "children": [
+                {
+                  "summary": "a precondition is the inwardgripper is empty",
+                  "name": "precondition: is_empty(inwardgripper)"
+                },
+                {
+                  "summary": "a precondition is the left_hand is holding inwardgripper",
+                  "name": "precondition: hold(left_hand, inwardgripper)"
+                },
+                {
+                  "name": "precondition: hold(inwardgripper, chairnut2)",
+                  "summary": "inserted condition"
+                },
+                {
+                  "summary": "the action to pick up the chairnut2 with the inwardgripper in the left_hand",
+                  "name": "action: pick_up(left_hand, inwardgripper, chairnut2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "summary": "the action to screw the chairnut2 into the chairseatbolt2 with the inwardgripper in the left_hand",
+          "name": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)"
+        }
+      ]
+    }
+  ]
+}

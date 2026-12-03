@@ -1,0 +1,5 @@
+cause_id,decision,reason,details
+semantic:H1:MISSING_BEHAVIOR_CANDIDATE,root_candidate,eligible actual cause; admissible; no eligible ancestor,"{""replay"": ""CONFIRMS_SYMBOLIC_CAUSE"", ""execution_validation"": ""CONFIRMED"", ""position"": ""UPSTREAM""}"
+semantic:H7:STATE_REQUIREMENT_FAILURE,non_root,eligible but has eligible ancestor(s),"{""ancestors"": [""semantic:H1:MISSING_BEHAVIOR_CANDIDATE""], ""position"": ""INTERMEDIATE""}"
+semantic:H7:STATE_REQUIREMENT_FAILURE,intermediate,eligible descendant of root candidate / intermediate position,"{""ancestors"": [""semantic:H1:MISSING_BEHAVIOR_CANDIDATE""]}"
+semantic:H1:MISSING_BEHAVIOR_CANDIDATE,primary,unique root candidate,"{""validation_class"": ""EXECUTABLE_REPLAY_CONFIRMED""}"

@@ -1,0 +1,156 @@
+{
+  "abstain": false,
+  "diagnosis_id": "H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+  "diagnosis_scored": {
+    "cause_type": "BT_CONTROL_FLOW",
+    "primary_root_cause": {
+      "actual_proposition": "Order(selector: pick_up(left_hand, inwardgripper, chairnut2))",
+      "ancestry": [],
+      "causal_position": "UPSTREAM",
+      "cause_id": "semantic:H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+      "cause_type": "BT_CONTROL_FLOW",
+      "confidence": "REPLAY_CONFIRMED",
+      "counterfactual_repair": "BEHAVIOR_ORDER(selector: pick_up(left_hand, inwardgripper, chairnut2))=sequence: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+      "descendants": [],
+      "display": "Order(selector: pick_up(left_hand, inwardgripper, chairnut2))",
+      "execution_validation": "CONFIRMED",
+      "member_cause_ids": [
+        "semantic:H9:STRUCTURAL_MISPLACEMENT_CANDIDATE"
+      ],
+      "metadata": {
+        "bt_path": [
+          1,
+          0,
+          1,
+          2
+        ],
+        "causal_disambiguation": {
+          "authority_reason": "insufficient_original_trace_correspondence",
+          "causal_correspondence": "NONE",
+          "cause_id": "semantic:H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+          "hypothesis_id": "H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+          "intervention_class": "UNRELATED_INTERVENTION",
+          "intervention_target_correspondence": "DIRECT",
+          "metadata": {},
+          "peer_abnormality_persists": false,
+          "projection_relationship": "INDEPENDENT",
+          "replay_evidence": {
+            "intervention_kind": "MOVE_NODE",
+            "replay_outcome": "SUCCESS",
+            "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE"
+          },
+          "root_authority": "NONE",
+          "self_abnormality_removed": null,
+          "stronger_peer_persists": false,
+          "trace_evidence": [
+            "provenance=REQUIREMENT_GRAPH"
+          ]
+        },
+        "hypothesis_id": "H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+        "legacy_source": false,
+        "node_id": "bt:/1/0/1/2",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "semantic_source": true,
+        "subject": "selector: pick_up(left_hand, inwardgripper, chairnut2)",
+        "subject_observed": "selector: pick_up(left_hand, inwardgripper, chairnut2)"
+      },
+      "minimality": "singleton",
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "MULTI_STEP_CONTRACT_SIMULATION"
+      ],
+      "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+      "responsibility": 1.0,
+      "selection_eligibility": "ELIGIBLE",
+      "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+      "validation_method": "MULTI_STEP_CONTRACT_SIMULATION",
+      "why_it_matters": "Control-flow/ordering prevents a necessary producer from enabling a consumer."
+    },
+    "primary_root_cause_v2": "semantic:H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+    "primary_root_cause_v2_display": "Order(selector: pick_up(left_hand, inwardgripper, chairnut2))"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "planted substring of reported",
+    "mapping": "norm(reported)='order(selector: pick_up(left_hand, inwardgripper, chairnut2))' vs norm(planted)='pick_up(left_hand, inwardgripper, chairnut2)'",
+    "named_a_cause": true,
+    "planted": "selector: pick_up(left_hand, inwardgripper, chairnut2)",
+    "reported": "Order(selector: pick_up(left_hand, inwardgripper, chairnut2))",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "planted substring of reported"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "Order(selector: pick_up(left_hand, inwardgripper, chairnut2))",
+    "metadata": {
+      "bt_path": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "causal_disambiguation": {
+        "authority_reason": "insufficient_original_trace_correspondence",
+        "causal_correspondence": "NONE",
+        "cause_id": "semantic:H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+        "hypothesis_id": "H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+        "intervention_class": "UNRELATED_INTERVENTION",
+        "intervention_target_correspondence": "DIRECT",
+        "metadata": {},
+        "peer_abnormality_persists": false,
+        "projection_relationship": "INDEPENDENT",
+        "replay_evidence": {
+          "intervention_kind": "MOVE_NODE",
+          "replay_outcome": "SUCCESS",
+          "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE"
+        },
+        "root_authority": "NONE",
+        "self_abnormality_removed": null,
+        "stronger_peer_persists": false,
+        "trace_evidence": [
+          "provenance=REQUIREMENT_GRAPH"
+        ]
+      },
+      "hypothesis_id": "H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+      "legacy_source": false,
+      "node_id": "bt:/1/0/1/2",
+      "node_name": null,
+      "replay_outcome": "SUCCESS",
+      "semantic_source": true,
+      "subject": "selector: pick_up(left_hand, inwardgripper, chairnut2)",
+      "subject_observed": "selector: pick_up(left_hand, inwardgripper, chairnut2)"
+    },
+    "node_id": "bt:/1/0/1/2",
+    "node_name": "Order(selector: pick_up(left_hand, inwardgripper, chairnut2))"
+  },
+  "primary_root_cause_v2": "semantic:H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+  "primary_root_cause_v2_display": "Order(selector: pick_up(left_hand, inwardgripper, chairnut2))",
+  "scenario_id": "HO-ST08",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "misplacement subject",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "misplacement subject",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 0.067632,
+    "execution_s": 0.001954,
+    "load_s": 0.0003,
+    "n_llm_calls": 0,
+    "total_s": 0.069886
+  }
+}

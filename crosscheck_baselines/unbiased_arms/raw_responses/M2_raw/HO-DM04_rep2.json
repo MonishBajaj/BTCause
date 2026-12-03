@@ -1,0 +1,42 @@
+{
+  "parsed_response": {
+    "abstain": false,
+    "confidence": 0.7,
+    "predicted_causal_subject": "left_hand",
+    "predicted_causal_variable": "is_empty(inwardgripper)",
+    "predicted_fault_type": "UNKNOWN"
+  },
+  "raw_response": "{\n  \"predicted_causal_subject\": \"left_hand\",\n  \"predicted_causal_variable\": \"is_empty(inwardgripper)\",\n  \"predicted_fault_type\": \"UNKNOWN\",\n  \"abstain\": false,\n  \"confidence\": 0.7\n}",
+  "timestamp_utc": "2026-11-08T20:30:10.420876+00:00",
+  "trial": {
+    "abstain": false,
+    "arm": "M2_raw",
+    "attempt_elapsed_s": [
+      1.24947887099961
+    ],
+    "confidence": 0.7,
+    "elapsed_s": 1.2605,
+    "error": null,
+    "evidence_hash": "95eaadd809b039d5d11e496aa53828a9c66e2ea074f45fd06c4c42acc126bbd1",
+    "model": "gpt-4o-mini",
+    "parse_success": true,
+    "predicted_causal_variable": "is_empty(inwardgripper)",
+    "predicted_fault_type": "UNKNOWN",
+    "predicted_subject": "left_hand",
+    "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+    "prompt_version": "PAPER-LLM-DX-v1-raw",
+    "raw_response": "{\n  \"predicted_causal_subject\": \"left_hand\",\n  \"predicted_causal_variable\": \"is_empty(inwardgripper)\",\n  \"predicted_fault_type\": \"UNKNOWN\",\n  \"abstain\": false,\n  \"confidence\": 0.7\n}",
+    "repetition": 2,
+    "response_models": [
+      "gpt-4o-mini-2024-07-18"
+    ],
+    "resumed": false,
+    "retry_count": 0,
+    "scenario_id": "HO-DM04",
+    "system_fingerprints": [
+      "fp_b11ef98e16"
+    ],
+    "temperature": 0.0,
+    "trial_status": "COMPLETED"
+  }
+}

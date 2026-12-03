@@ -1,0 +1,4499 @@
+{
+ "pull": "THESIS_PULL_10",
+ "newest_corpus": "heldout120",
+ "newest_directory": "coral_pipeline/btrace_outputs/heldout120",
+ "combined_hash_check": {
+  "label": "computed",
+  "value": "match",
+  "recomputed": "5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601",
+  "manifest": "5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601",
+  "match": true,
+  "n_scenarios": 120,
+  "per_scenario_mismatches": 0,
+  "algorithm": "sha256 of sort_keys JSON (ensure_ascii false) of each of clean_tree, faulted_tree, tree_diff, mutation, oracle, ground_truth_remedy, world_initial, scenario; sha256 of that per-file map; sha256 of the scenario-id map. This is build_corpus.content_hash then holib.sha256_obj.",
+  "artifact": "coral_pipeline/btrace_outputs/heldout120/FREEZE_MANIFEST.json",
+  "sha256": "7e4dc5883df57f2ee9c257a3ced66ce0acc5a2a0b47832ef8ef04ed8098f30c1",
+  "unit": "sha256 hex",
+  "configuration": "heldout120 FREEZE_MANIFEST hashed_files"
+ },
+ "content_key": {
+  "definition": "For fault types wrong_initial_hold, environment_state, execution_failure, effect_realization, midrun_belief_loss, drop_object_loss: sha256 of sort_keys JSON {tree: faulted_tree, world: world_initial, runtime_faults: scenario.runtime_faults or {}}. For every other fault type, including parameter_grounding_<subtype>: sha256 of the faulted_tree JSON. Same rule as ho120/s1_verify.py.",
+  "label": "computed"
+ },
+ "A1": {
+  "search": "os.walk coral_pipeline/btrace_outputs for FREEZE_MANIFEST.json",
+  "n_files": 25,
+  "scenario_corpora": [
+   {
+    "directory": "coral_pipeline/btrace_outputs/v13_benchmark_120",
+    "benchmark_id": "v13_benchmark_120",
+    "n_scenarios": 120,
+    "frozen_utc": "2026-09-23T01:10:58.077053+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "3387add5487cc218cf4376a0c73da9b869f712d7af1589437487f19d2c31a1e8",
+    "manifest_sha256": "12af0e9f664774ba8cbbcc3050052642728399497e510efe1909c162bfeeb968",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/sealed60_v1",
+    "benchmark_id": "sealed60_v1",
+    "n_scenarios": 72,
+    "frozen_utc": "2026-09-23T02:03:11.826925+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "497f76009cc2f9d9a6ecd705eecf1a3948039f57effb244456c198b20d9b6c1a",
+    "manifest_sha256": "33f94597c9b83957c59c99d8ed4fd227ea578a9dc5fdcc508d04f122d898c578",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/sealed60_v2",
+    "benchmark_id": "sealed60_v2",
+    "n_scenarios": 72,
+    "frozen_utc": "2026-09-23T13:18:55.194413+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "85f8fb04afeec18ad3c4f4551568e39ce5a5824f2035e9f1e6ef9c2726c6ff1c",
+    "manifest_sha256": "a1314e509d36170d2b3fca47138d861b67fed3cc0c429dd2d19d146f6abff7f2",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/sealed60_v3",
+    "benchmark_id": "sealed60_v3",
+    "n_scenarios": 72,
+    "frozen_utc": "2026-09-23T15:04:25.166127+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "7cbee3a4d61d78493b7f7661437e8664d46a2f696a453cf45e1e904a20bb8d5f",
+    "manifest_sha256": "ccea5dde439691c035134686ebeb04dd8f61be4a5f70acc4db18c20dbb857638",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/sealed60_v4",
+    "benchmark_id": "sealed60_v4",
+    "n_scenarios": 72,
+    "frozen_utc": "2026-09-23T17:53:03.329127+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "c7485eddac8df7592d745ff453839f48f84330c99f143402cba87628882f499a",
+    "manifest_sha256": "bc77fcd2bca307c293a4b232cc8012e52ccf52417ea67716860927361c9d7a05",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/sealed60_v5",
+    "benchmark_id": "sealed60_v5",
+    "n_scenarios": 72,
+    "frozen_utc": "2026-09-23T22:15:20.758479+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "68b3915c6150a2c26a510a31be47a53158e27a1269c4ae362f7a56421b43afae",
+    "manifest_sha256": "7d3b2c20059bb4bf586668ca9a05539b3b32eb7473a40b2bc90564cd5b4e76ae",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/vh_runtime16_v1",
+    "benchmark_id": "vh_runtime16_v1",
+    "n_scenarios": 16,
+    "frozen_utc": "2026-09-24T14:35:46.131290+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "3c1c96fcf30293cc7f6d16ffaa0883fc98efef3be143c02d4f90ca3bf268f993",
+    "manifest_sha256": "2e1fb056701d782c0b95134c86e7a8aa54e5bc2557c978a6be399f4a1f9420c1",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/vh_combined40_v1",
+    "benchmark_id": "vh_combined40_v1",
+    "n_scenarios": 40,
+    "frozen_utc": "2026-09-24T15:20:49.399045+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "03bbe35800e1d5567174136f60f322c17eb44f3e44986ca04ba4b6e2fd428895",
+    "manifest_sha256": "2be1bb29aba70a240e112cba1e79e05a1e94d407a6447c85ee0890d56276c44f",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/sealed60_v6",
+    "benchmark_id": "sealed60_v6",
+    "n_scenarios": 72,
+    "frozen_utc": "2026-09-26T19:51:53.556257+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "94fdfaf1d47b227525040b661fb5daf4e01bb19662ce40fb12b3d91191516f38",
+    "manifest_sha256": "d92ca54a79683d49e207161d764c35a1946dc1449e444d8b437b9f8a93a3c902",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/sealed60_v7",
+    "benchmark_id": "sealed60_v7",
+    "n_scenarios": 72,
+    "frozen_utc": "2026-09-26T22:47:13.429681+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "6f16d3c5db46f5d8c26a1ac4e12d08615aa4d61df5bf04a26c50e0faf66602a6",
+    "manifest_sha256": "a179733a5eddcb20344e830ec74eee5dde128f2aac5018e995d808736e01c436",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/sealed60_v8",
+    "benchmark_id": "sealed60_v8",
+    "n_scenarios": 72,
+    "frozen_utc": "2026-09-27T05:19:53.831952+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "45c6c5bc93fcaba8980e9de8971829e480b94a1bd015b622ad0cc505b5d8a63c",
+    "manifest_sha256": "50aa19f0785a59997ad0b4b45b82348709178478624132e5edf595c21f5f3957",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/sealed60_v9",
+    "benchmark_id": "sealed60_v9",
+    "n_scenarios": 72,
+    "frozen_utc": "2026-09-27T07:13:57.536243+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "075f33c92d24aabef3ff184da84957941c7a65779aa41b11703dce72c30c5066",
+    "manifest_sha256": "bb69005a78b150440f545c6ffa7e7362825a46f1f2cf7398baf68f378753b7b0",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/sealed60_v10",
+    "benchmark_id": "sealed60_v10",
+    "n_scenarios": 72,
+    "frozen_utc": "2026-09-27T17:24:03.326847+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "16b7ed347c5e422efc34c0ae9758671275c1ca967154dfd6477f121f060c52cb",
+    "manifest_sha256": "800d32dd783323f904057f038a325e9377b672e9470ec206fcd0a581dd547fda",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/sealed60_v11",
+    "benchmark_id": "sealed60_v11",
+    "n_scenarios": 72,
+    "frozen_utc": "2026-09-27T22:40:03.347492+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "0249021e41fb17fb951545b5a3875734523ce7d40684393e0abfcf4f5d387138",
+    "manifest_sha256": "fe7d5ac4f101dc1f553dabe2e6f1fdbbdb00e7ee226b952be7c7ebdd802ec95a",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/comparison_120",
+    "benchmark_id": "comparison_120",
+    "n_scenarios": 138,
+    "frozen_utc": "2026-09-28T23:32:13.453203+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "3ecd3d89568ce771939d86b91cea5694605074c76f9de2c1547200ba71f61565",
+    "manifest_sha256": "8eb32347fcf089b9b0f2cb1c93aa252e296353ab84afad766422f3ea8f04e464",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/sealed60_c120_v1",
+    "benchmark_id": "sealed60_c120_v1",
+    "n_scenarios": 60,
+    "frozen_utc": "2026-10-01T00:41:24.832864+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "ac4fde305e3023d2e21353140fd0d327f128354056397256cf345bea4978af23",
+    "manifest_sha256": "31efdd9c53f6084bc013ae8fd22024dad5833336dfb59b842182d282719af918",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/sealed60_v12",
+    "benchmark_id": "sealed60_v12",
+    "n_scenarios": 72,
+    "frozen_utc": "2026-10-04T16:40:45.369587+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "c24d8f34e4941d5fea946508956d18c2ed4b77bda795121ce77c0acc7a3e2d05",
+    "manifest_sha256": "b9c064f8b050bf652c392773e243fffe94d698cad3420ba6e0268be7d6428499",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/closed_loop_120",
+    "benchmark_id": "closed_loop_120",
+    "n_scenarios": 138,
+    "frozen_utc": "2026-10-04T22:56:10.441524+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "combined_hash": "0e9b16ed92b5e67cd473623c2c2ba58c3545ea046a427af52e862ab35d70dc21",
+    "manifest_sha256": "c9bc2009e5d4cda8694f99681040f7e633838922ecb17f80993b0dbe453d4c0a",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/heldout120",
+    "benchmark_id": "heldout120",
+    "n_scenarios": 120,
+    "frozen_utc": "2026-11-01T22:25:15+00:00",
+    "git_commit": "90ebb671fc2d39e602ca1ba0be922e51361df1c8",
+    "combined_hash": "5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601",
+    "manifest_sha256": "7e4dc5883df57f2ee9c257a3ced66ce0acc5a2a0b47832ef8ef04ed8098f30c1",
+    "newest": true
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/masked_parallel_v1",
+    "benchmark_id": "masked_parallel_v1",
+    "n_scenarios": "not stated",
+    "frozen_utc": "not stated",
+    "git_commit": "not stated",
+    "combined_hash": "not stated",
+    "manifest_sha256": "0d2452f5280e052334adae2dda4a98b92d7ab45b8b5cad20cefb7676c40abef4",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/option3_runtime_benchmark_v1",
+    "benchmark_id": "option3_runtime_benchmark_v1",
+    "n_scenarios": "not stated",
+    "frozen_utc": "not stated",
+    "git_commit": "not stated",
+    "combined_hash": "not stated",
+    "manifest_sha256": "ffbd8f6f9dda9afcd6bc695768b86803cf84941baed43ef4ef0021403a2492b9",
+    "newest": false
+   }
+  ],
+  "not_scenario_corpora": [
+   {
+    "directory": "coral_pipeline/btrace_outputs/btrace_strengthening/final_algorithm_freeze_v13",
+    "benchmark_id": "not stated",
+    "n_scenarios": "not stated",
+    "frozen_utc": "not stated",
+    "git_commit": "not stated",
+    "combined_hash": "not stated",
+    "manifest_sha256": "bba571d678f50591bf7c799d8674d95393863e1b6c92bb15b09a018794e7b0cd",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/btrace_strengthening/final_algorithm_freeze_v12",
+    "benchmark_id": "not stated",
+    "n_scenarios": "not stated",
+    "frozen_utc": "not stated",
+    "git_commit": "not stated",
+    "combined_hash": "not stated",
+    "manifest_sha256": "5e1bec7196d697ec8187b7b13786bea6aff965eccb9ef3df03f3136e1d8155a2",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/btrace_strengthening/final_repair_gate_freeze_v2",
+    "benchmark_id": "not stated",
+    "n_scenarios": "not stated",
+    "frozen_utc": "not stated",
+    "git_commit": "not stated",
+    "combined_hash": "not stated",
+    "manifest_sha256": "ed35ff65b6ab39b3b0c6c994ccd4d14aa9dd5394f995fc43b809c07588a5cb0f",
+    "newest": false
+   },
+   {
+    "directory": "coral_pipeline/btrace_outputs/btrace_strengthening/final_repair_gate_freeze_v1",
+    "benchmark_id": "not stated",
+    "n_scenarios": "not stated",
+    "frozen_utc": "not stated",
+    "git_commit": "not stated",
+    "combined_hash": "not stated",
+    "manifest_sha256": "657b80d4d0be2d48e585452f14f8f034383edf4d2d2d0573106d812d1f133129",
+    "newest": false
+   }
+  ],
+  "newest": "heldout120",
+  "newest_rule": "maximum frozen_utc among manifests that state frozen_utc"
+ },
+ "A2": {
+  "positives": {
+   "label": "computed",
+   "value": 120,
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/FREEZE_MANIFEST.json",
+   "sha256": "7e4dc5883df57f2ee9c257a3ced66ce0acc5a2a0b47832ef8ef04ed8098f30c1",
+   "unit": "scenarios",
+   "configuration": "heldout120 freeze; role causal_positive on every oracle.json",
+   "rows": "scenario",
+   "columns": "role"
+  },
+  "controls_inside_freeze": {
+   "label": "computed",
+   "value": 0,
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/FREEZE_MANIFEST.json",
+   "sha256": "7e4dc5883df57f2ee9c257a3ced66ce0acc5a2a0b47832ef8ef04ed8098f30c1",
+   "unit": "scenarios",
+   "configuration": "heldout120 oracle.json role",
+   "note": "n_scenarios in the freeze is 120 and every oracle role is causal_positive. The later 18-control set heldout_paper/controls is not under btrace_outputs and is not part of this freeze."
+  },
+  "families": {
+   "label": "computed",
+   "value": {
+    "DECORATOR_MEMORY": 20,
+    "DEPENDENCY": 20,
+    "INITIAL_STATE": 20,
+    "RUNTIME": 20,
+    "SEMANTIC": 20,
+    "STRUCTURAL": 20
+   },
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/FREEZE_MANIFEST.json",
+   "sha256": "7e4dc5883df57f2ee9c257a3ced66ce0acc5a2a0b47832ef8ef04ed8098f30c1",
+   "unit": "scenarios",
+   "configuration": "heldout120 oracle report_family",
+   "rows": "family",
+   "columns": "count"
+  },
+  "lines": {
+   "label": "computed",
+   "value": {
+    "GEAR": 40,
+    "LAMP": 40,
+    "CHAIR": 40
+   },
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/FREEZE_MANIFEST.json",
+   "sha256": "7e4dc5883df57f2ee9c257a3ced66ce0acc5a2a0b47832ef8ef04ed8098f30c1",
+   "unit": "scenarios",
+   "configuration": "heldout120 oracle topology",
+   "rows": "product line",
+   "columns": "count"
+  },
+  "line_by_family": {
+   "label": "computed",
+   "value": {
+    "CHAIR": {
+     "DEPENDENCY": 7,
+     "INITIAL_STATE": 7,
+     "STRUCTURAL": 6,
+     "RUNTIME": 6,
+     "SEMANTIC": 7,
+     "DECORATOR_MEMORY": 7
+    },
+    "GEAR": {
+     "DECORATOR_MEMORY": 6,
+     "INITIAL_STATE": 7,
+     "DEPENDENCY": 7,
+     "STRUCTURAL": 7,
+     "SEMANTIC": 6,
+     "RUNTIME": 7
+    },
+    "LAMP": {
+     "INITIAL_STATE": 6,
+     "SEMANTIC": 7,
+     "DECORATOR_MEMORY": 7,
+     "STRUCTURAL": 7,
+     "RUNTIME": 7,
+     "DEPENDENCY": 6
+    }
+   },
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/FREEZE_MANIFEST.json",
+   "sha256": "7e4dc5883df57f2ee9c257a3ced66ce0acc5a2a0b47832ef8ef04ed8098f30c1",
+   "unit": "scenarios",
+   "configuration": "heldout120 oracle topology x report_family",
+   "rows": "product line",
+   "columns": "family"
+  },
+  "base_trees": {
+   "label": "computed",
+   "value": {
+    "GEAR_IR0": 3,
+    "GEAR_R03": 3,
+    "LAMP_R00": 8,
+    "CHAIR_IR0": 8,
+    "CHAIR_R02": 6,
+    "GEAR_R00": 3,
+    "LAMP_R01": 8,
+    "LAMP_R04": 8,
+    "CHAIR_R00": 7,
+    "CHAIR_R04": 6,
+    "GEAR_R01": 3,
+    "GEAR_R04": 3,
+    "LAMP_R02": 8,
+    "CHAIR_R03": 6,
+    "GEAR_R02": 3,
+    "LAMP_R05": 8,
+    "CHAIR_R01": 7,
+    "GEAR_R07": 2,
+    "GEAR_R09": 2,
+    "GEAR_R11": 2,
+    "GEAR_R12": 2,
+    "GEAR_R05": 3,
+    "GEAR_R06": 3,
+    "GEAR_R10": 2,
+    "GEAR_R17": 2,
+    "GEAR_R13": 2,
+    "GEAR_R16": 2
+   },
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/FREEZE_MANIFEST.json",
+   "sha256": "7e4dc5883df57f2ee9c257a3ced66ce0acc5a2a0b47832ef8ef04ed8098f30c1",
+   "unit": "scenarios",
+   "configuration": "heldout120 oracle base_tree_id",
+   "rows": "base_tree_id",
+   "columns": "count"
+  },
+  "n_base_trees": {
+   "label": "computed",
+   "value": 27,
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/FREEZE_MANIFEST.json",
+   "sha256": "7e4dc5883df57f2ee9c257a3ced66ce0acc5a2a0b47832ef8ef04ed8098f30c1",
+   "unit": "base trees",
+   "configuration": "heldout120"
+  },
+  "fault_groups": {
+   "label": "computed",
+   "value": [
+    {
+     "family": "DECORATOR_MEMORY",
+     "fault_type": "inverter_inserted",
+     "fault_subtype": "wrap_guard_in_inverter",
+     "n": 5,
+     "ids": [
+      "HO-DM01",
+      "HO-DM02",
+      "HO-DM03",
+      "HO-DM04",
+      "HO-DM05"
+     ]
+    },
+    {
+     "family": "DECORATOR_MEMORY",
+     "fault_type": "inverter_removed",
+     "fault_subtype": "unwrap_inverter",
+     "n": 5,
+     "ids": [
+      "HO-DM06",
+      "HO-DM07",
+      "HO-DM08",
+      "HO-DM09",
+      "HO-DM10"
+     ]
+    },
+    {
+     "family": "DECORATOR_MEMORY",
+     "fault_type": "memory_substitution",
+     "fault_subtype": "memory_true_to_false",
+     "n": 5,
+     "ids": [
+      "HO-DM16",
+      "HO-DM17",
+      "HO-DM18",
+      "HO-DM19",
+      "HO-DM20"
+     ]
+    },
+    {
+     "family": "DECORATOR_MEMORY",
+     "fault_type": "timeout_duration",
+     "fault_subtype": "decorator_parameter",
+     "n": 5,
+     "ids": [
+      "HO-DM11",
+      "HO-DM12",
+      "HO-DM13",
+      "HO-DM14",
+      "HO-DM15"
+     ]
+    },
+    {
+     "family": "DEPENDENCY",
+     "fault_type": "blocking_prerequisite",
+     "fault_subtype": "insert_blocking_precondition",
+     "n": 6,
+     "ids": [
+      "HO-DP15",
+      "HO-DP16",
+      "HO-DP17",
+      "HO-DP18",
+      "HO-DP19",
+      "HO-DP20"
+     ]
+    },
+    {
+     "family": "DEPENDENCY",
+     "fault_type": "missing_behavior",
+     "fault_subtype": "delete_producer_action",
+     "n": 7,
+     "ids": [
+      "HO-DP01",
+      "HO-DP02",
+      "HO-DP03",
+      "HO-DP04",
+      "HO-DP05",
+      "HO-DP06",
+      "HO-DP07"
+     ]
+    },
+    {
+     "family": "DEPENDENCY",
+     "fault_type": "missing_prerequisite_subtree",
+     "fault_subtype": "delete_prerequisite_subtree_change_tool",
+     "n": 6,
+     "ids": [
+      "HO-DP09",
+      "HO-DP10",
+      "HO-DP11",
+      "HO-DP12",
+      "HO-DP13",
+      "HO-DP14"
+     ]
+    },
+    {
+     "family": "DEPENDENCY",
+     "fault_type": "missing_prerequisite_subtree",
+     "fault_subtype": "delete_prerequisite_subtree_put_down",
+     "n": 1,
+     "ids": [
+      "HO-DP08"
+     ]
+    },
+    {
+     "family": "INITIAL_STATE",
+     "fault_type": "environment_state",
+     "fault_subtype": "remove_initial_predicate",
+     "n": 10,
+     "ids": [
+      "HO-IS11",
+      "HO-IS12",
+      "HO-IS13",
+      "HO-IS14",
+      "HO-IS15",
+      "HO-IS16",
+      "HO-IS17",
+      "HO-IS18",
+      "HO-IS19",
+      "HO-IS20"
+     ]
+    },
+    {
+     "family": "INITIAL_STATE",
+     "fault_type": "wrong_initial_hold",
+     "fault_subtype": "wrong_initial_hold_relation",
+     "n": 10,
+     "ids": [
+      "HO-IS01",
+      "HO-IS02",
+      "HO-IS03",
+      "HO-IS04",
+      "HO-IS05",
+      "HO-IS06",
+      "HO-IS07",
+      "HO-IS08",
+      "HO-IS09",
+      "HO-IS10"
+     ]
+    },
+    {
+     "family": "RUNTIME",
+     "fault_type": "drop_object_loss",
+     "fault_subtype": "drop_object_removal",
+     "n": 4,
+     "ids": [
+      "HO-RT13",
+      "HO-RT14",
+      "HO-RT15",
+      "HO-RT16"
+     ]
+    },
+    {
+     "family": "RUNTIME",
+     "fault_type": "effect_realization",
+     "fault_subtype": "null_effect",
+     "n": 4,
+     "ids": [
+      "HO-RT05",
+      "HO-RT06",
+      "HO-RT07",
+      "HO-RT08"
+     ]
+    },
+    {
+     "family": "RUNTIME",
+     "fault_type": "execution_failure",
+     "fault_subtype": "block_action",
+     "n": 4,
+     "ids": [
+      "HO-RT01",
+      "HO-RT02",
+      "HO-RT03",
+      "HO-RT04"
+     ]
+    },
+    {
+     "family": "RUNTIME",
+     "fault_type": "midrun_belief_loss",
+     "fault_subtype": "scheduled_state_removal",
+     "n": 4,
+     "ids": [
+      "HO-RT09",
+      "HO-RT10",
+      "HO-RT11",
+      "HO-RT12"
+     ]
+    },
+    {
+     "family": "RUNTIME",
+     "fault_type": "running_stall",
+     "fault_subtype": "action_never_completes",
+     "n": 4,
+     "ids": [
+      "HO-RT17",
+      "HO-RT18",
+      "HO-RT19",
+      "HO-RT20"
+     ]
+    },
+    {
+     "family": "SEMANTIC",
+     "fault_type": "behavior_substitution",
+     "fault_subtype": "replace_action",
+     "n": 5,
+     "ids": [
+      "HO-SM16",
+      "HO-SM17",
+      "HO-SM18",
+      "HO-SM19",
+      "HO-SM20"
+     ]
+    },
+    {
+     "family": "SEMANTIC",
+     "fault_type": "parameter_grounding",
+     "fault_subtype": "consumer",
+     "n": 5,
+     "ids": [
+      "HO-SM01",
+      "HO-SM02",
+      "HO-SM03",
+      "HO-SM04",
+      "HO-SM05"
+     ]
+    },
+    {
+     "family": "SEMANTIC",
+     "fault_type": "parameter_grounding",
+     "fault_subtype": "producer",
+     "n": 5,
+     "ids": [
+      "HO-SM06",
+      "HO-SM07",
+      "HO-SM08",
+      "HO-SM09",
+      "HO-SM10"
+     ]
+    },
+    {
+     "family": "SEMANTIC",
+     "fault_type": "parameter_grounding",
+     "fault_subtype": "split_usage",
+     "n": 5,
+     "ids": [
+      "HO-SM11",
+      "HO-SM12",
+      "HO-SM13",
+      "HO-SM14",
+      "HO-SM15"
+     ]
+    },
+    {
+     "family": "STRUCTURAL",
+     "fault_type": "control_flow_substitution",
+     "fault_subtype": "change_control_flow_type",
+     "n": 4,
+     "ids": [
+      "HO-ST09",
+      "HO-ST10",
+      "HO-ST11",
+      "HO-ST12"
+     ]
+    },
+    {
+     "family": "STRUCTURAL",
+     "fault_type": "inserted_action",
+     "fault_subtype": "insert_action_node",
+     "n": 4,
+     "ids": [
+      "HO-ST13",
+      "HO-ST14",
+      "HO-ST15",
+      "HO-ST16"
+     ]
+    },
+    {
+     "family": "STRUCTURAL",
+     "fault_type": "inserted_condition",
+     "fault_subtype": "insert_condition_before_producer",
+     "n": 4,
+     "ids": [
+      "HO-ST17",
+      "HO-ST18",
+      "HO-ST19",
+      "HO-ST20"
+     ]
+    },
+    {
+     "family": "STRUCTURAL",
+     "fault_type": "misplacement",
+     "fault_subtype": "reparent_subtree",
+     "n": 4,
+     "ids": [
+      "HO-ST05",
+      "HO-ST06",
+      "HO-ST07",
+      "HO-ST08"
+     ]
+    },
+    {
+     "family": "STRUCTURAL",
+     "fault_type": "ordering",
+     "fault_subtype": "swap_children",
+     "n": 4,
+     "ids": [
+      "HO-ST01",
+      "HO-ST02",
+      "HO-ST03",
+      "HO-ST04"
+     ]
+    }
+   ],
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/FREEZE_MANIFEST.json",
+   "sha256": "7e4dc5883df57f2ee9c257a3ced66ce0acc5a2a0b47832ef8ef04ed8098f30c1",
+   "unit": "scenarios",
+   "configuration": "heldout120 oracle fault_type, fault_subtype, report_family",
+   "rows": "family, fault_type, fault_subtype",
+   "columns": "n, scenario_ids"
+  },
+  "base_tree_not_in_closed_loop_120_positives": {
+   "label": "computed",
+   "value": [],
+   "artifact": "coral_pipeline/btrace_outputs/closed_loop_120/FREEZE_MANIFEST.json",
+   "sha256": "c9bc2009e5d4cda8694f99681040f7e633838922ecb17f80993b0dbe453d4c0a",
+   "unit": "base trees",
+   "configuration": "set difference of oracle base_tree_id, heldout120 vs closed_loop_120 role causal_positive",
+   "note": "empty set"
+  },
+  "fault_type_not_in_closed_loop_120_positives": {
+   "label": "computed",
+   "value": [],
+   "artifact": "coral_pipeline/btrace_outputs/closed_loop_120/FREEZE_MANIFEST.json",
+   "sha256": "c9bc2009e5d4cda8694f99681040f7e633838922ecb17f80993b0dbe453d4c0a",
+   "unit": "fault types",
+   "configuration": "set difference of oracle fault_type",
+   "note": "empty set"
+  },
+  "subtype_pair_not_in_closed_loop_120_positives": {
+   "label": "computed",
+   "value": [
+    {
+     "fault_type": "missing_prerequisite_subtree",
+     "fault_subtype": "delete_prerequisite_subtree_put_down",
+     "heldout_ids": [
+      "HO-DP08"
+     ],
+     "closed_loop_120_positive_subtypes_of_this_type": {
+      "delete_prerequisite_subtree_change_tool": 7
+     }
+    }
+   ],
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/FREEZE_MANIFEST.json",
+   "sha256": "7e4dc5883df57f2ee9c257a3ced66ce0acc5a2a0b47832ef8ef04ed8098f30c1",
+   "unit": "scenarios",
+   "configuration": "oracle fault_type+fault_subtype vs closed_loop_120 positives"
+  }
+ },
+ "A3": {
+  "with_closed_loop_120": {
+   "label": "computed",
+   "value": 0,
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/FREEZE_MANIFEST.json",
+   "sha256": "7e4dc5883df57f2ee9c257a3ced66ce0acc5a2a0b47832ef8ef04ed8098f30c1",
+   "unit": "shared content keys",
+   "configuration": "content key defined above; closed_loop_120 all 138 scenarios",
+   "note": "shared scenario ids: none"
+  },
+  "earlier_corpora": [
+   {
+    "corpus": "sealed60_v9",
+    "utc": "2026-09-27T07:13:57.536243+00:00",
+    "n": 72,
+    "shared": 10,
+    "pairs": [
+     {
+      "heldout": [
+       "HO-IS16"
+      ],
+      "other": [
+       "IS004"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-SM19"
+      ],
+      "other": [
+       "SM010"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP07"
+      ],
+      "other": [
+       "DP002"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP13"
+      ],
+      "other": [
+       "DP007",
+       "DP008"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-SM14"
+      ],
+      "other": [
+       "SM007"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DM03"
+      ],
+      "other": [
+       "DM002"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP19"
+      ],
+      "other": [
+       "DP009"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-SM04"
+      ],
+      "other": [
+       "SM003"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST11"
+      ],
+      "other": [
+       "ST007"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP06"
+      ],
+      "other": [
+       "DP004"
+      ],
+      "kind": "tree"
+     }
+    ]
+   },
+   {
+    "corpus": "option3_runtime_benchmark_v1",
+    "utc": "not stated",
+    "n": 0,
+    "shared": 0,
+    "pairs": []
+   },
+   {
+    "corpus": "sealed60_c120_v1",
+    "utc": "2026-10-01T00:41:24.832864+00:00",
+    "n": 60,
+    "shared": 5,
+    "pairs": [
+     {
+      "heldout": [
+       "HO-RT08"
+      ],
+      "other": [
+       "RT003"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-IS15"
+      ],
+      "other": [
+       "IS010"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-DM04"
+      ],
+      "other": [
+       "DM008"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DM15"
+      ],
+      "other": [
+       "DM002"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP17"
+      ],
+      "other": [
+       "DP008"
+      ],
+      "kind": "tree"
+     }
+    ]
+   },
+   {
+    "corpus": "sealed60_v4",
+    "utc": "2026-09-23T17:53:03.329127+00:00",
+    "n": 72,
+    "shared": 10,
+    "pairs": [
+     {
+      "heldout": [
+       "HO-RT11"
+      ],
+      "other": [
+       "RT007"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-IS14"
+      ],
+      "other": [
+       "IS005"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-RT15"
+      ],
+      "other": [
+       "RT010"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-DP05"
+      ],
+      "other": [
+       "DP002"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST17"
+      ],
+      "other": [
+       "ST013"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP13"
+      ],
+      "other": [
+       "DP005"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST20"
+      ],
+      "other": [
+       "ST012"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST11"
+      ],
+      "other": [
+       "ST008"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP10"
+      ],
+      "other": [
+       "DP006",
+       "DP007"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST02"
+      ],
+      "other": [
+       "ST003"
+      ],
+      "kind": "tree"
+     }
+    ]
+   },
+   {
+    "corpus": "masked_parallel_v1",
+    "utc": "not stated",
+    "n": 0,
+    "shared": 0,
+    "pairs": []
+   },
+   {
+    "corpus": "comparison_120",
+    "utc": "2026-09-28T23:32:13.453203+00:00",
+    "n": 138,
+    "shared": 29,
+    "pairs": [
+     {
+      "heldout": [
+       "HO-IS11"
+      ],
+      "other": [
+       "IS011"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-RT03"
+      ],
+      "other": [
+       "RT003"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-IS19"
+      ],
+      "other": [
+       "IS014"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-IS18"
+      ],
+      "other": [
+       "IS012"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-IS17"
+      ],
+      "other": [
+       "IS019"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-IS01"
+      ],
+      "other": [
+       "IS008"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-SM19"
+      ],
+      "other": [
+       "SM017"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP07"
+      ],
+      "other": [
+       "DP007"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST19"
+      ],
+      "other": [
+       "ST019"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP13"
+      ],
+      "other": [
+       "DP014",
+       "DP008"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST20"
+      ],
+      "other": [
+       "ST018"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DM04"
+      ],
+      "other": [
+       "DM005"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-SM14"
+      ],
+      "other": [
+       "SM015"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DM16"
+      ],
+      "other": [
+       "DM019"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-SM15"
+      ],
+      "other": [
+       "SM013"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP19"
+      ],
+      "other": [
+       "DP015"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST04"
+      ],
+      "other": [
+       "ST003"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP14"
+      ],
+      "other": [
+       "DP010"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DM05"
+      ],
+      "other": [
+       "DM004"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP08"
+      ],
+      "other": [
+       "DP012"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST16"
+      ],
+      "other": [
+       "ST014"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DM13"
+      ],
+      "other": [
+       "DM011"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DM20"
+      ],
+      "other": [
+       "DM020"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-SM10"
+      ],
+      "other": [
+       "SM008"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DM09"
+      ],
+      "other": [
+       "DM006"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST12"
+      ],
+      "other": [
+       "ST009"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST11"
+      ],
+      "other": [
+       "ST010"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DM14"
+      ],
+      "other": [
+       "DM013"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP06"
+      ],
+      "other": [
+       "DP005"
+      ],
+      "kind": "tree"
+     }
+    ]
+   },
+   {
+    "corpus": "sealed60_v12",
+    "utc": "2026-10-04T16:40:45.369587+00:00",
+    "n": 72,
+    "shared": 14,
+    "pairs": [
+     {
+      "heldout": [
+       "HO-RT04"
+      ],
+      "other": [
+       "RT002"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-RT05"
+      ],
+      "other": [
+       "RT004"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-IS17"
+      ],
+      "other": [
+       "IS004"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-SM19"
+      ],
+      "other": [
+       "SM010"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP07"
+      ],
+      "other": [
+       "DP002"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP13"
+      ],
+      "other": [
+       "DP007",
+       "DP008"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST20"
+      ],
+      "other": [
+       "ST013"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-SM07"
+      ],
+      "other": [
+       "SM004"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP12"
+      ],
+      "other": [
+       "DP006"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP20"
+      ],
+      "other": [
+       "DP011"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-SM02"
+      ],
+      "other": [
+       "SM001"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST04"
+      ],
+      "other": [
+       "ST003"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP17"
+      ],
+      "other": [
+       "DP010"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP06"
+      ],
+      "other": [
+       "DP004"
+      ],
+      "kind": "tree"
+     }
+    ]
+   },
+   {
+    "corpus": "sealed60_v2",
+    "utc": "2026-09-23T13:18:55.194413+00:00",
+    "n": 72,
+    "shared": 10,
+    "pairs": [
+     {
+      "heldout": [
+       "HO-IS02"
+      ],
+      "other": [
+       "IS002"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-IS19"
+      ],
+      "other": [
+       "IS004"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-IS09"
+      ],
+      "other": [
+       "IS003"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-DP07"
+      ],
+      "other": [
+       "DP003"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP02"
+      ],
+      "other": [
+       "DP004"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST04"
+      ],
+      "other": [
+       "ST003"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP11"
+      ],
+      "other": [
+       "DP007",
+       "DP008"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP14"
+      ],
+      "other": [
+       "DP005"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP01"
+      ],
+      "other": [
+       "DP002"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP06"
+      ],
+      "other": [
+       "DP001"
+      ],
+      "kind": "tree"
+     }
+    ]
+   },
+   {
+    "corpus": "sealed60_v5",
+    "utc": "2026-09-23T22:15:20.758479+00:00",
+    "n": 72,
+    "shared": 10,
+    "pairs": [
+     {
+      "heldout": [
+       "HO-IS11"
+      ],
+      "other": [
+       "IS004"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-IS18"
+      ],
+      "other": [
+       "IS005"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-DP07"
+      ],
+      "other": [
+       "DP002"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP13"
+      ],
+      "other": [
+       "DP007",
+       "DP008"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DM04"
+      ],
+      "other": [
+       "DM001"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST18"
+      ],
+      "other": [
+       "ST012"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-RT17"
+      ],
+      "other": [
+       "RT011"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-SM16"
+      ],
+      "other": [
+       "SM011"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-SM20"
+      ],
+      "other": [
+       "SM010"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP06"
+      ],
+      "other": [
+       "DP004"
+      ],
+      "kind": "tree"
+     }
+    ]
+   },
+   {
+    "corpus": "vh_runtime16_v1",
+    "utc": "2026-09-24T14:35:46.131290+00:00",
+    "n": 16,
+    "shared": 0,
+    "pairs": []
+   },
+   {
+    "corpus": "sealed60_v1",
+    "utc": "2026-09-23T02:03:11.826925+00:00",
+    "n": 72,
+    "shared": 5,
+    "pairs": [
+     {
+      "heldout": [
+       "HO-IS17"
+      ],
+      "other": [
+       "IS004"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-DP13"
+      ],
+      "other": [
+       "DP008"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP08"
+      ],
+      "other": [
+       "DP006"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DM01"
+      ],
+      "other": [
+       "DM001"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP04"
+      ],
+      "other": [
+       "DP001"
+      ],
+      "kind": "tree"
+     }
+    ]
+   },
+   {
+    "corpus": "closed_loop_120",
+    "utc": "2026-10-04T22:56:10.441524+00:00",
+    "n": 138,
+    "shared": 0,
+    "pairs": []
+   },
+   {
+    "corpus": "sealed60_v3",
+    "utc": "2026-09-23T15:04:25.166127+00:00",
+    "n": 72,
+    "shared": 4,
+    "pairs": [
+     {
+      "heldout": [
+       "HO-IS12"
+      ],
+      "other": [
+       "IS005"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-IS20"
+      ],
+      "other": [
+       "IS004"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-DM15"
+      ],
+      "other": [
+       "DM005"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP03"
+      ],
+      "other": [
+       "DP001"
+      ],
+      "kind": "tree"
+     }
+    ]
+   },
+   {
+    "corpus": "v13_benchmark_120",
+    "utc": "2026-09-23T01:10:58.077053+00:00",
+    "n": 120,
+    "shared": 8,
+    "pairs": [
+     {
+      "heldout": [
+       "HO-RT08"
+      ],
+      "other": [
+       "RT005"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-DP18"
+      ],
+      "other": [
+       "DP015"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-RT20"
+      ],
+      "other": [
+       "RT019"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST01"
+      ],
+      "other": [
+       "ST005"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-SM14"
+      ],
+      "other": [
+       "SM013"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DM10"
+      ],
+      "other": [
+       "DM005"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP15"
+      ],
+      "other": [
+       "DP016"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DM17"
+      ],
+      "other": [
+       "DM010"
+      ],
+      "kind": "tree"
+     }
+    ]
+   },
+   {
+    "corpus": "sealed60_v7",
+    "utc": "2026-09-26T22:47:13.429681+00:00",
+    "n": 72,
+    "shared": 8,
+    "pairs": [
+     {
+      "heldout": [
+       "HO-IS15"
+      ],
+      "other": [
+       "IS004"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-DM18"
+      ],
+      "other": [
+       "DM006"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP07"
+      ],
+      "other": [
+       "DP002"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP13"
+      ],
+      "other": [
+       "DP007",
+       "DP008"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST14"
+      ],
+      "other": [
+       "ST011"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST07"
+      ],
+      "other": [
+       "ST004"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-SM18"
+      ],
+      "other": [
+       "SM010"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP06"
+      ],
+      "other": [
+       "DP004"
+      ],
+      "kind": "tree"
+     }
+    ]
+   },
+   {
+    "corpus": "sealed60_v11",
+    "utc": "2026-09-27T22:40:03.347492+00:00",
+    "n": 72,
+    "shared": 7,
+    "pairs": [
+     {
+      "heldout": [
+       "HO-IS08"
+      ],
+      "other": [
+       "IS003"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-SM19"
+      ],
+      "other": [
+       "SM010"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP07"
+      ],
+      "other": [
+       "DP002"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP13"
+      ],
+      "other": [
+       "DP007",
+       "DP008"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DM02"
+      ],
+      "other": [
+       "DM002"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST11"
+      ],
+      "other": [
+       "ST007"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP06"
+      ],
+      "other": [
+       "DP004"
+      ],
+      "kind": "tree"
+     }
+    ]
+   },
+   {
+    "corpus": "sealed60_v8",
+    "utc": "2026-09-27T05:19:53.831952+00:00",
+    "n": 72,
+    "shared": 5,
+    "pairs": [
+     {
+      "heldout": [
+       "HO-DP07"
+      ],
+      "other": [
+       "DP002"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP13"
+      ],
+      "other": [
+       "DP007",
+       "DP008"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP19"
+      ],
+      "other": [
+       "DP009"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST11"
+      ],
+      "other": [
+       "ST007"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP06"
+      ],
+      "other": [
+       "DP004"
+      ],
+      "kind": "tree"
+     }
+    ]
+   },
+   {
+    "corpus": "sealed60_v10",
+    "utc": "2026-09-27T17:24:03.326847+00:00",
+    "n": 72,
+    "shared": 6,
+    "pairs": [
+     {
+      "heldout": [
+       "HO-SM19"
+      ],
+      "other": [
+       "SM010"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP07"
+      ],
+      "other": [
+       "DP002"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP13"
+      ],
+      "other": [
+       "DP007",
+       "DP008"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DM19"
+      ],
+      "other": [
+       "DM006"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST11"
+      ],
+      "other": [
+       "ST007"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP06"
+      ],
+      "other": [
+       "DP004"
+      ],
+      "kind": "tree"
+     }
+    ]
+   },
+   {
+    "corpus": "sealed60_v6",
+    "utc": "2026-09-26T19:51:53.556257+00:00",
+    "n": 72,
+    "shared": 11,
+    "pairs": [
+     {
+      "heldout": [
+       "HO-IS07"
+      ],
+      "other": [
+       "IS001"
+      ],
+      "kind": "scenario"
+     },
+     {
+      "heldout": [
+       "HO-SM19"
+      ],
+      "other": [
+       "SM011"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP07"
+      ],
+      "other": [
+       "DP002"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST15"
+      ],
+      "other": [
+       "ST011"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP13"
+      ],
+      "other": [
+       "DP007",
+       "DP008"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-ST03"
+      ],
+      "other": [
+       "ST002"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP19"
+      ],
+      "other": [
+       "DP009"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DM12"
+      ],
+      "other": [
+       "DM005"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-SM17"
+      ],
+      "other": [
+       "SM010"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-SM10"
+      ],
+      "other": [
+       "SM004"
+      ],
+      "kind": "tree"
+     },
+     {
+      "heldout": [
+       "HO-DP06"
+      ],
+      "other": [
+       "DP004"
+      ],
+      "kind": "tree"
+     }
+    ]
+   },
+   {
+    "corpus": "vh_combined40_v1",
+    "utc": "2026-09-24T15:20:49.399045+00:00",
+    "n": 40,
+    "shared": 0,
+    "pairs": []
+   }
+  ],
+  "cannot_compute": [
+   {
+    "corpus": "option3_runtime_benchmark_v1",
+    "reason": "scenarios exist but faulted_tree.json is absent, so the content key cannot be computed",
+    "search": "coral_pipeline/btrace_outputs/option3_runtime_benchmark_v1/scenarios/*/faulted_tree.json"
+   },
+   {
+    "corpus": "masked_parallel_v1",
+    "reason": "scenarios exist but faulted_tree.json is absent",
+    "search": "coral_pipeline/btrace_outputs/masked_parallel_v1/scenarios/*/faulted_tree.json"
+   }
+  ]
+ },
+ "B1": {
+  "methods": {
+   "label": "transcribed",
+   "value": [
+    {
+     "method": "M0",
+     "name": "failed node",
+     "strict": {
+      "CORRECT": 14,
+      "MULTIPLE": 0,
+      "UNKNOWN": 0,
+      "WRONG": 106
+     },
+     "loose": {
+      "CORRECT": 29,
+      "MULTIPLE": 0,
+      "UNKNOWN": 0,
+      "WRONG": 91
+     },
+     "strict_committed": 120,
+     "loose_committed": 120
+    },
+    {
+     "method": "M1",
+     "name": "status but-for",
+     "strict": {
+      "CORRECT": 0,
+      "MULTIPLE": 0,
+      "UNKNOWN": 117,
+      "WRONG": 3
+     },
+     "loose": {
+      "CORRECT": 0,
+      "MULTIPLE": 0,
+      "UNKNOWN": 117,
+      "WRONG": 3
+     },
+     "strict_committed": 3,
+     "loose_committed": 3
+    },
+    {
+     "method": "M2",
+     "name": "LLM diagnoser",
+     "strict": {
+      "CORRECT": 14,
+      "MULTIPLE": 0,
+      "UNKNOWN": 0,
+      "WRONG": 106
+     },
+     "loose": {
+      "CORRECT": 29,
+      "MULTIPLE": 0,
+      "UNKNOWN": 0,
+      "WRONG": 91
+     },
+     "strict_committed": 120,
+     "loose_committed": 120
+    },
+    {
+     "method": "B1",
+     "name": "earliest gap",
+     "strict": {
+      "CORRECT": 10,
+      "MULTIPLE": 0,
+      "UNKNOWN": 31,
+      "WRONG": 79
+     },
+     "loose": {
+      "CORRECT": 15,
+      "MULTIPLE": 0,
+      "UNKNOWN": 31,
+      "WRONG": 74
+     },
+     "strict_committed": 89,
+     "loose_committed": 89
+    },
+    {
+     "method": "B2",
+     "name": "parameter mismatch",
+     "strict": {
+      "CORRECT": 0,
+      "MULTIPLE": 0,
+      "UNKNOWN": 120,
+      "WRONG": 0
+     },
+     "loose": {
+      "CORRECT": 0,
+      "MULTIPLE": 0,
+      "UNKNOWN": 120,
+      "WRONG": 0
+     },
+     "strict_committed": 0,
+     "loose_committed": 0
+    },
+    {
+     "method": "B1P",
+     "name": "earliest-gap predicate variant",
+     "strict": {
+      "CORRECT": 10,
+      "MULTIPLE": 0,
+      "UNKNOWN": 31,
+      "WRONG": 79
+     },
+     "loose": {
+      "CORRECT": 15,
+      "MULTIPLE": 0,
+      "UNKNOWN": 31,
+      "WRONG": 74
+     },
+     "strict_committed": 89,
+     "loose_committed": 89
+    },
+    {
+     "method": "BTCause",
+     "name": "BTCause",
+     "strict": {
+      "CORRECT": 91,
+      "MULTIPLE": 11,
+      "UNKNOWN": 17,
+      "WRONG": 1
+     },
+     "loose": {
+      "CORRECT": 77,
+      "MULTIPLE": 11,
+      "UNKNOWN": 17,
+      "WRONG": 15
+     },
+     "strict_committed": 92,
+     "loose_committed": 92
+    }
+   ],
+   "artifact": "coral_pipeline/heldout_paper/step2/BASELINES.json",
+   "sha256": "6493a4d87ad8d52787e944c9087cdbca6194ada1a2192a7a1818dc1d8702c808",
+   "unit": "scenarios",
+   "configuration": "heldout120 18-flag diagnosis ho18; SCORE-003 strict and the loose bucket in the same score file; corpus combined_hash 5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601",
+   "rows": "method",
+   "columns": "strict and loose CORRECT, WRONG, UNKNOWN, MULTIPLE"
+  },
+  "union_of_five_baselines": {
+   "label": "computed",
+   "value": {
+    "n": 14,
+    "ids": [
+     "HO-DP15",
+     "HO-DP16",
+     "HO-DP17",
+     "HO-DP18",
+     "HO-DP19",
+     "HO-DP20",
+     "HO-RT17",
+     "HO-RT18",
+     "HO-RT19",
+     "HO-RT20",
+     "HO-ST17",
+     "HO-ST18",
+     "HO-ST19",
+     "HO-ST20"
+    ],
+    "members": [
+     "M0",
+     "M1",
+     "M2",
+     "B1",
+     "B2"
+    ]
+   },
+   "artifact": "coral_pipeline/heldout_paper/step2/BASELINES.json",
+   "sha256": "6493a4d87ad8d52787e944c9087cdbca6194ada1a2192a7a1818dc1d8702c808",
+   "unit": "scenarios",
+   "configuration": "heldout120 18-flag diagnosis ho18; SCORE-003 strict and the loose bucket in the same score file; corpus combined_hash 5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601 strict CORRECT",
+   "note": "Union of M0, M1, M2, B1, B2. B1P's strict-CORRECT set does not add any scenario, so the six-baseline union stored in the file is the same 14 ids."
+  },
+  "union_of_six_as_stored": {
+   "label": "transcribed",
+   "value": {
+    "n": 14,
+    "ids": [
+     "HO-DP15",
+     "HO-DP16",
+     "HO-DP17",
+     "HO-DP18",
+     "HO-DP19",
+     "HO-DP20",
+     "HO-RT17",
+     "HO-RT18",
+     "HO-RT19",
+     "HO-RT20",
+     "HO-ST17",
+     "HO-ST18",
+     "HO-ST19",
+     "HO-ST20"
+    ]
+   },
+   "artifact": "coral_pipeline/heldout_paper/step2/BASELINES.json",
+   "sha256": "6493a4d87ad8d52787e944c9087cdbca6194ada1a2192a7a1818dc1d8702c808",
+   "unit": "scenarios",
+   "configuration": "heldout120 18-flag diagnosis ho18; SCORE-003 strict and the loose bucket in the same score file; corpus combined_hash 5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601",
+   "note": "BASELINES.json union_ids. Members M0, M1, M2, B1, B1P, B2."
+  },
+  "controls_named_a_cause": {
+   "label": "transcribed",
+   "value": {
+    "new_18": {
+     "BTCause": 0,
+     "M2": 18,
+     "M0": "not stated",
+     "M1": "not stated",
+     "B1": "not stated",
+     "B1P": "not stated",
+     "B2": "not stated"
+    },
+    "original_18": {
+     "BTCause": 0,
+     "M2": 18,
+     "M0": "not stated",
+     "M1": "not stated",
+     "B1": "not stated",
+     "B1P": "not stated",
+     "B2": "not stated"
+    },
+    "search": "heldout_paper/step3/CONTROLS.json records btcause and llm only. heldout_paper/baselines/runs contains baselines/ (HO- ids) and m2_llm/. No control run for M0, M1, B1, B1P, or B2 was found."
+   },
+   "artifact": "coral_pipeline/heldout_paper/step3/CONTROLS.json",
+   "sha256": "1666bc4a99cb4e92c62af00acf430f1f2f397e5313607ede15a1b81f18ccd97c",
+   "unit": "controls",
+   "configuration": "new controls heldout_paper/controls (HO-NC01-18); original controls are the closed_loop_120 negative controls scored under the 18-flag record"
+  }
+ },
+ "B2": {
+  "per_family_strict_correct": {
+   "label": "computed",
+   "value": [
+    {
+     "family": "STRUCTURAL",
+     "n": 20,
+     "M0": 4,
+     "M1": 0,
+     "M2": 4,
+     "B1": 4,
+     "B2": 0,
+     "B1P": 4,
+     "BTCause": 20
+    },
+    {
+     "family": "DEPENDENCY",
+     "n": 20,
+     "M0": 6,
+     "M1": 0,
+     "M2": 6,
+     "B1": 6,
+     "B2": 0,
+     "B1P": 6,
+     "BTCause": 20
+    },
+    {
+     "family": "SEMANTIC",
+     "n": 20,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 15
+    },
+    {
+     "family": "RUNTIME",
+     "n": 20,
+     "M0": 4,
+     "M1": 0,
+     "M2": 4,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 4
+    },
+    {
+     "family": "INITIAL_STATE",
+     "n": 20,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 17
+    },
+    {
+     "family": "DECORATOR_MEMORY",
+     "n": 20,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 15
+    }
+   ],
+   "artifact": "coral_pipeline/heldout_paper/step2/BASELINES.json",
+   "sha256": "6493a4d87ad8d52787e944c9087cdbca6194ada1a2192a7a1818dc1d8702c808",
+   "unit": "scenarios",
+   "configuration": "heldout120 18-flag diagnosis ho18; SCORE-003 strict and the loose bucket in the same score file; corpus combined_hash 5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601",
+   "rows": "family",
+   "columns": [
+    "M0",
+    "M1",
+    "M2",
+    "B1",
+    "B2",
+    "B1P",
+    "BTCause"
+   ]
+  },
+  "per_fault_type_strict_correct": {
+   "label": "computed",
+   "value": [
+    {
+     "fault_type": "behavior_substitution",
+     "n": 5,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 5
+    },
+    {
+     "fault_type": "blocking_prerequisite",
+     "n": 6,
+     "M0": 6,
+     "M1": 0,
+     "M2": 6,
+     "B1": 6,
+     "B2": 0,
+     "B1P": 6,
+     "BTCause": 6
+    },
+    {
+     "fault_type": "control_flow_substitution",
+     "n": 4,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 4
+    },
+    {
+     "fault_type": "drop_object_loss",
+     "n": 4,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 0
+    },
+    {
+     "fault_type": "effect_realization",
+     "n": 4,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 0
+    },
+    {
+     "fault_type": "environment_state",
+     "n": 10,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 10
+    },
+    {
+     "fault_type": "execution_failure",
+     "n": 4,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 4
+    },
+    {
+     "fault_type": "inserted_action",
+     "n": 4,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 4
+    },
+    {
+     "fault_type": "inserted_condition",
+     "n": 4,
+     "M0": 4,
+     "M1": 0,
+     "M2": 4,
+     "B1": 4,
+     "B2": 0,
+     "B1P": 4,
+     "BTCause": 4
+    },
+    {
+     "fault_type": "inverter_inserted",
+     "n": 5,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 5
+    },
+    {
+     "fault_type": "inverter_removed",
+     "n": 5,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 5
+    },
+    {
+     "fault_type": "memory_substitution",
+     "n": 5,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 5
+    },
+    {
+     "fault_type": "midrun_belief_loss",
+     "n": 4,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 0
+    },
+    {
+     "fault_type": "misplacement",
+     "n": 4,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 4
+    },
+    {
+     "fault_type": "missing_behavior",
+     "n": 7,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 7
+    },
+    {
+     "fault_type": "missing_prerequisite_subtree",
+     "n": 7,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 7
+    },
+    {
+     "fault_type": "ordering",
+     "n": 4,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 4
+    },
+    {
+     "fault_type": "parameter_grounding_consumer",
+     "n": 5,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 5
+    },
+    {
+     "fault_type": "parameter_grounding_producer",
+     "n": 5,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 0
+    },
+    {
+     "fault_type": "parameter_grounding_split_usage",
+     "n": 5,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 5
+    },
+    {
+     "fault_type": "running_stall",
+     "n": 4,
+     "M0": 4,
+     "M1": 0,
+     "M2": 4,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 0
+    },
+    {
+     "fault_type": "timeout_duration",
+     "n": 5,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 0
+    },
+    {
+     "fault_type": "wrong_initial_hold",
+     "n": 10,
+     "M0": 0,
+     "M1": 0,
+     "M2": 0,
+     "B1": 0,
+     "B2": 0,
+     "B1P": 0,
+     "BTCause": 7
+    }
+   ],
+   "artifact": "coral_pipeline/heldout_paper/step2/BASELINES.json",
+   "sha256": "6493a4d87ad8d52787e944c9087cdbca6194ada1a2192a7a1818dc1d8702c808",
+   "unit": "scenarios",
+   "configuration": "heldout120 18-flag diagnosis ho18; SCORE-003 strict and the loose bucket in the same score file; corpus combined_hash 5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601 fault type is parameter_grounding_<subtype> when oracle fault_type is parameter_grounding",
+   "rows": "fault_type",
+   "columns": [
+    "M0",
+    "M1",
+    "M2",
+    "B1",
+    "B2",
+    "B1P",
+    "BTCause"
+   ]
+  }
+ },
+ "B3": {
+  "path_by_strict_verdict": {
+   "label": "computed",
+   "value": [
+    {
+     "decision_path": "single root after ancestry",
+     "CORRECT": 53,
+     "WRONG": 1,
+     "UNKNOWN": 0,
+     "MULTIPLE": 0
+    },
+    {
+     "decision_path": "narrowed by precedence rules",
+     "CORRECT": 38,
+     "WRONG": 0,
+     "UNKNOWN": 0,
+     "MULTIPLE": 0
+    },
+    {
+     "decision_path": "MULTIPLE",
+     "CORRECT": 0,
+     "WRONG": 0,
+     "UNKNOWN": 0,
+     "MULTIPLE": 11
+    },
+    {
+     "decision_path": "UNKNOWN",
+     "CORRECT": 0,
+     "WRONG": 0,
+     "UNKNOWN": 17,
+     "MULTIPLE": 0
+    }
+   ],
+   "artifact": "coral_pipeline/heldout_paper/step1/DIAGNOSIS_18FLAG.json",
+   "sha256": "613a6b68c9ff2b5f555dcfd9f0458d03c3cb5cc8de3dbc9706663b0a58166c9e",
+   "unit": "scenarios",
+   "configuration": "heldout120 18-flag diagnosis ho18; SCORE-003 strict and the loose bucket in the same score file; corpus combined_hash 5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601",
+   "rows": "decision_path",
+   "columns": [
+    "CORRECT",
+    "WRONG",
+    "UNKNOWN",
+    "MULTIPLE"
+   ]
+  },
+  "rules": {
+   "label": "computed",
+   "value": [
+    {
+     "rule": "a6_specificity_tiebreak",
+     "scenarios_in_which_it_fired": 20,
+     "fired_list_entries": 20,
+     "scenarios_in_which_it_applied": 0,
+     "scenarios_it_decided": 0,
+     "of_which_strict_CORRECT": 0
+    },
+    {
+     "rule": "a7_validation_strength",
+     "scenarios_in_which_it_fired": 11,
+     "fired_list_entries": 11,
+     "scenarios_in_which_it_applied": 11,
+     "scenarios_it_decided": 11,
+     "of_which_strict_CORRECT": 11
+    },
+    {
+     "rule": "h3_check_preserving",
+     "scenarios_in_which_it_fired": 5,
+     "fired_list_entries": 5,
+     "scenarios_in_which_it_applied": 5,
+     "scenarios_it_decided": 5,
+     "of_which_strict_CORRECT": 5
+    },
+    {
+     "rule": "identical_proposition_collapse",
+     "scenarios_in_which_it_fired": 4,
+     "fired_list_entries": 8,
+     "scenarios_in_which_it_applied": 4,
+     "scenarios_it_decided": 4,
+     "of_which_strict_CORRECT": 4
+    },
+    {
+     "rule": "l3_cross_kind_precedence",
+     "scenarios_in_which_it_fired": 13,
+     "fired_list_entries": 13,
+     "scenarios_in_which_it_applied": 5,
+     "scenarios_it_decided": 5,
+     "of_which_strict_CORRECT": 5
+    },
+    {
+     "rule": "l3s_same_kind_structural_precedence",
+     "scenarios_in_which_it_fired": 15,
+     "fired_list_entries": 15,
+     "scenarios_in_which_it_applied": 2,
+     "scenarios_it_decided": 2,
+     "of_which_strict_CORRECT": 2
+    },
+    {
+     "rule": "q1_deferred_to_missing_behavior_root",
+     "scenarios_in_which_it_fired": 4,
+     "fired_list_entries": 4,
+     "scenarios_in_which_it_applied": 4,
+     "scenarios_it_decided": 4,
+     "of_which_strict_CORRECT": 4
+    },
+    {
+     "rule": "q1_supersedes_state_requirement",
+     "scenarios_in_which_it_fired": 10,
+     "fired_list_entries": 10,
+     "scenarios_in_which_it_applied": 10,
+     "scenarios_it_decided": 7,
+     "of_which_strict_CORRECT": 7
+    },
+    {
+     "rule": "q1_wrong_initial_co_roots",
+     "scenarios_in_which_it_fired": 3,
+     "fired_list_entries": 3,
+     "scenarios_in_which_it_applied": 3,
+     "scenarios_it_decided": 3,
+     "of_which_strict_CORRECT": 0
+    }
+   ],
+   "artifact": "coral_pipeline/heldout_paper/step1/DIAGNOSIS_18FLAG.json",
+   "sha256": "613a6b68c9ff2b5f555dcfd9f0458d03c3cb5cc8de3dbc9706663b0a58166c9e",
+   "unit": "scenarios",
+   "configuration": "heldout120 18-flag diagnosis ho18; SCORE-003 strict and the loose bucket in the same score file; corpus combined_hash 5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601",
+   "rows": "rule",
+   "columns": "scenarios_in_which_it_fired, fired_list_entries, scenarios_in_which_it_applied, scenarios_it_decided, of_which_strict_CORRECT",
+   "note": "Fire count is the number of scenarios whose rules_fired list contains the rule. identical_proposition_collapse is listed twice inside rules_fired on HO-SM11, HO-SM12, HO-SM13, and HO-SM14, so list entries are 8 and scenarios are 4. a6_specificity_tiebreak fires on 20 scenarios and is applied on 0."
+  }
+ },
+ "B4": {
+  "rule": "Read step16 primary_root_cause of each strict-CORRECT scenario. established_by_escalation_replay: validation_method EXECUTABLE_REPLAY_RESOLVED_UNKNOWN and replay_status REPLAY_RESOLVED_SYMBOLIC_UNKNOWN. escalation_replay_recorded_as_confirmation: same validation_method and replay_status CONFIRMS_SYMBOLIC_CAUSE. confirmed_by_validation_replay: replay_status CONFIRMS_SYMBOLIC_CAUSE, validation_class EXECUTABLE_REPLAY_CONFIRMED, and validation_method is not EXECUTABLE_REPLAY_RESOLVED_UNKNOWN. symbolic_only: the remaining strict-CORRECT roots.",
+  "counts": {
+   "label": "computed",
+   "value": {
+    "escalation_replay_and_recorded_confirmation": 14,
+    "established_by_escalation_replay": 52,
+    "confirmed_by_validation_replay": 21,
+    "symbolic_only": 4
+   },
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/v1_2_18flag/diagnosis/ho18/raw_btrace/<id>/step16_final_causal_diagnosis.json",
+   "sha256": "613a6b68c9ff2b5f555dcfd9f0458d03c3cb5cc8de3dbc9706663b0a58166c9e",
+   "unit": "strict-CORRECT roots",
+   "configuration": "heldout120 18-flag diagnosis ho18; SCORE-003 strict and the loose bucket in the same score file; corpus combined_hash 5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601",
+   "rows": "class",
+   "columns": "count",
+   "note": "91 strict-CORRECT roots. The 14 escalation replays recorded as CONFIRMS_SYMBOLIC_CAUSE are not folded into either of the other two replay classes. Symbolic-only ids: HO-RT01, HO-RT02, HO-RT03, HO-RT04"
+  },
+  "ids": {
+   "escalation_replay_and_recorded_confirmation": [
+    "HO-DM01",
+    "HO-DM02",
+    "HO-DM03",
+    "HO-DM04",
+    "HO-DM05",
+    "HO-DM06",
+    "HO-DM07",
+    "HO-DM08",
+    "HO-DM09",
+    "HO-DM10",
+    "HO-ST17",
+    "HO-ST18",
+    "HO-ST19",
+    "HO-ST20"
+   ],
+   "established_by_escalation_replay": [
+    "HO-DM16",
+    "HO-DM17",
+    "HO-DM18",
+    "HO-DM19",
+    "HO-DM20",
+    "HO-DP17",
+    "HO-DP18",
+    "HO-DP19",
+    "HO-DP20",
+    "HO-IS03",
+    "HO-IS07",
+    "HO-IS08",
+    "HO-IS10",
+    "HO-IS11",
+    "HO-IS12",
+    "HO-IS13",
+    "HO-IS14",
+    "HO-IS15",
+    "HO-IS16",
+    "HO-IS17",
+    "HO-IS18",
+    "HO-IS19",
+    "HO-IS20",
+    "HO-SM01",
+    "HO-SM02",
+    "HO-SM03",
+    "HO-SM04",
+    "HO-SM05",
+    "HO-SM11",
+    "HO-SM12",
+    "HO-SM13",
+    "HO-SM14",
+    "HO-SM15",
+    "HO-SM16",
+    "HO-SM17",
+    "HO-SM18",
+    "HO-SM19",
+    "HO-SM20",
+    "HO-ST01",
+    "HO-ST02",
+    "HO-ST03",
+    "HO-ST04",
+    "HO-ST05",
+    "HO-ST06",
+    "HO-ST09",
+    "HO-ST10",
+    "HO-ST11",
+    "HO-ST12",
+    "HO-ST13",
+    "HO-ST14",
+    "HO-ST15",
+    "HO-ST16"
+   ],
+   "confirmed_by_validation_replay": [
+    "HO-DP01",
+    "HO-DP02",
+    "HO-DP03",
+    "HO-DP04",
+    "HO-DP05",
+    "HO-DP06",
+    "HO-DP07",
+    "HO-DP08",
+    "HO-DP09",
+    "HO-DP10",
+    "HO-DP11",
+    "HO-DP12",
+    "HO-DP13",
+    "HO-DP14",
+    "HO-DP15",
+    "HO-DP16",
+    "HO-IS01",
+    "HO-IS05",
+    "HO-IS06",
+    "HO-ST07",
+    "HO-ST08"
+   ],
+   "symbolic_only": [
+    "HO-RT01",
+    "HO-RT02",
+    "HO-RT03",
+    "HO-RT04"
+   ]
+  }
+ },
+ "B5": {
+  "wrong": {
+   "label": "computed",
+   "value": [
+    {
+     "id": "HO-RT06",
+     "fault_type": "effect_realization",
+     "subtype": "null_effect",
+     "family": "RUNTIME"
+    }
+   ],
+   "artifact": "coral_pipeline/heldout_paper/step1/DIAGNOSIS_18FLAG.json",
+   "sha256": "613a6b68c9ff2b5f555dcfd9f0458d03c3cb5cc8de3dbc9706663b0a58166c9e",
+   "unit": "scenarios",
+   "configuration": "heldout120 18-flag diagnosis ho18; SCORE-003 strict and the loose bucket in the same score file; corpus combined_hash 5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601 strict",
+   "rows": "scenario",
+   "columns": "fault_type, subtype, family"
+  },
+  "unknown": {
+   "label": "computed",
+   "value": [
+    {
+     "id": "HO-DM11",
+     "fault_type": "timeout_duration",
+     "subtype": "decorator_parameter",
+     "family": "DECORATOR_MEMORY"
+    },
+    {
+     "id": "HO-DM12",
+     "fault_type": "timeout_duration",
+     "subtype": "decorator_parameter",
+     "family": "DECORATOR_MEMORY"
+    },
+    {
+     "id": "HO-DM13",
+     "fault_type": "timeout_duration",
+     "subtype": "decorator_parameter",
+     "family": "DECORATOR_MEMORY"
+    },
+    {
+     "id": "HO-DM14",
+     "fault_type": "timeout_duration",
+     "subtype": "decorator_parameter",
+     "family": "DECORATOR_MEMORY"
+    },
+    {
+     "id": "HO-DM15",
+     "fault_type": "timeout_duration",
+     "subtype": "decorator_parameter",
+     "family": "DECORATOR_MEMORY"
+    },
+    {
+     "id": "HO-RT05",
+     "fault_type": "effect_realization",
+     "subtype": "null_effect",
+     "family": "RUNTIME"
+    },
+    {
+     "id": "HO-RT07",
+     "fault_type": "effect_realization",
+     "subtype": "null_effect",
+     "family": "RUNTIME"
+    },
+    {
+     "id": "HO-RT08",
+     "fault_type": "effect_realization",
+     "subtype": "null_effect",
+     "family": "RUNTIME"
+    },
+    {
+     "id": "HO-RT17",
+     "fault_type": "running_stall",
+     "subtype": "action_never_completes",
+     "family": "RUNTIME"
+    },
+    {
+     "id": "HO-RT18",
+     "fault_type": "running_stall",
+     "subtype": "action_never_completes",
+     "family": "RUNTIME"
+    },
+    {
+     "id": "HO-RT19",
+     "fault_type": "running_stall",
+     "subtype": "action_never_completes",
+     "family": "RUNTIME"
+    },
+    {
+     "id": "HO-RT20",
+     "fault_type": "running_stall",
+     "subtype": "action_never_completes",
+     "family": "RUNTIME"
+    },
+    {
+     "id": "HO-SM06",
+     "fault_type": "parameter_grounding_producer",
+     "subtype": "producer",
+     "family": "SEMANTIC"
+    },
+    {
+     "id": "HO-SM07",
+     "fault_type": "parameter_grounding_producer",
+     "subtype": "producer",
+     "family": "SEMANTIC"
+    },
+    {
+     "id": "HO-SM08",
+     "fault_type": "parameter_grounding_producer",
+     "subtype": "producer",
+     "family": "SEMANTIC"
+    },
+    {
+     "id": "HO-SM09",
+     "fault_type": "parameter_grounding_producer",
+     "subtype": "producer",
+     "family": "SEMANTIC"
+    },
+    {
+     "id": "HO-SM10",
+     "fault_type": "parameter_grounding_producer",
+     "subtype": "producer",
+     "family": "SEMANTIC"
+    }
+   ],
+   "artifact": "coral_pipeline/heldout_paper/step1/DIAGNOSIS_18FLAG.json",
+   "sha256": "613a6b68c9ff2b5f555dcfd9f0458d03c3cb5cc8de3dbc9706663b0a58166c9e",
+   "unit": "scenarios",
+   "configuration": "heldout120 18-flag diagnosis ho18; SCORE-003 strict and the loose bucket in the same score file; corpus combined_hash 5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601 strict UNKNOWN"
+  },
+  "multiple": {
+   "label": "computed",
+   "value": [
+    {
+     "id": "HO-IS02",
+     "fault_type": "wrong_initial_hold",
+     "subtype": "wrong_initial_hold_relation",
+     "family": "INITIAL_STATE"
+    },
+    {
+     "id": "HO-IS04",
+     "fault_type": "wrong_initial_hold",
+     "subtype": "wrong_initial_hold_relation",
+     "family": "INITIAL_STATE"
+    },
+    {
+     "id": "HO-IS09",
+     "fault_type": "wrong_initial_hold",
+     "subtype": "wrong_initial_hold_relation",
+     "family": "INITIAL_STATE"
+    },
+    {
+     "id": "HO-RT09",
+     "fault_type": "midrun_belief_loss",
+     "subtype": "scheduled_state_removal",
+     "family": "RUNTIME"
+    },
+    {
+     "id": "HO-RT10",
+     "fault_type": "midrun_belief_loss",
+     "subtype": "scheduled_state_removal",
+     "family": "RUNTIME"
+    },
+    {
+     "id": "HO-RT11",
+     "fault_type": "midrun_belief_loss",
+     "subtype": "scheduled_state_removal",
+     "family": "RUNTIME"
+    },
+    {
+     "id": "HO-RT12",
+     "fault_type": "midrun_belief_loss",
+     "subtype": "scheduled_state_removal",
+     "family": "RUNTIME"
+    },
+    {
+     "id": "HO-RT13",
+     "fault_type": "drop_object_loss",
+     "subtype": "drop_object_removal",
+     "family": "RUNTIME"
+    },
+    {
+     "id": "HO-RT14",
+     "fault_type": "drop_object_loss",
+     "subtype": "drop_object_removal",
+     "family": "RUNTIME"
+    },
+    {
+     "id": "HO-RT15",
+     "fault_type": "drop_object_loss",
+     "subtype": "drop_object_removal",
+     "family": "RUNTIME"
+    },
+    {
+     "id": "HO-RT16",
+     "fault_type": "drop_object_loss",
+     "subtype": "drop_object_removal",
+     "family": "RUNTIME"
+    }
+   ],
+   "artifact": "coral_pipeline/heldout_paper/step1/DIAGNOSIS_18FLAG.json",
+   "sha256": "613a6b68c9ff2b5f555dcfd9f0458d03c3cb5cc8de3dbc9706663b0a58166c9e",
+   "unit": "scenarios",
+   "configuration": "heldout120 18-flag diagnosis ho18; SCORE-003 strict and the loose bucket in the same score file; corpus combined_hash 5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601 strict MULTIPLE"
+  },
+  "abstained_definition": "UNKNOWN and MULTIPLE. Both name no single committed cause."
+ },
+ "B6": {
+  "configuration": {
+   "label": "transcribed",
+   "value": {
+    "which_run": "v1_2_18flag/diagnosis/ho18, the run scored in B1-B5",
+    "n_flags": 71,
+    "differs_from_record": [],
+    "record": "coral_pipeline/btrace_outputs/final/arms/frozen/scenarios/DM006/D1/attempt_1/flags.json",
+    "recorded_flag_set_sha256_in_log": "dc3db3270b20f32d22468672607e7608d6cbab2a1ad62cf16b177122590b99e4",
+    "record_file_byte_sha256": "e1ad640c468677c7c1c8b8b0805a7a2def7ce108781eba77bb5fb9951c723e02",
+    "flags_at_run_file_sha256": "7fca95cf9c73515fb0592d0d5df168782b6c3b30dfbc44bac6d8749723a03777",
+    "wall_time_s": 345,
+    "started_utc": "2026-11-02T05:29:45+00:00",
+    "log_line": "ho18: 120 diagnoses in 345s",
+    "other_diagnosis_on_this_corpus": "coral_pipeline/btrace_outputs/heldout120/diagnosis is an earlier canonical v13 pass (RUN_INDEX.json, elapsed_seconds 396.86). It is not the run scored in B1-B5."
+   },
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/v1_2_18flag/diagnosis/ho18/FLAGS_AT_RUN.json",
+   "sha256": "7fca95cf9c73515fb0592d0d5df168782b6c3b30dfbc44bac6d8749723a03777",
+   "unit": "seconds for wall_time; sha256 for provenance",
+   "configuration": "18-flag frozen stack, 71 BTRACE flags, equal to the development frozen record",
+   "note": "The log's flag-set sha256 is the value printed at gate time. It is not the raw-file sha256 of flags.json or of FLAGS_AT_RUN.json; both file hashes are reported separately."
+  }
+ },
+ "C1": {
+  "typed": {
+   "label": "transcribed",
+   "value": {
+    "edits_built": 95,
+    "goal_reached": 95,
+    "fault_removed": 91,
+    "fault_removed_after_correct_diagnosis": 83,
+    "fault_removed_by_diagnosis": {
+     "CORRECT": 83,
+     "MULTIPLE": 3,
+     "UNKNOWN": 5
+    },
+    "sidesteps": 4,
+    "behaves_like_clean": 82,
+    "completion_mean_column": 0.881944,
+    "completion_as_rounded_in_REPAIR": 0.8819,
+    "model_calls": 0
+   },
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/v1_2_18flag/COLUMN_ho18_det.json",
+   "sha256": "5153f338cfdbe8a8b9127a412e4083ca00099688fe80c765692f45d896c9bd6c",
+   "unit": "scenarios, except completion which is a mean rate",
+   "configuration": "v1_2_18flag arms/frozen typed repair (D1), diagnosis source ho18, 0 model calls",
+   "note": "goal_reached, strict_success 91, behavioural_success 82, and mean_completion 0.881944 are the column totals. REPAIR.json records the same counts and rounds completion to 0.8819. fault_removed_after_correct_diagnosis is REPAIR fault_removed_by_diagnosis.CORRECT."
+  },
+  "edit_kinds": {
+   "label": "computed",
+   "value": {
+    "INSERT_BEHAVIOR": 14,
+    "UNWRAP_INVERTER": 5,
+    "STATE_INITIALIZATION_REPAIR": 20,
+    "REBIND_PARAMETER": 10,
+    "WRAP_INVERTER": 9,
+    "REPLACE_CONTROL_NODE": 4,
+    "SET_DECORATOR_PARAMETER": 5,
+    "MOVE_NODE": 4,
+    "REPLACE_BEHAVIOR": 5,
+    "REMOVE_NODE": 10,
+    "SET_SEQUENCE_MEMORY": 5,
+    "ORDER_REPAIR": 4
+   },
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/v1_2_18flag/arms/frozen/scenarios/<id>/D1/summary.json",
+   "sha256": "5153f338cfdbe8a8b9127a412e4083ca00099688fe80c765692f45d896c9bd6c",
+   "unit": "edits",
+   "configuration": "v1_2_18flag arms/frozen typed repair (D1), diagnosis source ho18, 0 model calls",
+   "rows": "edit_kind",
+   "columns": "count",
+   "note": "Sum of counts is 95, equal to edits built."
+  },
+  "blocking_by_family": {
+   "label": "computed",
+   "value": {
+    "RUNTIME": {
+     "kind_has_no_applier": 12,
+     "multiple_applicable_none_selected": 8
+    },
+    "SEMANTIC": {
+     "multiple_applicable_none_selected": 5
+    }
+   },
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/v1_2_18flag/arms/frozen/scenarios/<id>/D1/summary.json",
+   "sha256": "a2d5755d244a8bef0d8de59931a561995fa80909c36aecf19c0f98805d0fef18",
+   "unit": "scenarios",
+   "configuration": "v1_2_18flag arms/frozen typed repair (D1), diagnosis source ho18, 0 model calls",
+   "rows": "family",
+   "columns": "blocking_reason"
+  },
+  "sidestep_ids": {
+   "label": "transcribed",
+   "value": [
+    "HO-ST17",
+    "HO-ST18",
+    "HO-ST19",
+    "HO-ST20"
+   ],
+   "artifact": "coral_pipeline/heldout_paper/step5/REPAIR.json",
+   "sha256": "a2d5755d244a8bef0d8de59931a561995fa80909c36aecf19c0f98805d0fef18",
+   "unit": "scenarios",
+   "configuration": "v1_2_18flag arms/frozen typed repair (D1), diagnosis source ho18, 0 model calls"
+  }
+ },
+ "C2": {
+  "typed_per_family": {
+   "label": "transcribed",
+   "value": {
+    "DECORATOR_MEMORY": {
+     "behaves_like_clean_mean": 20.0,
+     "fault_removed_mean": 20.0,
+     "n": 20
+    },
+    "DEPENDENCY": {
+     "behaves_like_clean_mean": 7.0,
+     "fault_removed_mean": 20.0,
+     "n": 20
+    },
+    "INITIAL_STATE": {
+     "behaves_like_clean_mean": 20.0,
+     "fault_removed_mean": 20.0,
+     "n": 20
+    },
+    "RUNTIME": {
+     "behaves_like_clean_mean": 0.0,
+     "fault_removed_mean": 0.0,
+     "n": 20
+    },
+    "SEMANTIC": {
+     "behaves_like_clean_mean": 15.0,
+     "fault_removed_mean": 15.0,
+     "n": 20
+    },
+    "STRUCTURAL": {
+     "behaves_like_clean_mean": 20.0,
+     "fault_removed_mean": 16.0,
+     "n": 20
+    }
+   },
+   "artifact": "coral_pipeline/heldout_paper/step5/REPAIR.json",
+   "sha256": "a2d5755d244a8bef0d8de59931a561995fa80909c36aecf19c0f98805d0fef18",
+   "unit": "scenarios (one run, so the stored mean equals the count)",
+   "configuration": "v1_2_18flag arms/frozen typed repair (D1), diagnosis source ho18, 0 model calls",
+   "rows": "family",
+   "columns": "fault_removed_mean, behaves_like_clean_mean, n"
+  }
+ },
+ "C3": {
+  "runs_that_exist": [
+   "model-only: 3 repeats, heldout120/loop/*/llm/A round 1, scored paper_tables/COLUMN_ho_llm_A_rep1-3.json",
+   "model-assisted one-shot: 3 runs, heldout_paper/raw/oneshot18/run1-3",
+   "fixed-diagnosis loop, 18-flag diagnosis (main): 3 runs, v1_2_18flag/hybrid_diag18, COLUMN_ho18s_la_run1-3.json",
+   "fixed-diagnosis loop, canonical diagnosis: 3 runs, v1_2_18flag/hybrid, COLUMN_ho18_la_run1-3.json"
+  ],
+  "model_only": {
+   "label": "transcribed",
+   "value": {
+    "per_run": [
+     {
+      "behaves_like_clean": 62,
+      "completion": 0.7292,
+      "deployed": 68,
+      "fault_removed": 63,
+      "mission_complete": 68,
+      "sidesteps": 5
+     },
+     {
+      "behaves_like_clean": 59,
+      "completion": 0.7063,
+      "deployed": 64,
+      "fault_removed": 62,
+      "mission_complete": 64,
+      "sidesteps": 2
+     },
+     {
+      "behaves_like_clean": 56,
+      "completion": 0.7021,
+      "deployed": 62,
+      "fault_removed": 61,
+      "mission_complete": 62,
+      "sidesteps": 1
+     }
+    ],
+    "mean": {
+     "behaves_like_clean": 59.0,
+     "completion": 0.7125,
+     "deployed": 64.6667,
+     "fault_removed": 62.0,
+     "mission_complete": 64.6667,
+     "sidesteps": 2.6667
+    },
+    "model": {
+     "calls": 360,
+     "completion_tokens": 364742,
+     "prompt_tokens": 2306406,
+     "usd": 9.41
+    }
+   },
+   "artifact": "coral_pipeline/heldout_paper/step5/REPAIR.json",
+   "sha256": "a2d5755d244a8bef0d8de59931a561995fa80909c36aecf19c0f98805d0fef18",
+   "unit": "scenarios; tokens; usd",
+   "configuration": "pure LLM, policy A round 1, closed_loop_120 LA flags, canonical-diagnosis prompt"
+  },
+  "one_shot": {
+   "label": "transcribed",
+   "value": {
+    "per_run": [
+     {
+      "behaves_like_clean": 85,
+      "completion": 0.8958,
+      "deployed": 99,
+      "fault_removed": 94,
+      "mission_complete": 99,
+      "sidesteps": 5
+     },
+     {
+      "behaves_like_clean": 86,
+      "completion": 0.8979,
+      "deployed": 100,
+      "fault_removed": 95,
+      "mission_complete": 100,
+      "sidesteps": 5
+     },
+     {
+      "behaves_like_clean": 85,
+      "completion": 0.8965,
+      "deployed": 100,
+      "fault_removed": 95,
+      "mission_complete": 100,
+      "sidesteps": 5
+     }
+    ],
+    "mean": {
+     "behaves_like_clean": 85.3333,
+     "completion": 0.8967,
+     "deployed": 99.6667,
+     "fault_removed": 94.6667,
+     "mission_complete": 99.6667,
+     "sidesteps": 5.0
+    },
+    "model": {
+     "api_errors": 0,
+     "calls": 75,
+     "completion_tokens": 72194,
+     "prompt_tokens": 521517,
+     "usd": 2.03
+    }
+   },
+   "artifact": "coral_pipeline/heldout_paper/step5/REPAIR.json",
+   "sha256": "a2d5755d244a8bef0d8de59931a561995fa80909c36aecf19c0f98805d0fef18",
+   "unit": "scenarios; tokens; usd",
+   "configuration": "typed edit then one model shot, 18-flag diagnosis, 3 runs"
+  },
+  "fixed_diagnosis_loop_18flag": {
+   "label": "transcribed",
+   "value": {
+    "per_run": [
+     {
+      "behaves_like_clean": 88,
+      "completion": 0.9201,
+      "deployed": 104,
+      "fault_removed": 99,
+      "mission_complete": 104,
+      "sidesteps": 5
+     },
+     {
+      "behaves_like_clean": 87,
+      "completion": 0.9132,
+      "deployed": 103,
+      "fault_removed": 98,
+      "mission_complete": 103,
+      "sidesteps": 5
+     },
+     {
+      "behaves_like_clean": 88,
+      "completion": 0.9174,
+      "deployed": 103,
+      "fault_removed": 98,
+      "mission_complete": 103,
+      "sidesteps": 5
+     }
+    ],
+    "mean": {
+     "behaves_like_clean": 87.6667,
+     "completion": 0.9169,
+     "deployed": 103.3333,
+     "fault_removed": 98.3333,
+     "mission_complete": 103.3333,
+     "sidesteps": 5.0
+    },
+    "model": {
+     "api_errors": 0,
+     "calls": 239,
+     "completion_tokens": 236730,
+     "prompt_tokens": 1673541,
+     "usd": 6.55
+    }
+   },
+   "artifact": "coral_pipeline/heldout_paper/step5/REPAIR.json",
+   "sha256": "a2d5755d244a8bef0d8de59931a561995fa80909c36aecf19c0f98805d0fef18",
+   "unit": "scenarios; tokens; usd",
+   "configuration": "hybrid_diag18, diagnosis read from ho18 and not recomputed"
+  },
+  "fixed_diagnosis_loop_canonical": {
+   "label": "transcribed",
+   "value": {
+    "per_run": [
+     {
+      "behaves_like_clean": 87,
+      "completion": 0.9076,
+      "deployed": 104,
+      "fault_removed": 97,
+      "mission_complete": 104,
+      "sidesteps": 7
+     },
+     {
+      "behaves_like_clean": 87,
+      "completion": 0.916,
+      "deployed": 104,
+      "fault_removed": 99,
+      "mission_complete": 104,
+      "sidesteps": 5
+     },
+     {
+      "behaves_like_clean": 87,
+      "completion": 0.9132,
+      "deployed": 103,
+      "fault_removed": 98,
+      "mission_complete": 103,
+      "sidesteps": 5
+     }
+    ],
+    "mean": {
+     "behaves_like_clean": 87.0,
+     "completion": 0.9123,
+     "deployed": 103.6667,
+     "fault_removed": 98.0,
+     "mission_complete": 103.6667,
+     "sidesteps": 5.6667
+    },
+    "model": {
+     "api_errors": 0,
+     "calls": 252,
+     "completion_tokens": 241025,
+     "prompt_tokens": 1755012,
+     "usd": 6.8
+    }
+   },
+   "artifact": "coral_pipeline/heldout_paper/step5/REPAIR.json",
+   "sha256": "a2d5755d244a8bef0d8de59931a561995fa80909c36aecf19c0f98805d0fef18",
+   "unit": "scenarios; tokens; usd",
+   "configuration": "v1_2_18flag/hybrid, canonical diagnosis held fixed"
+  }
+ },
+ "C4": {
+  "six": {
+   "label": "transcribed",
+   "value": "not stated",
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/analysis/PAPER_FORMAT_TABLES.md",
+   "sha256": "dee7aa0ecdb9829c0ae95c08e2a152a2dddc3810eabe5ee92acf945d6920fa70",
+   "unit": "runs",
+   "configuration": "search of heldout120 analysis and heldout_paper for a six-kind repair run",
+   "note": "No six-kind run is named. The kind counts the artifacts do name, on this corpus, are 7 (closed_loop_120 LA flags, used by the original LLM and hybrid loops) and 9 (z345 deterministic arm)."
+  },
+  "nine": {
+   "label": "transcribed",
+   "value": {
+    "n": 120,
+    "goal_reached": 82,
+    "strict_success": 78,
+    "behavioural_success": 69,
+    "mean_completion": 0.794444,
+    "v3": 78,
+    "sidestep": 4,
+    "validated": 78
+   },
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/paper_tables/COLUMN_ho_det.json",
+   "sha256": "a7fe12005b218f0b5089cea6c37a575d64e8b1cd8bbf0103dd728cddaec994f3",
+   "unit": "scenarios; completion is a mean rate",
+   "configuration": "z345 deterministic open loop, described as 9 repair kinds in PAPER_FORMAT_TABLES.md footnote 3",
+   "note": "The column scores the open-loop deterministic arm (source paths are open_loop_raw/det). strict_success 78, goal_reached 82, behavioural_success 69, mean_completion 0.794444, verdict VALIDATED 78, verdict SIDESTEP 4."
+  }
+ },
+ "C5": {
+  "subset_sizes": {
+   "label": "transcribed",
+   "value": {
+    "ALL": 120,
+    "H": 21,
+    "S": 82,
+    "excluded": 17,
+    "controls": 18
+   },
+   "artifact": "coral_pipeline/heldout_paper/step9/STEP1_PRECOMPUTE_ho138.json",
+   "sha256": "dea6abb5e3a4260a0b4c136baad774ad8ad188c8cd1c91bb39275d64478f471c",
+   "unit": "scenarios",
+   "configuration": "HO-138 step 9, z345 stack, not the 18-flag stack",
+   "rows": "subset",
+   "columns": "n"
+  },
+  "report_headline_as_written": {
+   "label": "transcribed",
+   "value": [
+    {
+     "arm": "D1 (recorded, z345)",
+     "subset": "S",
+     "n": 79,
+     "goal_all5": 78,
+     "goal_any": 78,
+     "v3_all5": 73,
+     "v3_any": 73
+    },
+    {
+     "arm": "AN-listed",
+     "subset": "S",
+     "n": 82,
+     "goal_all5": 67,
+     "goal_any": 68,
+     "v3_all5": 66,
+     "v3_any": 66
+    },
+    {
+     "arm": "AN-free",
+     "subset": "S",
+     "n": 82,
+     "goal_all5": 60,
+     "goal_any": 65,
+     "v3_all5": 53,
+     "v3_any": 61
+    },
+    {
+     "arm": "AN-nodiag",
+     "subset": "S",
+     "n": 82,
+     "goal_all5": 24,
+     "goal_any": 31,
+     "v3_all5": 24,
+     "v3_any": 30
+    },
+    {
+     "arm": "AN-listed",
+     "subset": "H",
+     "n": 21,
+     "goal_all5": 0,
+     "goal_any": 0,
+     "v3_all5": 0,
+     "v3_any": 0
+    },
+    {
+     "arm": "AN-free",
+     "subset": "H",
+     "n": 21,
+     "goal_all5": 0,
+     "goal_any": 0,
+     "v3_all5": 0,
+     "v3_any": 0
+    },
+    {
+     "arm": "AN-nodiag",
+     "subset": "ALL",
+     "n": 120,
+     "goal_all5": 24,
+     "goal_any": 31,
+     "v3_all5": 24,
+     "v3_any": 30
+    }
+   ],
+   "artifact": "coral_pipeline/heldout_paper/step9/REPORT_ho138.json",
+   "sha256": "8a6151728955c81778a86c2231a0abd16dd21683234e18803c11102f52892e6f",
+   "unit": "scenarios",
+   "configuration": "REPORT_ho138.json t9_1_headline",
+   "note": "The D1 row in this file is n 79, goal_all5 78, v3_all5 73. STEP9.json labels the held-out D1 recomputation separately."
+  },
+  "heldout_D1": {
+   "label": "transcribed",
+   "value": {
+    "actions_emitted": 82,
+    "applier_accepted": 82,
+    "arm": "D1 (z345 typed repair on HO-138)",
+    "calls": 0,
+    "cost_usd": 0.0,
+    "gates": 82,
+    "goal_all5": 82,
+    "goal_any": 82,
+    "mapped": 82,
+    "n": 82,
+    "note": "deterministic; one pass, no repetitions",
+    "sidesteps": 4,
+    "source": "heldout_paper/raw/step9/ho138/z345/ARM_D1.json",
+    "subset": "S",
+    "v3_all5": 78,
+    "v3_any": 78
+   },
+   "artifact": "coral_pipeline/heldout_paper/step9/STEP9.json",
+   "sha256": "260a27aa29343c5d8865c12111016faeaca109d3987909fd54ae8bfff4621e40",
+   "unit": "scenarios",
+   "configuration": "z345 typed repair on HO-138 subset S, one pass"
+  },
+  "heldout_arms_all5_and_at_least_1": {
+   "label": "transcribed",
+   "value": [
+    {
+     "arm": "AN-listed",
+     "subset": "S",
+     "n": 82,
+     "goal_all5": 67,
+     "goal_at_least_1": 68,
+     "v3_all5": 66,
+     "v3_at_least_1": 66
+    },
+    {
+     "arm": "AN-free",
+     "subset": "S",
+     "n": 82,
+     "goal_all5": 60,
+     "goal_at_least_1": 65,
+     "v3_all5": 53,
+     "v3_at_least_1": 61
+    },
+    {
+     "arm": "AN-nodiag",
+     "subset": "S",
+     "n": 82,
+     "goal_all5": 24,
+     "goal_at_least_1": 31,
+     "v3_all5": 24,
+     "v3_at_least_1": 30
+    },
+    {
+     "arm": "AN-listed",
+     "subset": "H",
+     "n": 21,
+     "goal_all5": 0,
+     "goal_at_least_1": 0,
+     "v3_all5": 0,
+     "v3_at_least_1": 0
+    },
+    {
+     "arm": "AN-free",
+     "subset": "H",
+     "n": 21,
+     "goal_all5": 0,
+     "goal_at_least_1": 0,
+     "v3_all5": 0,
+     "v3_at_least_1": 0
+    },
+    {
+     "arm": "AN-nodiag",
+     "subset": "ALL",
+     "n": 120,
+     "goal_all5": 24,
+     "goal_at_least_1": 31,
+     "v3_all5": 24,
+     "v3_at_least_1": 30
+    },
+    {
+     "arm": "D1 z345 on HO-138",
+     "subset": "S",
+     "n": 82,
+     "goal_all5": 82,
+     "goal_at_least_1": 82,
+     "v3_all5": 78,
+     "v3_at_least_1": 78
+    }
+   ],
+   "artifact": "coral_pipeline/heldout_paper/step9/REPORT_ho138.json",
+   "sha256": "8a6151728955c81778a86c2231a0abd16dd21683234e18803c11102f52892e6f",
+   "unit": "scenarios",
+   "configuration": "z345 action-naming study on HO-120 plus 18 new controls. AN rows from REPORT_ho138.json. D1 row from STEP9.json d1_row_ho138."
+  }
+ },
+ "C6": {
+  "ran": true,
+  "where": "coral_pipeline/btrace_outputs/heldout120/loop/<id>/{det,llm,hybrid}/B. Not run under the 18-flag hybrid_diag18 directory (that tree has run1-3 only).",
+  "configuration": "original held-out closed loop. Deterministic, LLM, and hybrid each have policy B. LLM and hybrid have 3 repeats. Deterministic is one pass.",
+  "final_scored": {
+   "label": "computed",
+   "value": {
+    "COLUMN_ho_hyb_B_rep1.json": {
+     "n": 120,
+     "goal_reached": 109,
+     "strict_success": 95,
+     "behavioural_success": 91,
+     "mean_completion": 0.934028,
+     "v3": 95,
+     "sidestep": 14,
+     "validated": 95
+    },
+    "COLUMN_ho_hyb_B_rep2.json": {
+     "n": 120,
+     "goal_reached": 109,
+     "strict_success": 95,
+     "behavioural_success": 95,
+     "mean_completion": 0.936111,
+     "v3": 95,
+     "sidestep": 14,
+     "validated": 95
+    },
+    "COLUMN_ho_hyb_B_rep3.json": {
+     "n": 120,
+     "goal_reached": 107,
+     "strict_success": 92,
+     "behavioural_success": 92,
+     "mean_completion": 0.922917,
+     "v3": 92,
+     "sidestep": 15,
+     "validated": 92
+    },
+    "COLUMN_ho_llm_B_rep1.json": {
+     "n": 120,
+     "goal_reached": 66,
+     "strict_success": 63,
+     "behavioural_success": 60,
+     "mean_completion": 0.711806,
+     "v3": 63,
+     "sidestep": 3,
+     "validated": 63
+    },
+    "COLUMN_ho_llm_B_rep2.json": {
+     "n": 120,
+     "goal_reached": 67,
+     "strict_success": 63,
+     "behavioural_success": 59,
+     "mean_completion": 0.720139,
+     "v3": 63,
+     "sidestep": 4,
+     "validated": 63
+    },
+    "COLUMN_ho_llm_B_rep3.json": {
+     "n": 120,
+     "goal_reached": 62,
+     "strict_success": 60,
+     "behavioural_success": 56,
+     "mean_completion": 0.691667,
+     "v3": 60,
+     "sidestep": 2,
+     "validated": 60
+    }
+   },
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/paper_tables/COLUMN_ho_*_B_rep*.json",
+   "sha256": {
+    "COLUMN_ho_hyb_B_rep1.json": "fe4d7044f4f00129123337a9bb86499ac2c0f7986b69ab6dee84a85c5d7b4e66",
+    "COLUMN_ho_hyb_B_rep2.json": "e36a3cf98952895e3aa5d5f7a063d0b9142bfbb4a851fdac023ec32f31561c8e",
+    "COLUMN_ho_hyb_B_rep3.json": "c5ec89331ad6bf3ecb591ee363ab3cfbb95ea659503d73e5c2f7a87d0623d8cb",
+    "COLUMN_ho_llm_B_rep1.json": "c1754cd980516e1e4baeeee5a2ae4d0c19be84734a58b15b3e3422d8bfed0d0c",
+    "COLUMN_ho_llm_B_rep2.json": "820ed2f3c6786b0a39ce756a8e2c5fe04ca1e5f7893661a0c595a92f7dec8c58",
+    "COLUMN_ho_llm_B_rep3.json": "23ad0fbd70b025cc3a9dee654d6e36724f2fa05afa8f1a12620a51d7920e5c18"
+   },
+   "unit": "scenarios",
+   "configuration": "policy B final tree, development scorer. v3 is fault removed. goal_reached is the goal. sidestep is verdict SIDESTEP."
+  },
+  "by_attempt_from_loop_json": {
+   "label": "computed",
+   "value": {
+    "det|r1": {
+     "present": 120,
+     "goal": 82,
+     "validated": 78,
+     "sidestep": 4
+    },
+    "llm|r1": {
+     "present": 360,
+     "goal": 195,
+     "validated": 186,
+     "sidestep": 9
+    },
+    "llm|r2": {
+     "present": 165,
+     "goal": 26,
+     "sidestep": 7,
+     "validated": 19
+    },
+    "llm|r3": {
+     "present": 139,
+     "goal": 17,
+     "sidestep": 6,
+     "validated": 11
+    },
+    "llm|r4": {
+     "present": 122,
+     "goal": 7,
+     "validated": 6,
+     "sidestep": 1
+    },
+    "llm|r5": {
+     "present": 115,
+     "goal": 3,
+     "validated": 3
+    },
+    "hybrid|r1": {
+     "present": 360,
+     "goal": 271,
+     "validated": 253,
+     "sidestep": 18
+    },
+    "hybrid|r2": {
+     "present": 89,
+     "goal": 48,
+     "sidestep": 24,
+     "validated": 24
+    },
+    "hybrid|r3": {
+     "present": 41,
+     "goal": 6,
+     "validated": 5,
+     "sidestep": 1
+    },
+    "hybrid|r4": {
+     "present": 35,
+     "goal": 1,
+     "sidestep": 1
+    },
+    "hybrid|r5": {
+     "present": 34,
+     "goal": 1,
+     "validated": 1
+    }
+   },
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/loop/<id>/<mode>/B/**/loop.json",
+   "sha256": "7e4dc5883df57f2ee9c257a3ced66ce0acc5a2a0b47832ef8ef04ed8098f30c1",
+   "unit": "rounds",
+   "configuration": "policy B. Round 0 is the faulted baseline and is excluded. goal is sim.study_goal. validated is verdict VALIDATED. sidestep is verdict SIDESTEP. present is how many loops reached that round.",
+   "rows": "mode and round",
+   "columns": "present, goal, validated, sidestep"
+  },
+  "drift": {
+   "label": "computed",
+   "value": {
+    "det": {
+     "loops": 120,
+     "diagnosis_drift_true": 0
+    },
+    "hybrid": {
+     "loops": 360,
+     "diagnosis_drift_true": 64
+    },
+    "llm": {
+     "loops": 360,
+     "diagnosis_drift_true": 114
+    }
+   },
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/loop/<id>/<mode>/B/**/loop.json",
+   "sha256": "7e4dc5883df57f2ee9c257a3ced66ce0acc5a2a0b47832ef8ef04ed8098f30c1",
+   "unit": "loops",
+   "configuration": "policy B final.diagnosis_drift"
+  },
+  "det_policy_B_note": "No separate scored column file points at loop/.../det/B. The loop.json attempt-1 totals are goal 82, VALIDATED 78, SIDESTEP 4, of 120 loops, and no loop continues past round 1."
+ },
+ "D1": {
+  "scenarios": {
+   "label": "transcribed",
+   "value": [
+    "HO-ST02",
+    "HO-ST07",
+    "HO-ST10",
+    "HO-DP03",
+    "HO-DP04",
+    "HO-DP17",
+    "HO-SM02",
+    "HO-SM03",
+    "HO-SM18",
+    "HO-RT02",
+    "HO-RT11",
+    "HO-RT14",
+    "HO-IS05",
+    "HO-IS06",
+    "HO-IS07",
+    "HO-DM03",
+    "HO-DM07",
+    "HO-DM13",
+    "HO-ST01",
+    "HO-ST13",
+    "HO-ST17",
+    "HO-DP01",
+    "HO-DP08",
+    "HO-DP15",
+    "HO-SM01",
+    "HO-SM06",
+    "HO-SM16",
+    "HO-RT01",
+    "HO-RT09",
+    "HO-RT17",
+    "HO-IS01",
+    "HO-IS02",
+    "HO-IS03",
+    "HO-DM01",
+    "HO-DM06",
+    "HO-DM16",
+    "HO-ST04",
+    "HO-ST08",
+    "HO-ST11",
+    "HO-DP06",
+    "HO-DP13",
+    "HO-DP20",
+    "HO-SM04",
+    "HO-SM05",
+    "HO-SM20",
+    "HO-RT03",
+    "HO-RT12",
+    "HO-RT16",
+    "HO-IS08",
+    "HO-IS09",
+    "HO-IS10",
+    "HO-DM04",
+    "HO-DM09",
+    "HO-DM15"
+   ],
+   "artifact": "coral_pipeline/heldout_paper/physics/SELECTION.json",
+   "sha256": "547e25948f6108e087ec015117d16db354c4b316c0a2c8c45cbb2065399630e2",
+   "unit": "scenarios",
+   "configuration": "heldout_paper physics on the 54-scenario TL-B54 selection of heldout120; simulator tag tl-frozen-v2; 5 seeds per leg",
+   "note": "n_selected 54. Pool 105 after 15 exclusions recorded in SELECTION.json excluded_from_pool."
+  },
+  "exclusions": {
+   "label": "transcribed",
+   "value": {
+    "HO-IS04": "base tree GEAR_R17: its parts are not on the simulated bench",
+    "HO-IS11": "environment_state: sim_tl returns not_simulable on non-clean legs",
+    "HO-IS12": "environment_state: sim_tl returns not_simulable on non-clean legs",
+    "HO-IS13": "environment_state: sim_tl returns not_simulable on non-clean legs",
+    "HO-IS14": "environment_state: sim_tl returns not_simulable on non-clean legs",
+    "HO-IS15": "environment_state: sim_tl returns not_simulable on non-clean legs",
+    "HO-IS16": "environment_state: sim_tl returns not_simulable on non-clean legs",
+    "HO-IS17": "environment_state: sim_tl returns not_simulable on non-clean legs",
+    "HO-IS18": "environment_state: sim_tl returns not_simulable on non-clean legs",
+    "HO-IS19": "environment_state: sim_tl returns not_simulable on non-clean legs",
+    "HO-IS20": "environment_state: sim_tl returns not_simulable on non-clean legs",
+    "HO-RT05": "null_effect on non-mating action 'change_tool': sim_tl does not realise it",
+    "HO-RT06": "null_effect on non-mating action 'change_tool': sim_tl does not realise it",
+    "HO-RT08": "null_effect on non-mating action 'pick_up': sim_tl does not realise it",
+    "HO-SM17": "base tree GEAR_R17: its parts are not on the simulated bench"
+   },
+   "artifact": "coral_pipeline/heldout_paper/physics/SELECTION.json",
+   "sha256": "547e25948f6108e087ec015117d16db354c4b316c0a2c8c45cbb2065399630e2",
+   "unit": "scenarios",
+   "configuration": "heldout_paper physics on the 54-scenario TL-B54 selection of heldout120; simulator tag tl-frozen-v2; 5 seeds per leg"
+  },
+  "simulator_tag": {
+   "label": "transcribed",
+   "value": "tl-frozen-v2",
+   "artifact": "coral_pipeline/heldout_paper/scripts/hp_lib.py",
+   "sha256": "64435356e61189a1b68ca025d59d5e402851cd194f34a8e2cb07d5fdc19e3ea2",
+   "unit": "git tag",
+   "configuration": "physics_gear SIM_TAG. AUDIT.json records the freeze check as PASS."
+  },
+  "simulator_commit": {
+   "label": "computed",
+   "value": "54c58d925035144a13913cf6a5b295405cbc8953",
+   "artifact": "coral_pipeline/physics_gear (git tag tl-frozen-v2)",
+   "sha256": "not stated in PHYSICS.json",
+   "unit": "git commit",
+   "configuration": "tag object in the physics_gear checkout. PHYSICS.json does not store a commit.",
+   "note": "Resolved by git rev-parse tl-frozen-v2 in coral_pipeline/physics_gear. The result file itself does not state the commit."
+  },
+  "open_loop_runs": {
+   "label": "transcribed",
+   "value": {
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "runs_per_leg": 5,
+    "conditions": {
+     "clean": "5 runs x 54 scenarios, all succeed 54",
+     "faulted": "5 runs x 54 scenarios, all fail 54",
+     "repaired": "5 runs x 44 scenarios that have a typed repair, all succeed 44"
+    },
+    "rollout_rows": 760,
+    "capture_runs_per_scenario": 1,
+    "capture_seed": 0,
+    "capture_hash_neutral": 54
+   },
+   "artifact": "coral_pipeline/heldout_paper/step6/PHYSICS.json",
+   "sha256": "be47f2bc7e0ed7d07525c3c452b193c4007277c9d20d62cf93304e108842e700",
+   "unit": "runs",
+   "configuration": "heldout_paper physics on the 54-scenario TL-B54 selection of heldout120; simulator tag tl-frozen-v2; 5 seeds per leg"
+  },
+  "closed_loop_successes_per_engine_and_loop": {
+   "label": "transcribed",
+   "value": "not stated",
+   "artifact": "coral_pipeline/heldout_paper/step6/PHYSICS.json",
+   "sha256": "be47f2bc7e0ed7d07525c3c452b193c4007277c9d20d62cf93304e108842e700",
+   "unit": "successes",
+   "configuration": "heldout_paper physics on the 54-scenario TL-B54 selection of heldout120; simulator tag tl-frozen-v2; 5 seeds per leg",
+   "note": "Search: keys of step6/PHYSICS.json and heldout_paper/physics/SELECTION.json. No engine, closed-loop, or loop-success field. This physics study records open-loop legs."
+  },
+  "diagnosis_agreement": {
+   "label": "computed",
+   "value": {
+    "pool": 54,
+    "same_cause_and_bucket": 53,
+    "same_bucket": 53,
+    "physics_buckets": {
+     "CORRECT": 42,
+     "MULTIPLE": 7,
+     "UNKNOWN": 5
+    },
+    "symbolic_buckets": {
+     "CORRECT": 43,
+     "MULTIPLE": 7,
+     "UNKNOWN": 4
+    },
+    "per_line_same_cause_and_bucket": {
+     "CHAIR": "18/18",
+     "LAMP": "18/18",
+     "GEAR": "17/18"
+    }
+   },
+   "artifact": "coral_pipeline/heldout_paper/step6/PHYSICS.json",
+   "sha256": "be47f2bc7e0ed7d07525c3c452b193c4007277c9d20d62cf93304e108842e700",
+   "unit": "scenarios",
+   "configuration": "heldout_paper physics on the 54-scenario TL-B54 selection of heldout120; simulator tag tl-frozen-v2; 5 seeds per leg physics capture re-diagnosed and re-scored with the step-1 scorer",
+   "rows": "line",
+   "columns": "same cause and same strict bucket",
+   "note": "Per-line counts were computed from per_scenario physics_diagnosis vs symbolic_diagnosis. The 53/54 totals are stored in the file."
+  },
+  "repaired_round_agreement": {
+   "label": "transcribed",
+   "value": "not stated",
+   "artifact": "coral_pipeline/heldout_paper/step6/PHYSICS.json",
+   "sha256": "be47f2bc7e0ed7d07525c3c452b193c4007277c9d20d62cf93304e108842e700",
+   "unit": "rounds",
+   "configuration": "heldout_paper physics on the 54-scenario TL-B54 selection of heldout120; simulator tag tl-frozen-v2; 5 seeds per leg",
+   "note": "No repaired-round agreement field. The repaired leg outcome is stored: all succeed on 44 of 44 scenarios that have a typed repair, 5 runs each. excluded_environment is empty."
+  },
+  "disagreements": {
+   "label": "transcribed",
+   "value": [
+    {
+     "physics": {
+      "diagnosed_address": "UNKNOWN",
+      "promoted_cause": "UNKNOWN",
+      "strict_bucket": "UNKNOWN"
+     },
+     "scenario": "HO-SM16",
+     "symbolic": {
+      "diagnosed_address": "bt:/1/1/1/2",
+      "promoted_cause": "semantic:H8:BEHAVIOR_SUBSTITUTION_CANDIDATE",
+      "strict_bucket": "CORRECT"
+     }
+    }
+   ],
+   "artifact": "coral_pipeline/heldout_paper/step6/PHYSICS.json",
+   "sha256": "be47f2bc7e0ed7d07525c3c452b193c4007277c9d20d62cf93304e108842e700",
+   "unit": "scenarios",
+   "configuration": "heldout_paper physics on the 54-scenario TL-B54 selection of heldout120; simulator tag tl-frozen-v2; 5 seeds per leg"
+  },
+  "failure_counts": {
+   "label": "transcribed",
+   "value": {
+    "faulted|logic|blocked (planted fault or part already fixed)": 15,
+    "faulted|logic|condition_failure": 230,
+    "faulted|logic|not_held": 20,
+    "faulted|logic|running_to_horizon": 5
+   },
+   "artifact": "coral_pipeline/heldout_paper/step6/PHYSICS.json",
+   "sha256": "be47f2bc7e0ed7d07525c3c452b193c4007277c9d20d62cf93304e108842e700",
+   "unit": "failed runs",
+   "configuration": "heldout_paper physics on the 54-scenario TL-B54 selection of heldout120; simulator tag tl-frozen-v2; 5 seeds per leg"
+  }
+ },
+ "E1": {
+  "content_key_overlap_with_all_closed_loop_120": {
+   "label": "computed",
+   "value": 0,
+   "artifact": "coral_pipeline/btrace_outputs/heldout120/FREEZE_MANIFEST.json",
+   "sha256": "7e4dc5883df57f2ee9c257a3ced66ce0acc5a2a0b47832ef8ef04ed8098f30c1",
+   "unit": "shared content keys",
+   "configuration": "same content key as A3, all 138 closed_loop_120 scenarios"
+  },
+  "cases": {
+   "label": "computed",
+   "value": [
+    {
+     "id": "DP009",
+     "present_in_heldout120_under_this_id": false,
+     "present_in_closed_loop_120": true,
+     "role": "causal_positive",
+     "family": "DEPENDENCY",
+     "fault_type": "missing_prerequisite_subtree",
+     "fault_subtype": "delete_prerequisite_subtree_change_tool",
+     "base_tree_id": "GEAR_R05",
+     "line": "GEAR",
+     "unchanged_in_heldout120": false,
+     "replacement_id": "not stated",
+     "diagnosis_outcome": "not stated",
+     "repair_outcome": "not stated"
+    },
+    {
+     "id": "DP018",
+     "present_in_heldout120_under_this_id": false,
+     "present_in_closed_loop_120": true,
+     "role": "causal_positive",
+     "family": "DEPENDENCY",
+     "fault_type": "blocking_prerequisite",
+     "fault_subtype": "insert_blocking_precondition",
+     "base_tree_id": "CHAIR_R02",
+     "line": "CHAIR",
+     "unchanged_in_heldout120": false,
+     "replacement_id": "not stated",
+     "diagnosis_outcome": "not stated",
+     "repair_outcome": "not stated"
+    },
+    {
+     "id": "ST017",
+     "present_in_heldout120_under_this_id": false,
+     "present_in_closed_loop_120": true,
+     "role": "causal_positive",
+     "family": "STRUCTURAL",
+     "fault_type": "inserted_condition",
+     "fault_subtype": "insert_condition_before_producer",
+     "base_tree_id": "CHAIR_R04",
+     "line": "CHAIR",
+     "unchanged_in_heldout120": false,
+     "replacement_id": "not stated",
+     "diagnosis_outcome": "not stated",
+     "repair_outcome": "not stated"
+    },
+    {
+     "id": "ST018",
+     "present_in_heldout120_under_this_id": false,
+     "present_in_closed_loop_120": true,
+     "role": "causal_positive",
+     "family": "STRUCTURAL",
+     "fault_type": "inserted_condition",
+     "fault_subtype": "insert_condition_before_producer",
+     "base_tree_id": "GEAR_R13",
+     "line": "GEAR",
+     "unchanged_in_heldout120": false,
+     "replacement_id": "not stated",
+     "diagnosis_outcome": "not stated",
+     "repair_outcome": "not stated"
+    },
+    {
+     "id": "ST019",
+     "present_in_heldout120_under_this_id": false,
+     "present_in_closed_loop_120": true,
+     "role": "causal_positive",
+     "family": "STRUCTURAL",
+     "fault_type": "inserted_condition",
+     "fault_subtype": "insert_condition_before_producer",
+     "base_tree_id": "GEAR_R16",
+     "line": "GEAR",
+     "unchanged_in_heldout120": false,
+     "replacement_id": "not stated",
+     "diagnosis_outcome": "not stated",
+     "repair_outcome": "not stated"
+    },
+    {
+     "id": "ST020",
+     "present_in_heldout120_under_this_id": false,
+     "present_in_closed_loop_120": true,
+     "role": "causal_positive",
+     "family": "STRUCTURAL",
+     "fault_type": "inserted_condition",
+     "fault_subtype": "insert_condition_before_producer",
+     "base_tree_id": "LAMP_R05",
+     "line": "LAMP",
+     "unchanged_in_heldout120": false,
+     "replacement_id": "not stated",
+     "diagnosis_outcome": "not stated",
+     "repair_outcome": "not stated"
+    },
+    {
+     "id": "DP001",
+     "present_in_heldout120_under_this_id": false,
+     "present_in_closed_loop_120": true,
+     "role": "causal_positive",
+     "family": "DEPENDENCY",
+     "fault_type": "missing_behavior",
+     "fault_subtype": "delete_producer_action",
+     "base_tree_id": "LAMP_R00",
+     "line": "LAMP",
+     "unchanged_in_heldout120": false,
+     "replacement_id": "not stated",
+     "diagnosis_outcome": "not stated",
+     "repair_outcome": "not stated"
+    },
+    {
+     "id": "DM011",
+     "present_in_heldout120_under_this_id": false,
+     "present_in_closed_loop_120": true,
+     "role": "causal_positive",
+     "family": "DECORATOR_MEMORY",
+     "fault_type": "timeout_duration",
+     "fault_subtype": "decorator_parameter",
+     "base_tree_id": "LAMP_R00",
+     "line": "LAMP",
+     "unchanged_in_heldout120": false,
+     "replacement_id": "not stated",
+     "diagnosis_outcome": "not stated",
+     "repair_outcome": "not stated"
+    },
+    {
+     "id": "DP007",
+     "present_in_heldout120_under_this_id": false,
+     "present_in_closed_loop_120": true,
+     "role": "causal_positive",
+     "family": "DEPENDENCY",
+     "fault_type": "missing_behavior",
+     "fault_subtype": "delete_producer_action",
+     "base_tree_id": "GEAR_R05",
+     "line": "GEAR",
+     "unchanged_in_heldout120": false,
+     "replacement_id": "not stated",
+     "diagnosis_outcome": "not stated",
+     "repair_outcome": "not stated"
+    },
+    {
+     "id": "RT006",
+     "present_in_heldout120_under_this_id": false,
+     "present_in_closed_loop_120": true,
+     "role": "causal_positive",
+     "family": "RUNTIME",
+     "fault_type": "effect_realization",
+     "fault_subtype": "null_effect",
+     "base_tree_id": "GEAR_R07",
+     "line": "GEAR",
+     "unchanged_in_heldout120": false,
+     "replacement_id": "not stated",
+     "diagnosis_outcome": "not stated",
+     "repair_outcome": "not stated"
+    },
+    {
+     "id": "SM006",
+     "present_in_heldout120_under_this_id": false,
+     "present_in_closed_loop_120": true,
+     "role": "causal_positive",
+     "family": "SEMANTIC",
+     "fault_type": "parameter_grounding",
+     "fault_subtype": "producer",
+     "base_tree_id": "GEAR_IR0",
+     "line": "GEAR",
+     "unchanged_in_heldout120": false,
+     "replacement_id": "not stated",
+     "diagnosis_outcome": "not stated",
+     "repair_outcome": "not stated"
+    },
+    {
+     "id": "RT017",
+     "present_in_heldout120_under_this_id": false,
+     "present_in_closed_loop_120": true,
+     "role": "causal_positive",
+     "family": "RUNTIME",
+     "fault_type": "running_stall",
+     "fault_subtype": "action_never_completes",
+     "base_tree_id": "GEAR_IR0",
+     "line": "GEAR",
+     "unchanged_in_heldout120": false,
+     "replacement_id": "not stated",
+     "diagnosis_outcome": "not stated",
+     "repair_outcome": "not stated"
+    },
+    {
+     "id": "RT018",
+     "present_in_heldout120_under_this_id": false,
+     "present_in_closed_loop_120": true,
+     "role": "causal_positive",
+     "family": "RUNTIME",
+     "fault_type": "running_stall",
+     "fault_subtype": "action_never_completes",
+     "base_tree_id": "GEAR_R00",
+     "line": "GEAR",
+     "unchanged_in_heldout120": false,
+     "replacement_id": "not stated",
+     "diagnosis_outcome": "not stated",
+     "repair_outcome": "not stated"
+    },
+    {
+     "id": "RT019",
+     "present_in_heldout120_under_this_id": false,
+     "present_in_closed_loop_120": true,
+     "role": "causal_positive",
+     "family": "RUNTIME",
+     "fault_type": "running_stall",
+     "fault_subtype": "action_never_completes",
+     "base_tree_id": "CHAIR_R00",
+     "line": "CHAIR",
+     "unchanged_in_heldout120": false,
+     "replacement_id": "not stated",
+     "diagnosis_outcome": "not stated",
+     "repair_outcome": "not stated"
+    },
+    {
+     "id": "IS003",
+     "present_in_heldout120_under_this_id": false,
+     "present_in_closed_loop_120": true,
+     "role": "causal_positive",
+     "family": "INITIAL_STATE",
+     "fault_type": "wrong_initial_hold",
+     "fault_subtype": "wrong_initial_hold_relation",
+     "base_tree_id": "CHAIR_R01",
+     "line": "CHAIR",
+     "unchanged_in_heldout120": false,
+     "replacement_id": "not stated",
+     "diagnosis_outcome": "not stated",
+     "repair_outcome": "not stated"
+    }
+   ],
+   "artifact": "coral_pipeline/btrace_outputs/closed_loop_120/scenarios/<id>/oracle.json",
+   "sha256": "c9bc2009e5d4cda8694f99681040f7e633838922ecb17f80993b0dbe453d4c0a",
+   "unit": "scenarios",
+   "configuration": "id lookup in heldout120/scenarios and content-key join",
+   "rows": "development scenario id",
+   "columns": "present, fault type, subtype, unchanged, replacement id"
+  },
+  "reading": "None of these 15 ids is a directory under heldout120/scenarios. None shares a content key with any heldout120 scenario. No artifact records a replacement id, so diagnosis and repair of a replacement are not stated."
+ }
+}

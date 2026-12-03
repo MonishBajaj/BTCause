@@ -1,0 +1,156 @@
+{
+  "abstain": false,
+  "diagnosis_id": "H1:GUARD_POLARITY_CANDIDATE",
+  "diagnosis_scored": {
+    "cause_type": "UNKNOWN",
+    "primary_root_cause": {
+      "actual_proposition": "GuardPolarity(inverter: flip_hold(left_hand, inwardgripper); action: pick_up(left_hand, inwardgripper, chairnut1))=INVERTED",
+      "ancestry": [],
+      "causal_position": "UPSTREAM",
+      "cause_id": "semantic:H1:GUARD_POLARITY_CANDIDATE",
+      "cause_type": "UNKNOWN",
+      "confidence": "REPLAY_CONFIRMED",
+      "counterfactual_repair": "GuardPolarity(inverter: flip_hold(left_hand, inwardgripper); action: pick_up(left_hand, inwardgripper, chairnut1))=REMOVE_INVERTER",
+      "descendants": [],
+      "display": "GuardPolarity(inverter: flip_hold(left_hand, inwardgripper); action: pick_up(left_hand, inwardgripper, chairnut1))=INVERTED",
+      "execution_validation": "CONFIRMED",
+      "member_cause_ids": [
+        "semantic:H1:GUARD_POLARITY_CANDIDATE"
+      ],
+      "metadata": {
+        "bt_path": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "causal_disambiguation": {
+          "authority_reason": "insufficient_original_trace_correspondence",
+          "causal_correspondence": "NONE",
+          "cause_id": "semantic:H1:GUARD_POLARITY_CANDIDATE",
+          "hypothesis_id": "H1:GUARD_POLARITY_CANDIDATE",
+          "intervention_class": "UNRELATED_INTERVENTION",
+          "intervention_target_correspondence": "DIRECT",
+          "metadata": {},
+          "peer_abnormality_persists": false,
+          "projection_relationship": "INDEPENDENT",
+          "replay_evidence": {
+            "intervention_kind": "UNWRAP_INVERTER",
+            "replay_outcome": "SUCCESS",
+            "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE"
+          },
+          "root_authority": "NONE",
+          "self_abnormality_removed": null,
+          "stronger_peer_persists": false,
+          "trace_evidence": [
+            "provenance=TRACE"
+          ]
+        },
+        "hypothesis_id": "H1:GUARD_POLARITY_CANDIDATE",
+        "legacy_source": false,
+        "node_id": "bt:/1/2/1/1",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "semantic_source": true,
+        "subject": "inverter: flip_hold(left_hand, inwardgripper)",
+        "subject_observed": "inverter: flip_hold(left_hand, inwardgripper)"
+      },
+      "minimality": "singleton",
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+      "responsibility": 1.0,
+      "selection_eligibility": "ELIGIBLE",
+      "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "why_it_matters": "Validated admissible actual cause under the current evidence ledger."
+    },
+    "primary_root_cause_v2": "semantic:H1:GUARD_POLARITY_CANDIDATE",
+    "primary_root_cause_v2_display": "GuardPolarity(inverter: flip_hold(left_hand, inwardgripper); action: pick_up(left_hand, inwardgripper, chairnut1))=INVERTED"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "planted substring of reported",
+    "mapping": "norm(reported)='guardpolarity(inverter: flip_hold(left_hand, inwardgripper); action: pick_up(left_hand, inwardgripper, chairnut1))=inverted' vs norm(planted)='flip_hold(left_hand, inwardgripper)'",
+    "named_a_cause": true,
+    "planted": "inverter: flip_hold(left_hand, inwardgripper)",
+    "reported": "GuardPolarity(inverter: flip_hold(left_hand, inwardgripper); action: pick_up(left_hand, inwardgripper, chairnut1))=INVERTED",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "planted substring of reported"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "GuardPolarity(inverter: flip_hold(left_hand, inwardgripper); action: pick_up(left_hand, inwardgripper, chairnut1))=INVERTED",
+    "metadata": {
+      "bt_path": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "causal_disambiguation": {
+        "authority_reason": "insufficient_original_trace_correspondence",
+        "causal_correspondence": "NONE",
+        "cause_id": "semantic:H1:GUARD_POLARITY_CANDIDATE",
+        "hypothesis_id": "H1:GUARD_POLARITY_CANDIDATE",
+        "intervention_class": "UNRELATED_INTERVENTION",
+        "intervention_target_correspondence": "DIRECT",
+        "metadata": {},
+        "peer_abnormality_persists": false,
+        "projection_relationship": "INDEPENDENT",
+        "replay_evidence": {
+          "intervention_kind": "UNWRAP_INVERTER",
+          "replay_outcome": "SUCCESS",
+          "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE"
+        },
+        "root_authority": "NONE",
+        "self_abnormality_removed": null,
+        "stronger_peer_persists": false,
+        "trace_evidence": [
+          "provenance=TRACE"
+        ]
+      },
+      "hypothesis_id": "H1:GUARD_POLARITY_CANDIDATE",
+      "legacy_source": false,
+      "node_id": "bt:/1/2/1/1",
+      "node_name": null,
+      "replay_outcome": "SUCCESS",
+      "semantic_source": true,
+      "subject": "inverter: flip_hold(left_hand, inwardgripper)",
+      "subject_observed": "inverter: flip_hold(left_hand, inwardgripper)"
+    },
+    "node_id": "bt:/1/2/1/1",
+    "node_name": "GuardPolarity(inverter: flip_hold(left_hand, inwardgripper); action: pick_up(left_hand, inwardgripper, chairnut1))=INVERTED"
+  },
+  "primary_root_cause_v2": "semantic:H1:GUARD_POLARITY_CANDIDATE",
+  "primary_root_cause_v2_display": "GuardPolarity(inverter: flip_hold(left_hand, inwardgripper); action: pick_up(left_hand, inwardgripper, chairnut1))=INVERTED",
+  "scenario_id": "HO-DM04",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "decorator inserted",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "decorator inserted",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 0.060621,
+    "execution_s": 0.004743,
+    "load_s": 0.000291,
+    "n_llm_calls": 0,
+    "total_s": 0.065654
+  }
+}

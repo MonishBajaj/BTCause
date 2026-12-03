@@ -1,0 +1,611 @@
+{
+  "semantic_capabilities": {
+    "level": "CONTRACT_AWARE",
+    "state_snapshots": true,
+    "behavior_contracts": true,
+    "tree_contracts": true,
+    "domain_catalogue": true,
+    "effect_commit_semantics": true,
+    "effect_commit_events": false,
+    "world_model": false,
+    "counterfactual_executor": false,
+    "consumed_by_hp": false
+  },
+  "contract_coverage": {
+    "behavior_count": 14,
+    "with_contract": 8,
+    "without_contract": 6,
+    "requires_count": 13,
+    "provides_count": 7,
+    "reads_count": 13,
+    "writes_count": 7,
+    "by_source": {
+      "DECLARED_DOMAIN_MODEL": 8
+    }
+  },
+  "behavior_contracts": [
+    {
+      "behavior_id": "precondition: hold(left_hand, parallelgripper)",
+      "requires": [
+        {
+          "key": "hold(left_hand, parallelgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          }
+        }
+      ],
+      "provides": [],
+      "reads": [
+        "hold(left_hand, parallelgripper)"
+      ],
+      "writes": [],
+      "parameters": {
+        "arg0": "left_hand",
+        "arg1": "parallelgripper"
+      },
+      "source": "DECLARED_DOMAIN_MODEL",
+      "effect_commit_policy": "UNKNOWN",
+      "metadata": {
+        "adapter": "kios",
+        "kios_node_type": "precondition",
+        "predicate": "hold",
+        "role": "observation",
+        "semantic_role": "STATE_REQUIREMENT",
+        "provides_state": false
+      }
+    },
+    {
+      "behavior_id": "precondition: hold(left_hand, defaultgripper)",
+      "requires": [
+        {
+          "key": "hold(left_hand, defaultgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          }
+        }
+      ],
+      "provides": [],
+      "reads": [
+        "hold(left_hand, defaultgripper)"
+      ],
+      "writes": [],
+      "parameters": {
+        "arg0": "left_hand",
+        "arg1": "defaultgripper"
+      },
+      "source": "DECLARED_DOMAIN_MODEL",
+      "effect_commit_policy": "UNKNOWN",
+      "metadata": {
+        "adapter": "kios",
+        "kios_node_type": "precondition",
+        "predicate": "hold",
+        "role": "observation",
+        "semantic_role": "STATE_REQUIREMENT",
+        "provides_state": false
+      }
+    },
+    {
+      "behavior_id": "precondition: is_empty(defaultgripper)",
+      "requires": [
+        {
+          "key": "is_empty(defaultgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          }
+        }
+      ],
+      "provides": [],
+      "reads": [
+        "is_empty(defaultgripper)"
+      ],
+      "writes": [],
+      "parameters": {
+        "arg0": "defaultgripper"
+      },
+      "source": "DECLARED_DOMAIN_MODEL",
+      "effect_commit_policy": "UNKNOWN",
+      "metadata": {
+        "adapter": "kios",
+        "kios_node_type": "precondition",
+        "predicate": "is_empty",
+        "role": "observation",
+        "semantic_role": "STATE_REQUIREMENT",
+        "provides_state": false
+      }
+    },
+    {
+      "behavior_id": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "requires": [
+        {
+          "key": "hold(left_hand, defaultgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        },
+        {
+          "key": "is_empty(defaultgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      ],
+      "provides": [
+        {
+          "key": "hold(left_hand, clampgripper)",
+          "value": true,
+          "polarity": "ADD",
+          "metadata": {}
+        },
+        {
+          "key": "hold(left_hand, defaultgripper)",
+          "value": true,
+          "polarity": "DELETE",
+          "metadata": {}
+        }
+      ],
+      "reads": [
+        "hold(left_hand, defaultgripper)",
+        "is_empty(defaultgripper)"
+      ],
+      "writes": [
+        "hold(left_hand, clampgripper)",
+        "hold(left_hand, defaultgripper)"
+      ],
+      "parameters": {
+        "hand": "left_hand",
+        "tool1": "defaultgripper",
+        "tool2": "clampgripper"
+      },
+      "source": "DECLARED_DOMAIN_MODEL",
+      "effect_commit_policy": "DURING_EXECUTION",
+      "metadata": {
+        "adapter": "kios",
+        "kios_node_type": "action",
+        "predicate": "change_tool",
+        "schema_id": "change_tool",
+        "semantic_role": "MECHANISM",
+        "grounding": "ground_action",
+        "kios_sim_commit_attribute": "hasTakenEffect"
+      }
+    },
+    {
+      "behavior_id": "precondition: is_empty(clampgripper)",
+      "requires": [
+        {
+          "key": "is_empty(clampgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          }
+        }
+      ],
+      "provides": [],
+      "reads": [
+        "is_empty(clampgripper)"
+      ],
+      "writes": [],
+      "parameters": {
+        "arg0": "clampgripper"
+      },
+      "source": "DECLARED_DOMAIN_MODEL",
+      "effect_commit_policy": "UNKNOWN",
+      "metadata": {
+        "adapter": "kios",
+        "kios_node_type": "precondition",
+        "predicate": "is_empty",
+        "role": "observation",
+        "semantic_role": "STATE_REQUIREMENT",
+        "provides_state": false
+      }
+    },
+    {
+      "behavior_id": "precondition: hold(left_hand, clampgripper)",
+      "requires": [
+        {
+          "key": "hold(left_hand, clampgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          }
+        }
+      ],
+      "provides": [],
+      "reads": [
+        "hold(left_hand, clampgripper)"
+      ],
+      "writes": [],
+      "parameters": {
+        "arg0": "left_hand",
+        "arg1": "clampgripper"
+      },
+      "source": "DECLARED_DOMAIN_MODEL",
+      "effect_commit_policy": "UNKNOWN",
+      "metadata": {
+        "adapter": "kios",
+        "kios_node_type": "precondition",
+        "predicate": "hold",
+        "role": "observation",
+        "semantic_role": "STATE_REQUIREMENT",
+        "provides_state": false
+      }
+    },
+    {
+      "behavior_id": "action: pick_up(left_hand, clampgripper, lampbulb)",
+      "requires": [
+        {
+          "key": "is_empty(clampgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        },
+        {
+          "key": "hold(left_hand, clampgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        },
+        {
+          "key": "can_manipulate(clampgripper, lampbulb)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      ],
+      "provides": [
+        {
+          "key": "hold(clampgripper, lampbulb)",
+          "value": true,
+          "polarity": "ADD",
+          "metadata": {}
+        },
+        {
+          "key": "is_empty(clampgripper)",
+          "value": true,
+          "polarity": "DELETE",
+          "metadata": {}
+        }
+      ],
+      "reads": [
+        "is_empty(clampgripper)",
+        "hold(left_hand, clampgripper)",
+        "can_manipulate(clampgripper, lampbulb)"
+      ],
+      "writes": [
+        "hold(clampgripper, lampbulb)",
+        "is_empty(clampgripper)"
+      ],
+      "parameters": {
+        "hand": "left_hand",
+        "tool": "clampgripper",
+        "part": "lampbulb"
+      },
+      "source": "DECLARED_DOMAIN_MODEL",
+      "effect_commit_policy": "DURING_EXECUTION",
+      "metadata": {
+        "adapter": "kios",
+        "kios_node_type": "action",
+        "predicate": "pick_up",
+        "schema_id": "pick_up",
+        "semantic_role": "MECHANISM",
+        "grounding": "ground_action",
+        "kios_sim_commit_attribute": "hasTakenEffect"
+      }
+    },
+    {
+      "behavior_id": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+      "requires": [
+        {
+          "key": "hold(left_hand, clampgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        },
+        {
+          "key": "hold(clampgripper, lampbulb)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        },
+        {
+          "key": "can_screw_to(lampbulb, lampbase)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      ],
+      "provides": [
+        {
+          "key": "hold(clampgripper, lampbulb)",
+          "value": true,
+          "polarity": "DELETE",
+          "metadata": {}
+        },
+        {
+          "key": "is_empty(clampgripper)",
+          "value": true,
+          "polarity": "ADD",
+          "metadata": {}
+        },
+        {
+          "key": "is_screwed_to(lampbulb, lampbase)",
+          "value": true,
+          "polarity": "ADD",
+          "metadata": {}
+        }
+      ],
+      "reads": [
+        "hold(left_hand, clampgripper)",
+        "hold(clampgripper, lampbulb)",
+        "can_screw_to(lampbulb, lampbase)"
+      ],
+      "writes": [
+        "hold(clampgripper, lampbulb)",
+        "is_empty(clampgripper)",
+        "is_screwed_to(lampbulb, lampbase)"
+      ],
+      "parameters": {
+        "hand": "left_hand",
+        "tool": "clampgripper",
+        "part1": "lampbulb",
+        "part2": "lampbase"
+      },
+      "source": "DECLARED_DOMAIN_MODEL",
+      "effect_commit_policy": "DURING_EXECUTION",
+      "metadata": {
+        "adapter": "kios",
+        "kios_node_type": "action",
+        "predicate": "screw",
+        "schema_id": "screw",
+        "semantic_role": "MECHANISM",
+        "grounding": "ground_action",
+        "kios_sim_commit_attribute": "hasTakenEffect"
+      }
+    }
+  ],
+  "declared_vs_observed": [
+    {
+      "behavior_id": "selector: screw(lampbulb, lampbase, clampgripper, left_hand)",
+      "observed_reads": [
+        "screw(lampbulb, lampbase, clampgripper, left_hand)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [],
+      "declared_provides": [],
+      "declared_reads": [],
+      "declared_writes": [],
+      "has_contract": false
+    },
+    {
+      "behavior_id": "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+      "observed_reads": [
+        "screw(lampbulb, lampbase, clampgripper, left_hand)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [],
+      "declared_provides": [],
+      "declared_reads": [],
+      "declared_writes": [],
+      "has_contract": false
+    },
+    {
+      "behavior_id": "precondition: hold(left_hand, parallelgripper)",
+      "observed_reads": [
+        "hold(left_hand, parallelgripper)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [
+        "hold(left_hand, parallelgripper)"
+      ],
+      "declared_provides": [],
+      "declared_reads": [
+        "hold(left_hand, parallelgripper)"
+      ],
+      "declared_writes": [],
+      "has_contract": true
+    },
+    {
+      "behavior_id": "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+      "observed_reads": [
+        "change_tool(left_hand, defaultgripper, clampgripper)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [],
+      "declared_provides": [],
+      "declared_reads": [],
+      "declared_writes": [],
+      "has_contract": false
+    },
+    {
+      "behavior_id": "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+      "observed_reads": [
+        "change_tool(left_hand, defaultgripper, clampgripper)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [],
+      "declared_provides": [],
+      "declared_reads": [],
+      "declared_writes": [],
+      "has_contract": false
+    },
+    {
+      "behavior_id": "precondition: hold(left_hand, defaultgripper)",
+      "observed_reads": [
+        "hold(left_hand, defaultgripper)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [
+        "hold(left_hand, defaultgripper)"
+      ],
+      "declared_provides": [],
+      "declared_reads": [
+        "hold(left_hand, defaultgripper)"
+      ],
+      "declared_writes": [],
+      "has_contract": true
+    },
+    {
+      "behavior_id": "precondition: is_empty(defaultgripper)",
+      "observed_reads": [
+        "is_empty(defaultgripper)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [
+        "is_empty(defaultgripper)"
+      ],
+      "declared_provides": [],
+      "declared_reads": [
+        "is_empty(defaultgripper)"
+      ],
+      "declared_writes": [],
+      "has_contract": true
+    },
+    {
+      "behavior_id": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "observed_reads": [],
+      "observed_writes": [
+        "hold(left_hand, clampgripper)",
+        "hold(left_hand, defaultgripper)"
+      ],
+      "declared_requires": [
+        "hold(left_hand, defaultgripper)",
+        "is_empty(defaultgripper)"
+      ],
+      "declared_provides": [
+        "hold(left_hand, clampgripper)",
+        "hold(left_hand, defaultgripper)"
+      ],
+      "declared_reads": [
+        "hold(left_hand, defaultgripper)",
+        "is_empty(defaultgripper)"
+      ],
+      "declared_writes": [
+        "hold(left_hand, clampgripper)",
+        "hold(left_hand, defaultgripper)"
+      ],
+      "has_contract": true
+    },
+    {
+      "behavior_id": "selector: pick_up(left_hand, clampgripper, lampbulb)",
+      "observed_reads": [
+        "pick_up(left_hand, clampgripper, lampbulb)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [],
+      "declared_provides": [],
+      "declared_reads": [],
+      "declared_writes": [],
+      "has_contract": false
+    },
+    {
+      "behavior_id": "sequence: pick_up(left_hand, clampgripper, lampbulb)",
+      "observed_reads": [
+        "pick_up(left_hand, clampgripper, lampbulb)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [],
+      "declared_provides": [],
+      "declared_reads": [],
+      "declared_writes": [],
+      "has_contract": false
+    },
+    {
+      "behavior_id": "precondition: is_empty(clampgripper)",
+      "observed_reads": [
+        "is_empty(clampgripper)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [
+        "is_empty(clampgripper)"
+      ],
+      "declared_provides": [],
+      "declared_reads": [
+        "is_empty(clampgripper)"
+      ],
+      "declared_writes": [],
+      "has_contract": true
+    },
+    {
+      "behavior_id": "precondition: hold(left_hand, clampgripper)",
+      "observed_reads": [
+        "hold(left_hand, clampgripper)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [
+        "hold(left_hand, clampgripper)"
+      ],
+      "declared_provides": [],
+      "declared_reads": [
+        "hold(left_hand, clampgripper)"
+      ],
+      "declared_writes": [],
+      "has_contract": true
+    },
+    {
+      "behavior_id": "action: pick_up(left_hand, clampgripper, lampbulb)",
+      "observed_reads": [],
+      "observed_writes": [
+        "hold(clampgripper, lampbulb)",
+        "is_empty(clampgripper)"
+      ],
+      "declared_requires": [
+        "is_empty(clampgripper)",
+        "hold(left_hand, clampgripper)",
+        "can_manipulate(clampgripper, lampbulb)"
+      ],
+      "declared_provides": [
+        "hold(clampgripper, lampbulb)",
+        "is_empty(clampgripper)"
+      ],
+      "declared_reads": [
+        "is_empty(clampgripper)",
+        "hold(left_hand, clampgripper)",
+        "can_manipulate(clampgripper, lampbulb)"
+      ],
+      "declared_writes": [
+        "hold(clampgripper, lampbulb)",
+        "is_empty(clampgripper)"
+      ],
+      "has_contract": true
+    },
+    {
+      "behavior_id": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+      "observed_reads": [],
+      "observed_writes": [
+        "hold(clampgripper, lampbulb)",
+        "is_empty(clampgripper)",
+        "is_screwed_to(lampbulb, lampbase)"
+      ],
+      "declared_requires": [
+        "hold(left_hand, clampgripper)",
+        "hold(clampgripper, lampbulb)",
+        "can_screw_to(lampbulb, lampbase)"
+      ],
+      "declared_provides": [
+        "hold(clampgripper, lampbulb)",
+        "is_empty(clampgripper)",
+        "is_screwed_to(lampbulb, lampbase)"
+      ],
+      "declared_reads": [
+        "hold(left_hand, clampgripper)",
+        "hold(clampgripper, lampbulb)",
+        "can_screw_to(lampbulb, lampbase)"
+      ],
+      "declared_writes": [
+        "hold(clampgripper, lampbulb)",
+        "is_empty(clampgripper)",
+        "is_screwed_to(lampbulb, lampbase)"
+      ],
+      "has_contract": true
+    }
+  ],
+  "domain_catalogue_available": true,
+  "consumed_by_hp": false
+}

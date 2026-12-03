@@ -1,0 +1,54 @@
+{
+  "identical": false,
+  "structurally_same": false,
+  "node_count_before": 10,
+  "node_count_after": 16,
+  "removed": [],
+  "added": [
+    {
+      "node_id": "bt:/1/0/1/1/0",
+      "name": "target: hold(left_hand, outwardgripper)"
+    },
+    {
+      "node_id": "bt:/1/0/1/1/1",
+      "name": "sequence: change_tool(left_hand, defaultgripper, outwardgripper)"
+    },
+    {
+      "node_id": "bt:/1/0/1/1/1/0",
+      "name": "precondition: hold(left_hand, defaultgripper)"
+    },
+    {
+      "node_id": "bt:/1/0/1/1/1/1",
+      "name": "precondition: is_empty(defaultgripper)"
+    },
+    {
+      "node_id": "bt:/1/0/1/1/1/2",
+      "name": "action: change_tool(left_hand, defaultgripper, outwardgripper)"
+    },
+    {
+      "node_id": "bt:/1/0/1/3",
+      "name": "action: pick_up(left_hand, outwardgripper, gear3)"
+    }
+  ],
+  "changed": [
+    {
+      "node_id": "bt:/1/0/1/1",
+      "before": {
+        "name": "precondition: hold(left_hand, outwardgripper)"
+      },
+      "after": {
+        "name": "selector: change_tool(left_hand, defaultgripper, outwardgripper)"
+      }
+    },
+    {
+      "node_id": "bt:/1/0/1/2",
+      "before": {
+        "name": "action: pick_up(left_hand, outwardgripper, gear3)"
+      },
+      "after": {
+        "name": "precondition: hold(left_hand, outwardgripper)"
+      }
+    }
+  ],
+  "name_multiset_same": false
+}

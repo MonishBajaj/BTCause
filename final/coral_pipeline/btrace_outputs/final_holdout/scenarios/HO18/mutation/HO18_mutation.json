@@ -1,0 +1,27 @@
+{
+  "holdout_id": "HO18",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "mutation_operator": "substitute_param",
+  "mutation_args": {
+    "find": "inwardgripper",
+    "replace": "parallelgripper",
+    "subtree_name_contains": "change_tool(left_hand, inwardgripper, outwardgripper)",
+    "first_only": false
+  },
+  "mutation_meta": {
+    "operator": "substitute_param",
+    "find": "inwardgripper",
+    "replace": "parallelgripper",
+    "subtree_name_contains": "change_tool(left_hand, inwardgripper, outwardgripper)",
+    "changed_names": [
+      "selector: change_tool(left_hand, parallelgripper, outwardgripper)",
+      "sequence: change_tool(left_hand, parallelgripper, outwardgripper)",
+      "precondition: hold(left_hand, parallelgripper)",
+      "precondition: is_empty(parallelgripper)",
+      "action: change_tool(left_hand, parallelgripper, outwardgripper)"
+    ]
+  },
+  "runtime_faults": {},
+  "fault_mutation": "substitute_param:{\"find\": \"inwardgripper\", \"first_only\": false, \"replace\": \"parallelgripper\", \"subtree_name_contains\": \"change_tool(left_hand, inwardgripper, outwardgripper)\"}",
+  "oracle_reversal": "Restore inwardgripper on change_tool subtree"
+}

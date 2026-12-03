@@ -1,0 +1,1 @@
+re-rendered SVG identical to stored svg/GEAR_R05.svg: True

@@ -1,0 +1,69 @@
+{
+  "alignment": {
+    "addressed_candidate_ids": [
+      "H36:BEHAVIOR_SUBSTITUTION_CANDIDATE"
+    ],
+    "alignment": "DIRECTLY_ADDRESSES_CONFIRMED_CAUSE",
+    "arm": "BTRACE_ASSISTED_KIOS",
+    "edit_metrics": {
+      "actions_changed": true,
+      "actions_original": [
+        "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "action: place(left_hand, clampgripper, lampbulb, lampbase)"
+      ],
+      "actions_repaired": [
+        "action: unscrew(left_hand, clampgripper, lampbulb, lampbase)",
+        "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "action: screw(left_hand, clampgripper, lampbulb, lampbase)"
+      ],
+      "n_added": 6,
+      "n_removed": 7,
+      "nodes_added": [
+        "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "action: unscrew(left_hand, clampgripper, lampbulb, lampbase)",
+        "precondition: hold(clampgripper, lampbulb)",
+        "selector: ensure_empty_clampgripper(left_hand, clampgripper)",
+        "sequence: empty_clampgripper(left_hand, clampgripper)",
+        "target: is_empty(clampgripper)"
+      ],
+      "nodes_removed": [
+        "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "action: place(left_hand, clampgripper, lampbulb, lampbase)",
+        "precondition: hold(left_hand, defaultgripper)",
+        "precondition: is_empty(defaultgripper)",
+        "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+        "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+        "target: hold(left_hand, clampgripper)"
+      ],
+      "original_fingerprint": "85c26a1eb4cc03b4629121ac7f6d8f7d5cb2d72da878ede116c5e92ac17bb93d",
+      "repaired_fingerprint": "b8794b7a1df3ef00363fa5a96f21169ed0ffa323aa17b587279c50e3a172a19d",
+      "total_structural_edit_count": 13
+    },
+    "failed_node_override": false,
+    "out_of_btrace_guidance": false,
+    "status_inflation": false
+  },
+  "arm": "BTRACE_ASSISTED_KIOS",
+  "attempt_index": 1,
+  "candidate_ids_supplied": [
+    "H36:BEHAVIOR_SUBSTITUTION_CANDIDATE"
+  ],
+  "diagnosis_id": "k1:wrong_action_place_for_screw",
+  "error": null,
+  "error_kind": null,
+  "execution_result": null,
+  "failed_node_name": "action: pick_up(left_hand, clampgripper, lampbulb)",
+  "goal_ok": false,
+  "guidance_status": "CONFIRMED",
+  "input_tree_fingerprint": "85c26a1eb4cc03b4629121ac7f6d8f7d5cb2d72da878ede116c5e92ac17bb93d",
+  "latency_execution_ms": 0.0,
+  "latency_repair_ms": 10067.725009000014,
+  "model_response_fingerprint": "4e7ccc3f4b90c5a4a45d710e8da5cb18e053c91bc0cd8eeebb775c19451c74db",
+  "outcome": "INVALID_TREE",
+  "output_tree_fingerprint": "b8794b7a1df3ef00363fa5a96f21169ed0ffa323aa17b587279c50e3a172a19d",
+  "prompt_fingerprint": "9972ce767e8d1368010081708aadba5ae06220cb5a616ba9c054880d1c00572a",
+  "raw_thought": "The last behavior tree failed at the action to pick up the lampbulb with the clampgripper in the left hand. The clampgripper is not empty, which means it cannot hold the lampbulb. To fix this, I need to ensure that the clampgripper is empty before attempting to pick up the lampbulb. Therefore, I will add a sequence to first detach any part currently held by the clampgripper before picking up the lampbulb. After ensuring the clampgripper is empty, I can proceed to pick up the lampbulb and then sc",
+  "repetition": 1,
+  "scenario_id": "wrong_action_place_for_screw"
+}

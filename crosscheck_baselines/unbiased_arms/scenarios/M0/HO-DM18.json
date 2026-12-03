@@ -1,0 +1,62 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "precondition: is_empty(outwardgripper)",
+      "metadata": {
+        "subject": "precondition: is_empty(outwardgripper)",
+        "subject_required": "precondition: is_empty(outwardgripper)"
+      }
+    },
+    "primary_root_cause_v2": "precondition: is_empty(outwardgripper)",
+    "primary_root_cause_v2_display": "precondition: is_empty(outwardgripper)"
+  },
+  "identity": {
+    "loose_bucket": "WRONG",
+    "loose_reason": "no text match",
+    "mapping": "norm(reported)='is_empty(outwardgripper)' vs norm(planted)='place(left_hand, outwardgripper, lampshade, lampbulb)'",
+    "named_a_cause": true,
+    "planted": "sequence: place(left_hand, outwardgripper, lampshade, lampbulb)",
+    "reported": "precondition: is_empty(outwardgripper)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "WRONG",
+    "strict_reason": "no identity match"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "precondition: is_empty(outwardgripper)",
+    "metadata": {
+      "subject": "precondition: is_empty(outwardgripper)",
+      "subject_required": "precondition: is_empty(outwardgripper)"
+    },
+    "node_id": "bt:/1/0|bt:/1/2/1/0",
+    "node_name": "precondition: is_empty(outwardgripper)"
+  },
+  "primary_root_cause_v2": "precondition: is_empty(outwardgripper)",
+  "primary_root_cause_v2_display": "precondition: is_empty(outwardgripper)",
+  "scenario_id": "HO-DM18",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no memory-substitution match",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no memory-substitution match",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 1e-06,
+    "execution_s": 0.002306,
+    "n_llm_calls": 0,
+    "total_s": 0.002306
+  }
+}

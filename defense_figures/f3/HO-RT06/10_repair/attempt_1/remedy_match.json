@@ -1,0 +1,7 @@
+{
+  "verdict": "no_edit_applied",
+  "applied_kind": null,
+  "applied_node_id": null,
+  "ground_truth_kind": "CLEAR_RUNTIME_FAULT",
+  "ground_truth_node_id": "bt:/1/0/1/2"
+}

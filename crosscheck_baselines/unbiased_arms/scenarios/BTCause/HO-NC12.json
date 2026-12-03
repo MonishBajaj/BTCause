@@ -1,0 +1,58 @@
+{
+  "abstain": true,
+  "diagnosis_id": "UNKNOWN",
+  "diagnosis_scored": {
+    "cause_type": "UNKNOWN",
+    "primary_root_cause": {
+      "cause_id": "UNKNOWN",
+      "cause_type": "UNKNOWN",
+      "display": "UNKNOWN"
+    },
+    "primary_root_cause_v2": "UNKNOWN",
+    "primary_root_cause_v2_display": "UNKNOWN"
+  },
+  "identity": {
+    "loose_bucket": "UNKNOWN",
+    "loose_reason": "abstention",
+    "mapping": "abstain token",
+    "named_a_cause": false,
+    "planted": "",
+    "reported": "UNKNOWN",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "UNKNOWN",
+    "strict_reason": "abstention"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "UNKNOWN",
+    "metadata": null,
+    "node_id": null,
+    "node_name": null
+  },
+  "primary_root_cause_v2": "UNKNOWN",
+  "primary_root_cause_v2_display": "UNKNOWN",
+  "scenario_id": "HO-NC12",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "UNKNOWN",
+      "matched": false,
+      "matcher_rule": "abstention",
+      "outcome": "UNKNOWN"
+    },
+    "strict": {
+      "bucket": "UNKNOWN",
+      "matched": false,
+      "matcher_rule": "abstention",
+      "outcome": "UNKNOWN"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 0.028613,
+    "execution_s": 0.002132,
+    "load_s": 0.000226,
+    "n_llm_calls": 0,
+    "total_s": 0.030971
+  }
+}

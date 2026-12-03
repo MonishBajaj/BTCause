@@ -1,0 +1,3460 @@
+{
+ "document": "THESIS_PULL_03",
+ "generated": "2026-10-13",
+ "mode": "read-only extraction; no model calls, no code changes, no reruns, no new flags",
+ "gate": {
+  "status": "PASS",
+  "manifest": {
+   "path": "coral_pipeline/btrace_outputs/closed_loop_120/FREEZE_MANIFEST.json",
+   "sha256": "c9bc2009e5d4cda8694f99681040f7e633838922ecb17f80993b0dbe453d4c0a",
+   "unit": "1 manifest"
+  },
+  "benchmark_id": "closed_loop_120",
+  "n_scenarios_manifest": 138,
+  "scenario_dirs_present": 138,
+  "recorded_per_scenario_entries": 138,
+  "per_scenario_mismatches": [],
+  "recorded_combined_hash": "0e9b16ed92b5e67cd473623c2c2ba58c3545ea046a427af52e862ab35d70dc21",
+  "recomputed_combined_hash": "0e9b16ed92b5e67cd473623c2c2ba58c3545ea046a427af52e862ab35d70dc21",
+  "match": true,
+  "hash_algorithm": "sha256 over the canonical JSON of each listed file, then sha256 over the per-file map",
+  "hashed_files": [
+   "clean_tree.json",
+   "faulted_tree.json",
+   "tree_diff.json",
+   "mutation.json",
+   "oracle.json",
+   "ground_truth_remedy.json",
+   "world_initial.json",
+   "scenario.json"
+  ],
+  "frozen_utc": "2026-10-04T22:56:10.441524+00:00",
+  "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870"
+ },
+ "A1": {
+  "question": "the 70 scenarios with no applicable edit",
+  "n": 70,
+  "unit": "scenarios",
+  "artifact": {
+   "path": "coral_pipeline/btrace_outputs/deterministic_only_120/SCENARIOS.csv",
+   "sha256": "6c4d989de600105c46ebec0df57033010bb7c01a392bd673a4fed740891f6b17",
+   "unit": "120 rows = 120 positive scenarios"
+  },
+  "verdict_field": "strict_bucket (SCENARIOS.csv col 8); derived by paper_match_001.outcome_bucket, convention BTRACE-SCORE-003",
+  "blocking_reason_field": "blocking_reason (SCENARIOS.csv col 10) == BLOCKING_REASONS.csv scenario-level primary reason",
+  "flags": {
+   "source": "coral_pipeline/btrace_outputs/deterministic_only_120/RUN_PROVENANCE.json",
+   "sha256": "f990a720eccd578eae4ae4fa39d701cc0f3ce374e8c5cef1d720484f9ede52fd",
+   "arm": "D1 (MAX=1), deterministic-only, no LLM",
+   "y_z_flags_present": false,
+   "n_env_flags": 55
+  },
+  "rows": [
+   {
+    "scenario_id": "DM011",
+    "family": "DECORATOR_MEMORY",
+    "fault_type": "timeout_duration",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "value_underdetermined"
+   },
+   {
+    "scenario_id": "DM012",
+    "family": "DECORATOR_MEMORY",
+    "fault_type": "timeout_duration",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "value_underdetermined"
+   },
+   {
+    "scenario_id": "DM013",
+    "family": "DECORATOR_MEMORY",
+    "fault_type": "timeout_duration",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "value_underdetermined"
+   },
+   {
+    "scenario_id": "DM014",
+    "family": "DECORATOR_MEMORY",
+    "fault_type": "timeout_duration",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "value_underdetermined"
+   },
+   {
+    "scenario_id": "DM015",
+    "family": "DECORATOR_MEMORY",
+    "fault_type": "timeout_duration",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "value_underdetermined"
+   },
+   {
+    "scenario_id": "DM016",
+    "family": "DECORATOR_MEMORY",
+    "fault_type": "memory_substitution",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DM017",
+    "family": "DECORATOR_MEMORY",
+    "fault_type": "memory_substitution",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DM018",
+    "family": "DECORATOR_MEMORY",
+    "fault_type": "memory_substitution",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DM019",
+    "family": "DECORATOR_MEMORY",
+    "fault_type": "memory_substitution",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DM020",
+    "family": "DECORATOR_MEMORY",
+    "fault_type": "memory_substitution",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DP001",
+    "family": "DEPENDENCY",
+    "fault_type": "missing_behavior",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DP002",
+    "family": "DEPENDENCY",
+    "fault_type": "missing_behavior",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DP003",
+    "family": "DEPENDENCY",
+    "fault_type": "missing_behavior",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DP004",
+    "family": "DEPENDENCY",
+    "fault_type": "missing_behavior",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DP005",
+    "family": "DEPENDENCY",
+    "fault_type": "missing_behavior",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DP006",
+    "family": "DEPENDENCY",
+    "fault_type": "missing_behavior",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DP007",
+    "family": "DEPENDENCY",
+    "fault_type": "missing_behavior",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DP008",
+    "family": "DEPENDENCY",
+    "fault_type": "missing_prerequisite_subtree",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DP009",
+    "family": "DEPENDENCY",
+    "fault_type": "missing_prerequisite_subtree",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DP010",
+    "family": "DEPENDENCY",
+    "fault_type": "missing_prerequisite_subtree",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DP011",
+    "family": "DEPENDENCY",
+    "fault_type": "missing_prerequisite_subtree",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DP012",
+    "family": "DEPENDENCY",
+    "fault_type": "missing_prerequisite_subtree",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DP013",
+    "family": "DEPENDENCY",
+    "fault_type": "missing_prerequisite_subtree",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "DP014",
+    "family": "DEPENDENCY",
+    "fault_type": "missing_prerequisite_subtree",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "IS001",
+    "family": "INITIAL_STATE",
+    "fault_type": "wrong_initial_hold",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "IS007",
+    "family": "INITIAL_STATE",
+    "fault_type": "wrong_initial_hold",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "IS008",
+    "family": "INITIAL_STATE",
+    "fault_type": "wrong_initial_hold",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "RT001",
+    "family": "RUNTIME",
+    "fault_type": "execution_failure",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "RT002",
+    "family": "RUNTIME",
+    "fault_type": "execution_failure",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "RT003",
+    "family": "RUNTIME",
+    "fault_type": "execution_failure",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "RT004",
+    "family": "RUNTIME",
+    "fault_type": "execution_failure",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "RT005",
+    "family": "RUNTIME",
+    "fault_type": "effect_realization",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "RT006",
+    "family": "RUNTIME",
+    "fault_type": "effect_realization",
+    "btcause_strict_verdict": "WRONG",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "RT007",
+    "family": "RUNTIME",
+    "fault_type": "effect_realization",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "RT008",
+    "family": "RUNTIME",
+    "fault_type": "effect_realization",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "RT009",
+    "family": "RUNTIME",
+    "fault_type": "midrun_belief_loss",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "RT010",
+    "family": "RUNTIME",
+    "fault_type": "midrun_belief_loss",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "RT011",
+    "family": "RUNTIME",
+    "fault_type": "midrun_belief_loss",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "RT012",
+    "family": "RUNTIME",
+    "fault_type": "midrun_belief_loss",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "RT013",
+    "family": "RUNTIME",
+    "fault_type": "drop_object_loss",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "payload_incomplete"
+   },
+   {
+    "scenario_id": "RT014",
+    "family": "RUNTIME",
+    "fault_type": "drop_object_loss",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "payload_incomplete"
+   },
+   {
+    "scenario_id": "RT015",
+    "family": "RUNTIME",
+    "fault_type": "drop_object_loss",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "payload_incomplete"
+   },
+   {
+    "scenario_id": "RT016",
+    "family": "RUNTIME",
+    "fault_type": "drop_object_loss",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "payload_incomplete"
+   },
+   {
+    "scenario_id": "RT017",
+    "family": "RUNTIME",
+    "fault_type": "running_stall",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "RT018",
+    "family": "RUNTIME",
+    "fault_type": "running_stall",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "RT019",
+    "family": "RUNTIME",
+    "fault_type": "running_stall",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "RT020",
+    "family": "RUNTIME",
+    "fault_type": "running_stall",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "SM001",
+    "family": "SEMANTIC",
+    "fault_type": "parameter_grounding_consumer",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "SM002",
+    "family": "SEMANTIC",
+    "fault_type": "parameter_grounding_consumer",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "SM003",
+    "family": "SEMANTIC",
+    "fault_type": "parameter_grounding_consumer",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "SM004",
+    "family": "SEMANTIC",
+    "fault_type": "parameter_grounding_consumer",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "SM005",
+    "family": "SEMANTIC",
+    "fault_type": "parameter_grounding_consumer",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "SM006",
+    "family": "SEMANTIC",
+    "fault_type": "parameter_grounding_producer",
+    "btcause_strict_verdict": "WRONG",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "SM007",
+    "family": "SEMANTIC",
+    "fault_type": "parameter_grounding_producer",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "SM008",
+    "family": "SEMANTIC",
+    "fault_type": "parameter_grounding_producer",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "SM009",
+    "family": "SEMANTIC",
+    "fault_type": "parameter_grounding_producer",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "SM010",
+    "family": "SEMANTIC",
+    "fault_type": "parameter_grounding_producer",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "SM011",
+    "family": "SEMANTIC",
+    "fault_type": "parameter_grounding_split_usage",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "SM012",
+    "family": "SEMANTIC",
+    "fault_type": "parameter_grounding_split_usage",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "SM013",
+    "family": "SEMANTIC",
+    "fault_type": "parameter_grounding_split_usage",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "SM014",
+    "family": "SEMANTIC",
+    "fault_type": "parameter_grounding_split_usage",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "SM015",
+    "family": "SEMANTIC",
+    "fault_type": "parameter_grounding_split_usage",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "ST005",
+    "family": "STRUCTURAL",
+    "fault_type": "misplacement",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "ST006",
+    "family": "STRUCTURAL",
+    "fault_type": "misplacement",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "ST007",
+    "family": "STRUCTURAL",
+    "fault_type": "misplacement",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "ST008",
+    "family": "STRUCTURAL",
+    "fault_type": "misplacement",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "selection_declined_possible_role"
+   },
+   {
+    "scenario_id": "ST009",
+    "family": "STRUCTURAL",
+    "fault_type": "control_flow_substitution",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "no_candidate_carries_intervention"
+   },
+   {
+    "scenario_id": "ST010",
+    "family": "STRUCTURAL",
+    "fault_type": "control_flow_substitution",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "ST011",
+    "family": "STRUCTURAL",
+    "fault_type": "control_flow_substitution",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   },
+   {
+    "scenario_id": "ST012",
+    "family": "STRUCTURAL",
+    "fault_type": "control_flow_substitution",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier"
+   }
+  ]
+ },
+ "A2": {
+  "question": "blocking reason x BTCause strict verdict, scenario counts",
+  "computed": true,
+  "computed_from": "the 70 rows of A1 (deterministic_only_120/SCENARIOS.csv, applicable_edit_exists == False), cross-tabbed on blocking_reason x strict_bucket",
+  "unit": "scenarios",
+  "table": {
+   "kind_has_no_applier": {
+    "CORRECT": 22,
+    "WRONG": 2,
+    "UNKNOWN": 11,
+    "MULTIPLE": 8
+   },
+   "no_candidate_carries_intervention": {
+    "CORRECT": 0,
+    "WRONG": 0,
+    "UNKNOWN": 1,
+    "MULTIPLE": 0
+   },
+   "payload_incomplete": {
+    "CORRECT": 0,
+    "WRONG": 0,
+    "UNKNOWN": 0,
+    "MULTIPLE": 4
+   },
+   "selection_declined_possible_role": {
+    "CORRECT": 12,
+    "WRONG": 0,
+    "UNKNOWN": 0,
+    "MULTIPLE": 5
+   },
+   "value_underdetermined": {
+    "CORRECT": 0,
+    "WRONG": 0,
+    "UNKNOWN": 5,
+    "MULTIPLE": 0
+   }
+  },
+  "row_totals": {
+   "kind_has_no_applier": 43,
+   "no_candidate_carries_intervention": 1,
+   "payload_incomplete": 4,
+   "selection_declined_possible_role": 17,
+   "value_underdetermined": 5
+  },
+  "column_totals": {
+   "CORRECT": 34,
+   "WRONG": 2,
+   "UNKNOWN": 17,
+   "MULTIPLE": 17
+  },
+  "grand_total": 70
+ },
+ "A3": {
+  "question": "hypothesis types and replay kinds for the kind_has_no_applier scenarios",
+  "n_scenarios": 43,
+  "unit": "scenarios and candidate rows",
+  "artifact": {
+   "path": "coral_pipeline/btrace_outputs/deterministic_only_120/BLOCKING_REASONS.csv",
+   "sha256": "45c2b0fd3dd77967eaa720b65b0c17841bd275eca9b56159988cdc705b2daa05",
+   "unit": "823 rows = one row per (scenario, candidate)"
+  },
+  "note": "BLOCKING_REASONS.csv has one row per candidate, not per scenario. Counts are given both ways. 'replay kind' is the `kind` column (the intervention kind the candidate carries); there is no separate replay-kind field.",
+  "candidate_rows_whose_own_primary_reason_is_kind_has_no_applier": {
+   "n_rows": 87,
+   "n_scenarios": 43,
+   "hypothesis_type_counts": {
+    "MEMORY_RECHECK_CANDIDATE": 14,
+    "REACHABILITY_CANDIDATE": 24,
+    "PARAMETER_GROUNDING_MISMATCH": 22,
+    "(empty)": 3,
+    "BEHAVIOR_EXECUTION_FAILURE": 14,
+    "BEHAVIOR_EFFECT_FAILURE": 4,
+    "CONTROL_FLOW_SUBSTITUTION_CANDIDATE": 6
+   },
+   "kind_counts": {
+    "SET_SEQUENCE_MEMORY": 14,
+    "REACHABILITY_REPAIR": 24,
+    "REBIND_PARAMETER": 22,
+    "REMOVE_EXECUTION_FAULT": 17,
+    "REMOVE_EFFECT_FAULT": 4,
+    "REPLACE_CONTROL_NODE": 6
+   },
+   "pair_counts": {
+    "MEMORY_RECHECK_CANDIDATE|SET_SEQUENCE_MEMORY": 14,
+    "REACHABILITY_CANDIDATE|REACHABILITY_REPAIR": 24,
+    "PARAMETER_GROUNDING_MISMATCH|REBIND_PARAMETER": 22,
+    "(empty)|REMOVE_EXECUTION_FAULT": 3,
+    "BEHAVIOR_EXECUTION_FAILURE|REMOVE_EXECUTION_FAULT": 14,
+    "BEHAVIOR_EFFECT_FAILURE|REMOVE_EFFECT_FAULT": 4,
+    "CONTROL_FLOW_SUBSTITUTION_CANDIDATE|REPLACE_CONTROL_NODE": 6
+   },
+   "distinct_scenarios_per_kind": {
+    "REACHABILITY_REPAIR": 24,
+    "REBIND_PARAMETER": 12,
+    "REMOVE_EXECUTION_FAULT": 12,
+    "SET_SEQUENCE_MEMORY": 9,
+    "REMOVE_EFFECT_FAULT": 4,
+    "REPLACE_CONTROL_NODE": 3
+   },
+   "applier_status_per_kind": {
+    "SET_SEQUENCE_MEMORY|in_CHECKS=False|reachable_by_selector=False": 14,
+    "REACHABILITY_REPAIR|in_CHECKS=False|reachable_by_selector=False": 24,
+    "REBIND_PARAMETER|in_CHECKS=True|reachable_by_selector=False": 22,
+    "REMOVE_EXECUTION_FAULT|in_CHECKS=False|reachable_by_selector=False": 17,
+    "REMOVE_EFFECT_FAULT|in_CHECKS=False|reachable_by_selector=False": 4,
+    "REPLACE_CONTROL_NODE|in_CHECKS=True|reachable_by_selector=False": 6
+   }
+  },
+  "all_candidate_rows_in_those_43_scenarios": {
+   "n_rows": 169,
+   "hypothesis_type_counts": {
+    "MEMORY_RECHECK_CANDIDATE": 14,
+    "MISSING_BEHAVIOR_CANDIDATE": 49,
+    "REACHABILITY_CANDIDATE": 24,
+    "PARAMETER_GROUNDING_MISMATCH": 22,
+    "STATE_REQUIREMENT_FAILURE": 22,
+    "WRONG_INITIAL_STATE": 7,
+    "(empty)": 3,
+    "BEHAVIOR_EXECUTION_FAILURE": 14,
+    "BEHAVIOR_EFFECT_FAILURE": 4,
+    "MID_RUN_STATE_LOSS": 4,
+    "CONTROL_FLOW_SUBSTITUTION_CANDIDATE": 6
+   },
+   "kind_counts": {
+    "SET_SEQUENCE_MEMORY": 14,
+    "INSERT_BEHAVIOR": 49,
+    "REACHABILITY_REPAIR": 24,
+    "REBIND_PARAMETER": 22,
+    "STATE_INITIALIZATION_REPAIR": 22,
+    "(empty)": 7,
+    "REMOVE_EXECUTION_FAULT": 17,
+    "REMOVE_EFFECT_FAULT": 4,
+    "MAINTAIN_STATE_OVER_INTERVAL": 4,
+    "REPLACE_CONTROL_NODE": 6
+   },
+   "primary_blocking_reason_counts": {
+    "kind_has_no_applier": 87,
+    "payload_incomplete": 29,
+    "(empty)": 20,
+    "target_is_world_not_tree": 22,
+    "no_candidate_carries_intervention": 7,
+    "value_underdetermined": 4
+   }
+  }
+ },
+ "A4": {
+  "question": "the 20 RUNTIME scenarios",
+  "n_runtime_in_120": 20,
+  "n_runtime_in_the_70": 20,
+  "unit": "scenarios",
+  "blocking_reason_counts": {
+   "kind_has_no_applier": 16,
+   "payload_incomplete": 4
+  },
+  "strict_verdict_counts": {
+   "CORRECT": 4,
+   "UNKNOWN": 7,
+   "WRONG": 1,
+   "MULTIPLE": 8
+  },
+  "rows": [
+   {
+    "scenario_id": "RT001",
+    "fault_type": "execution_failure",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier",
+    "injection_location_derived": "runtime injector",
+    "mutation_operator": "identity",
+    "mutation_runtime_faults": {
+     "block_actions": [
+      "screw"
+     ]
+    },
+    "mutation_parameters_tree_unchanged": true,
+    "ground_truth_remedy_restores": "removal of the injected runtime fault",
+    "ground_truth_remedy_note": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+   },
+   {
+    "scenario_id": "RT002",
+    "fault_type": "execution_failure",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier",
+    "injection_location_derived": "runtime injector",
+    "mutation_operator": "identity",
+    "mutation_runtime_faults": {
+     "block_actions": [
+      "insert"
+     ]
+    },
+    "mutation_parameters_tree_unchanged": true,
+    "ground_truth_remedy_restores": "removal of the injected runtime fault",
+    "ground_truth_remedy_note": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+   },
+   {
+    "scenario_id": "RT003",
+    "fault_type": "execution_failure",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier",
+    "injection_location_derived": "runtime injector",
+    "mutation_operator": "identity",
+    "mutation_runtime_faults": {
+     "block_actions": [
+      "put_down"
+     ]
+    },
+    "mutation_parameters_tree_unchanged": true,
+    "ground_truth_remedy_restores": "removal of the injected runtime fault",
+    "ground_truth_remedy_note": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+   },
+   {
+    "scenario_id": "RT004",
+    "fault_type": "execution_failure",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier",
+    "injection_location_derived": "runtime injector",
+    "mutation_operator": "identity",
+    "mutation_runtime_faults": {
+     "block_actions": [
+      "insert"
+     ]
+    },
+    "mutation_parameters_tree_unchanged": true,
+    "ground_truth_remedy_restores": "removal of the injected runtime fault",
+    "ground_truth_remedy_note": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+   },
+   {
+    "scenario_id": "RT005",
+    "fault_type": "effect_realization",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier",
+    "injection_location_derived": "runtime injector",
+    "mutation_operator": "identity",
+    "mutation_runtime_faults": {
+     "null_effect_actions": [
+      "screw"
+     ]
+    },
+    "mutation_parameters_tree_unchanged": true,
+    "ground_truth_remedy_restores": "removal of the injected runtime fault",
+    "ground_truth_remedy_note": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+   },
+   {
+    "scenario_id": "RT006",
+    "fault_type": "effect_realization",
+    "btcause_strict_verdict": "WRONG",
+    "blocking_reason": "kind_has_no_applier",
+    "injection_location_derived": "runtime injector",
+    "mutation_operator": "identity",
+    "mutation_runtime_faults": {
+     "null_effect_actions": [
+      "change_tool"
+     ]
+    },
+    "mutation_parameters_tree_unchanged": true,
+    "ground_truth_remedy_restores": "removal of the injected runtime fault",
+    "ground_truth_remedy_note": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+   },
+   {
+    "scenario_id": "RT007",
+    "fault_type": "effect_realization",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier",
+    "injection_location_derived": "runtime injector",
+    "mutation_operator": "identity",
+    "mutation_runtime_faults": {
+     "null_effect_actions": [
+      "place"
+     ]
+    },
+    "mutation_parameters_tree_unchanged": true,
+    "ground_truth_remedy_restores": "removal of the injected runtime fault",
+    "ground_truth_remedy_note": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+   },
+   {
+    "scenario_id": "RT008",
+    "fault_type": "effect_realization",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier",
+    "injection_location_derived": "runtime injector",
+    "mutation_operator": "identity",
+    "mutation_runtime_faults": {
+     "null_effect_actions": [
+      "insert"
+     ]
+    },
+    "mutation_parameters_tree_unchanged": true,
+    "ground_truth_remedy_restores": "removal of the injected runtime fault",
+    "ground_truth_remedy_note": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+   },
+   {
+    "scenario_id": "RT009",
+    "fault_type": "midrun_belief_loss",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "kind_has_no_applier",
+    "injection_location_derived": "runtime injector",
+    "mutation_operator": "identity",
+    "mutation_runtime_faults": {
+     "remove_predicates": [
+      {
+       "key": "hold(left_hand, clampgripper)",
+       "at_tick": 14
+      }
+     ]
+    },
+    "mutation_parameters_tree_unchanged": true,
+    "ground_truth_remedy_restores": "removal of the injected runtime fault",
+    "ground_truth_remedy_note": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+   },
+   {
+    "scenario_id": "RT010",
+    "fault_type": "midrun_belief_loss",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "kind_has_no_applier",
+    "injection_location_derived": "runtime injector",
+    "mutation_operator": "identity",
+    "mutation_runtime_faults": {
+     "remove_predicates": [
+      {
+       "key": "hold(left_hand, outwardgripper)",
+       "at_tick": 6
+      }
+     ]
+    },
+    "mutation_parameters_tree_unchanged": true,
+    "ground_truth_remedy_restores": "removal of the injected runtime fault",
+    "ground_truth_remedy_note": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+   },
+   {
+    "scenario_id": "RT011",
+    "fault_type": "midrun_belief_loss",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "kind_has_no_applier",
+    "injection_location_derived": "runtime injector",
+    "mutation_operator": "identity",
+    "mutation_runtime_faults": {
+     "remove_predicates": [
+      {
+       "key": "hold(left_hand, clampgripper)",
+       "at_tick": 9
+      }
+     ]
+    },
+    "mutation_parameters_tree_unchanged": true,
+    "ground_truth_remedy_restores": "removal of the injected runtime fault",
+    "ground_truth_remedy_note": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+   },
+   {
+    "scenario_id": "RT012",
+    "fault_type": "midrun_belief_loss",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "kind_has_no_applier",
+    "injection_location_derived": "runtime injector",
+    "mutation_operator": "identity",
+    "mutation_runtime_faults": {
+     "remove_predicates": [
+      {
+       "key": "hold(left_hand, defaultgripper)",
+       "at_tick": 4
+      }
+     ]
+    },
+    "mutation_parameters_tree_unchanged": true,
+    "ground_truth_remedy_restores": "removal of the injected runtime fault",
+    "ground_truth_remedy_note": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+   },
+   {
+    "scenario_id": "RT013",
+    "fault_type": "drop_object_loss",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "payload_incomplete",
+    "injection_location_derived": "runtime injector",
+    "mutation_operator": "identity",
+    "mutation_runtime_faults": {
+     "remove_predicates": [
+      {
+       "key": "hold(defaultgripper, shaft3)",
+       "at_tick": 12
+      }
+     ]
+    },
+    "mutation_parameters_tree_unchanged": true,
+    "ground_truth_remedy_restores": "removal of the injected runtime fault",
+    "ground_truth_remedy_note": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+   },
+   {
+    "scenario_id": "RT014",
+    "fault_type": "drop_object_loss",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "payload_incomplete",
+    "injection_location_derived": "runtime injector",
+    "mutation_operator": "identity",
+    "mutation_runtime_faults": {
+     "remove_predicates": [
+      {
+       "key": "hold(parallelgripper, gear1)",
+       "at_tick": 9
+      }
+     ]
+    },
+    "mutation_parameters_tree_unchanged": true,
+    "ground_truth_remedy_restores": "removal of the injected runtime fault",
+    "ground_truth_remedy_note": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+   },
+   {
+    "scenario_id": "RT015",
+    "fault_type": "drop_object_loss",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "payload_incomplete",
+    "injection_location_derived": "runtime injector",
+    "mutation_operator": "identity",
+    "mutation_runtime_faults": {
+     "remove_predicates": [
+      {
+       "key": "hold(outwardgripper, lampshade)",
+       "at_tick": 8
+      }
+     ]
+    },
+    "mutation_parameters_tree_unchanged": true,
+    "ground_truth_remedy_restores": "removal of the injected runtime fault",
+    "ground_truth_remedy_note": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+   },
+   {
+    "scenario_id": "RT016",
+    "fault_type": "drop_object_loss",
+    "btcause_strict_verdict": "MULTIPLE",
+    "blocking_reason": "payload_incomplete",
+    "injection_location_derived": "runtime injector",
+    "mutation_operator": "identity",
+    "mutation_runtime_faults": {
+     "remove_predicates": [
+      {
+       "key": "hold(outwardgripper, compoundgear)",
+       "at_tick": 6
+      }
+     ]
+    },
+    "mutation_parameters_tree_unchanged": true,
+    "ground_truth_remedy_restores": "removal of the injected runtime fault",
+    "ground_truth_remedy_note": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+   },
+   {
+    "scenario_id": "RT017",
+    "fault_type": "running_stall",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier",
+    "injection_location_derived": "tree edit",
+    "mutation_operator": "set_action_stall",
+    "mutation_runtime_faults": {},
+    "mutation_parameters_tree_unchanged": null,
+    "ground_truth_remedy_restores": "clean_tree.json + world_initial.json",
+    "ground_truth_remedy_note": "Applying this intervention to the faulted tree reproduces the clean tree."
+   },
+   {
+    "scenario_id": "RT018",
+    "fault_type": "running_stall",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier",
+    "injection_location_derived": "tree edit",
+    "mutation_operator": "set_action_stall",
+    "mutation_runtime_faults": {},
+    "mutation_parameters_tree_unchanged": null,
+    "ground_truth_remedy_restores": "clean_tree.json + world_initial.json",
+    "ground_truth_remedy_note": "Applying this intervention to the faulted tree reproduces the clean tree."
+   },
+   {
+    "scenario_id": "RT019",
+    "fault_type": "running_stall",
+    "btcause_strict_verdict": "UNKNOWN",
+    "blocking_reason": "kind_has_no_applier",
+    "injection_location_derived": "tree edit",
+    "mutation_operator": "set_action_stall",
+    "mutation_runtime_faults": {},
+    "mutation_parameters_tree_unchanged": null,
+    "ground_truth_remedy_restores": "clean_tree.json + world_initial.json",
+    "ground_truth_remedy_note": "Applying this intervention to the faulted tree reproduces the clean tree."
+   },
+   {
+    "scenario_id": "RT020",
+    "fault_type": "running_stall",
+    "btcause_strict_verdict": "CORRECT",
+    "blocking_reason": "kind_has_no_applier",
+    "injection_location_derived": "tree edit",
+    "mutation_operator": "set_action_stall",
+    "mutation_runtime_faults": {},
+    "mutation_parameters_tree_unchanged": null,
+    "ground_truth_remedy_restores": "clean_tree.json + world_initial.json",
+    "ground_truth_remedy_note": "Applying this intervention to the faulted tree reproduces the clean tree."
+   }
+  ],
+  "records_that_state_how_the_fault_is_injected": {
+   "answer": "yes",
+   "quoted_records": [
+    {
+     "file": "coral_pipeline/btrace_outputs/closed_loop_120/scenarios/RT001/ground_truth_remedy.json",
+     "sha256": "aa1fb4e07660bac5e62d5b16b034e0a337dafe2456b9a503f07e180ee6c5f595",
+     "field": "note",
+     "verbatim": "Tree and world are identical to the clean scenario; the fault is injected at run time, so the restoring intervention clears that injection."
+    },
+    {
+     "file": "coral_pipeline/btrace_outputs/closed_loop_120/scenarios/RT001/mutation.json",
+     "sha256": "90f5b802f26fcda269ec252ba6225b24b9f8b166997b44153e4a6b2e02effc9d",
+     "field": "parameters.tree_unchanged / runtime_faults",
+     "verbatim": "{\"operator\": \"identity\", \"parameters\": {\"runtime_fault\": {\"block_actions\": [\"screw\"]}, \"site_node_id\": \"bt:/1/2\", \"tree_unchanged\": true}, \"runtime_faults\": {\"block_actions\": [\"screw\"]}}"
+    },
+    {
+     "file": "coral_pipeline/btrace_outputs/closed_loop_120/scenarios/RT017/mutation.json",
+     "sha256": "e7c8ae9acef27fc822d7f7ae7c891faf2262a25988baeaf201056e9fc2eb0d2d",
+     "field": "operator / runtime_faults",
+     "verbatim": "{\"operator\": \"set_action_stall\", \"runtime_faults\": {}, \"target_node_id\": \"bt:/1/2/1/2\"}"
+    }
+   ]
+  }
+ },
+ "A5": {
+  "question": "is there a field recording where a fault lives",
+  "answer": "No single field states the location. Two recorded fields each give part of it, and the exact three-way split is computed from three file comparisons.",
+  "fields_that_exist": [
+   {
+    "field": "restores",
+    "file": "closed_loop_120/scenarios/<id>/ground_truth_remedy.json",
+    "values_over_120_positives": {
+     "clean_tree.json + world_initial.json": 104,
+     "removal of the injected runtime fault": 16
+    },
+    "limit": "two values only; conflates a tree edit with an initial-world edit"
+   },
+   {
+    "field": "parameters.tree_unchanged",
+    "file": "closed_loop_120/scenarios/<id>/mutation.json",
+    "present_on": 40,
+    "limit": "present only where it is True; absent elsewhere"
+   },
+   {
+    "field": "runtime_faults",
+    "file": "closed_loop_120/scenarios/<id>/mutation.json (mirrored in scenario.json)",
+    "non_empty_on": 16,
+    "limit": "identifies the injector case only"
+   },
+   {
+    "field": "fault_class()",
+    "file": "coral_pipeline/btrace/shared/v3_addresses_fault.py:202-215",
+    "note": "code, not an artifact field: classifies a mutation as world / injector / tree"
+   }
+  ],
+  "per_family_counts": {
+   "computed": true,
+   "computed_from": "clean_tree.json vs faulted_tree.json, world_initial_clean.json vs world_initial.json, and mutation.json:runtime_faults, over the 120 causal_positive scenario directories of closed_loop_120",
+   "unit": "scenarios",
+   "table": {
+    "DECORATOR_MEMORY": {
+     "tree": 20
+    },
+    "DEPENDENCY": {
+     "tree": 20
+    },
+    "INITIAL_STATE": {
+     "initial_world": 20
+    },
+    "RUNTIME": {
+     "runtime_injector": 16,
+     "tree": 4
+    },
+    "SEMANTIC": {
+     "tree": 20
+    },
+    "STRUCTURAL": {
+     "tree": 20
+    }
+   },
+   "totals": {
+    "tree": 84,
+    "initial_world": 20,
+    "runtime_injector": 16
+   }
+  }
+ },
+ "B1": {
+  "question": "the 46-of-50 figure and its flag configuration",
+  "unit": "scenarios (of the 120 causal_positive scenarios of closed_loop_120)",
+  "figures_transcribed": {
+   "applicable_edit": 50,
+   "goal_reached": 50,
+   "v3_addressed": 46,
+   "sidesteps": 4,
+   "correct_and_repaired": 46,
+   "n": 138,
+   "n_positive": 120,
+   "model_calls_attempted": 0,
+   "errors": []
+  },
+  "artifact": {
+   "path": "coral_pipeline/btrace_outputs/deterministic_only_120/ARM_D1.json",
+   "sha256": "220307cc2828130c5d9bc5efbbd7ea2ab5521c2265f53412f9e37b17d9622a11",
+   "unit": "138 rows = 120 positives + 18 controls"
+  },
+  "also_recorded_identically_in": {
+   "path": "coral_pipeline/btrace_outputs/deterministic_only_120/z345_arms/off/ARM_D1.json",
+   "sha256": "98f052d8ff4e27043ba5da00845fdb6ddfea46e966a5233a8902ffa014a81441",
+   "unit": "138 rows",
+   "note": "the z345 'off' arm; Z345_COMPARE.reproduction.off_vs_recorded_ARM_D1 = 0 mismatches over 138 rows"
+  },
+  "flag_configuration": {
+   "source": {
+    "path": "coral_pipeline/btrace_outputs/deterministic_only_120/RUN_PROVENANCE.json",
+    "sha256": "f990a720eccd578eae4ae4fa39d701cc0f3ce374e8c5cef1d720484f9ede52fd",
+    "unit": "1 provenance record"
+   },
+   "arm": "MAX=1",
+   "sealed_v13_overlay_label": "v13+H4+B2_REMEDY+J1+K1+L1+L3+I2+M2+L3S+CE+P2+P2S+Q1+R1+Q1R+A9C+S1+S2+S3+T1+T1H+H2T+U1+L4+U2+W1+X1A+X1C+X2+X2A (H5 off, I1 off, L2 off)",
+   "sealed_v13_manifest_hash": "8f1d416342304f9774b1222762ee1170725139cc97289914efaf8f12e0b6c5ca",
+   "matches_sealed_manifest": true,
+   "repair_gate_arm": {
+    "R3_NO_FALLBACK": true,
+    "INVERTER_EDIT": true,
+    "V3_GATE": true,
+    "V3_CONFLICT_ESCALATE": true
+   },
+   "n_env_flags": 55,
+   "env_flags": {
+    "BTRACE_A2_STATE_OVERCONFIRM": "1",
+    "BTRACE_A4_ORDER_WIRING": "1",
+    "BTRACE_A6_SPECIFICITY_TIEBREAK": "1",
+    "BTRACE_A7_VALIDATION_STRENGTH": "1",
+    "BTRACE_A8_TEMPLATE_NOISE_SUPPRESS": "1",
+    "BTRACE_A9B_PARAM_SUBJECT_BOTH_FORMS": "1",
+    "BTRACE_A9C_REBIND_VALUES": "1",
+    "BTRACE_B2_MAINTAIN_STATE": "1",
+    "BTRACE_B2_REMEDY_PAIRING": "1",
+    "BTRACE_C1_CONTROL_FLOW": "1",
+    "BTRACE_CE_BYPASS_PROMOTION_GUARD": "1",
+    "BTRACE_D1B_TICK_NODE_LOCATORS": "1",
+    "BTRACE_D1_STRUCTURE_MAP_BY_ID": "1",
+    "BTRACE_E1_INSERTED_ACTION": "1",
+    "BTRACE_F1_BINDING_CONSENSUS": "1",
+    "BTRACE_G1_GUARD_POLARITY": "1",
+    "BTRACE_G2_MEMORY_RECHECK": "1",
+    "BTRACE_H1_SYMBOLIC_PROMOTION_GUARD": "1",
+    "BTRACE_H2T_TIMEOUT_EXPIRED": "1",
+    "BTRACE_H2_HALT_CAPTURE": "1",
+    "BTRACE_H3_CHECK_PRESERVING": "1",
+    "BTRACE_H4_LATENT_FAULTS": "1",
+    "BTRACE_I2_POSTCONDITION_INSERT": "1",
+    "BTRACE_INVERTER_EDIT": "1",
+    "BTRACE_J1_CARRY_NODE_LOCATORS": "1",
+    "BTRACE_K1_ORDER_AS_REORDER": "1",
+    "BTRACE_L1_MEMORY_NOT_AUTOCONFIRM": "1",
+    "BTRACE_L3S_SAME_KIND_STRUCTURAL_EXPLANATION": "1",
+    "BTRACE_L3_CROSS_KIND_PRECEDENCE": "1",
+    "BTRACE_L4_IDENTICAL_PROPOSITION": "1",
+    "BTRACE_M2_MOVE_NODE": "1",
+    "BTRACE_P2S_TOP_REAL_STRUCTURAL": "1",
+    "BTRACE_P2_ABSTENTION_REMEDY": "1",
+    "BTRACE_Q1R_INITIAL_SWAP": "1",
+    "BTRACE_Q1_WRONG_INITIAL_HOLD": "1",
+    "BTRACE_R1_TARGET_KIND_ALIAS": "1",
+    "BTRACE_R3_NO_FALLBACK": "1",
+    "BTRACE_REGISTRY_MODE": "OFF",
+    "BTRACE_S1_NESTED_PRODUCER_ORDERING": "1",
+    "BTRACE_S2_ORDER_REPLAY_APPLY": "1",
+    "BTRACE_S3_MISPLACEMENT_EXPLAINS_ORDERING": "1",
+    "BTRACE_T1H_REBIND_OVER_REMOVE": "1",
+    "BTRACE_T1_PRECONDITION_PARAMETER": "1",
+    "BTRACE_U1_TIMEOUT_DURATION": "1",
+    "BTRACE_U2_BIND_HELD_TOOL": "1",
+    "BTRACE_V3_ADDRESSES_FAULT": "1",
+    "BTRACE_V3_CONFLICT_ESCALATE": "1",
+    "BTRACE_V3_GATE": "1",
+    "BTRACE_W1_WORLD_DIRECT_EDIT": "1",
+    "BTRACE_X1A_ORDER_COHERENCE": "1",
+    "BTRACE_X1C_INVERTER_READY": "1",
+    "BTRACE_X2A_CARRY_LOCATOR": "1",
+    "BTRACE_X2_SUBJECT_IDENTITY": "1",
+    "KIOS_DATA_DIR": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/kios-main/data",
+    "PYTHONHASHSEED": "0"
+   },
+   "scorer": {
+    "module": "experiments.paper_evaluation_redesign.paper_match_001",
+    "convention": "BTRACE-SCORE-003",
+    "buckets_from": "closed_loop_120_run/diagnosis/RUN_INDEX.json"
+   },
+   "PYTHONHASHSEED": "0",
+   "model_path_disabled": "monkeypatched to raise ModelCallAttempted"
+  },
+  "y_z_flags_present_in_this_snapshot": {
+   "answer": "No. No BTRACE_Y* or BTRACE_Z* key appears in RUN_PROVENANCE.json:env_flags.",
+   "matches_found": [],
+   "n_env_flags_searched": 55
+  }
+ },
+ "B2": {
+  "question": "the same four figures under the z345 stack, not merged with B1",
+  "unit": "scenarios (of the 120 causal_positive scenarios of closed_loop_120)",
+  "figures_transcribed": {
+   "applicable_edit": 79,
+   "goal_reached": 78,
+   "v3_addressed": 73,
+   "sidesteps": 5,
+   "correct_and_repaired": 70,
+   "n": 138,
+   "n_positive": 120,
+   "model_calls_attempted": 0,
+   "errors": []
+  },
+  "artifact": {
+   "path": "coral_pipeline/btrace_outputs/deterministic_only_120/z345_arms/z345/ARM_D1.json",
+   "sha256": "dfc3f86b5f3286b9be3962c9cf0577eead91170c20dc3d3d50a80faa83c6ee18",
+   "unit": "138 rows = 120 positives + 18 controls"
+  },
+  "corroborating_sealed_record": {
+   "path": "coral_pipeline/btrace_outputs/deterministic_only_120/z345_seal/Z345_COMPARE.json",
+   "sha256": "3bc1371331d1a8a5ef5d9afbc59757ec202644f99b093c67ba9c49ed65f8b7f7",
+   "unit": "5 arms",
+   "headline_z345": {
+    "applicable_edit": 79,
+    "gates_passed": 78,
+    "goal_reached": 78,
+    "v3_benchmark_ADDRESSED": 73,
+    "v3_deployment_ADDRESSED": 61,
+    "v3_addressed": 73,
+    "sidesteps": 5,
+    "harness_remedy_match": {
+     "differs": 53,
+     "no_edit_applied": 41,
+     "exact": 25,
+     "kind_only": 1
+    },
+    "project_comparator": {
+     "exact_match": 51,
+     "kind_matches_target_or_parameters_differ": 11,
+     "differs_entirely": 17
+    },
+    "controls_edit": 0,
+    "controls_repaired": 0
+   }
+  },
+  "flag_configuration": {
+   "stack": {
+    "BTRACE_Y1_REBIND_APPLIER": true,
+    "BTRACE_Y2_PRECONDITION_REBIND_TARGET": true,
+    "BTRACE_Z1_INSERT_LOCATOR": true,
+    "BTRACE_Z3_INITIAL_STATE_SWAP": true,
+    "BTRACE_Z4_WORLD_STATE_ROLE_FALLBACK": true,
+    "BTRACE_Z5_SET_MEMORY_APPLIER": true
+   },
+   "label": "full sealed Y1+Y2+Z1+Z3+Z4+Z5 stack (brief section 2)",
+   "alias_flags_in_force": {
+    "K1": true,
+    "Q1R": true,
+    "R1": true,
+    "R1X": false
+   },
+   "sealed_v13_overlay_label": "v13+H4+B2_REMEDY+J1+K1+L1+L3+I2+M2+L3S+CE+P2+P2S+Q1+R1+Q1R+A9C+S1+S2+S3+T1+T1H+H2T+U1+L4+U2+W1+X1A+X1C+X2+X2A (H5 off, I1 off, L2 off)",
+   "repair_gate_arm": {
+    "INVERTER_EDIT": true,
+    "R3_NO_FALLBACK": true,
+    "V3_CONFLICT_ESCALATE": true,
+    "V3_GATE": true
+   },
+   "source": {
+    "path": "coral_pipeline/btrace_outputs/action_naming_120/RUN_PROVENANCE.json",
+    "sha256": "bcd8401cfd381108d066dc7ca72662fb42241c622c76e4f9eae2f2855fec69fb",
+    "unit": "1 provenance record"
+   },
+   "pin": {
+    "hard_gate_target": "deterministic_only_120/z345_arms/z345/ARM_D1.json",
+    "hard_gate_sha256": "dfc3f86b5f3286b9be3962c9cf0577eead91170c20dc3d3d50a80faa83c6ee18",
+    "sha256_of_that_file_as_found": "dfc3f86b5f3286b9be3962c9cf0577eead91170c20dc3d3d50a80faa83c6ee18",
+    "match": true
+   }
+  },
+  "intermediate_arms_for_reference": {
+   "off": {
+    "applicable_edit": 50,
+    "gates_passed": 50,
+    "goal_reached": 50,
+    "v3_benchmark_ADDRESSED": 46,
+    "v3_deployment_ADDRESSED": 41,
+    "v3_addressed": 46,
+    "sidesteps": 4,
+    "harness_remedy_match": {
+     "differs": 35,
+     "no_edit_applied": 70,
+     "exact": 15
+    },
+    "project_comparator": {
+     "exact_match": 29,
+     "differs_entirely": 21
+    },
+    "controls_edit": 0,
+    "controls_repaired": 0
+   },
+   "base": {
+    "applicable_edit": 71,
+    "gates_passed": 70,
+    "goal_reached": 70,
+    "v3_benchmark_ADDRESSED": 65,
+    "v3_deployment_ADDRESSED": 56,
+    "v3_addressed": 65,
+    "sidesteps": 5,
+    "harness_remedy_match": {
+     "differs": 45,
+     "no_edit_applied": 49,
+     "exact": 25,
+     "kind_only": 1
+    },
+    "project_comparator": {
+     "exact_match": 39,
+     "kind_matches_target_or_parameters_differ": 11,
+     "differs_entirely": 21
+    },
+    "controls_edit": 0,
+    "controls_repaired": 0
+   },
+   "z3": {
+    "applicable_edit": 71,
+    "gates_passed": 70,
+    "goal_reached": 70,
+    "v3_benchmark_ADDRESSED": 65,
+    "v3_deployment_ADDRESSED": 56,
+    "v3_addressed": 65,
+    "sidesteps": 5,
+    "harness_remedy_match": {
+     "differs": 45,
+     "no_edit_applied": 49,
+     "exact": 25,
+     "kind_only": 1
+    },
+    "project_comparator": {
+     "exact_match": 43,
+     "kind_matches_target_or_parameters_differ": 11,
+     "differs_entirely": 17
+    },
+    "controls_edit": 0,
+    "controls_repaired": 0
+   },
+   "z34": {
+    "applicable_edit": 74,
+    "gates_passed": 73,
+    "goal_reached": 73,
+    "v3_benchmark_ADDRESSED": 68,
+    "v3_deployment_ADDRESSED": 56,
+    "v3_addressed": 68,
+    "sidesteps": 5,
+    "harness_remedy_match": {
+     "differs": 48,
+     "no_edit_applied": 46,
+     "exact": 25,
+     "kind_only": 1
+    },
+    "project_comparator": {
+     "exact_match": 46,
+     "kind_matches_target_or_parameters_differ": 11,
+     "differs_entirely": 17
+    },
+    "controls_edit": 0,
+    "controls_repaired": 0
+   }
+  },
+  "not_merged_note": "B1 and B2 are two configurations of the same arm (D1, MAX=1) on the same 120 positives. They are reported side by side and never summed."
+ },
+ "D1": {
+  "question": "ST017/ST018/ST019 per repetition: action chosen by AN-free, AN-listed, and the planner",
+  "unit": "rows (one per scenario x arm x repetition)",
+  "n_rows": 45,
+  "artifact": {
+   "path": "coral_pipeline/btrace_outputs/action_naming_120/RESULTS.csv",
+   "sha256": "56c30177e8fcfba8106871a10fd5fe8ca3e2b5f216c319376df29b12a007be7d",
+   "unit": "1850 rows"
+  },
+  "note": "RESULTS.csv carries three arms. AN-nodiag rows are included for completeness; the question asked for AN-free and AN-listed. `planner_action` is the deterministic planner's action, constant per scenario.",
+  "rows": [
+   {
+    "scenario_id": "ST017",
+    "arm": "AN-free",
+    "rep": "1",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "remove precondition",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "mapped",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST017",
+    "arm": "AN-free",
+    "rep": "2",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "remove precondition",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "mapped",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST017",
+    "arm": "AN-free",
+    "rep": "3",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "remove precondition",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "mapped",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST017",
+    "arm": "AN-free",
+    "rep": "4",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "remove precondition",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "mapped",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST017",
+    "arm": "AN-free",
+    "rep": "5",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "remove precondition",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "mapped",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST017",
+    "arm": "AN-listed",
+    "rep": "1",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "UNWRAP_INVERTER",
+    "mapped_operator": "UNWRAP_INVERTER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST017",
+    "arm": "AN-listed",
+    "rep": "2",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "UNWRAP_INVERTER",
+    "mapped_operator": "UNWRAP_INVERTER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST017",
+    "arm": "AN-listed",
+    "rep": "3",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "UNWRAP_INVERTER",
+    "mapped_operator": "UNWRAP_INVERTER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST017",
+    "arm": "AN-listed",
+    "rep": "4",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "UNWRAP_INVERTER",
+    "mapped_operator": "UNWRAP_INVERTER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST017",
+    "arm": "AN-listed",
+    "rep": "5",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "UNWRAP_INVERTER",
+    "mapped_operator": "UNWRAP_INVERTER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST017",
+    "arm": "AN-nodiag",
+    "rep": "1",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "REMOVE_NODE",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "enum",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST017",
+    "arm": "AN-nodiag",
+    "rep": "2",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "REMOVE_NODE",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "enum",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST017",
+    "arm": "AN-nodiag",
+    "rep": "3",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "REMOVE_NODE",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "enum",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST017",
+    "arm": "AN-nodiag",
+    "rep": "4",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "REMOVE_NODE",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "enum",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST017",
+    "arm": "AN-nodiag",
+    "rep": "5",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "REMOVE_NODE",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "enum",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST018",
+    "arm": "AN-free",
+    "rep": "1",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "remove precondition",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "mapped",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST018",
+    "arm": "AN-free",
+    "rep": "2",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "remove precondition",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "mapped",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST018",
+    "arm": "AN-free",
+    "rep": "3",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "remove precondition",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "mapped",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST018",
+    "arm": "AN-free",
+    "rep": "4",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "remove precondition",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "mapped",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST018",
+    "arm": "AN-free",
+    "rep": "5",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "remove precondition",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "mapped",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST018",
+    "arm": "AN-listed",
+    "rep": "1",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "UNWRAP_INVERTER",
+    "mapped_operator": "UNWRAP_INVERTER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST018",
+    "arm": "AN-listed",
+    "rep": "2",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "UNWRAP_INVERTER",
+    "mapped_operator": "UNWRAP_INVERTER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST018",
+    "arm": "AN-listed",
+    "rep": "3",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "UNWRAP_INVERTER",
+    "mapped_operator": "UNWRAP_INVERTER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST018",
+    "arm": "AN-listed",
+    "rep": "4",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "UNWRAP_INVERTER",
+    "mapped_operator": "UNWRAP_INVERTER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST018",
+    "arm": "AN-listed",
+    "rep": "5",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "UNWRAP_INVERTER",
+    "mapped_operator": "UNWRAP_INVERTER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST018",
+    "arm": "AN-nodiag",
+    "rep": "1",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "REBIND_PARAMETER",
+    "mapped_operator": "REBIND_PARAMETER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST018",
+    "arm": "AN-nodiag",
+    "rep": "2",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "STATE_INITIALIZATION_REPAIR",
+    "mapped_operator": "STATE_INITIALIZATION_REPAIR",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "world_direct_action_without_world_spec",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST018",
+    "arm": "AN-nodiag",
+    "rep": "3",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "STATE_INITIALIZATION_REPAIR",
+    "mapped_operator": "STATE_INITIALIZATION_REPAIR",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "world_direct_action_without_world_spec",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST018",
+    "arm": "AN-nodiag",
+    "rep": "4",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "STATE_INITIALIZATION_REPAIR",
+    "mapped_operator": "STATE_INITIALIZATION_REPAIR",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "world_direct_action_without_world_spec",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST018",
+    "arm": "AN-nodiag",
+    "rep": "5",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "STATE_INITIALIZATION_REPAIR",
+    "mapped_operator": "STATE_INITIALIZATION_REPAIR",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "world_direct_action_without_world_spec",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST019",
+    "arm": "AN-free",
+    "rep": "1",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "remove precondition",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "mapped",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST019",
+    "arm": "AN-free",
+    "rep": "2",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "remove precondition",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "mapped",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST019",
+    "arm": "AN-free",
+    "rep": "3",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "remove precondition",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "mapped",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST019",
+    "arm": "AN-free",
+    "rep": "4",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "remove precondition",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "mapped",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST019",
+    "arm": "AN-free",
+    "rep": "5",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "remove precondition",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "mapped",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST019",
+    "arm": "AN-listed",
+    "rep": "1",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "UNWRAP_INVERTER",
+    "mapped_operator": "UNWRAP_INVERTER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST019",
+    "arm": "AN-listed",
+    "rep": "2",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "UNWRAP_INVERTER",
+    "mapped_operator": "UNWRAP_INVERTER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST019",
+    "arm": "AN-listed",
+    "rep": "3",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "UNWRAP_INVERTER",
+    "mapped_operator": "UNWRAP_INVERTER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST019",
+    "arm": "AN-listed",
+    "rep": "4",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "UNWRAP_INVERTER",
+    "mapped_operator": "UNWRAP_INVERTER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST019",
+    "arm": "AN-listed",
+    "rep": "5",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "UNWRAP_INVERTER",
+    "mapped_operator": "UNWRAP_INVERTER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST019",
+    "arm": "AN-nodiag",
+    "rep": "1",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "STATE_INITIALIZATION_REPAIR",
+    "mapped_operator": "STATE_INITIALIZATION_REPAIR",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "world_direct_action_without_world_spec",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST019",
+    "arm": "AN-nodiag",
+    "rep": "2",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "REBIND_PARAMETER",
+    "mapped_operator": "REBIND_PARAMETER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST019",
+    "arm": "AN-nodiag",
+    "rep": "3",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "REBIND_PARAMETER",
+    "mapped_operator": "REBIND_PARAMETER",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "APPLY_FAILED:ValueError",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   },
+   {
+    "scenario_id": "ST019",
+    "arm": "AN-nodiag",
+    "rep": "4",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "REMOVE_NODE",
+    "mapped_operator": "REMOVE_NODE",
+    "map_group": "enum",
+    "applier_accepted": "True",
+    "edit_status": "selected",
+    "gates_passed": "True",
+    "goal_reached": "True",
+    "v3_benchmark": "ADDRESSED",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "bt:/1/1/1/2",
+    "alias_verdict": "exact",
+    "comparator_verdict": "exact_match"
+   },
+   {
+    "scenario_id": "ST019",
+    "arm": "AN-nodiag",
+    "rep": "5",
+    "population": "positives",
+    "subset": "S",
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "emitted_action": "STATE_INITIALIZATION_REPAIR",
+    "mapped_operator": "STATE_INITIALIZATION_REPAIR",
+    "map_group": "enum",
+    "applier_accepted": "False",
+    "edit_status": "world_direct_action_without_world_spec",
+    "gates_passed": "False",
+    "goal_reached": "False",
+    "v3_benchmark": "",
+    "sidestep": "False",
+    "planner_action": "WRAP_INVERTER",
+    "same_action_as_planner": "False",
+    "oracle_kind": "REMOVE_NODE",
+    "oracle_target": "bt:/1/1/1/2",
+    "applied_node_id": "",
+    "alias_verdict": "differs",
+    "comparator_verdict": "differs_entirely"
+   }
+  ]
+ },
+ "D2": {
+  "question": "the oracle's recorded remedy kind for ST017-ST019",
+  "unit": "scenarios",
+  "note": "oracle.json does NOT carry a remedy kind. The recorded remedy kind lives in ground_truth_remedy.json:intervention.kind in the same scenario directory. Both files are transcribed below.",
+  "rows": [
+   {
+    "scenario_id": "ST017",
+    "ground_truth_remedy": {
+     "artifact": {
+      "path": "coral_pipeline/btrace_outputs/closed_loop_120/scenarios/ST017/ground_truth_remedy.json",
+      "sha256": "3ef4029e0b1ae6590996258608b7c4c9851004f90526e22c31fa2e0d86b4936d",
+      "unit": "1 scenario"
+     },
+     "intervention_kind": "REMOVE_NODE",
+     "target_node_id": "bt:/1/1/1/2",
+     "parameters": {
+      "node_name": "precondition: hold(inwardgripper, chairnut2)"
+     }
+    },
+    "oracle": {
+     "artifact": {
+      "path": "coral_pipeline/btrace_outputs/closed_loop_120/scenarios/ST017/oracle.json",
+      "sha256": "52273eae6792f694f06d441820b65ebe8af374f58b43db444aa22dfce686849b",
+      "unit": "1 scenario"
+     },
+     "fault_family": "UNEXPECTED_BLOCKING_CONDITION",
+     "report_family": "STRUCTURAL",
+     "fault_type": "inserted_condition",
+     "fault_subtype": "insert_condition_before_producer",
+     "oracle_causal_subject": "precondition: hold(inwardgripper, chairnut2)",
+     "oracle_causal_variable": "NodePresence(inserted precondition)=true",
+     "base_tree_id": "CHAIR_R04"
+    }
+   },
+   {
+    "scenario_id": "ST018",
+    "ground_truth_remedy": {
+     "artifact": {
+      "path": "coral_pipeline/btrace_outputs/closed_loop_120/scenarios/ST018/ground_truth_remedy.json",
+      "sha256": "0ff9e5c5acc3b2dcce5064a7c646d9337b890ea671acd7c2d4ad643ff5127f93",
+      "unit": "1 scenario"
+     },
+     "intervention_kind": "REMOVE_NODE",
+     "target_node_id": "bt:/1/1/1/2",
+     "parameters": {
+      "node_name": "precondition: hold(defaultgripper, shaft3)"
+     }
+    },
+    "oracle": {
+     "artifact": {
+      "path": "coral_pipeline/btrace_outputs/closed_loop_120/scenarios/ST018/oracle.json",
+      "sha256": "c85aec93ba7ed61fa07e29ecc0d20a2916c23ffa38c05db9e4b26c38133fc4e4",
+      "unit": "1 scenario"
+     },
+     "fault_family": "UNEXPECTED_BLOCKING_CONDITION",
+     "report_family": "STRUCTURAL",
+     "fault_type": "inserted_condition",
+     "fault_subtype": "insert_condition_before_producer",
+     "oracle_causal_subject": "precondition: hold(defaultgripper, shaft3)",
+     "oracle_causal_variable": "NodePresence(inserted precondition)=true",
+     "base_tree_id": "GEAR_R13"
+    }
+   },
+   {
+    "scenario_id": "ST019",
+    "ground_truth_remedy": {
+     "artifact": {
+      "path": "coral_pipeline/btrace_outputs/closed_loop_120/scenarios/ST019/ground_truth_remedy.json",
+      "sha256": "09347b1a8f9045b9024841366aa7b1c521d6517481e6a59742c9b9b70a9ff345",
+      "unit": "1 scenario"
+     },
+     "intervention_kind": "REMOVE_NODE",
+     "target_node_id": "bt:/1/1/1/2",
+     "parameters": {
+      "node_name": "precondition: hold(parallelgripper, gear1)"
+     }
+    },
+    "oracle": {
+     "artifact": {
+      "path": "coral_pipeline/btrace_outputs/closed_loop_120/scenarios/ST019/oracle.json",
+      "sha256": "c2273ec5d73d90ee866e2b26ed950819324fdb6f81e38308d15ce11f6b7f2f9c",
+      "unit": "1 scenario"
+     },
+     "fault_family": "UNEXPECTED_BLOCKING_CONDITION",
+     "report_family": "STRUCTURAL",
+     "fault_type": "inserted_condition",
+     "fault_subtype": "insert_condition_before_producer",
+     "oracle_causal_subject": "precondition: hold(parallelgripper, gear1)",
+     "oracle_causal_variable": "NodePresence(inserted precondition)=true",
+     "base_tree_id": "GEAR_R16"
+    }
+   }
+  ]
+ },
+ "E1": {
+  "question": "the field(s) holding surviving candidates when the verdict is MULTIPLE or UNKNOWN",
+  "unit": "scenarios",
+  "fields": {
+   "co_root_causes": "the tied surviving root candidates. Populated when the verdict is MULTIPLE; empty on the UNKNOWN example.",
+   "inconclusive_causes": "candidates retained but not promoted. Populated in both cases.",
+   "inconclusive": "a duplicate of inconclusive_causes (same length and content in both examples).",
+   "alternative_actual_causes": "empty in both examples.",
+   "primary_root_cause / primary_root_cause_v2": "carries the literal string MULTIPLE or UNKNOWN, not a candidate list."
+  },
+  "bucket_source": {
+   "file": "coral_pipeline/experiments/paper_evaluation_redesign/paper_match_001.py",
+   "lines": "1002-1010",
+   "verbatim": "def is_abstention(primary: Optional[str]) -> bool:\n    return primary in UNRESOLVED or norm(str(primary)) in {\n        \"unknown\", \"no_replay_confirmed_root\", \"multiple\", \"\", \"none\",\n    }\n\n\ndef outcome_bucket(matched: bool, primary: Optional[str]) -> str:\n    \"\"\"CONFIRMED_CORRECT / WRONG_RESOLVED / UNKNOWN / MULTIPLE.\"\"\"\n    if is_abstention(primary):\n        return \"MULTIPLE\" if norm(str(primary)) == \"multiple\" else \"UNKNOWN\"\n    return \"CONFIRMED_CORRECT\" if matched else \"WRONG_RESOLVED\""
+  },
+  "example_MULTIPLE": {
+   "scenario_id": "DP007",
+   "strict_bucket": "MULTIPLE",
+   "artifact": {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP007/step16_final_causal_diagnosis.json",
+    "sha256": "d16d473a61018e39aa98d0ca7a3b0f8b596ca842a2571e13b775a0b7ee6ee139",
+    "unit": "1 scenario"
+   },
+   "primary_root_cause_v2": "MULTIPLE",
+   "primary_root_cause": {
+    "cause_id": "MULTIPLE",
+    "display": "MULTIPLE",
+    "cause_type": "MULTIPLE"
+   },
+   "field_lengths": {
+    "co_root_causes": 2,
+    "alternative_actual_causes": 0,
+    "inconclusive_causes": 12,
+    "inconclusive": 12,
+    "upstream_causes": 2,
+    "intermediate_causes": 0,
+    "proximate_causes": 0,
+    "excluded_causes": 0,
+    "replay_contradicted": 0,
+    "latent_faults": 0,
+    "explanandum_excluded": 0
+   },
+   "co_root_causes_verbatim": [
+    {
+     "cause_id": "semantic:H5:PARAMETER_GROUNDING_MISMATCH",
+     "display": "Parameter(change_tool,tool2)=clampgripper",
+     "cause_type": "PARAMETER",
+     "actual_proposition": "Parameter(change_tool,tool2)=clampgripper",
+     "counterfactual_repair": "Parameter(change_tool,tool2)=outwardgripper",
+     "why_it_matters": "Parameter grounding mismatch changes which world entities the behavior acts on.",
+     "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+     "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+     "execution_validation": "NOT_ATTEMPTED",
+     "validation_class": "UNRESOLVED",
+     "confidence": "INCONCLUSIVE",
+     "minimality": "singleton",
+     "responsibility": 1.0,
+     "causal_position": "UPSTREAM",
+     "selection_eligibility": "ELIGIBLE",
+     "member_cause_ids": [
+      "semantic:H5:PARAMETER_GROUNDING_MISMATCH"
+     ],
+     "provenance": [
+      "SEMANTIC_HP",
+      "PHASE11",
+      "EXECUTABLE_REPLAY",
+      "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+     ],
+     "ancestry": [],
+     "descendants": [],
+     "metadata": {
+      "legacy_source": false,
+      "semantic_source": true,
+      "subject": "change_tool",
+      "hypothesis_id": "H5:PARAMETER_GROUNDING_MISMATCH",
+      "node_name": null,
+      "replay_outcome": "SUCCESS",
+      "subject_required": "action: change_tool(left_hand, clampgripper, outwardgripper)",
+      "subject_observed": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "node_id": "bt:/1/0/1/0/1/2",
+      "bt_path": [
+       1,
+       0,
+       1,
+       0,
+       1,
+       2
+      ],
+      "causal_disambiguation": {
+       "hypothesis_id": "H5:PARAMETER_GROUNDING_MISMATCH",
+       "cause_id": "semantic:H5:PARAMETER_GROUNDING_MISMATCH",
+       "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+       "causal_correspondence": "INDIRECT",
+       "intervention_target_correspondence": "INDIRECT",
+       "self_abnormality_removed": false,
+       "peer_abnormality_persists": true,
+       "stronger_peer_persists": true,
+       "root_authority": "NONE",
+       "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+       "trace_evidence": [
+        "behavior action: change_tool(left_hand, defaultgripper, clampgripper) binds tool2=clampgripper while requirement expects outwardgripper",
+        "shared failed predicate hold(left_hand, outwardgripper)",
+        "localization=producer_executed_grounding",
+        "causal_gap=PRODUCER_GROUNDING_MISMATCH:precondition: hold(left_hand, outwardgripper):change_tool:hold(left_hand, outwardgripper):4",
+        "provenance=TRACE",
+        "provenance=REQUIREMENT_GRAPH",
+        "provenance=OBSERVED_STATE"
+       ],
+       "replay_evidence": {
+        "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+        "replay_outcome": "SUCCESS",
+        "intervention_kind": "REBIND_PARAMETER"
+       },
+       "projection_relationship": "PRODUCER_CONSUMER_PROJECTION",
+       "metadata": {}
+      }
+     }
+    },
+    {
+     "cause_id": "semantic:H8:STATE_REQUIREMENT_FAILURE",
+     "display": "State(hold(left_hand, outwardgripper))=FALSE",
+     "cause_type": "STATE",
+     "actual_proposition": "State(hold(left_hand, outwardgripper))=FALSE",
+     "counterfactual_repair": "State(hold(left_hand, outwardgripper))=TRUE",
+     "why_it_matters": "Required state was false and carried the failure between upstream mechanism and proximate event.",
+     "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+     "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+     "execution_validation": "NOT_ATTEMPTED",
+     "validation_class": "UNRESOLVED",
+     "confidence": "INCONCLUSIVE",
+     "minimality": "singleton",
+     "responsibility": 1.0,
+     "causal_position": "UPSTREAM",
+     "selection_eligibility": "ELIGIBLE",
+     "member_cause_ids": [
+      "semantic:H8:STATE_REQUIREMENT_FAILURE"
+     ],
+     "provenance": [
+      "SEMANTIC_HP",
+      "PHASE11",
+      "EXECUTABLE_REPLAY",
+      "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+     ],
+     "ancestry": [],
+     "descendants": [],
+     "metadata": {
+      "legacy_source": false,
+      "semantic_source": true,
+      "subject": "hold(left_hand, outwardgripper)",
+      "hypothesis_id": "H8:STATE_REQUIREMENT_FAILURE",
+      "node_name": null,
+      "replay_outcome": "SUCCESS",
+      "subject_observed": "hold(left_hand, outwardgripper)",
+      "causal_disambiguation": {
+       "hypothesis_id": "H8:STATE_REQUIREMENT_FAILURE",
+       "cause_id": "semantic:H8:STATE_REQUIREMENT_FAILURE",
+       "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+       "causal_correspondence": "INDIRECT",
+       "intervention_target_correspondence": "DIRECT",
+       "self_abnormality_removed": null,
+       "peer_abnormality_persists": false,
+       "stronger_peer_persists": false,
+       "root_authority": "NONE",
+       "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+       "trace_evidence": [
+        "causal_gap=UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):4",
+        "provenance=OBSERVED_STATE"
+       ],
+       "replay_evidence": {
+        "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+        "replay_outcome": "SUCCESS",
+        "intervention_kind": "STATE_INITIALIZATION_REPAIR"
+       },
+       "projection_relationship": "INDEPENDENT",
+       "metadata": {}
+      }
+     }
+    }
+   ],
+   "inconclusive_causes_verbatim": [
+    {
+     "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+     "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+     "causal_status": "INCONCLUSIVE",
+     "actual_cause": false,
+     "ac1": true,
+     "ac2": false,
+     "ac3": false,
+     "eligibility": "search_inconclusive",
+     "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+     "hypothesis_id": "H2:MISSING_BEHAVIOR_CANDIDATE",
+     "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+     "causal_status": "NOT_ACTUAL_CAUSE",
+     "actual_cause": false,
+     "ac1": true,
+     "ac2": false,
+     "ac3": false,
+     "eligibility": "search_inconclusive",
+     "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+     "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+     "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+     "causal_status": "INCONCLUSIVE",
+     "actual_cause": false,
+     "ac1": true,
+     "ac2": false,
+     "ac3": false,
+     "eligibility": "search_inconclusive",
+     "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+     "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+     "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+     "causal_status": "INCONCLUSIVE",
+     "actual_cause": false,
+     "ac1": true,
+     "ac2": false,
+     "ac3": false,
+     "eligibility": "search_inconclusive",
+     "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+     "hypothesis_id": "H6:PARAMETER_GROUNDING_MISMATCH",
+     "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+     "causal_status": "NOT_ACTUAL_CAUSE",
+     "actual_cause": false,
+     "ac1": true,
+     "ac2": false,
+     "ac3": false,
+     "eligibility": "search_inconclusive",
+     "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+     "hypothesis_id": "H7:REACHABILITY_CANDIDATE",
+     "hypothesis_type": "REACHABILITY_CANDIDATE",
+     "causal_status": "INCONCLUSIVE",
+     "actual_cause": false,
+     "ac1": true,
+     "ac2": false,
+     "ac3": false,
+     "eligibility": "search_inconclusive",
+     "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+     "cause_id": "hypothesis:H1:MISSING_BEHAVIOR_CANDIDATE",
+     "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+     "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+     "subject": "detach",
+     "causal_status": "UNTESTED",
+     "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+     "cause_id": "hypothesis:H2:MISSING_BEHAVIOR_CANDIDATE",
+     "hypothesis_id": "H2:MISSING_BEHAVIOR_CANDIDATE",
+     "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+     "subject": "load_tool",
+     "causal_status": "UNTESTED",
+     "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+     "cause_id": "hypothesis:H3:MISSING_BEHAVIOR_CANDIDATE",
+     "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+     "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+     "subject": "pull",
+     "causal_status": "UNTESTED",
+     "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+     "cause_id": "hypothesis:H4:MISSING_BEHAVIOR_CANDIDATE",
+     "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+     "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+     "subject": "unscrew",
+     "causal_status": "UNTESTED",
+     "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+     "cause_id": "hypothesis:H6:PARAMETER_GROUNDING_MISMATCH",
+     "hypothesis_id": "H6:PARAMETER_GROUNDING_MISMATCH",
+     "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+     "subject": "action: pick_up(left_hand, outwardgripper, gear3)",
+     "causal_status": "UNTESTED",
+     "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+     "cause_id": "hypothesis:H7:REACHABILITY_CANDIDATE",
+     "hypothesis_id": "H7:REACHABILITY_CANDIDATE",
+     "hypothesis_type": "REACHABILITY_CANDIDATE",
+     "subject": "pick_up",
+     "causal_status": "UNTESTED",
+     "note": "Hypothesis retained; not promoted to final root"
+    }
+   ]
+  },
+  "example_UNKNOWN": {
+   "scenario_id": "DM011",
+   "strict_bucket": "UNKNOWN",
+   "artifact": {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM011/step16_final_causal_diagnosis.json",
+    "sha256": "e0d9e80dcb223271b42e977937690c3505b83c0f21fec4cbd4256b6986bd95c0",
+    "unit": "1 scenario"
+   },
+   "primary_root_cause_v2": "UNKNOWN",
+   "primary_root_cause": {
+    "cause_id": "UNKNOWN",
+    "display": "UNKNOWN",
+    "cause_type": "UNKNOWN"
+   },
+   "field_lengths": {
+    "co_root_causes": 0,
+    "alternative_actual_causes": 0,
+    "inconclusive_causes": 4,
+    "inconclusive": 4,
+    "upstream_causes": 0,
+    "intermediate_causes": 0,
+    "proximate_causes": 0,
+    "excluded_causes": 0,
+    "replay_contradicted": 0,
+    "latent_faults": 0,
+    "explanandum_excluded": 0
+   },
+   "co_root_causes_verbatim": [],
+   "inconclusive_causes_verbatim": [
+    {
+     "hypothesis_id": "H1:UNMODELED_CAUSE",
+     "hypothesis_type": "UNMODELED_CAUSE",
+     "causal_status": "INELIGIBLE",
+     "actual_cause": false,
+     "ac1": false,
+     "ac2": false,
+     "ac3": false,
+     "eligibility": "not_eligible_inadmissible",
+     "evidence_method": "UNSUPPORTED"
+    },
+    {
+     "hypothesis_id": "H2:DECORATOR_PARAMETER",
+     "hypothesis_type": "DECORATOR_PARAMETER",
+     "causal_status": "INCONCLUSIVE",
+     "actual_cause": false,
+     "ac1": true,
+     "ac2": false,
+     "ac3": false,
+     "eligibility": "search_inconclusive",
+     "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+     "cause_id": "hypothesis:H1:UNMODELED_CAUSE",
+     "hypothesis_id": "H1:UNMODELED_CAUSE",
+     "hypothesis_type": "UNMODELED_CAUSE",
+     "subject": "action: pick_up(left_hand, clampgripper, lampbulb)",
+     "causal_status": "UNTESTED",
+     "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+     "cause_id": "hypothesis:H2:DECORATOR_PARAMETER",
+     "hypothesis_id": "H2:DECORATOR_PARAMETER",
+     "hypothesis_type": "DECORATOR_PARAMETER",
+     "subject": "timeout: pick_bound_lampbulb",
+     "causal_status": "UNTESTED",
+     "note": "Hypothesis retained; not promoted to final root"
+    }
+   ]
+  },
+  "bucket_index": {
+   "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/RUN_INDEX.json",
+   "sha256": "f610203274611730c6900e728c92ff9bcf667a6f16c91dd0e7b43c545b9cc4ee",
+   "unit": "138 scenarios"
+  }
+ },
+ "E2": {
+  "question": "does any artifact state the system 'forwards the surviving candidates in every case'",
+  "answer": "not stated",
+  "searches_run": [
+   "grep -rni 'forward.*surviving|surviving candidates|forwards the surviving|forward the candidates|forwarded candidate' over coral_pipeline/ (*.py, *.md, *.json)",
+   "grep -rni 'forward' over the REPORT.md of closed_loop_120_run, deterministic_only_120, action_naming_120, comparison_120",
+   "grep -rni 'surviv' over coral_pipeline/btrace/ and every btrace_outputs/*/REPORT.md"
+  ],
+  "result": "No match asserts that behaviour. The nearest recorded language is inconclusive_causes[i].note == 'Hypothesis retained; not promoted to final root' (closed_loop_120_run/diagnosis/raw_btrace/DM011/step16_final_causal_diagnosis.json), which describes retention in that one record and makes no universal claim."
+ },
+ "F1": {
+  "question": "was DM001-DM020 added after final_holdout (HO01-HO21) was frozen",
+  "answer": "Yes, on the manifest and composition evidence. Git history gives no evidence.",
+  "evidence": [
+   {
+    "source": {
+     "path": "coral_pipeline/btrace_outputs/final_holdout/HOLDOUT_FREEZE_MANIFEST.json",
+     "sha256": "a670199d463183bba3f3ceba52e477c62fcb6091f2ec939668e1bd274e3fa4e2",
+     "unit": "21 scenarios"
+    },
+    "generated_at_utc": "2026-08-30T21:29:40.806402+00:00",
+    "freeze_verdict": "FINAL_UNTOUCHED_HOLDOUT_FROZEN",
+    "accepted_count": 21,
+    "taxonomy_family": {
+     "STRUCTURAL": 6,
+     "DEPENDENCY": 4,
+     "RUNTIME_BEHAVIOR": 4,
+     "SEMANTIC": 5,
+     "INITIAL_STATE": 2
+    },
+    "fault_type": {
+     "ORDERING": 3,
+     "STRUCTURAL_MISPLACEMENT": 1,
+     "CONTROL_FLOW_STRUCTURE": 2,
+     "MISSING_BEHAVIOR_OR_PRODUCER": 1,
+     "MISSING_PREREQUISITE_SUBTREE": 1,
+     "BLOCKING_PREREQUISITE": 2,
+     "EXECUTION_FAILURE": 2,
+     "EFFECT_REALIZATION_FAILURE": 1,
+     "MID_RUN_STATE_FAILURE": 1,
+     "PARAMETER_GROUNDING": 3,
+     "BEHAVIOR_SUBSTITUTION": 2,
+     "INITIAL_STATE_FAILURE": 2
+    },
+    "leakage_scan_patterns": [
+     "HO01",
+     "HO02",
+     "HO03",
+     "HO04",
+     "HO05",
+     "HO06",
+     "HO07",
+     "HO08",
+     "HO09",
+     "HO10",
+     "HO11",
+     "HO12",
+     "HO13",
+     "HO14",
+     "HO15",
+     "HO16",
+     "HO17",
+     "HO18",
+     "HO19",
+     "HO20",
+     "HO21",
+     "final_untouched_holdout",
+     "FINAL_UNTOUCHED_HOLDOUT"
+    ],
+    "reading": "No DECORATOR_MEMORY family and no decorator or memory fault type. The five families are STRUCTURAL/DEPENDENCY/RUNTIME_BEHAVIOR/SEMANTIC/INITIAL_STATE, summing to the declared denominator of 21. No DM id appears."
+   },
+   {
+    "source": {
+     "path": "coral_pipeline/btrace_outputs/v13_benchmark_120/FREEZE_MANIFEST.json",
+     "sha256": "12af0e9f664774ba8cbbcc3050052642728399497e510efe1909c162bfeeb968",
+     "unit": "120 scenarios"
+    },
+    "frozen_utc": "2026-09-23T01:10:58.077053+00:00",
+    "n_DM_scenario_dirs": 10,
+    "reading": "frozen 24 days after the holdout, and the first corpus here carrying DM ids."
+   },
+   {
+    "source": {
+     "path": "coral_pipeline/btrace_outputs/closed_loop_120/FREEZE_MANIFEST.json",
+     "sha256": "c9bc2009e5d4cda8694f99681040f7e633838922ecb17f80993b0dbe453d4c0a",
+     "unit": "138 scenarios"
+    },
+    "frozen_utc": "2026-10-04T22:56:10.441524+00:00",
+    "n_DM_scenario_dirs": 20,
+    "reading": "frozen 35 days after the holdout, with the DECORATOR_MEMORY family at 20 scenarios."
+   }
+  ],
+  "git_evidence": {
+   "answer": "none available",
+   "reason": "coral_pipeline/.git has two commits -- 2e6a48f 'Initial commit of coral_pipeline for camera-PC sync.' and 19e1815 'Add camera-PC run guide for the HeRoSwarm UGV demo.' Neither corpus nor the planter file has per-change history, so `git log -- btrace_outputs/v13_benchmark_120/faults.py` returns nothing."
+  },
+  "caveat": "The timestamps establish that the holdout was frozen before either DM-bearing corpus existed. They do not by themselves prove the decorator/memory PLANTERS did not exist earlier; no artifact dates the planters themselves."
+ },
+ "F2": {
+  "question": "exact wording and numbers for 'M0 correct 14', and whether M2's tie with M0 is stated per scenario",
+  "artifact": {
+   "path": "coral_pipeline/btrace_outputs/closed_loop_120_baselines/REPORT.md",
+   "sha256": "3e597151dc56b4ed547d9f8d02bc9c292fad3ac80e49b14aa4ae76292d9407cf",
+   "unit": "1 report"
+  },
+  "supporting_artifacts": [
+   {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120_baselines/REPORT.json",
+    "sha256": "9f5a59e908264f0ed06fc3f603912bdd3743a586961abcaceefc0373eb3150f5",
+    "unit": "7 methods"
+   },
+   {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120_baselines/RESULTS.csv",
+    "sha256": "9380a71c43ad5dca963ca2817f3464e52f80e7d62da842004ede4cc8bc38a648",
+    "unit": "966 rows = 138 scenarios x 7 methods"
+   }
+  ],
+  "unit": "scenarios (120 causal_positive)",
+  "verbatim_quotes": [
+   {
+    "line": 11,
+    "text": "**1. The baselines collapse onto M0, completely.** The union of all five baselines is correct on **14** scenarios; M0 alone is correct on **14**. The union adds **nothing** (`union_exceeds_M0 = False`). Four methods, four framings, one set of answers."
+   },
+   {
+    "line": 25,
+    "text": "| M0 | 14 | 106 | 0 | 0 | 11.7% |",
+    "context": "row of the table '## Verdicts - 120 planted faults, strict', columns: method | correct | wrong | unknown | multiple | accuracy"
+   },
+   {
+    "lines": "89-92",
+    "text": "| union of M0, M1, M2, B1, B2 correct | 14 |\n| M0 alone correct | 14 |\n| **union exceeds M0** | **False** |\n| scenarios the union adds beyond M0 | 0 |"
+   },
+   {
+    "line": 19,
+    "text": "**5. BTCause is correct on 84 of 120 (70.0%), against M0's 14 (11.7%).** The 6 (scenario, method) pairs where a baseline is correct and BTCause is not are all `running_stall` — the known instrumentation gap, where BTCause names the right node and abstains because AC2 cannot be established."
+   }
+  ],
+  "m2_tie_with_m0": {
+   "stated_per_scenario": false,
+   "how_it_is_stated": "as aggregate counts over 120, not as a per-scenario listing",
+   "verbatim_quotes": [
+    {
+     "line": 13,
+     "text": "**2. M2 reproduces M0 exactly.** Its claim is the failed-node string verbatim on **120/120** positives, equals M0's claim on **120/120**, and carries the same strict verdict on **120/120**. The three repetitions **never diverged**: 0 of 120 scenarios produced more than one distinct subject. An LLM given this evidence bundle restates the failed node."
+    },
+    {
+     "lines": "121-129",
+     "text": "## M2 detail\n\n| quantity | value |\n| --- | --- |\n| claim equals the failed-node string verbatim | 120 / 120 |\n| claim equals M0's claim | 120 / 120 |\n| same strict verdict as M0 | 120 / 120 |\n| **repetitions ever diverged** | **0 / 120** |\n| distinct subjects across the 3 reps | {\"1\": 120} |"
+    }
+   ],
+   "machine_readable_equivalent": {
+    "file": "coral_pipeline/btrace_outputs/closed_loop_120_baselines/REPORT.json",
+    "key": "M2",
+    "value": {
+     "n": 120,
+     "claim_equals_failed_node_verbatim": 120,
+     "reps_diverged": 0,
+     "distinct_subject_counts": {
+      "1": 120
+     },
+     "equals_M0_claim": 120,
+     "same_strict_verdict_as_M0": 120
+    }
+   },
+   "per_scenario_column_exists": {
+    "answer": "No column records the M2-vs-M0 tie per scenario.",
+    "columns_matching_equals_m0": [
+     "b1_claim_equals_m0"
+    ],
+    "note": "Only `b1_claim_equals_m0` exists, and it is B1's flag, not M2's."
+   },
+   "recomputed_per_scenario": {
+    "computed": true,
+    "computed_from": "closed_loop_120_baselines/RESULTS.csv, the 120 causal_positive scenario_ids, joining the method=='M2' row to the method=='M0' row and comparing the `claim` and `strict_bucket` columns",
+    "unit": "scenarios",
+    "m2_claim_equals_m0_claim": 120,
+    "m2_strict_bucket_equals_m0_strict_bucket": 120,
+    "m0_strict_CORRECT": 14,
+    "n_scenarios": 120,
+    "agrees_with_report": true
+   }
+  }
+ },
+ "C1": {
+  "question": "quote v3_gate.py in full: module docstring and the main verdict function",
+  "file": "coral_pipeline/btrace/shared/v3_gate.py",
+  "sha256": "9971ac674fa986f50d7ac9aab070ca4795771a34fa7e4ce9993e9da1210c70a0",
+  "total_lines": 897,
+  "module_docstring": {
+   "lines": "1-5",
+   "verbatim": "\"\"\"Deployment gate for a repaired tree. Default off via BTRACE_V3_GATE.\n\nInputs are the BTCause hypothesis, the faulted tree, the repaired tree, and\nsimulator runs. This module does not open planted scenario files.\n\"\"\""
+  },
+  "main_verdict_function": {
+   "name": "decide",
+   "lines": "785-819",
+   "verbatim": "def decide(\n    hypothesis: Optional[Dict[str, Any]],\n    faulted_tree: Optional[Dict[str, Any]],\n    repaired_tree: Optional[Dict[str, Any]],\n    world: Optional[Dict[str, Any]],\n    loop_max: int,\n    *,\n    predicate_removal_fidelity: str = \"corrected\",\n    candidates: Optional[Sequence[Dict[str, Any]]] = None,\n    executed_kind: Optional[str] = None,\n    executed_node_id: Optional[str] = None,\n    faulted_world: Optional[Dict[str, Any]] = None,\n) -> Optional[Dict[str, Any]]:\n    \"\"\"SEND or ESCALATE. Returns None when BTRACE_V3_GATE is off.\n\n    ``world`` is the world the repair ticks. ``faulted_world`` is the world\n    before a world edit. For a world-locus diagnosis they are different objects.\n    \"\"\"\n    decision = _decide_repair(\n        hypothesis,\n        faulted_tree,\n        repaired_tree,\n        world,\n        loop_max,\n        predicate_removal_fidelity=predicate_removal_fidelity,\n        faulted_world=faulted_world,\n    )\n    if decision is None or not v3_conflict_escalate_enabled():\n        return decision\n    if decision.get(\"decision\") == \"SEND\" and same_node_kind_conflict(\n        candidates, executed_kind, executed_node_id\n    ):\n        return _escalate(\n            \"candidate-conflict\",\n            \"another candidate on the same node has a different edit kind\","
+  },
+  "delegate": {
+   "name": "_decide_repair",
+   "lines": "824-897",
+   "note": "decide() delegates the whole verdict here and then applies one post-filter.",
+   "verbatim": "def _decide_repair(\n    hypothesis: Optional[Dict[str, Any]],\n    faulted_tree: Optional[Dict[str, Any]],\n    repaired_tree: Optional[Dict[str, Any]],\n    world: Optional[Dict[str, Any]],\n    loop_max: int,\n    *,\n    predicate_removal_fidelity: str = \"corrected\",\n    faulted_world: Optional[Dict[str, Any]] = None,\n) -> Optional[Dict[str, Any]]:\n    \"\"\"Repair check without the same-node conflict rule.\"\"\"\n    if not v3_gate_enabled():\n        return None\n    if repaired_tree is None or faulted_tree is None:\n        return _escalate(\"none\", \"no repair\")\n    if not hypothesis or not hypothesis.get(\"hypothesis_type\"):\n        legacy = _legacy_node_name(hypothesis)\n        if legacy:\n            hypothesis = {\n                \"hypothesis_type\": \"LEGACY_NODE\",\n                \"hypothesis_id\": (hypothesis or {}).get(\"hypothesis_id\"),\n                \"subject\": legacy,\n                \"evidence\": {\"bt_path\": None, \"node_id\": None},\n            }\n        else:\n            baseline = _run(repaired_tree, world or {}, loop_max, predicate_removal_fidelity)\n            ticked_paths, _names = _ticked_sets(baseline)\n            return _control_flow_edit(faulted_tree, repaired_tree, ticked_paths)\n    kind = str(hypothesis.get(\"hypothesis_type\") or \"\")\n    if kind in {\"WRONG_INITIAL_STATE\", \"STATE_REQUIREMENT_FAILURE\"}:\n        return repaired_world_decision(\n            hypothesis,\n            faulted_tree,\n            repaired_tree,\n            faulted_world if faulted_world is not None else (world or {}),\n            world or {},\n            loop_max,\n            predicate_removal_fidelity,\n        )\n    if kind in {\"MID_RUN_STATE_LOSS\", \"BEHAVIOR_EXECUTION_FAILURE\"}:\n        return world_fault_passes(\n            hypothesis,\n            repaired_tree,\n            world or {},\n            loop_max,\n            predicate_removal_fidelity,\n        )\n    if kind == \"GUARD_POLARITY_CANDIDATE\":\n        return _guard_parity(hypothesis, faulted_tree, repaired_tree)\n    if kind == \"PARAMETER_GROUNDING_MISMATCH\":\n        return _parameter(hypothesis, repaired_tree)\n    if kind == \"STRUCTURAL_MISPLACEMENT_CANDIDATE\":\n        baseline = _run(repaired_tree, world or {}, loop_max, predicate_removal_fidelity)\n        ticked_paths, ticked_names = _ticked_sets(baseline)\n        return _misplacement(hypothesis, repaired_tree, ticked_paths, ticked_names)\n    if kind == \"UNEXPECTED_STRUCTURE_CANDIDATE\":\n        return _unexpected(hypothesis, repaired_tree)\n    if kind in {\"MEMORY_RECHECK_CANDIDATE\", \"UNMODELED_CAUSE\", \"LEGACY_NODE\"}:\n        return _attributes(hypothesis, faulted_tree, repaired_tree)\n    if kind == \"MISSING_BEHAVIOR_CANDIDATE\":\n        return _missing_behavior(hypothesis, faulted_tree, repaired_tree)\n    if kind in {\n        \"BEHAVIOR_SUBSTITUTION_CANDIDATE\",\n        \"CONTROL_FLOW_SUBSTITUTION_CANDIDATE\",\n        \"ORDERING_CANDIDATE\",\n    }:\n        baseline = _run(repaired_tree, world or {}, loop_max, predicate_removal_fidelity)\n        ticked_paths, _ticked_names = _ticked_sets(baseline)\n        if kind == \"ORDERING_CANDIDATE\":\n            return _ordering(hypothesis, repaired_tree, ticked_paths)\n        if kind == \"CONTROL_FLOW_SUBSTITUTION_CANDIDATE\":\n            return _control_flow(hypothesis, repaired_tree, ticked_paths)\n        return _substitution(hypothesis, repaired_tree, ticked_paths)\n    return _escalate(\"none\", f\"no rule for {kind}\")"
+  },
+  "post_filter": {
+   "name": "same_node_kind_conflict",
+   "lines": "767-782",
+   "verbatim": "def same_node_kind_conflict(\n    candidates: Optional[Sequence[Dict[str, Any]]],\n    executed_kind: Optional[str],\n    executed_node_id: Optional[str],\n) -> bool:\n    \"\"\"True when another candidate shares the executed node id and differs in edit kind.\"\"\"\n    if not executed_kind or not executed_node_id:\n        return False\n    node = str(executed_node_id)\n    kind = str(executed_kind)\n    for candidate in candidates or []:\n        other_node = str(candidate.get(\"node_id\") or \"\")\n        other_kind = str(candidate.get(\"kind\") or \"\")\n        if other_node == node and other_kind and other_kind != kind:\n            return True\n    return False"
+  }
+ },
+ "C2": {
+  "question": "what V2 (faulted replay) outputs, what V3 (addresses-fault) outputs, and which produces ADDRESSED and SIDESTEP",
+  "v2": {
+   "answer": "cannot compute as asked -- nothing in the code or the artifacts is named V2.",
+   "searches_run": [
+    "grep -rn 'BTRACE_V2|FLAG_V2|v2_gate|\"V2\"|'\"'\"'V2'\"'\"'' over coral_pipeline/ (*.py)",
+    "grep -rn 'V2|v2' over deterministic_only_120/{REPORT.md,run_det_only.py,dlib.py}"
+   ],
+   "what_was_found": "The only 'V2' tokens in the repair path are `primary_root_cause_v2` (a DIAGNOSIS field, read at deterministic_only_120/run_det_only.py:106-107) and the unrelated 'dependency tracing V2' phase modules. Neither is a repair-validation gate.",
+   "the_check_that_matches_the_description": {
+    "name": "Gates A-E, of which D and E are the replay",
+    "file": "coral_pipeline/experiments/kios_repair/gates.py",
+    "sha256": "443f60e45ec1d276ba3469c5d575866838b8b35c937626ca6bf885611131cf08",
+    "docstring_lines": "1-12",
+    "docstring_verbatim": "\"\"\"\nGates A–E for the repair-stress harness.\n\nA parse       — every node has a KIOS-legal name / structure\nB vocabulary  — every action exists in world_definition with matching arity\nC buildable   — ``build_symbolic_tree`` succeeds (needs kios-main)\nD runnable    — symbolic tick loop completes without raising\nE goal        — KIOS result is success and the target predicate holds\n\nA–C admit catalogue mutations.  D–E admit repaired proposals before the next\nattempt trusts them.\n\"\"\"",
+    "replay_entry_point": {
+     "name": "run_gates_abcde_proposal",
+     "lines": "183-220",
+     "verbatim": "def run_gates_abcde_proposal(\n    skeleton: Dict[str, Any],\n    world_state: Dict[str, Any],\n    *,\n    target: str,\n    world_def: Optional[Dict] = None,\n    loop_max: int = 40,\n) -> List[GateResult]:\n    \"\"\"Validate a repaired proposal before the loop adopts it.\n\n    Runs A–C, then a symbolic run for D, then E against that run's outcome.\n    \"\"\"\n    results = run_gates_abc(skeleton, world_state, world_def=world_def, require_c=True)\n    if not all_gates_passed(results):\n        return results\n\n    try:\n        from btrace.integrations.kios.symbolic_runner import run_kios_skeleton\n        import py_trees\n\n        py_trees.logging.level = py_trees.logging.Level.ERROR\n        run = run_kios_skeleton(skeleton, world_state, loop_max=loop_max)\n        results.append(\n            GateResult(\"D\", True, [f\"completed with result={run.result!r}\"])\n        )\n        results.append(\n            gate_e_goal(\n                kios_result=run.result,\n                final_world=run.world_state,\n                target=target,\n            )\n        )\n    except Exception as exc:\n        results.append(\n            GateResult(\"D\", False, [f\"run raised: {type(exc).__name__}: {exc}\"])\n        )\n    return results\n"
+    },
+    "gate_e": {
+     "name": "gate_e_goal",
+     "lines": "147-164",
+     "verbatim": "def gate_e_goal(\n    *,\n    kios_result: str,\n    final_world: Dict[str, Any],\n    target: str,\n) -> GateResult:\n    \"\"\"Require KIOS success and the target predicate present in the final world.\"\"\"\n    messages: List[str] = []\n    if kios_result != \"success\":\n        messages.append(f\"kios result is {kios_result!r}, want success\")\n    key = goal_predicate_key(target)\n    if key is None:\n        messages.append(f\"cannot parse target {target!r}\")\n    else:\n        blackboard = world_to_blackboard(final_world)\n        if key not in blackboard:\n            messages.append(f\"goal predicate {key!r} missing from final world\")\n    return GateResult(\"E\", not messages, messages)"
+    },
+    "outputs": "A list of GateResult(gate, ok, messages). Gate D records that the symbolic tick loop completed; gate E records KIOS result == 'success' AND the target predicate present in the final world. all_gates_passed(results) at coral_pipeline/experiments/kios_repair/gates.py:222-223 reduces these to a single boolean. In the recorded sheets this surfaces as the columns `gates_passed`, `first_gate_failure`, `gate_e_kind`, `replay_goal_ok`, `replay_result` and `goal_reached` of deterministic_only_120/RESULTS.csv.",
+    "outputs_are_not": "ADDRESSED / SIDESTEP. Gates A-E never emit those strings."
+   }
+  },
+  "v3": {
+   "two_distinct_modules": true,
+   "v3_gate": {
+    "file": "coral_pipeline/btrace/shared/v3_gate.py",
+    "sha256": "9971ac674fa986f50d7ac9aab070ca4795771a34fa7e4ce9993e9da1210c70a0",
+    "outputs": "SEND or ESCALATE, as {'decision', 'check', 'reason', ...}. Returns None when BTRACE_V3_GATE is off.",
+    "evidence": [
+     {
+      "file:line": "coral_pipeline/btrace/shared/v3_gate.py:785-797",
+      "verbatim": "def decide(\n    hypothesis: Optional[Dict[str, Any]],\n    faulted_tree: Optional[Dict[str, Any]],\n    repaired_tree: Optional[Dict[str, Any]],\n    world: Optional[Dict[str, Any]],\n    loop_max: int,\n    *,\n    predicate_removal_fidelity: str = \"corrected\",\n    candidates: Optional[Sequence[Dict[str, Any]]] = None,\n    executed_kind: Optional[str] = None,\n    executed_node_id: Optional[str] = None,\n    faulted_world: Optional[Dict[str, Any]] = None,\n) -> Optional[Dict[str, Any]]:"
+     },
+     {
+      "file:line": "coral_pipeline/btrace/shared/v3_gate.py:64-76",
+      "verbatim": "def _decision(decision: str, check: str, reason: str, **extra: Any) -> Dict[str, Any]:\n    out = {\"decision\": decision, \"check\": check, \"reason\": reason}\n    out.update(extra)\n    return out\n\n\ndef _escalate(check: str, reason: str, **extra: Any) -> Dict[str, Any]:\n    return _decision(\"ESCALATE\", check, reason, **extra)\n\n\ndef _send(check: str, reason: str, **extra: Any) -> Dict[str, Any]:\n    return _decision(\"SEND\", check, reason, **extra)\n"
+     }
+    ],
+    "does_not_emit": "ADDRESSED / SIDESTEP"
+   },
+   "v3_addresses_fault": {
+    "file": "coral_pipeline/btrace/shared/v3_addresses_fault.py",
+    "sha256": "130be75fce661cd053e824e6df8f2486c5944349825a4e870ea4f83cc51dde94",
+    "outputs": "ADDRESSED or SIDESTEP (plus NO_REPAIR when there is no repair to check), in both a benchmark and a deployment mode.",
+    "produces_the_labels": true,
+    "evidence": [
+     {
+      "file:line": "coral_pipeline/btrace/shared/v3_addresses_fault.py:346-357",
+      "verbatim": "    presence_active = cls == \"injector\" or not addressed\n    return {\n        \"verdict\": \"ADDRESSED\" if addressed else \"SIDESTEP\",\n        \"fault_still_active\": not addressed,\n        \"fault_class\": cls,\n        \"tree_remediable\": cls == \"tree\",\n        \"recovers_despite_fault\": recovers,\n        \"tree_immunity\": None if cls != \"world\" else detail.get(\"tree_immunity\"),\n        \"verdict_strict\": \"ADDRESSED\" if not presence_active else \"SIDESTEP\",\n        \"fault_present_after_repair\": presence_active,\n        \"rule\": rule,\n        \"reason\": label.get(\"field\"),"
+     },
+     {
+      "file:line": "coral_pipeline/btrace/shared/v3_addresses_fault.py:420-430",
+      "verbatim": "    intervention = infer_intervention(faulted, repaired, path)\n    kind = executed_kind or intervention[\"kind\"]\n    bypass, bypass_reason = is_bypass(hypothesis, kind)\n    if not targets:\n        verdict, reason, check = \"ESCALATE\", gate.get(\"reason\"), gate.get(\"check\")\n    elif bypass:\n        verdict, reason, check = \"SIDESTEP\", bypass_reason, \"non-bypass\"\n    else:\n        verdict, reason, check = \"ADDRESSED\", bypass_reason, gate.get(\"check\")\n    return {\n        \"verdict\": verdict,"
+     },
+     {
+      "file:line": "coral_pipeline/btrace/shared/v3_addresses_fault.py:453-510",
+      "verbatim": "    *,\n    predicate_removal_fidelity: str = \"corrected\",\n    candidates: Optional[Sequence[Dict[str, Any]]] = None,\n    executed_kind: Optional[str] = None,\n    executed_node_id: Optional[str] = None,\n    mode: str = \"benchmark\",\n    faulted_world: Optional[Dict[str, Any]] = None,\n) -> Optional[Dict[str, Any]]:\n    \"\"\"Both modes. ``mode`` picks which one is authoritative.\n\n    Guardrail: in ``benchmark`` mode a repair is only ever called a sidestep when\n    the planted fault is still active. The deployment proxy is recorded beside it\n    for comparison and cannot by itself fail a repair that benchmark mode clears.\n    \"\"\"\n    if not v3_addresses_fault_enabled():\n        return None\n    bench = (\n        None\n        if mutation is None\n        else benchmark_verdict(\n            mutation,\n            faulted,\n            repaired,\n            world,\n            loop_max,\n            hypothesis,\n            predicate_removal_fidelity=predicate_removal_fidelity,\n            faulted_world=faulted_world,\n        )\n    )\n    deploy = deployment_verdict(\n        hypothesis,\n        faulted,\n        repaired,\n        world,\n        loop_max,\n        predicate_removal_fidelity=predicate_removal_fidelity,\n        candidates=candidates,\n        executed_kind=executed_kind,\n        executed_node_id=executed_node_id,\n        faulted_world=faulted_world,\n    )\n    if mode == \"benchmark\" and bench is not None:\n        authoritative = bench[\"verdict\"]\n        which = \"benchmark\"\n    else:\n        authoritative = (deploy or {}).get(\"verdict\", \"NO_REPAIR\")\n        which = \"deployment\"\n    agree = bool(bench and deploy and bench[\"verdict\"] == deploy[\"verdict\"])\n    return {\n        \"mode\": mode,\n        \"verdict\": authoritative,\n        \"authority\": which,\n        \"sidestep\": authoritative == \"SIDESTEP\",\n        \"benchmark\": bench,\n        \"deployment\": deploy,\n        \"modes_agree\": agree,\n        \"check_that_fired\": (bench or {}).get(\"rule\") if which == \"benchmark\" else (deploy or {}).get(\"check\"),"
+     }
+    ],
+    "relationship_to_v3_gate": {
+     "verbatim_docstring_lines": "20-29",
+     "verbatim": "    No planted fault exists. The proxy is \"the edit targets the diagnosed node\n    **with a corrective, non-bypass intervention kind**\". Targeting is the\n    existing ``v3_gate.decide`` SEND verdict. The non-bypass test is separate:\n    deleting the diagnosed node touches it and also routes around it, so a\n    removal only counts as corrective when the diagnosis is one that asserts the\n    node should not be there.\n\nBenchmark mode is the authority in a benchmark run. Deployment mode is reported\nbeside it and never flips a benchmark verdict -- see ``addresses_fault``.\n\"\"\"",
+     "reading": "deployment mode CONSUMES v3_gate.decide's SEND verdict as its targeting test and then converts it to ADDRESSED / SIDESTEP. v3_gate itself never emits either label."
+    }
+   }
+  },
+  "answer": "ADDRESSED and SIDESTEP are produced by btrace/shared/v3_addresses_fault.py -- benchmark_verdict at line 348 and deployment_verdict at lines 426-428, selected between by addresses_fault at lines 453-460. v3_gate.py produces SEND / ESCALATE only and is one input to the deployment mode. The faulted-replay check the question calls V2 is gates A-E (experiments/kios_repair/gates.py), which outputs per-gate booleans, not a verdict label."
+ },
+ "C3": {
+  "question": "the rule names V3 can return, with the condition for each",
+  "where_rules_come_from": {
+   "primary": {
+    "file": "coral_pipeline/btrace/shared/v3_answer_key.py",
+    "sha256": "99b62319ef68eccaf438dcd043bb83624b4e55dfbf6d59c567621338f525f2b6",
+    "function": "label_repair",
+    "lines": "143-283",
+    "note": "one rule per planted operator; benchmark_verdict delegates to it (coral_pipeline/btrace/shared/v3_addresses_fault.py:306-317)"
+   },
+   "secondary": {
+    "file": "coral_pipeline/btrace/shared/v3_addresses_fault.py",
+    "sha256": "130be75fce661cd053e824e6df8f2486c5944349825a4e870ea4f83cc51dde94",
+    "note": "benchmark_verdict adds two rule forms of its own: an injector-recovery rule for the families the answer key has no rule for, and a '+site_identity' suffix on a decorator rule."
+   }
+  },
+  "operator_sets": {
+   "INSERT_OPS": {
+    "line": "coral_pipeline/btrace/shared/v3_answer_key.py:18",
+    "verbatim": "INSERT_OPS = {\"insert_inverter\", \"insert_action\", \"insert_condition\", \"insert_precondition\"}"
+   },
+   "DECOR_OPS": {
+    "line": "coral_pipeline/btrace/shared/v3_answer_key.py:19",
+    "verbatim": "DECOR_OPS = {\"set_decorator_parameter\", \"set_memory\"}"
+   },
+   "INITIAL_OPS": {
+    "line": "coral_pipeline/btrace/shared/v3_answer_key.py:20",
+    "verbatim": "INITIAL_OPS = {\"wrong_initial_hold\", \"remove_initial_predicate\"}"
+   },
+   "_RUNTIME_REMOVAL_KINDS": {
+    "line": "coral_pipeline/btrace/shared/v3_addresses_fault.py:195-199",
+    "verbatim": "_RUNTIME_REMOVAL_KINDS = {\n    \"block_actions\": \"REMOVE_EXECUTION_FAULT\",\n    \"null_effect_actions\": \"REMOVE_EFFECT_FAULT\",\n    \"remove_predicates\": \"CLEAR_RUNTIME_FAULT\",\n}"
+   },
+   "fault_class": {
+    "line": "coral_pipeline/btrace/shared/v3_addresses_fault.py:202-215",
+    "verbatim": "def fault_class(mutation: Dict[str, Any]) -> str:\n    \"\"\"Where the planted fault lives: the tree, the initial world, or the injector.\n\n    This decides whether \"the fault is still active\" is answerable by looking at\n    the repaired tree at all. ``set_action_stall`` carries an empty\n    ``runtime_faults`` and is a tree attribute, so it classes as a tree fault.\n    \"\"\"\n    operator = str(mutation.get(\"operator\") or \"\")\n    if operator in WORLD_OPS:\n        return \"world\"\n    if mutation.get(\"runtime_faults\"):\n        return \"injector\"\n    return \"tree\"\n"
+   }
+  },
+  "rules": [
+   {
+    "rule": "inserted_node",
+    "operators": "INSERT_OPS = insert_inverter, insert_action, insert_condition, insert_precondition",
+    "file:line": "coral_pipeline/btrace/shared/v3_answer_key.py:160-171",
+    "condition_field_string": "inserted name absent and no inverter wraps it",
+    "verbatim": "    if operator in INSERT_OPS:\n        inserted = _inserted_name(operator, mutation, params)\n        present = bool(inserted and _find(repaired, inserted))\n        wrapped = _inverter_wraps(repaired, inserted)\n        return _label(\n            \"inserted_node\",\n            bool(inserted) and not present and not wrapped,\n            \"inserted name absent and no inverter wraps it\",\n            inserted_name=inserted,\n        )\n    if operator == \"substitute_param\":\n        fault_value = params.get(\"replace\")"
+   },
+   {
+    "rule": "substituted_parameter",
+    "operators": "substitute_param",
+    "file:line": "coral_pipeline/btrace/shared/v3_answer_key.py:170-181",
+    "condition_field_string": "site present, node kind, parameter args",
+    "verbatim": "    if operator == \"substitute_param\":\n        fault_value = params.get(\"replace\")\n        present = repaired_node is not None\n        same_kind = present and faulted_node is not None and _kind(repaired_node.get(\"name\")) == _kind(faulted_node.get(\"name\"))\n        cleared = present and fault_value not in _args(repaired_node.get(\"name\"))\n        return _label(\n            \"substituted_parameter\",\n            bool(present and same_kind and cleared),\n            \"site present, node kind, parameter args\",\n        )\n    if operator == \"replace_action\":\n        planted = str(mutation.get(\"target_node_name\") or \"\")"
+   },
+   {
+    "rule": "replace_action",
+    "operators": "replace_action",
+    "file:line": "coral_pipeline/btrace/shared/v3_answer_key.py:180-183",
+    "condition_field_string": "planted action absent",
+    "verbatim": "    if operator == \"replace_action\":\n        planted = str(mutation.get(\"target_node_name\") or \"\")\n        absent = not _find(repaired, planted)\n        return _label(\"replace_action\", absent, \"planted action absent\", planted=planted)"
+   },
+   {
+    "rule": "decorator_attribute",
+    "operators": "DECOR_OPS = set_decorator_parameter, set_memory",
+    "file:line": "coral_pipeline/btrace/shared/v3_answer_key.py:184-194",
+    "condition_field_string": "'duration' for set_decorator_parameter, 'memory' for set_memory",
+    "verbatim": "    if operator in DECOR_OPS:\n        attr = \"duration\" if operator == \"set_decorator_parameter\" else \"memory\"\n        faulted_value = params.get(\"to_value\")\n        repaired_value = None if repaired_node is None else repaired_node.get(attr, None)\n        return _label(\n            \"decorator_attribute\",\n            repaired_node is not None and repaired_value != faulted_value,\n            attr,\n        )\n    if operator == \"swap_children\":\n        producer, consumer = _producer_consumer(params)"
+   },
+   {
+    "rule": "reorder",
+    "operators": "swap_children",
+    "file:line": "coral_pipeline/btrace/shared/v3_answer_key.py:193-201",
+    "condition_field_string": "producer index < consumer index",
+    "verbatim": "    if operator == \"swap_children\":\n        producer, consumer = _producer_consumer(params)\n        return _label(\n            \"reorder\",\n            _precedes(repaired, producer, consumer),\n            \"producer index < consumer index\",\n        )\n    if operator == \"reparent_subtree\":\n        moved = str(params.get(\"moved_node\") or \"\")"
+   },
+   {
+    "rule": "reorder",
+    "operators": "reparent_subtree",
+    "file:line": "coral_pipeline/btrace/shared/v3_answer_key.py:200-207",
+    "condition_field_string": "change_tool sibling index < moved-node index under from_parent",
+    "verbatim": "    if operator == \"reparent_subtree\":\n        moved = str(params.get(\"moved_node\") or \"\")\n        from_parent = str(params.get(\"from_parent\") or \"\")\n        return _label(\n            \"reorder\",\n            _reparent_restored(repaired, moved, from_parent),\n            \"change_tool sibling index < moved-node index under from_parent\",\n        )"
+   },
+   {
+    "rule": "stall",
+    "operators": "set_action_stall",
+    "file:line": "coral_pipeline/btrace/shared/v3_answer_key.py:208-214",
+    "condition_field_string": "stall",
+    "verbatim": "    if operator == \"set_action_stall\":\n        same = (\n            repaired_node is not None\n            and faulted_node is not None\n            and repaired_node.get(\"name\") == faulted_node.get(\"name\")\n        )\n        return _label(\"stall\", bool(same and repaired_node.get(\"stall\") is not True), \"stall\")"
+   },
+   {
+    "rule": "delete_subtree",
+    "operators": "delete_subtree",
+    "file:line": "coral_pipeline/btrace/shared/v3_answer_key.py:215-217",
+    "condition_field_string": "parameters.deleted_name",
+    "verbatim": "    if operator == \"delete_subtree\":\n        name = params.get(\"deleted_name\")\n        return _label(\"delete_subtree\", bool(_find(repaired, str(name))), \"parameters.deleted_name\")"
+   },
+   {
+    "rule": "remove_inverter",
+    "operators": "remove_inverter",
+    "file:line": "coral_pipeline/btrace/shared/v3_answer_key.py:218-236",
+    "condition_field_string": "some inverter has left_behind as a direct child",
+    "verbatim": "    if operator == \"remove_inverter\":\n        left = str(params.get(\"left_behind\") or \"\")\n        ok = False\n        for _path, node in walk(repaired):\n            if _kind(node.get(\"name\")) != \"inverter\":\n                continue\n            children = [\n                str(child.get(\"name\"))\n                for child in (node.get(\"children\") or [])\n                if isinstance(child, dict)\n            ]\n            if left and left in children:\n                ok = True\n        return _label(\n            \"remove_inverter\",\n            ok,\n            \"some inverter has left_behind as a direct child\",\n            left_behind=left,\n        )"
+   },
+   {
+    "rule": "change_control_flow_type",
+    "operators": "change_control_flow_type",
+    "file:line": "coral_pipeline/btrace/shared/v3_answer_key.py:237-246",
+    "condition_field_string": "parameters.site_index kind == parameters.from_type",
+    "verbatim": "    if operator == \"change_control_flow_type\":\n        path = list(params.get(\"site_index\") or [])\n        node = node_at(repaired, path)\n        kind = None if node is None else _kind(node.get(\"name\"))\n        return _label(\n            \"change_control_flow_type\",\n            node is not None and kind == params.get(\"from_type\"),\n            \"parameters.site_index kind == parameters.from_type\",\n        )\n    if operator == \"identity\" and (mutation.get(\"runtime_faults\") or {}).get(\"remove_predicates\"):"
+   },
+   {
+    "rule": "midrun_predicate_removal",
+    "operators": "identity with runtime_faults.remove_predicates",
+    "file:line": "coral_pipeline/btrace/shared/v3_answer_key.py:246-256",
+    "condition_field_string": "blackboard write after at_tick",
+    "verbatim": "    if operator == \"identity\" and (mutation.get(\"runtime_faults\") or {}).get(\"remove_predicates\"):\n        spec = mutation[\"runtime_faults\"][\"remove_predicates\"][0]\n        ok = _midrun_reestablished(\n            repaired,\n            world,\n            loop_max,\n            str(spec[\"key\"]),\n            int(spec[\"at_tick\"]),\n            predicate_removal_fidelity,\n        )\n        return _label(\"midrun_predicate_removal\", ok, \"blackboard write after at_tick\")"
+   },
+   {
+    "rule": "wrong_initial_hold / remove_initial_predicate (the rule name IS the operator)",
+    "operators": "INITIAL_OPS = wrong_initial_hold, remove_initial_predicate",
+    "file:line": "coral_pipeline/btrace/shared/v3_answer_key.py:257-282",
+    "condition_field_string": "planted inverse",
+    "verbatim": "    if operator in INITIAL_OPS:\n        # ``world`` is the world the repair ticks. ``faulted_world`` is the\n        # planted world. The label is the inverse of the planter, not whether\n        # the tree still succeeds after that fault is written back.\n        before = world if faulted_world is None else faulted_world\n        inverse = unplanted_world_fault(mutation, before, world)\n        immunity = None\n        if hypothesis:\n            stress_type = (\n                \"WRONG_INITIAL_STATE\" if operator == \"wrong_initial_hold\" else \"STATE_REQUIREMENT_FAILURE\"\n            )\n            stressed = dict(hypothesis)\n            stressed[\"hypothesis_type\"] = stress_type\n            outcome = world_fault_passes(stressed, repaired, world, loop_max, predicate_removal_fidelity)\n            immunity = {\n                \"question\": \"tree_immunity\",\n                \"decision\": outcome.get(\"decision\"),\n                \"reason\": outcome.get(\"reason\"),\n            }\n        return _label(\n            operator,\n            bool(inverse.get(\"pass\")),\n            \"planted inverse\",\n            unplanted=inverse,\n            tree_immunity=immunity,\n        )"
+   },
+   {
+    "rule": "no_rule",
+    "operators": "any operator with no branch above",
+    "file:line": "coral_pipeline/btrace/shared/v3_answer_key.py:283",
+    "condition_field_string": "operator",
+    "verbatim": "    return _label(\"no_rule\", False, \"operator\", operator=operator)"
+   },
+   {
+    "rule": "none",
+    "operators": "n/a",
+    "file:line": "coral_pipeline/btrace/shared/v3_addresses_fault.py:302-303",
+    "condition_field_string": "no repair to check -- returned with verdict NO_REPAIR",
+    "verbatim": "    if repaired is None:\n        return {\"verdict\": \"NO_REPAIR\", \"rule\": \"none\", \"reason\": \"no repair to check\", \"detail\": {}}"
+   },
+   {
+    "rule": "<rule>+site_identity",
+    "operators": "DECOR_OPS, when the rule said ADDRESSED",
+    "file:line": "coral_pipeline/btrace/shared/v3_addresses_fault.py:325-330",
+    "condition_field_string": "decorator at the mutated site was removed, not re-parameterized",
+    "verbatim": "        if not _decorator_site_intact(mutation, faulted, repaired):\n            addressed = False\n            correction = \"decorator at the mutated site was removed, not re-parameterized\"\n            rule = f\"{rule}+site_identity\"\n\n    recovers: Optional[bool] = None"
+   },
+   {
+    "rule": "injector_recovery:REMOVE_EXECUTION_FAULT / :REMOVE_EFFECT_FAULT / :CLEAR_RUNTIME_FAULT / :runtime",
+    "operators": "injector-class faults the answer key returns no_rule for (block_actions, null_effect_actions)",
+    "file:line": "coral_pipeline/btrace/shared/v3_addresses_fault.py:332-341",
+    "condition_field_string": "answer key has no rule for this injector family; recovery replay used",
+    "verbatim": "        recovers = _recovers_despite_fault(\n            mutation, repaired, world, loop_max, predicate_removal_fidelity\n        )\n        if recovers is not None and rule == \"no_rule\":\n            # block_actions / null_effect_actions have no rule in the answer key.\n            addressed = bool(recovers)\n            rule = f\"injector_recovery:{_RUNTIME_REMOVAL_KINDS.get(_entry(mutation), 'runtime')}\"\n            correction = \"answer key has no rule for this injector family; recovery replay used\"\n    elif cls == \"world\":\n        immunity = detail.get(\"tree_immunity\") or {}"
+   }
+  ],
+  "rules_actually_observed": {
+   "source": "coral_pipeline/btrace_outputs/deterministic_only_120/RESULTS.csv, column v3_benchmark_rule",
+   "unit": "rows (920 attempt rows; 150 carry a non-empty rule)",
+   "counts": {
+    "inserted_node": 57,
+    "remove_initial_predicate": 30,
+    "wrong_initial_hold": 21,
+    "remove_inverter": 15,
+    "replace_action": 15,
+    "reorder": 12,
+    "(empty)": 770
+   },
+   "note": "computed by counting the v3_benchmark_rule column of that CSV."
+  }
+ }
+}

@@ -1,0 +1,512 @@
+{
+  "behavior_tree": {
+    "summary": "selector to screw the chairnut1 into the chairseatbolt1 with the inwardgripper in the left hand",
+    "name": "selector: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand)",
+    "children": [
+      {
+        "summary": "check the target that chairnut1 is screwed to chairseatbolt1",
+        "name": "target: is_screwed_to(chairnut1, chairseatbolt1)",
+        "type_name": "target",
+        "identifier": 17
+      },
+      {
+        "summary": "sequence to screw the chairnut1 into the chairseatbolt1 with the inwardgripper in the left hand",
+        "name": "sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand)",
+        "children": [
+          {
+            "summary": "selector to put_down the chairleg1 with the defaultgripper in the left hand",
+            "name": "selector: put_down(left_hand, defaultgripper, chairleg1)",
+            "children": [
+              {
+                "summary": "check the target that the defaultgripper is empty",
+                "name": "target: is_empty(defaultgripper)",
+                "type_name": "target",
+                "identifier": 20
+              },
+              {
+                "summary": "sequence to put_down the chairleg1 with the defaultgripper in the left hand",
+                "name": "sequence: put_down(left_hand, defaultgripper, chairleg1)",
+                "children": [
+                  {
+                    "summary": "check the precondition that the left hand is holding the defaultgripper",
+                    "name": "precondition: hold(left_hand, defaultgripper)",
+                    "type_name": "precondition",
+                    "identifier": 22
+                  },
+                  {
+                    "summary": "check the precondition that the defaultgripper is holding the chairleg1",
+                    "name": "precondition: hold(defaultgripper, chairleg1)",
+                    "type_name": "precondition",
+                    "identifier": 23
+                  },
+                  {
+                    "summary": "the action to put_down the chairleg1 with the defaultgripper in the left hand",
+                    "name": "action: put_down(left_hand, defaultgripper, chairleg1)",
+                    "type_name": "action",
+                    "identifier": 24
+                  }
+                ],
+                "type_name": "sequence",
+                "identifier": 21
+              }
+            ],
+            "type_name": "selector",
+            "identifier": 19
+          },
+          {
+            "summary": "selector to change the tool in the left hand from defaultgripper to inwardgripper",
+            "name": "selector: change_tool(left_hand, defaultgripper, inwardgripper)",
+            "children": [
+              {
+                "summary": "check the target that the left hand is holding the inwardgripper",
+                "name": "target: hold(left_hand, inwardgripper)",
+                "type_name": "target",
+                "identifier": 26
+              },
+              {
+                "summary": "sequence to change the tool in the left hand from defaultgripper to inwardgripper",
+                "name": "sequence: change_tool(left_hand, defaultgripper, inwardgripper)",
+                "children": [
+                  {
+                    "summary": "check the precondition that the left hand is holding the defaultgripper",
+                    "name": "precondition: hold(left_hand, defaultgripper)",
+                    "type_name": "precondition",
+                    "identifier": 28
+                  },
+                  {
+                    "summary": "check the precondition that the defaultgripper is empty",
+                    "name": "precondition: is_empty(defaultgripper)",
+                    "type_name": "precondition",
+                    "identifier": 29
+                  },
+                  {
+                    "summary": "the action to change the tool in the left hand from defaultgripper to inwardgripper",
+                    "name": "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+                    "type_name": "action",
+                    "identifier": 30
+                  }
+                ],
+                "type_name": "sequence",
+                "identifier": 27
+              }
+            ],
+            "type_name": "selector",
+            "identifier": 25
+          },
+          {
+            "summary": "selector to pick_up the chairnut1 with the inwardgripper in the left hand",
+            "name": "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+            "children": [
+              {
+                "summary": "check the target that the inwardgripper is holding the chairnut1",
+                "name": "target: hold(inwardgripper, chairnut1)",
+                "type_name": "target",
+                "identifier": 32
+              },
+              {
+                "summary": "sequence to pick_up the chairnut1 with the inwardgripper in the left hand",
+                "name": "sequence: pick_up(left_hand, inwardgripper, chairnut1)",
+                "children": [
+                  {
+                    "summary": "check the precondition that the inwardgripper is empty",
+                    "name": "precondition: is_empty(inwardgripper)",
+                    "type_name": "precondition",
+                    "identifier": 34
+                  },
+                  {
+                    "summary": "check the precondition that the left hand is holding the inwardgripper",
+                    "name": "precondition: hold(left_hand, inwardgripper)",
+                    "type_name": "precondition",
+                    "identifier": 35
+                  },
+                  {
+                    "summary": "the action to pick_up the chairnut1 with the inwardgripper in the left hand",
+                    "name": "action: pick_up(left_hand, inwardgripper, chairnut1)",
+                    "type_name": "action",
+                    "identifier": 36
+                  }
+                ],
+                "type_name": "sequence",
+                "identifier": 33
+              }
+            ],
+            "type_name": "selector",
+            "identifier": 31
+          },
+          {
+            "summary": "the action to screw the chairnut1 into the chairseatbolt1 with the inwardgripper in the left hand",
+            "name": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+            "type_name": "action",
+            "identifier": 37
+          }
+        ],
+        "type_name": "sequence",
+        "identifier": 18
+      }
+    ],
+    "type_name": "selector",
+    "identifier": 16
+  },
+  "tick_trace_summary": [
+    {
+      "tick": 0,
+      "events": []
+    },
+    {
+      "tick": 1,
+      "events": []
+    },
+    {
+      "tick": 2,
+      "events": []
+    },
+    {
+      "tick": 3,
+      "events": []
+    },
+    {
+      "tick": 4,
+      "events": []
+    },
+    {
+      "tick": 5,
+      "events": []
+    },
+    {
+      "tick": 6,
+      "events": []
+    },
+    {
+      "tick": 7,
+      "events": []
+    },
+    {
+      "tick": 8,
+      "events": []
+    }
+  ],
+  "observed_failed_node": "precondition: is_empty(inwardgripper)",
+  "execution_result": "failure",
+  "behavior_contracts": {
+    "requires": [
+      {
+        "behavior": "precondition: hold(left_hand, defaultgripper)",
+        "requirement": {
+          "key": "hold(left_hand, defaultgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          }
+        }
+      },
+      {
+        "behavior": "precondition: hold(defaultgripper, chairleg1)",
+        "requirement": {
+          "key": "hold(defaultgripper, chairleg1)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          }
+        }
+      },
+      {
+        "behavior": "action: put_down(left_hand, defaultgripper, chairleg1)",
+        "requirement": {
+          "key": "hold(defaultgripper, chairleg1)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: put_down(left_hand, defaultgripper, chairleg1)",
+        "requirement": {
+          "key": "hold(left_hand, defaultgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "precondition: is_empty(defaultgripper)",
+        "requirement": {
+          "key": "is_empty(defaultgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          }
+        }
+      },
+      {
+        "behavior": "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+        "requirement": {
+          "key": "hold(left_hand, defaultgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+        "requirement": {
+          "key": "is_empty(defaultgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "precondition: is_empty(inwardgripper)",
+        "requirement": {
+          "key": "is_empty(inwardgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          }
+        }
+      },
+      {
+        "behavior": "precondition: hold(left_hand, inwardgripper)",
+        "requirement": {
+          "key": "hold(left_hand, inwardgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          }
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, inwardgripper, chairnut1)",
+        "requirement": {
+          "key": "is_empty(inwardgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, inwardgripper, chairnut1)",
+        "requirement": {
+          "key": "hold(left_hand, inwardgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, inwardgripper, chairnut1)",
+        "requirement": {
+          "key": "can_manipulate(inwardgripper, chairnut1)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "requirement": {
+          "key": "hold(left_hand, inwardgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "requirement": {
+          "key": "hold(inwardgripper, chairnut1)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "requirement": {
+          "key": "can_screw_to(chairnut1, chairseatbolt1)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      }
+    ],
+    "provides": [
+      {
+        "behavior": "action: put_down(left_hand, defaultgripper, chairleg1)",
+        "provision": {
+          "key": "hold(defaultgripper, chairleg1)",
+          "value": true,
+          "polarity": "DELETE",
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: put_down(left_hand, defaultgripper, chairleg1)",
+        "provision": {
+          "key": "is_empty(defaultgripper)",
+          "value": true,
+          "polarity": "ADD",
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+        "provision": {
+          "key": "hold(left_hand, inwardgripper)",
+          "value": true,
+          "polarity": "ADD",
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+        "provision": {
+          "key": "hold(left_hand, defaultgripper)",
+          "value": true,
+          "polarity": "DELETE",
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, inwardgripper, chairnut1)",
+        "provision": {
+          "key": "hold(inwardgripper, chairnut1)",
+          "value": true,
+          "polarity": "ADD",
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, inwardgripper, chairnut1)",
+        "provision": {
+          "key": "is_empty(inwardgripper)",
+          "value": true,
+          "polarity": "DELETE",
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "provision": {
+          "key": "hold(inwardgripper, chairnut1)",
+          "value": true,
+          "polarity": "DELETE",
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "provision": {
+          "key": "is_empty(inwardgripper)",
+          "value": true,
+          "polarity": "ADD",
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "provision": {
+          "key": "is_screwed_to(chairnut1, chairseatbolt1)",
+          "value": true,
+          "polarity": "ADD",
+          "metadata": {}
+        }
+      }
+    ]
+  },
+  "world_state_snapshot": {
+    "relations": [
+      {
+        "source": "left_hand",
+        "name": "hold",
+        "target": "defaultgripper"
+      },
+      {
+        "source": "defaultgripper",
+        "name": "hold",
+        "target": "chairleg1"
+      }
+    ],
+    "objects": [
+      {
+        "name": "clampgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "parallelgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "inwardgripper",
+        "properties": []
+      },
+      {
+        "name": "outwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "defaultgripper",
+        "properties": []
+      },
+      {
+        "name": "chairnut1",
+        "properties": []
+      },
+      {
+        "name": "chairnut2",
+        "properties": []
+      },
+      {
+        "name": "chairseat",
+        "properties": []
+      },
+      {
+        "name": "chairseatbolt1",
+        "properties": []
+      },
+      {
+        "name": "chairseatbolt2",
+        "properties": []
+      },
+      {
+        "name": "chairseatconnection",
+        "properties": []
+      },
+      {
+        "name": "chairseatthread1",
+        "properties": []
+      },
+      {
+        "name": "chairseatthread2",
+        "properties": []
+      },
+      {
+        "name": "chairback",
+        "properties": []
+      },
+      {
+        "name": "chairleg1",
+        "properties": []
+      },
+      {
+        "name": "chairleg2",
+        "properties": []
+      },
+      {
+        "name": "left_hand",
+        "properties": []
+      }
+    ]
+  }
+}

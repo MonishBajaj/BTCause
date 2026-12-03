@@ -1,0 +1,42 @@
+{
+  "parsed_response": {
+    "abstain": false,
+    "confidence": 0.7,
+    "predicted_causal_subject": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+    "predicted_causal_variable": null,
+    "predicted_fault_type": "UNKNOWN"
+  },
+  "raw_response": "{\n  \"predicted_causal_subject\": \"action: place(left_hand, outwardgripper, lampshade, lampbulb)\",\n  \"predicted_causal_variable\": null,\n  \"predicted_fault_type\": \"UNKNOWN\",\n  \"abstain\": false,\n  \"confidence\": 0.7\n}",
+  "timestamp_utc": "2026-11-08T20:30:46.859975+00:00",
+  "trial": {
+    "abstain": false,
+    "arm": "M2_raw",
+    "attempt_elapsed_s": [
+      1.4420800110001437
+    ],
+    "confidence": 0.7,
+    "elapsed_s": 1.459,
+    "error": null,
+    "evidence_hash": "a46fb810edaa7f876c8b4d6b4433caf3dd986f276ee920c9ec72fb87d037e0e9",
+    "model": "gpt-4o-mini",
+    "parse_success": true,
+    "predicted_causal_variable": null,
+    "predicted_fault_type": "UNKNOWN",
+    "predicted_subject": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+    "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+    "prompt_version": "PAPER-LLM-DX-v1-raw",
+    "raw_response": "{\n  \"predicted_causal_subject\": \"action: place(left_hand, outwardgripper, lampshade, lampbulb)\",\n  \"predicted_causal_variable\": null,\n  \"predicted_fault_type\": \"UNKNOWN\",\n  \"abstain\": false,\n  \"confidence\": 0.7\n}",
+    "repetition": 3,
+    "response_models": [
+      "gpt-4o-mini-2024-07-18"
+    ],
+    "resumed": false,
+    "retry_count": 0,
+    "scenario_id": "HO-IS15",
+    "system_fingerprints": [
+      "fp_65ae270b29"
+    ],
+    "temperature": 0.0,
+    "trial_status": "COMPLETED"
+  }
+}

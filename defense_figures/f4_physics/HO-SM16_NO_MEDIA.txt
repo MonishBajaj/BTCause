@@ -1,0 +1,1 @@
+no media. HO-SM16 has behavior-tree PNGs under heldout120/scenarios/HO-SM16/trees/, and no simulator video or camera snapshot.

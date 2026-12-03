@@ -1,0 +1,19 @@
+{
+  "scenario_id": "DP018",
+  "fault_family": "BLOCKING_PREREQUISITE",
+  "raw_fault_family": "BLOCKING_PREREQUISITE",
+  "report_family": "DEPENDENCY",
+  "fault_type": "blocking_prerequisite",
+  "fault_subtype": "insert_blocking_precondition",
+  "role": "causal_positive",
+  "oracle_causal_subject": "precondition: hold(left_hand, parallelgripper)",
+  "expected_causal_subject": "precondition: hold(left_hand, parallelgripper)",
+  "oracle_causal_variable": "hold(left_hand, parallelgripper) has no producer in the tree",
+  "expected_causal_variable": "hold(left_hand, parallelgripper) has no producer in the tree",
+  "planted_causes": [
+    "precondition: hold(left_hand, parallelgripper)"
+  ],
+  "base_tree_id": "CHAIR_R02",
+  "topology": "CHAIR",
+  "note": "parallelgripper is never grasped by any behaviour, so the guard can never pass"
+}

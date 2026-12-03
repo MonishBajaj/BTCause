@@ -1,0 +1,22 @@
+{
+  "identical": false,
+  "structurally_same": true,
+  "node_count_before": 17,
+  "node_count_after": 17,
+  "removed": [],
+  "added": [],
+  "changed": [
+    {
+      "node_id": "bt:/1/1/1",
+      "before": {
+        "name": "timeout: pick_bound_shaft1",
+        "duration": 1
+      },
+      "after": {
+        "name": "timeout: pick_bound_shaft1",
+        "duration": 4
+      }
+    }
+  ],
+  "name_multiset_same": true
+}

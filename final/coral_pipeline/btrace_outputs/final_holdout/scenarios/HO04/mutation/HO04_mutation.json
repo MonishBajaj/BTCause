@@ -1,0 +1,15 @@
+{
+  "holdout_id": "HO04",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "mutation_operator": "change_control_flow_root",
+  "mutation_args": {},
+  "mutation_meta": {
+    "operator": "change_control_flow_type",
+    "node": "root",
+    "from_type": "selector",
+    "to_type": "sequence"
+  },
+  "runtime_faults": {},
+  "fault_mutation": "change_control_flow_root:{}",
+  "oracle_reversal": "Restore gear root selector type"
+}

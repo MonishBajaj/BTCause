@@ -1,0 +1,8 @@
+{
+  "causality_results": [],
+  "chain_ordering": {
+    "topological_order": [],
+    "propagation_depth": {},
+    "downstream_chain": {}
+  }
+}

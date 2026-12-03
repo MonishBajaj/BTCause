@@ -1,0 +1,40 @@
+{
+  "mode": "benchmark",
+  "verdict": "ADDRESSED",
+  "authority": "benchmark",
+  "sidestep": false,
+  "benchmark": {
+    "verdict": "ADDRESSED",
+    "fault_still_active": false,
+    "fault_class": "tree",
+    "tree_remediable": true,
+    "recovers_despite_fault": null,
+    "tree_immunity": null,
+    "verdict_strict": "ADDRESSED",
+    "fault_present_after_repair": false,
+    "rule": "decorator_attribute",
+    "reason": "duration",
+    "correction": null,
+    "detail": {},
+    "operator": "set_decorator_parameter"
+  },
+  "deployment": {
+    "verdict": "ESCALATE",
+    "targets_diagnosed_node": false,
+    "non_bypass": true,
+    "check": "present-ticked",
+    "reason": "no diagnosed node",
+    "gate_decision": "ESCALATE",
+    "gate_check": "present-ticked",
+    "gate_reason": "no diagnosed node",
+    "intervention_kind": "SET_DECORATOR_PARAMETER",
+    "intervention_inferred": "UNLOCATED",
+    "intervention_detail": {
+      "changed_node_ids": []
+    },
+    "diagnosed_node_id": null,
+    "tree_immunity": null
+  },
+  "modes_agree": false,
+  "check_that_fired": "decorator_attribute"
+}

@@ -1,0 +1,62 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "action: pick_up(left_hand, outwardgripper, gear3)",
+      "metadata": {
+        "subject": "action: pick_up(left_hand, outwardgripper, gear3)",
+        "subject_required": "action: pick_up(left_hand, outwardgripper, gear3)"
+      }
+    },
+    "primary_root_cause_v2": "action: pick_up(left_hand, outwardgripper, gear3)",
+    "primary_root_cause_v2_display": "action: pick_up(left_hand, outwardgripper, gear3)"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "equal",
+    "mapping": "norm(reported)='pick_up(left_hand, outwardgripper, gear3)' vs norm(planted)='pick_up(left_hand, outwardgripper, gear3)'",
+    "named_a_cause": true,
+    "planted": "action: pick_up(left_hand, outwardgripper, gear3)",
+    "reported": "action: pick_up(left_hand, outwardgripper, gear3)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "equal"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "action: pick_up(left_hand, outwardgripper, gear3)",
+    "metadata": {
+      "subject": "action: pick_up(left_hand, outwardgripper, gear3)",
+      "subject_required": "action: pick_up(left_hand, outwardgripper, gear3)"
+    },
+    "node_id": "bt:/1/1/1/2",
+    "node_name": "action: pick_up(left_hand, outwardgripper, gear3)"
+  },
+  "primary_root_cause_v2": "action: pick_up(left_hand, outwardgripper, gear3)",
+  "primary_root_cause_v2_display": "action: pick_up(left_hand, outwardgripper, gear3)",
+  "scenario_id": "HO-RT18",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "running stall subject",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "running stall subject",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 1e-06,
+    "execution_s": 0.004133,
+    "n_llm_calls": 0,
+    "total_s": 0.004133
+  }
+}

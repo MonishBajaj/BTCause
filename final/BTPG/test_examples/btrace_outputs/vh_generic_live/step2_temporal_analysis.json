@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-20T19:24:25.156842+00:00",
+    "scenario": "vh_generic_live",
+    "btml_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/tree.btml",
+    "inference_mode": "goal_free",
+    "max_steps": 500,
+    "headless": false,
+    "runtime_steps_executed": 500,
+    "runtime_capture_mode": "full_tree_snapshot",
+    "runtime_final_condition_set": [
+      "IsClose(cabinet)",
+      "IsClose(dishwasher)",
+      "IsClose(fridge)",
+      "IsClose(garbagecan)",
+      "IsClose(kitchencabinet)",
+      "IsClose(microwave)",
+      "IsClose(stove)",
+      "IsIn(cutlets,microwave)",
+      "IsLeftHandEmpty(self)",
+      "IsLeftHandFull(self)",
+      "IsNear(self,computer)",
+      "IsRightHandEmpty(self)",
+      "IsStanding(self)",
+      "IsSwitchedOff(coffeemaker)",
+      "IsSwitchedOff(dishwasher)",
+      "IsSwitchedOff(faucet)",
+      "IsSwitchedOff(lightswitch)",
+      "IsSwitchedOff(microwave)",
+      "IsSwitchedOff(stove)",
+      "IsSwitchedOff(tablelamp)",
+      "IsSwitchedOff(toaster)",
+      "IsSwitchedOn(computer)",
+      "IsSwitchedOn(tv)"
+    ],
+    "execution_backend": "virtualhome",
+    "runtime_trace_cleaning_applied": true,
+    "stale_failure_count": 11,
+    "stale_running_count": 9,
+    "refreshed_condition_count": 19,
+    "active_nodes_per_tick_avg": 4.19,
+    "fallback_snapshot_ticks": 447,
+    "active_node_capture_success": true,
+    "action_completion_ticks": 9,
+    "tick_records_count": 500,
+    "llm_enabled": true,
+    "btrace_reported_outcome": "SUCCESS",
+    "structure_map_event_coverage": {
+      "matched_node_events": 2096,
+      "total_node_events": 2096,
+      "ratio": 1.0,
+      "unique_missing_names": 0
+    }
+  },
+  "patterns": [],
+  "changepoints": [
+    {
+      "tick": 5,
+      "magnitude": 0.33333333333333304,
+      "before_mean": 2.3333333333333335,
+      "after_mean": 2.6666666666666665
+    },
+    {
+      "tick": 10,
+      "magnitude": 1.3333333333333335,
+      "before_mean": 2.0,
+      "after_mean": 0.6666666666666666
+    },
+    {
+      "tick": 15,
+      "magnitude": 0.0,
+      "before_mean": 0.0,
+      "after_mean": 0.0
+    }
+  ]
+}

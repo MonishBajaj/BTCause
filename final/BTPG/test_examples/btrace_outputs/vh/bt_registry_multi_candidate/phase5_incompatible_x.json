@@ -1,0 +1,18 @@
+{
+  "phase": "5_incompatible_x_excluded",
+  "request_key_objects": [
+    "condimentshaker",
+    "kitchencabinet",
+    "book",
+    "desk"
+  ],
+  "x_key_objects": [
+    "fridge",
+    "bananas",
+    "wine"
+  ],
+  "chosen_bt_id": "tree_z_mid",
+  "x_excluded": true,
+  "expects_z": true,
+  "note": "X would win on combined score if eligible, but key_objects are not a subset of the scene \u2192 hard exclude; Z (same predicates, compatible) wins."
+}

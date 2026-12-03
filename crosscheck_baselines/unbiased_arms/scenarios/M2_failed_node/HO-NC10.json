@@ -1,0 +1,200 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "action: put_down(left_hand, clampgripper, chairback)",
+      "metadata": {
+        "subject": "action: put_down(left_hand, clampgripper, chairback)",
+        "subject_required": "action: put_down(left_hand, clampgripper, chairback)"
+      }
+    },
+    "primary_root_cause_v2": "action: put_down(left_hand, clampgripper, chairback)",
+    "primary_root_cause_v2_display": "action: put_down(left_hand, clampgripper, chairback)"
+  },
+  "identity": {
+    "loose_bucket": "WRONG",
+    "loose_reason": "no text match",
+    "mapping": "norm(reported)='put_down(left_hand, clampgripper, chairback)' vs norm(planted)=''",
+    "named_a_cause": true,
+    "planted": "",
+    "reported": "action: put_down(left_hand, clampgripper, chairback)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "WRONG",
+    "strict_reason": "no identity match"
+  },
+  "method": "M2_failed_node",
+  "primary_root_cause": {
+    "display": "action: put_down(left_hand, clampgripper, chairback)",
+    "metadata": {
+      "subject": "action: put_down(left_hand, clampgripper, chairback)",
+      "subject_required": "action: put_down(left_hand, clampgripper, chairback)"
+    },
+    "node_id": "bt:/1/0/1/1/1/2",
+    "node_name": "action: put_down(left_hand, clampgripper, chairback)"
+  },
+  "primary_root_cause_v2": "action: put_down(left_hand, clampgripper, chairback)",
+  "primary_root_cause_v2_display": "action: put_down(left_hand, clampgripper, chairback)",
+  "scenario_id": "HO-NC10",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "unhandled",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "unhandled",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_detail": {
+    "aggregation": {
+      "abstention_count": 0,
+      "aggregated_abstain": false,
+      "aggregated_label": "RESOLVED",
+      "consistency_class": "3/3 SAME",
+      "modal_prediction": "action: put_down(left_hand, clampgripper, chairback)",
+      "repetition_predictions": [
+        "action: put_down(left_hand, clampgripper, chairback)",
+        "action: put_down(left_hand, clampgripper, chairback)",
+        "action: put_down(left_hand, clampgripper, chairback)"
+      ],
+      "unique_mode_exists": true,
+      "unique_semantic_predictions": [
+        "put_down(left_hand, clampgripper, chairback)"
+      ]
+    },
+    "n_gaps": null,
+    "trials": [
+      {
+        "abstain": false,
+        "arm": "M2_failed_node",
+        "attempt_elapsed_s": [
+          1.6587539120000656
+        ],
+        "confidence": null,
+        "elapsed_s": 1.6711,
+        "error": null,
+        "evidence_hash": "388960842ba31d0789fa5a5229e23240a0c1481089fd00fe1e991467551b766b",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "action: put_down(left_hand, clampgripper, chairback)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "action: put_down(left_hand, clampgripper, chairback)",
+        "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+        "prompt_version": "PAPER-LLM-DX-v1",
+        "repetition": 1,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-NC10",
+        "system_fingerprints": [
+          "fp_31e909827a"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_failed_node",
+        "attempt_elapsed_s": [
+          2.2771028570000453
+        ],
+        "confidence": null,
+        "elapsed_s": 2.2888,
+        "error": null,
+        "evidence_hash": "388960842ba31d0789fa5a5229e23240a0c1481089fd00fe1e991467551b766b",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "action: put_down(left_hand, clampgripper, chairback)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "action: put_down(left_hand, clampgripper, chairback)",
+        "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+        "prompt_version": "PAPER-LLM-DX-v1",
+        "repetition": 2,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-NC10",
+        "system_fingerprints": [
+          "fp_4590ff8d48"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_failed_node",
+        "attempt_elapsed_s": [
+          1.102352946999872
+        ],
+        "confidence": null,
+        "elapsed_s": 1.1164,
+        "error": null,
+        "evidence_hash": "388960842ba31d0789fa5a5229e23240a0c1481089fd00fe1e991467551b766b",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "action: put_down(left_hand, clampgripper, chairback)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "action: put_down(left_hand, clampgripper, chairback)",
+        "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+        "prompt_version": "PAPER-LLM-DX-v1",
+        "repetition": 3,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-NC10",
+        "system_fingerprints": [
+          "fp_50981e0a30"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      }
+    ]
+  },
+  "selection_rule": "PAPER-LLM-DX-v1 / gpt-4o-mini / temp 0.0 / 3 reps / modal",
+  "timing": {
+    "diagnose_if_3way_parallel_s": 2.2888,
+    "diagnose_s": 5.0763,
+    "execution_s": 0.039041,
+    "n_llm_calls": 3,
+    "per_trial_s": [
+      1.6711,
+      2.2888,
+      1.1164
+    ],
+    "total_s": 5.115341
+  }
+}

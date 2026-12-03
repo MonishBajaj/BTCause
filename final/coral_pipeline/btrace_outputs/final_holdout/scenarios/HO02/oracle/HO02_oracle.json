@@ -1,0 +1,49 @@
+{
+  "holdout_id": "HO02",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "benchmark_version": "final_untouched_holdout_v1",
+  "source_tree_id": "G2_TREE_CHAIR",
+  "topology_label": "chair_screw_nut",
+  "taxonomy_family": "STRUCTURAL",
+  "fault_type": "ORDERING",
+  "fault_subtype": "swap_children",
+  "mutation_operator": "swap_children",
+  "mutation_args": {
+    "parent_name_contains": "sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand)",
+    "i": 1,
+    "j": 2
+  },
+  "mutation_meta": {
+    "operator": "swap_children",
+    "parent_name": "sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand)",
+    "i": 1,
+    "j": 2,
+    "child_i": "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+    "child_j": "selector: change_tool(left_hand, defaultgripper, inwardgripper)",
+    "path": [
+      1
+    ]
+  },
+  "runtime_faults": {},
+  "oracle_causal_subject": "sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand) child order [change_tool, pick_up]",
+  "oracle_causal_variable": "Order(change_tool before pick_up) violated",
+  "observed_failed_node": "precondition: hold(left_hand, inwardgripper)",
+  "failed_node_equals_cause": false,
+  "structural_distance_category": "3+",
+  "structural_parent_chain_distance": 3,
+  "dependency_distance": 3,
+  "ambiguity": "IDENTIFIABLE",
+  "replayability_class": "EXECUTABLE_INTERVENTION_EXPECTED",
+  "compensatory_structure": null,
+  "ambiguity_detail": null,
+  "rationale": "Chair screw-mission ordering fault; new topology vs lamp/gear dev cases.",
+  "human_name": "chair_reorder_pick_up_before_change_tool",
+  "oracle_reversal_note": "Re-swap chair main sequence children 1\u21942",
+  "identifiability_note": "inwardgripper acquisition must precede nut pick_up.",
+  "btrace_not_run": true,
+  "clean_tree_hash": "8f89dd4cb09d90e884b19de7c0d322a3a058258febe61354e1e32ce53515abb0",
+  "faulty_tree_hash": "8bfae25281928826d3f9777423d9b3ec30fde1468b71688f4334fe60fd70f2d2",
+  "clean_tree_path": "btrace_outputs/final_holdout/scenarios/HO02/clean/HO02_clean.json",
+  "faulty_tree_path": "btrace_outputs/final_holdout/scenarios/HO02/faulty/HO02_faulty.json",
+  "oracle_hash": "d11add132e7242f9995b26d06ea752d00510600c47f3657ed33fc441b722f461"
+}

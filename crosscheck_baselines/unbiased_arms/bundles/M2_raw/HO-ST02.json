@@ -1,0 +1,177 @@
+{
+  "behavior_tree": {
+    "children": [
+      {
+        "name": "target: is_screwed_to(lampbulb, lampbase)",
+        "summary": "the target is to make the lampbulb be screwed into the lampbase"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "name": "target: hold(clampgripper, lampbulb)",
+                "summary": "the target is to make the clampgripper hold the lampbulb"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: is_empty(clampgripper)",
+                    "summary": "a precondition is the clampgripper is empty"
+                  },
+                  {
+                    "name": "precondition: hold(left_hand, clampgripper)",
+                    "summary": "a precondition is the left_hand is holding clampgripper"
+                  },
+                  {
+                    "name": "action: pick_up(left_hand, clampgripper, lampbulb)",
+                    "summary": "the action to pick up the lampbulb with the clampgripper in the left_hand"
+                  }
+                ],
+                "name": "sequence: pick_up(left_hand, clampgripper, lampbulb)",
+                "summary": "sequence to pick up the lampbulb with the clampgripper in the left_hand"
+              }
+            ],
+            "name": "selector: pick_up(left_hand, clampgripper, lampbulb)",
+            "summary": "selector to pick up the lampbulb with the clampgripper in the left_hand"
+          },
+          {
+            "children": [
+              {
+                "name": "target: hold(left_hand, clampgripper)",
+                "summary": "the target is to make left_hand hold clampgripper"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: hold(left_hand, inwardgripper)",
+                    "summary": "a precondition is left_hand is holding inwardgripper"
+                  },
+                  {
+                    "children": [
+                      {
+                        "name": "target: is_empty(inwardgripper)",
+                        "summary": "the target is to make the inwardgripper empty"
+                      },
+                      {
+                        "children": [
+                          {
+                            "name": "precondition: hold(left_hand, inwardgripper)",
+                            "summary": "a precondition is the left_hand is holding inwardgripper"
+                          },
+                          {
+                            "name": "precondition: hold(inwardgripper, designring)",
+                            "summary": "a precondition is the inwardgripper is holding designring"
+                          },
+                          {
+                            "name": "action: put_down(left_hand, inwardgripper, designring)",
+                            "summary": "the action to put down the designring held by the inwardgripper in the left_hand"
+                          }
+                        ],
+                        "name": "sequence: put_down(left_hand, inwardgripper, designring)",
+                        "summary": "sequence to put down the designring held by the inwardgripper in the left_hand"
+                      }
+                    ],
+                    "name": "selector: put_down(left_hand, inwardgripper, designring)",
+                    "summary": "selector to put down the designring held by the inwardgripper in the left_hand"
+                  },
+                  {
+                    "name": "action: change_tool(left_hand, inwardgripper, clampgripper)",
+                    "summary": "the action to change tool in left_hand from inwardgripper to clampgripper"
+                  }
+                ],
+                "name": "sequence: change_tool(left_hand, inwardgripper, clampgripper)",
+                "summary": "sequence to change tool in left_hand from inwardgripper to clampgripper"
+              }
+            ],
+            "name": "selector: change_tool(left_hand, inwardgripper, clampgripper)",
+            "summary": "selector to change tool in left_hand from inwardgripper to clampgripper"
+          },
+          {
+            "name": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+            "summary": "the action to screw the lampbulb into the lampbase with the clampgripper in the left_hand"
+          }
+        ],
+        "name": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "summary": "sequence to screw the lampbulb into the lampbase with the clampgripper in the left_hand"
+      }
+    ],
+    "name": "selector: screw(left_hand, clampgripper, lampbulb, lampbase)",
+    "summary": "selector to screw the lampbulb into the lampbase with the clampgripper in the left_hand"
+  },
+  "execution_result": "failure",
+  "tick_trace_summary": [
+    {
+      "events": [],
+      "tick": 0
+    }
+  ],
+  "world_state_snapshot": {
+    "objects": [
+      {
+        "name": "clampgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "parallelgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "inwardgripper",
+        "properties": []
+      },
+      {
+        "name": "outwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "defaultgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "lampbase",
+        "properties": []
+      },
+      {
+        "name": "lampshade",
+        "properties": []
+      },
+      {
+        "name": "lampbulb",
+        "properties": []
+      },
+      {
+        "name": "cube",
+        "properties": []
+      },
+      {
+        "name": "designring",
+        "properties": []
+      },
+      {
+        "name": "left_hand",
+        "properties": []
+      }
+    ],
+    "relations": [
+      {
+        "name": "hold",
+        "source": "left_hand",
+        "target": "inwardgripper"
+      },
+      {
+        "name": "hold",
+        "source": "inwardgripper",
+        "target": "designring"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "bt_file": "C:\\Users\\LibraryUser\\Desktop\\RE-BT-Espresso-main\\coral_pipeline\\btrace\\btcpp_final\\robotics-upo_marsupial_optimizer_trees_stage_1_goals.xml",
+  "bt_stem": "robotics-upo_marsupial_optimizer_trees_stage_1_goals",
+  "run_timestamp": "2026-04-28T16:27:55.195072+00:00",
+  "ticks": 60,
+  "node_count": 26,
+  "injected_failures": [],
+  "outputs": {
+    "step1": "step1_tick_capture.json",
+    "step2": "step2_temporal.json",
+    "step3": "step3_causal_graph.json",
+    "step4": "step4_causality.json",
+    "step5": "step5_explanation.json",
+    "step6": "step6_merit.json",
+    "validation": "ground_truth_validation.json"
+  }
+}

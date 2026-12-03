@@ -1,0 +1,3622 @@
+{
+  "document": "THESIS_PULL_07",
+  "generated": "2026-10-19",
+  "mode": "read-only extraction; no model calls, no code changes, no reruns, no new flags",
+  "purpose": "Root-selection rules beyond eligibility and ancestry",
+  "configuration": {
+    "source_run": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/",
+    "provenance": {
+      "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/RUN_PROVENANCE.json",
+      "sha256": "e52c7c4e95d4e59a72227f952185f3cf30b1e9f51fac7bb13576b7e053596210",
+      "unit": "1 provenance",
+      "label": "transcribed"
+    },
+    "run_index": {
+      "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/RUN_INDEX.json",
+      "sha256": "f610203274611730c6900e728c92ff9bcf667a6f16c91dd0e7b43c545b9cc4ee",
+      "unit": "138 scenarios",
+      "label": "transcribed"
+    },
+    "algorithm_overlay": "v13+H4+B2_REMEDY+J1+K1+L1+L3+I2+M2+L3S+CE+P2+P2S+Q1+R1+Q1R+A9C+S1+S2+S3+T1+T1H+H2T+U1+L4+U2+W1+X1A+X1C+X2+X2A (H5 off, I1 off, L2 off)",
+    "flags": {
+      "A1": false,
+      "A2": true,
+      "A3": false,
+      "A4": true,
+      "A5": false,
+      "A6": true,
+      "A7": true,
+      "A8": true,
+      "A9": false,
+      "A9B": true,
+      "B2": true,
+      "B2_REMEDY": true,
+      "C1": true,
+      "D1": true,
+      "D1A": false,
+      "D1_SKELETON_REBUILD": true,
+      "D1_CF_GUARD": true,
+      "D1B": true,
+      "D1_PATH_FIRST": true,
+      "E1": true,
+      "F1": true,
+      "G1": true,
+      "G2": true,
+      "H1": true,
+      "CE": true,
+      "H2": true,
+      "H2T": true,
+      "U1": true,
+      "U2": true,
+      "L4": true,
+      "W1": true,
+      "X1A": true,
+      "X1C": true,
+      "X2": true,
+      "X2A": true,
+      "H3": true,
+      "H4": true,
+      "H5": false,
+      "I1": false,
+      "I2": true,
+      "J1": true,
+      "K1": true,
+      "L1": true,
+      "L2": false,
+      "L3": true,
+      "L3S": true,
+      "M1": false,
+      "P1": false,
+      "P2": true,
+      "P2S": true,
+      "Q1": true,
+      "R1": true,
+      "Q1R": true,
+      "A9C": true,
+      "T1": true,
+      "T1H": true,
+      "S1": true,
+      "S2": true,
+      "S3": true,
+      "N1": false,
+      "T2": false,
+      "M2": true,
+      "SKIP_STEP7": false
+    },
+    "env_flags": {
+      "BTRACE_A2_STATE_OVERCONFIRM": "1",
+      "BTRACE_A4_ORDER_WIRING": "1",
+      "BTRACE_A6_SPECIFICITY_TIEBREAK": "1",
+      "BTRACE_A7_VALIDATION_STRENGTH": "1",
+      "BTRACE_A8_TEMPLATE_NOISE_SUPPRESS": "1",
+      "BTRACE_A9B_PARAM_SUBJECT_BOTH_FORMS": "1",
+      "BTRACE_A9C_REBIND_VALUES": "1",
+      "BTRACE_B2_MAINTAIN_STATE": "1",
+      "BTRACE_B2_REMEDY_PAIRING": "1",
+      "BTRACE_C1_CONTROL_FLOW": "1",
+      "BTRACE_CE_BYPASS_PROMOTION_GUARD": "1",
+      "BTRACE_D1B_TICK_NODE_LOCATORS": "1",
+      "BTRACE_D1_STRUCTURE_MAP_BY_ID": "1",
+      "BTRACE_E1_INSERTED_ACTION": "1",
+      "BTRACE_F1_BINDING_CONSENSUS": "1",
+      "BTRACE_G1_GUARD_POLARITY": "1",
+      "BTRACE_G2_MEMORY_RECHECK": "1",
+      "BTRACE_H1_SYMBOLIC_PROMOTION_GUARD": "1",
+      "BTRACE_H2T_TIMEOUT_EXPIRED": "1",
+      "BTRACE_H2_HALT_CAPTURE": "1",
+      "BTRACE_H3_CHECK_PRESERVING": "1",
+      "BTRACE_H4_LATENT_FAULTS": "1",
+      "BTRACE_I2_POSTCONDITION_INSERT": "1",
+      "BTRACE_INVERTER_EDIT": "1",
+      "BTRACE_J1_CARRY_NODE_LOCATORS": "1",
+      "BTRACE_K1_ORDER_AS_REORDER": "1",
+      "BTRACE_L1_MEMORY_NOT_AUTOCONFIRM": "1",
+      "BTRACE_L3S_SAME_KIND_STRUCTURAL_EXPLANATION": "1",
+      "BTRACE_L3_CROSS_KIND_PRECEDENCE": "1",
+      "BTRACE_L4_IDENTICAL_PROPOSITION": "1",
+      "BTRACE_M2_MOVE_NODE": "1",
+      "BTRACE_P2S_TOP_REAL_STRUCTURAL": "1",
+      "BTRACE_P2_ABSTENTION_REMEDY": "1",
+      "BTRACE_Q1R_INITIAL_SWAP": "1",
+      "BTRACE_Q1_WRONG_INITIAL_HOLD": "1",
+      "BTRACE_R1_TARGET_KIND_ALIAS": "1",
+      "BTRACE_R3_NO_FALLBACK": "1",
+      "BTRACE_REGISTRY_MODE": "OFF",
+      "BTRACE_S1_NESTED_PRODUCER_ORDERING": "1",
+      "BTRACE_S2_ORDER_REPLAY_APPLY": "1",
+      "BTRACE_S3_MISPLACEMENT_EXPLAINS_ORDERING": "1",
+      "BTRACE_T1H_REBIND_OVER_REMOVE": "1",
+      "BTRACE_T1_PRECONDITION_PARAMETER": "1",
+      "BTRACE_U1_TIMEOUT_DURATION": "1",
+      "BTRACE_U2_BIND_HELD_TOOL": "1",
+      "BTRACE_V3_ADDRESSES_FAULT": "1",
+      "BTRACE_V3_CONFLICT_ESCALATE": "1",
+      "BTRACE_V3_GATE": "1",
+      "BTRACE_W1_WORLD_DIRECT_EDIT": "1",
+      "BTRACE_X1A_ORDER_COHERENCE": "1",
+      "BTRACE_X1C_INVERTER_READY": "1",
+      "BTRACE_X2A_CARRY_LOCATOR": "1",
+      "BTRACE_X2_SUBJECT_IDENTITY": "1",
+      "KIOS_DATA_DIR": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/kios-main/data"
+    },
+    "n_positives": {
+      "value": 120,
+      "definition": "scenarios in strict_buckets whose id does not start with NC",
+      "label": "computed",
+      "unit": "scenarios",
+      "rows": "positives",
+      "columns": "count"
+    }
+  },
+  "gate": {
+    "status": "PASS",
+    "manifest": {
+      "path": "coral_pipeline/btrace_outputs/closed_loop_120/FREEZE_MANIFEST.json",
+      "sha256": "c9bc2009e5d4cda8694f99681040f7e633838922ecb17f80993b0dbe453d4c0a",
+      "unit": "1 manifest",
+      "label": "transcribed"
+    },
+    "recorded_combined_hash": "0e9b16ed92b5e67cd473623c2c2ba58c3545ea046a427af52e862ab35d70dc21",
+    "recomputed_combined_hash": "0e9b16ed92b5e67cd473623c2c2ba58c3545ea046a427af52e862ab35d70dc21",
+    "match": true,
+    "per_scenario_mismatches": [],
+    "hash_method": "sha256(json.dumps(obj, sort_keys=True).encode()) per scenario file map, then of per-scenario map"
+  },
+  "modules": {
+    "final_causal_diagnosis": {
+      "path": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+      "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+      "unit": "1 module",
+      "label": "transcribed"
+    },
+    "feature_flags": {
+      "path": "coral_pipeline/btrace/shared/feature_flags.py",
+      "sha256": "94e6fb5c6abde25db76c6fd5c4ad6e95b890680ffd34c769c363407c557f5b32",
+      "unit": "1 module",
+      "label": "transcribed"
+    }
+  },
+  "Q1": {
+    "question": "Every post-eligibility/ancestry rule that can change primary / collapse several roots / abstain",
+    "scope_note": "Rules that run after root_candidates are formed by the no-eligible-ancestor check (FCD ~1940\u20131966, file sha256 174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871). Eligibility assignment and ancestry non_root marking are excluded. Equivalence merge (decision=merged) runs before ancestry and is excluded.",
+    "p2s_top_real_structural": {
+      "searches": [
+        "grep -n p2s|P2S|top_real_structural in final_causal_diagnosis.py",
+        "feature_flags.py FLAG_P2S / p2s_enabled"
+      ],
+      "in_step16_synthesizer_selection_trace": false,
+      "flag_in_run": {
+        "flag_short": "P2S",
+        "flag_env": "BTRACE_P2S_TOP_REAL_STRUCTURAL",
+        "value_in_run_index_flags": true,
+        "value_in_env_flags": "1"
+      },
+      "verdict": "not stated in step16 final_causal_diagnosis selection path (P2/P2S are repair abstention / T2 attachment flags; no selection_trace decision)"
+    },
+    "rules": [
+      {
+        "name": "compensatory_repair_demotion",
+        "selection_trace_decision": "compensatory_repair_demoted",
+        "flag": {
+          "flag_short": "n/a",
+          "flag_env": null,
+          "value_in_run_index_flags": "n/a (always assessed when hypotheses present and assess_entries returns demotions)",
+          "value_in_env_flags": "n/a",
+          "note": "F1 can protect PARAMETER peers (see f1_protect_param_peers)"
+        },
+        "condition": "root_candidates non-empty, disambiguation assess marks some compensatory, demoted_ids non-empty",
+        "effect": "Removes demoted causes from root_candidates; sets selection_eligibility=COMPENSATORY_REPAIR_NOT_ROOT",
+        "quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "2018-2041",
+          "text": "                    demoted_set = set(demoted_ids)\n                    demoted_causes = [c for c in root_candidates if c.cause_id in demoted_set]\n                    root_candidates = [c for c in root_candidates if c.cause_id in retained_ids]\n                    root_ids = {c.cause_id for c in root_candidates}\n                    for cause in demoted_causes:\n                        cause.selection_eligibility = ELIG_COMPENSATORY_REPAIR\n                        assess = disambiguation_by_cause.get(cause.cause_id)\n                        trace.append(\n                            SelectionTraceEntry(\n                                cause.cause_id,\n                                \"compensatory_repair_demoted\",\n                                (\n                                    \"replay-confirmed compensatory intervention; \"\n                                    \"retained as repair alternative not diagnostic root\"\n                                ),\n                                {\n                                    \"intervention_class\": (\n                                        assess.intervention_class if assess else None\n                                    ),\n                                    \"authority_reason\": (\n                                        assess.authority_reason if assess else None\n                                    ),\n                                },\n                            )",
+          "verified_byte_exact_slice": true
+        },
+        "call_site_quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "1968-1987",
+          "text": "        disambiguation_by_cause: Dict[str, Any] = {}\n        if hypotheses is not None:\n            from btrace.shared.causal_intervention_disambiguation import (\n                assess_entries,\n                select_root_candidates_after_disambiguation,\n            )\n\n            eligible_entries = [\n                e for e in entries if _is_root_competing(eligibility.get(e.cause_id))\n            ]\n            disambiguation_by_cause = assess_entries(eligible_entries, hypotheses)\n            for cause in logical:\n                assess = disambiguation_by_cause.get(cause.cause_id)\n                if assess is not None:\n                    cause.metadata[\"causal_disambiguation\"] = assess.to_dict()\n            if root_candidates and disambiguation_by_cause:\n                retained_ids, demoted_ids, _ = select_root_candidates_after_disambiguation(\n                    [c.cause_id for c in root_candidates],\n                    disambiguation_by_cause,\n                )",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 0,
+        "fire_scenario_ids": []
+      },
+      {
+        "name": "f1_protect_param_peers",
+        "selection_trace_decision": "f1_protect_param_peers",
+        "flag": {
+          "flag_short": "F1",
+          "flag_env": "BTRACE_F1_BINDING_CONSENSUS",
+          "value_in_run_index_flags": true,
+          "value_in_env_flags": "1"
+        },
+        "condition": "f1_enabled() and protective PARAMETER producer/consumer peers would otherwise be demoted as compensatory",
+        "effect": "Removes those peers from demoted_ids so they remain co-roots",
+        "quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "1988-2016",
+          "text": "                from btrace.shared.feature_flags import f1_enabled\n\n                if f1_enabled():\n                    from btrace.shared.binding_consensus import (\n                        protected_from_compensatory_demotion,\n                    )\n\n                    protected = protected_from_compensatory_demotion(\n                        [c.cause_id for c in root_candidates],\n                        eligible_entries,\n                        hypotheses,\n                    )\n                    if protected:\n                        demoted_ids = [d for d in demoted_ids if d not in protected]\n                        retained_ids = [\n                            c.cause_id\n                            for c in root_candidates\n                            if c.cause_id not in demoted_ids\n                        ]\n                        trace.append(\n                            SelectionTraceEntry(\n                                PRIMARY_MULTIPLE\n                                if len(retained_ids) != 1\n                                else retained_ids[0],\n                                \"f1_protect_param_peers\",\n                                \"F1: keep replay-confirmed producer/consumer PARAMETER peers as co-roots\",\n                                {\"protected\": sorted(protected)},\n                            )\n                        )",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 0,
+        "fire_scenario_ids": []
+      },
+      {
+        "name": "latent_fault_filter",
+        "selection_trace_decision": "latent_fault",
+        "flag": {
+          "flag_short": "H4",
+          "flag_env": "BTRACE_H4_LATENT_FAULTS",
+          "value_in_run_index_flags": true,
+          "value_in_env_flags": "1"
+        },
+        "condition": "hypothesis_id of a root_candidate is in latent_halt_ids \u222a contingency_blocker_ids",
+        "effect": "Drops that candidate from root_candidates; records as latent_fault",
+        "quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "2122-2144",
+          "text": "        latent_ids = latent_halt_ids(hypotheses, entries) | contingency_blocker_ids(entries)\n        latent_faults: List[Dict[str, Any]] = []\n        if latent_ids:\n            entry_by_hyp: Dict[str, Any] = {}\n            for entry in entries:\n                hid = str(getattr(entry, \"hypothesis_id\", \"\") or \"\")\n                if hid and hid not in entry_by_hyp:\n                    entry_by_hyp[hid] = entry\n            kept_roots: List[DiagnosedCause] = []\n            for cause in root_candidates:\n                hid = str((cause.metadata or {}).get(\"hypothesis_id\") or \"\")\n                if hid in latent_ids:\n                    trace.append(\n                        SelectionTraceEntry(\n                            cause.cause_id,\n                            \"latent_fault\",\n                            \"sibling-failure halt whose counterfactual does not prevent this failure\",\n                            {\"hypothesis_id\": hid},\n                        )\n                    )\n                    continue\n                kept_roots.append(cause)\n            root_candidates = kept_roots",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 0,
+        "fire_scenario_ids": []
+      },
+      {
+        "name": "q1_supersedes_state_requirement",
+        "selection_trace_decision": "q1_supersedes_state_requirement",
+        "flag": {
+          "flag_short": "Q1",
+          "flag_env": "BTRACE_Q1_WRONG_INITIAL_HOLD",
+          "value_in_run_index_flags": true,
+          "value_in_env_flags": "1"
+        },
+        "condition": "q1_enabled() and a WRONG_INITIAL_STATE root coexists with STATE_REQUIREMENT_FAILURE roots",
+        "effect": "Removes STATE_REQUIREMENT_FAILURE from root_candidates",
+        "quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "1566-1579",
+          "text": "    # Q1 supersedes the required-hold STATE_REQUIREMENT_FAILURE symptom.\n    demoted_state = [c for c in root_candidates if _is_state_req(c) and not _is_q1(c)]\n    if demoted_state:\n        root_candidates = [c for c in root_candidates if c not in demoted_state]\n        for c in demoted_state:\n            trace.append(\n                SelectionTraceEntry(\n                    c.cause_id,\n                    \"q1_supersedes_state_requirement\",\n                    \"WRONG_INITIAL_STATE names the planted initial hold; \"\n                    \"STATE_REQUIREMENT_FAILURE on the required hold is demoted\",\n                    {\"q1_ids\": [q.cause_id for q in q1_roots]},\n                )\n            )",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 13,
+        "fire_scenario_ids": [
+          "DP008",
+          "DP011",
+          "DP014",
+          "IS001",
+          "IS002",
+          "IS003",
+          "IS004",
+          "IS005",
+          "IS006",
+          "IS007",
+          "IS008",
+          "IS009",
+          "IS010"
+        ]
+      },
+      {
+        "name": "q1_deferred_to_missing_behavior_root",
+        "selection_trace_decision": "q1_deferred_to_missing_behavior_root",
+        "flag": {
+          "flag_short": "Q1",
+          "flag_env": "BTRACE_Q1_WRONG_INITIAL_HOLD",
+          "value_in_run_index_flags": true,
+          "value_in_env_flags": "1"
+        },
+        "condition": "q1_enabled() and WRONG_INITIAL is a root and MISSING_BEHAVIOR(change_tool) is already a root",
+        "effect": "Drops WRONG_INITIAL from roots (kept in package only); leaves MB as root",
+        "quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "1582-1595",
+          "text": "    mb_roots = [c for c in root_candidates if _hid(c) in mb_ids]\n    if mb_roots:\n        kept = [c for c in root_candidates if not _is_q1(c)]\n        for c in q1_roots:\n            trace.append(\n                SelectionTraceEntry(\n                    c.cause_id,\n                    \"q1_deferred_to_missing_behavior_root\",\n                    \"MISSING_BEHAVIOR(change_tool) already a root; \"\n                    \"WRONG_INITIAL_STATE kept in package only\",\n                    {\"mb_root_ids\": [m.cause_id for m in mb_roots]},\n                )\n            )\n        return kept, False",
+          "verified_byte_exact_slice": true
+        },
+        "docstring_quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "1526-1536",
+          "text": "    \"\"\"Q1 co-root policy for WRONG_INITIAL_STATE vs MISSING_BEHAVIOR(change_tool).\n\n    Returns ``(roots, force_multiple)``.\n\n    - Drop competing STATE_REQUIREMENT_FAILURE roots when WRONG_INITIAL is live\n      (required-hold symptom; Q1 names the planted initial predicate).\n    - If change_tool missing-behavior is already a root, drop WRONG_INITIAL from\n      roots (keeps MPS CORRECT; package still carries the Q1 hyp).\n    - If WRONG_INITIAL would be a root and change_tool MB is only in the package,\n      elevate that MB alongside Q1 and set ``force_multiple`` so A7/A6 cannot\n      collapse the pair.",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 4,
+        "fire_scenario_ids": [
+          "DP009",
+          "DP010",
+          "DP012",
+          "DP013"
+        ]
+      },
+      {
+        "name": "q1_wrong_initial_co_roots",
+        "selection_trace_decision": "q1_wrong_initial_co_roots",
+        "flag": {
+          "flag_short": "Q1",
+          "flag_env": "BTRACE_Q1_WRONG_INITIAL_HOLD",
+          "value_in_run_index_flags": true,
+          "value_in_env_flags": "1"
+        },
+        "condition": "q1_enabled() and WRONG_INITIAL is a root and change_tool MB exists in package but not yet as root",
+        "effect": "Elevates MB alongside Q1 and force_multiple=True so A7/A6 cannot collapse the pair \u2192 MULTIPLE",
+        "quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "1648-1669",
+          "text": "    # Locked co-root pair: Q1 + elevated MB only (force MULTIPLE past A7/A6).\n    combined: List[DiagnosedCause] = list(q1_roots)\n    seen = {c.cause_id for c in combined}\n    for c in elevated:\n        if c.cause_id not in seen:\n            combined.append(c)\n            seen.add(c.cause_id)\n\n    trace.append(\n        SelectionTraceEntry(\n            PRIMARY_MULTIPLE,\n            \"q1_wrong_initial_co_roots\",\n            \"WRONG_INITIAL_STATE and MISSING_BEHAVIOR(change_tool) both live; \"\n            \"retained as co-roots rather than promoting either\",\n            {\n                \"q1_ids\": [c.cause_id for c in q1_roots],\n                \"mb_ids\": [c.cause_id for c in elevated],\n                \"force_multiple\": True,\n            },\n        )\n    )\n    return combined, True",
+          "verified_byte_exact_slice": true
+        },
+        "force_multiple_use_quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "2188-2211",
+          "text": "        elif q1_force_multiple and len(root_candidates) >= 2:\n            co_roots = list(root_candidates)\n            primary_key = PRIMARY_MULTIPLE\n            primary_display = PRIMARY_MULTIPLE\n            out.cause_type = TYPE_MULTIPLE\n            out.validation_class = VALCLASS_UNRESOLVED\n            classes = [c.validation_class for c in co_roots]\n            for preferred in (VALCLASS_REPLAY, VALCLASS_STRUCTURAL, VALCLASS_SYMBOLIC, VALCLASS_MULTI):\n                if preferred in classes:\n                    out.validation_class = preferred\n                    break\n            for root in co_roots:\n                if root.causal_position in {POS_UPSTREAM, POS_ENV_ROOT} and all(\n                    c.cause_id != root.cause_id for c in upstream\n                ):\n                    upstream.append(root)\n            trace.append(\n                SelectionTraceEntry(\n                    PRIMARY_MULTIPLE,\n                    \"primary\",\n                    \"Q1 locked co-roots: WRONG_INITIAL_STATE and \"\n                    \"MISSING_BEHAVIOR(change_tool); A7/A6 skipped\",\n                    {\"co_root_ids\": [c.cause_id for c in co_roots]},\n                )",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 6,
+        "fire_scenario_ids": [
+          "DP008",
+          "DP011",
+          "DP014",
+          "IS001",
+          "IS007",
+          "IS008"
+        ]
+      },
+      {
+        "name": "identical_proposition_collapse",
+        "selection_trace_decision": "identical_proposition_collapse",
+        "flag": {
+          "flag_short": "L4",
+          "flag_env": "BTRACE_L4_IDENTICAL_PROPOSITION",
+          "value_in_run_index_flags": true,
+          "value_in_env_flags": "1"
+        },
+        "condition": "l4_enabled() and \u22652 roots share identical proposition, subject, and intervention payload",
+        "effect": "Keeps one representative; collapses duplicates",
+        "quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "936-997",
+          "text": "def _collapse_identical_root_propositions(\n    root_candidates: List[\"DiagnosedCause\"],\n    trace: List[\"SelectionTraceEntry\"],\n) -> List[\"DiagnosedCause\"]:\n    \"\"\"Keep one root when proposition, subject, and intervention payload match.\n\n    Default off. The representative is the earliest candidate. Later copies are\n    dropped from the selection set and recorded on the representative.\n    \"\"\"\n    from btrace.shared.feature_flags import l4_enabled\n\n    if not l4_enabled() or len(root_candidates) < 2:\n        return root_candidates\n    groups: Dict[Tuple[str, str, str], List[\"DiagnosedCause\"]] = {}\n    order: List[Tuple[str, Any]] = []\n    for cause in root_candidates:\n        key = _identical_root_key(cause)\n        if key is None:\n            order.append((\"solo\", cause))\n            continue\n        if key not in groups:\n            groups[key] = []\n            order.append((\"group\", key))\n        groups[key].append(cause)\n    kept: List[\"DiagnosedCause\"] = []\n    for kind, item in order:\n        if kind == \"solo\":\n            kept.append(item)\n            continue\n        members = groups[item]\n        representative = members[0]\n        if len(members) == 1:\n            kept.append(representative)\n            continue\n        dropped = [member.cause_id for member in members[1:]]\n        representative.metadata = dict(representative.metadata or {})\n        representative.metadata[\"identical_proposition_collapsed\"] = dropped\n        trace.append(\n            SelectionTraceEntry(\n                representative.cause_id,\n                \"identical_proposition_collapse\",\n                \"identical proposition, subject, and intervention payload; kept one representative\",\n                {\n                    \"before\": len(root_candidates),\n                    \"kept\": representative.cause_id,\n                    \"collapsed\": dropped,\n                    \"proposition\": item[0],\n                    \"subject\": item[1],\n                    \"intervention\": item[2],\n                },\n            )\n        )\n        kept.append(representative)\n    if len(kept) != len(root_candidates):\n        trace.append(\n            SelectionTraceEntry(\n                kept[0].cause_id if len(kept) == 1 else PRIMARY_MULTIPLE,\n                \"identical_proposition_collapse\",\n                \"co-root count after collapsing identical propositions\",\n                {\"before\": len(root_candidates), \"after\": len(kept)},\n            )\n        )",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 5,
+        "fire_scenario_ids": [
+          "RT016",
+          "SM011",
+          "SM013",
+          "SM014",
+          "SM015"
+        ]
+      },
+      {
+        "name": "ce_bypass_promotion_guard",
+        "selection_trace_decision": "ce_bypass_promotion_guard",
+        "flag": {
+          "flag_short": "CE",
+          "flag_env": "BTRACE_CE_BYPASS_PROMOTION_GUARD",
+          "value_in_run_index_flags": true,
+          "value_in_env_flags": "1"
+        },
+        "condition": "sole remaining root and bypass_sole_root_block(...)=='abstain'",
+        "effect": "Abstains: primary=UNKNOWN",
+        "definition_quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "1239-1282",
+          "text": "def bypass_sole_root_block(\n    cause: \"DiagnosedCause\",\n    *,\n    faulted_world: Optional[Mapping[str, Any]] = None,\n    clean_world: Optional[Mapping[str, Any]] = None,\n) -> Optional[str]:\n    \"\"\"CE: sole-root whose only confirm is bypass-class / producer-less \u2192 abstain.\n\n    Applies only to replay-confirmed sole roots (the confirmation itself is the\n    bypass). Symbolic / unresolved sole roots are untouched.\n\n    When a clean initial world is available, abstain only if it equals the\n    faulted initial world (tree-fault bypass via state force). When worlds\n    differ, the state force may be a true initial-state remedy \u2014 do not block.\n    When clean_world is unavailable, do not abstain (safe default: avoid\n    demoting true wrong-initial-hold diagnoses on suites without a clean world).\n    \"\"\"\n    from btrace.shared.feature_flags import ce_bypass_promotion_guard_enabled\n\n    if not ce_bypass_promotion_guard_enabled():\n        return None\n    if cause.validation_class != VALCLASS_REPLAY:\n        return None\n    if cause.replay_status != VAL_CONFIRMS:\n        return None\n    bypass = _is_bypass_class_cause(cause)\n    producer_less = _is_producer_less_cause(cause)\n    if not (bypass or producer_less):\n        return None\n    # Gate on clean\u2194faulted equality when both worlds are known.\n    if clean_world is None:\n        return None\n    faulted = faulted_world if faulted_world is not None else {}\n    try:\n        import json\n\n        same = json.dumps(dict(clean_world), sort_keys=True, default=str) == json.dumps(\n            dict(faulted), sort_keys=True, default=str\n        )\n    except Exception:\n        return None\n    if not same:\n        return None\n    return \"abstain\"",
+          "verified_byte_exact_slice": true
+        },
+        "sole_root_quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "2213-2233",
+          "text": "        elif len(root_candidates) == 1 and symbolic_promotion_block(root_candidates[0], []) is None:\n            if bypass_sole_root_block(root_candidates[0], **_ce_worlds) == \"abstain\":\n                primary_key = PRIMARY_UNKNOWN\n                primary_display = PRIMARY_UNKNOWN\n                out.validation_class = VALCLASS_UNRESOLVED\n                out.cause_type = TYPE_UNKNOWN\n                blocked = root_candidates[0]\n                trace.append(\n                    SelectionTraceEntry(\n                        PRIMARY_UNKNOWN,\n                        \"ce_bypass_promotion_guard\",\n                        \"sole-root confirmation is bypass-class or producer-less; not promoted\",\n                        {\n                            \"blocked\": blocked.cause_id,\n                            \"validation_class\": blocked.validation_class,\n                            \"intervention_kind\": _intervention_kind_of(blocked),\n                            \"bypass_class\": _is_bypass_class_cause(blocked),\n                            \"producer_less\": _is_producer_less_cause(blocked),\n                        },\n                    )\n                )",
+          "verified_byte_exact_slice": true
+        },
+        "multi_path_quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "2420-2441",
+          "text": "            if len(narrowed) == 1:\n                if bypass_sole_root_block(narrowed[0], **_ce_worlds) == \"abstain\":\n                    blocked = narrowed[0]\n                    narrowed = []\n                    primary_key = PRIMARY_UNKNOWN\n                    primary_display = PRIMARY_UNKNOWN\n                    out.validation_class = VALCLASS_UNRESOLVED\n                    out.cause_type = TYPE_UNKNOWN\n                    trace.append(\n                        SelectionTraceEntry(\n                            PRIMARY_UNKNOWN,\n                            \"ce_bypass_promotion_guard\",\n                            \"sole-root confirmation is bypass-class or producer-less; not promoted\",\n                            {\n                                \"blocked\": blocked.cause_id,\n                                \"validation_class\": blocked.validation_class,\n                                \"intervention_kind\": _intervention_kind_of(blocked),\n                                \"bypass_class\": _is_bypass_class_cause(blocked),\n                                \"producer_less\": _is_producer_less_cause(blocked),\n                            },\n                        )\n                    )",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 0,
+        "fire_scenario_ids": []
+      },
+      {
+        "name": "h1_symbolic_promotion_guard",
+        "selection_trace_decision": "h1_symbolic_promotion_guard",
+        "flag": {
+          "flag_short": "H1",
+          "flag_env": "BTRACE_H1_SYMBOLIC_PROMOTION_GUARD",
+          "value_in_run_index_flags": true,
+          "value_in_env_flags": "1"
+        },
+        "condition": "h1_enabled() and sole/narrowed root is replay-inconclusive symbolic (validation_class SYMBOLIC or MULTI)",
+        "effect": "abstain \u2192 UNKNOWN if sole; or restore all as co-roots if peers exist",
+        "definition_quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "1110-1133",
+          "text": "def symbolic_promotion_block(\n    cause: \"DiagnosedCause\",\n    peers: Sequence[\"DiagnosedCause\"],\n) -> Optional[str]:\n    \"\"\"H1: replay-inconclusive symbolic candidates cannot be the sole root.\n\n    Returns ``\"abstain\"`` when this is the only candidate, ``\"co_roots\"`` when\n    peers remain, and ``None`` when the candidate may be the sole root.\n    \"\"\"\n    from btrace.shared.feature_flags import h1_enabled\n\n    if not h1_enabled():\n        return None\n    outcome = str((cause.metadata or {}).get(\"replay_outcome\") or \"\").upper()\n    replay_inconclusive = (\n        cause.replay_status == VAL_INCONCLUSIVE\n        or cause.execution_validation == EXEC_INCONCLUSIVE\n        or outcome == \"TIMEOUT\"\n    )\n    if not replay_inconclusive:\n        return None\n    if cause.validation_class not in {VALCLASS_SYMBOLIC, VALCLASS_MULTI}:\n        return None\n    return \"co_roots\" if peers else \"abstain\"",
+          "verified_byte_exact_slice": true
+        },
+        "sole_root_quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "2252-2268",
+          "text": "        elif len(root_candidates) == 1:\n            primary_key = PRIMARY_UNKNOWN\n            primary_display = PRIMARY_UNKNOWN\n            out.validation_class = VALCLASS_UNRESOLVED\n            out.cause_type = TYPE_UNKNOWN\n            trace.append(\n                SelectionTraceEntry(\n                    PRIMARY_UNKNOWN,\n                    \"h1_symbolic_promotion_guard\",\n                    \"replay-inconclusive symbolic candidate cannot be the sole root\",\n                    {\n                        \"blocked\": root_candidates[0].cause_id,\n                        \"replay_status\": root_candidates[0].replay_status,\n                        \"validation_class\": root_candidates[0].validation_class,\n                    },\n                )\n            )",
+          "verified_byte_exact_slice": true
+        },
+        "multi_path_quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "2391-2418",
+          "text": "            h1_block = None\n            if len(narrowed) == 1:\n                peers = [c for c in root_candidates if c.cause_id != narrowed[0].cause_id]\n                h1_block = symbolic_promotion_block(narrowed[0], peers)\n                if h1_block == \"co_roots\":\n                    blocked_id = narrowed[0].cause_id\n                    narrowed = list(root_candidates)\n                    trace.append(\n                        SelectionTraceEntry(\n                            PRIMARY_MULTIPLE,\n                            \"h1_symbolic_promotion_guard\",\n                            \"replay-inconclusive symbolic candidate stays a co-root\",\n                            {\"blocked\": blocked_id},\n                        )\n                    )\n                elif h1_block == \"abstain\":\n                    narrowed = []\n                    primary_key = PRIMARY_UNKNOWN\n                    primary_display = PRIMARY_UNKNOWN\n                    out.validation_class = VALCLASS_UNRESOLVED\n                    out.cause_type = TYPE_UNKNOWN\n                    trace.append(\n                        SelectionTraceEntry(\n                            PRIMARY_UNKNOWN,\n                            \"h1_symbolic_promotion_guard\",\n                            \"replay-inconclusive symbolic candidate cannot be the sole root\",\n                            {},\n                        )",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 0,
+        "fire_scenario_ids": []
+      },
+      {
+        "name": "a7_validation_strength",
+        "selection_trace_decision": "a7_validation_strength",
+        "flag": {
+          "flag_short": "A7",
+          "flag_env": "BTRACE_A7_VALIDATION_STRENGTH",
+          "value_in_run_index_flags": true,
+          "value_in_env_flags": "1"
+        },
+        "condition": "\u22652 root_candidates and a7_enabled() and validation_class tiers differ",
+        "effect": "Drops weaker validation_class tiers; may leave one or several",
+        "quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "463-505",
+          "text": "def _a7_validation_strength_precedence(\n    root_candidates: List[\"DiagnosedCause\"],\n) -> Tuple[List[\"DiagnosedCause\"], Optional[Dict[str, Any]]]:\n    \"\"\"When validation_class differs, keep only the strongest tier (no MULTIPLE dilution).\n\n    Strength ladder (high \u2192 low):\n      EXECUTABLE_REPLAY_CONFIRMED\n      > STRUCTURAL_COUNTERFACTUAL_VALIDATED\n      > SYMBOLIC_CAUSAL_VALIDATED\n      > MULTI_STEP_SYMBOLIC_VALIDATED\n      > UNRESOLVED\n\n    If several candidates share the top tier, all are retained (A6 may still break ties).\n    \"\"\"\n    from btrace.shared.feature_flags import a7_enabled\n\n    if not a7_enabled() or len(root_candidates) < 2:\n        return root_candidates, None\n    classes = {c.validation_class for c in root_candidates}\n    if len(classes) <= 1:\n        return root_candidates, None\n    strength = {\n        VALCLASS_REPLAY: 4,\n        VALCLASS_STRUCTURAL: 3,\n        VALCLASS_SYMBOLIC: 2,\n        VALCLASS_MULTI: 1,\n        VALCLASS_UNRESOLVED: 0,\n    }\n    best = max(strength.get(c.validation_class, 0) for c in root_candidates)\n    winners = [c for c in root_candidates if strength.get(c.validation_class, 0) == best]\n    if len(winners) == len(root_candidates):\n        return root_candidates, None\n    return winners, {\n        \"a7_applied\": True,\n        \"reason\": \"prefer_stronger_validation_class\",\n        \"best_strength\": best,\n        \"best_classes\": sorted({c.validation_class for c in winners}),\n        \"dropped\": [\n            {\"cause_id\": c.cause_id, \"validation_class\": c.validation_class}\n            for c in root_candidates\n            if c not in winners\n        ],\n        \"retained\": [c.cause_id for c in winners],",
+          "verified_byte_exact_slice": true
+        },
+        "call_site_quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "2270-2280",
+          "text": "            # A7 first: drop weaker validation_class tiers when classes differ.\n            after_a7, a7_meta = _a7_validation_strength_precedence(root_candidates)\n            if a7_meta is not None:\n                trace.append(\n                    SelectionTraceEntry(\n                        after_a7[0].cause_id if len(after_a7) == 1 else PRIMARY_MULTIPLE,\n                        \"a7_validation_strength\",\n                        a7_meta.get(\"reason\") or \"a7\",\n                        a7_meta,\n                    )\n                )",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 12,
+        "fire_scenario_ids": [
+          "DM006",
+          "DM007",
+          "DM008",
+          "DM009",
+          "DM010",
+          "ST005",
+          "ST006",
+          "ST007",
+          "ST017",
+          "ST018",
+          "ST019",
+          "ST020"
+        ]
+      },
+      {
+        "name": "a6_specificity_tiebreak",
+        "selection_trace_decision": "a6_specificity_tiebreak",
+        "flag": {
+          "flag_short": "A6",
+          "flag_env": "BTRACE_A6_SPECIFICITY_TIEBREAK",
+          "value_in_run_index_flags": true,
+          "value_in_env_flags": "1"
+        },
+        "condition": "\u22652 remaining after A7; a6_enabled(); same evidence method/class; L3 off or same subject kind (else recorded with deferred_to_l3)",
+        "effect": "Prefers higher subject_specificity; may defer to L3 when cross-kind (trace still records a6)",
+        "quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "516-567",
+          "text": "def _a6_specificity_tiebreak(\n    root_candidates: List[\"DiagnosedCause\"],\n) -> Tuple[List[\"DiagnosedCause\"], Optional[Dict[str, Any]]]:\n    \"\"\"If all co-roots share evidence method + validation_class, prefer more specific subject.\n\n    \"Tied\" means identical ``validation_method`` and ``validation_class`` (symbolic /\n    evidence channel available on DiagnosedCause). Replay status is *not* required to\n    match. Returns (possibly singleton) candidates and optional trace details.\n\n    Under L2 (``BTRACE_L2_A6_SAME_SUBJECT_KIND``), A6 also requires every co-root\n    subject to share one kind \u2014 all ``tree_node`` or all ``world_predicate``. Mixed\n    or unknown kinds leave the co-roots untouched.\n    \"\"\"\n    from btrace.shared.feature_flags import a6_enabled, l2_enabled\n\n    if not a6_enabled() or len(root_candidates) < 2:\n        return root_candidates, None\n    methods = {c.validation_method for c in root_candidates}\n    classes = {c.validation_class for c in root_candidates}\n    if len(methods) != 1 or len(classes) != 1:\n        return root_candidates, None\n    if l2_enabled():\n        kinds = {subject_kind(c) for c in root_candidates}\n        kind_map = {c.cause_id: subject_kind(c) for c in root_candidates}\n        if kinds != {\"tree_node\"} and kinds != {\"world_predicate\"}:\n            return root_candidates, {\n                \"a6_applied\": False,\n                \"reason\": \"different_subject_kinds\",\n                \"subject_kinds\": kind_map,\n                \"definition\": (\n                    \"L2: A6 fires only when every co-root subject is tree_node \"\n                    \"or every co-root subject is world_predicate\"\n                ),\n            }\n    ranked = sorted(root_candidates, key=subject_specificity, reverse=True)\n    top_arity = subject_specificity(ranked[0])[0]\n    # Unique winner only when bound-argument arity is strictly greater; equal arity\n    # (even with longer display strings) keeps MULTIPLE.\n    winners = [c for c in ranked if subject_specificity(c)[0] == top_arity]\n    if len(winners) != 1:\n        return root_candidates, {\n            \"a6_applied\": False,\n            \"reason\": \"specificity_still_tied\",\n            \"scores\": {c.cause_id: list(subject_specificity(c)) for c in root_candidates},\n        }\n    meta = {\n        \"a6_applied\": True,\n        \"reason\": \"prefer_more_fully_qualified_subject\",\n        \"evidence_method\": next(iter(methods)),\n        \"validation_class\": next(iter(classes)),\n        \"winner\": winners[0].cause_id,\n        \"scores\": {c.cause_id: list(subject_specificity(c)) for c in root_candidates},",
+          "verified_byte_exact_slice": true
+        },
+        "call_site_quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "2281-2316",
+          "text": "            # A6 next: among remaining evidence-tied co-roots, prefer specificity.\n            # L3: on cross-kind ties, replace A6 arity with explanatory precedence.\n            from btrace.shared.feature_flags import (\n                l3_enabled as _l3_on,\n                l3s_enabled as _l3s_on,\n            )\n\n            l3_meta = None\n            l3s_meta = None\n            if _l3_on() and len(after_a7) >= 2:\n                kinds = {subject_kind(c) for c in after_a7}\n                same_kind = kinds == {\"tree_node\"} or kinds == {\"world_predicate\"}\n                if same_kind:\n                    narrowed, a6_meta = _a6_specificity_tiebreak(after_a7)\n                else:\n                    a6_meta = {\n                        \"a6_applied\": False,\n                        \"reason\": \"deferred_to_l3_cross_kind\",\n                        \"subject_kinds\": {c.cause_id: subject_kind(c) for c in after_a7},\n                    }\n                    narrowed, l3_meta = _l3_cross_kind_precedence(\n                        after_a7,\n                        hypotheses=hypotheses,\n                        contracts=contracts,\n                    )\n            else:\n                narrowed, a6_meta = _a6_specificity_tiebreak(after_a7)\n            if a6_meta is not None:\n                trace.append(\n                    SelectionTraceEntry(\n                        narrowed[0].cause_id if len(narrowed) == 1 else PRIMARY_MULTIPLE,\n                        \"a6_specificity_tiebreak\",\n                        a6_meta.get(\"reason\") or \"a6\",\n                        a6_meta,\n                    )\n                )",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 22,
+        "fire_scenario_ids": [
+          "DP007",
+          "RT009",
+          "RT010",
+          "RT011",
+          "RT012",
+          "RT013",
+          "RT014",
+          "RT015",
+          "RT016",
+          "SM001",
+          "SM002",
+          "SM003",
+          "SM004",
+          "SM005",
+          "SM016",
+          "SM017",
+          "SM018",
+          "SM019",
+          "SM020",
+          "ST005",
+          "ST007",
+          "ST008"
+        ]
+      },
+      {
+        "name": "l3_cross_kind_precedence",
+        "selection_trace_decision": "l3_cross_kind_precedence",
+        "flag": {
+          "flag_short": "L3",
+          "flag_env": "BTRACE_L3_CROSS_KIND_PRECEDENCE",
+          "value_in_run_index_flags": true,
+          "value_in_env_flags": "1"
+        },
+        "condition": "l3_enabled(), \u22652 after A7, mixed subject kinds (tree_node vs world_predicate)",
+        "effect": "Replaces A6 arity with explanatory cross-kind precedence",
+        "quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "847-861",
+          "text": "def _l3_cross_kind_precedence(\n    root_candidates: List[\"DiagnosedCause\"],\n    *,\n    hypotheses: Any = None,\n    contracts: Optional[Sequence[Any]] = None,\n) -> Tuple[List[\"DiagnosedCause\"], Optional[Dict[str, Any]]]:\n    \"\"\"Prefer X when X's blamed action contract-falsifies the predicate Y names.\n\n    Same validation_method/class assumed (caller runs this instead of A6 arity on\n    cross-kind ties). No explanatory edge in either direction \u2192 keep MULTIPLE.\n    \"\"\"\n    from btrace.shared.feature_flags import l3_enabled\n\n    if not l3_enabled() or len(root_candidates) < 2:\n        return root_candidates, None",
+          "verified_byte_exact_slice": true
+        },
+        "call_site_quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "2290-2325",
+          "text": "            if _l3_on() and len(after_a7) >= 2:\n                kinds = {subject_kind(c) for c in after_a7}\n                same_kind = kinds == {\"tree_node\"} or kinds == {\"world_predicate\"}\n                if same_kind:\n                    narrowed, a6_meta = _a6_specificity_tiebreak(after_a7)\n                else:\n                    a6_meta = {\n                        \"a6_applied\": False,\n                        \"reason\": \"deferred_to_l3_cross_kind\",\n                        \"subject_kinds\": {c.cause_id: subject_kind(c) for c in after_a7},\n                    }\n                    narrowed, l3_meta = _l3_cross_kind_precedence(\n                        after_a7,\n                        hypotheses=hypotheses,\n                        contracts=contracts,\n                    )\n            else:\n                narrowed, a6_meta = _a6_specificity_tiebreak(after_a7)\n            if a6_meta is not None:\n                trace.append(\n                    SelectionTraceEntry(\n                        narrowed[0].cause_id if len(narrowed) == 1 else PRIMARY_MULTIPLE,\n                        \"a6_specificity_tiebreak\",\n                        a6_meta.get(\"reason\") or \"a6\",\n                        a6_meta,\n                    )\n                )\n            if l3_meta is not None:\n                trace.append(\n                    SelectionTraceEntry(\n                        narrowed[0].cause_id if len(narrowed) == 1 else PRIMARY_MULTIPLE,\n                        \"l3_cross_kind_precedence\",\n                        l3_meta.get(\"reason\") or \"l3\",\n                        l3_meta,\n                    )\n                )",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 15,
+        "fire_scenario_ids": [
+          "DP007",
+          "RT009",
+          "RT010",
+          "RT011",
+          "RT012",
+          "RT013",
+          "RT014",
+          "RT015",
+          "SM016",
+          "SM017",
+          "SM018",
+          "SM019",
+          "SM020",
+          "ST005",
+          "ST007"
+        ]
+      },
+      {
+        "name": "l3s_same_kind_structural_precedence",
+        "selection_trace_decision": "l3s_same_kind_structural_precedence",
+        "flag": {
+          "flag_short": "L3S",
+          "flag_env": "BTRACE_L3S_SAME_KIND_STRUCTURAL_EXPLANATION",
+          "value_in_run_index_flags": true,
+          "value_in_env_flags": "1"
+        },
+        "condition": "l3s_enabled() and \u22652 still tied after A6/L3",
+        "effect": "Prefers co-root whose recorded structure accounts for the other",
+        "quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "1001-1017",
+          "text": "def _l3s_same_kind_structural_precedence(\n    root_candidates: List[\"DiagnosedCause\"],\n    *,\n    hypotheses: Any = None,\n    contracts: Optional[Sequence[Any]] = None,\n) -> Tuple[List[\"DiagnosedCause\"], Optional[Dict[str, Any]]]:\n    \"\"\"Prefer the co-root whose recorded structure accounts for the other.\n\n    Forward: ORDERING accounts for a MISPLACEMENT's position. Reverse, only\n    when S3 is on: the MISPLACEMENT's reparent accounts for the ORDERING pair.\n    Both edges are derived from recorded paths and requirement evidence, not\n    from a type table.\n    \"\"\"\n    from btrace.shared.feature_flags import l3s_enabled, s3_enabled\n\n    if not l3s_enabled() or len(root_candidates) < 2:\n        return root_candidates, None",
+          "verified_byte_exact_slice": true
+        },
+        "call_site_quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "2326-2341",
+          "text": "            # L3S: same-kind structural explanatory preference after A6 still tied.\n            if _l3s_on() and len(narrowed) >= 2:\n                narrowed, l3s_meta = _l3s_same_kind_structural_precedence(\n                    narrowed,\n                    hypotheses=hypotheses,\n                    contracts=contracts,\n                )\n                if l3s_meta is not None:\n                    trace.append(\n                        SelectionTraceEntry(\n                            narrowed[0].cause_id if len(narrowed) == 1 else PRIMARY_MULTIPLE,\n                            \"l3s_same_kind_structural_precedence\",\n                            l3s_meta.get(\"reason\") or \"l3s\",\n                            l3s_meta,\n                        )\n                    )",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 17,
+        "fire_scenario_ids": [
+          "DP007",
+          "RT009",
+          "RT010",
+          "RT011",
+          "RT012",
+          "RT013",
+          "RT014",
+          "RT015",
+          "RT016",
+          "SM001",
+          "SM002",
+          "SM003",
+          "SM004",
+          "SM005",
+          "ST005",
+          "ST007",
+          "ST008"
+        ]
+      },
+      {
+        "name": "f1_binding_consensus",
+        "selection_trace_decision": "f1_binding_consensus",
+        "flag": {
+          "flag_short": "F1",
+          "flag_env": "BTRACE_F1_BINDING_CONSENSUS",
+          "value_in_run_index_flags": true,
+          "value_in_env_flags": "1"
+        },
+        "condition": "f1_enabled() and len(narrowed)>1",
+        "effect": "apply_binding_consensus may reduce PARAMETER co-roots",
+        "quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "2342-2364",
+          "text": "            from btrace.shared.feature_flags import f1_enabled as _f1_on\n\n            f1_meta = None\n            if _f1_on() and len(narrowed) > 1:\n                from btrace.shared.binding_consensus import apply_binding_consensus\n\n                narrowed, f1_meta = apply_binding_consensus(\n                    narrowed,\n                    hypotheses=hypotheses,\n                    structure_map=structure_map,\n                    entries=entries,\n                    contracts=contracts,\n                    initial_state=initial_state,\n                )\n                if f1_meta is not None:\n                    trace.append(\n                        SelectionTraceEntry(\n                            narrowed[0].cause_id if len(narrowed) == 1 else PRIMARY_MULTIPLE,\n                            \"f1_binding_consensus\",\n                            \"F1 binding consensus on producer/consumer PARAMETER co-roots\",\n                            f1_meta,\n                        )\n                    )",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 0,
+        "fire_scenario_ids": []
+      },
+      {
+        "name": "h3_check_preserving",
+        "selection_trace_decision": "h3_check_preserving",
+        "flag": {
+          "flag_short": "H3",
+          "flag_env": "BTRACE_H3_CHECK_PRESERVING",
+          "value_in_run_index_flags": true,
+          "value_in_env_flags": "1"
+        },
+        "related_flag": {
+          "flag_short": "T1H",
+          "flag_env": "BTRACE_T1H_REBIND_OVER_REMOVE",
+          "value_in_run_index_flags": true,
+          "value_in_env_flags": "1"
+        },
+        "condition": "h3_enabled() and len(narrowed)>1; with T1H uses type/node_id matching",
+        "effect": "Prefers check-preserving/corrective fix over REMOVE_NODE on same node",
+        "quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "1408-1425",
+          "text": "def check_preserving_preference(\n    causes: Sequence[\"DiagnosedCause\"],\n    hypotheses: Any = None,\n) -> Tuple[List[\"DiagnosedCause\"], Optional[Dict[str, Any]]]:\n    \"\"\"H3: prefer a check-preserving fix over REMOVE_NODE on the same node.\n\n    Default: guard-polarity display over a ``NodePresence`` display that names\n    the same guard. With ``BTRACE_T1H_REBIND_OVER_REMOVE``, matching uses\n    hypothesis type and target ``node_id`` instead. A precondition-binding\n    ``REBIND_PARAMETER`` is corrective, as is ``GUARD_POLARITY_CANDIDATE``.\n    \"\"\"\n    from btrace.shared.feature_flags import h3_enabled, t1h_enabled\n\n    if not h3_enabled() or len(causes) < 2:\n        return list(causes), None\n    if t1h_enabled() and hypotheses is not None:\n        return _type_node_check_preserving(causes, hypotheses)\n    return _display_check_preserving(causes)",
+          "verified_byte_exact_slice": true
+        },
+        "call_site_quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "2365-2376",
+          "text": "            h3_meta = None\n            if len(narrowed) > 1:\n                narrowed, h3_meta = check_preserving_preference(narrowed, hypotheses)\n                if h3_meta is not None:\n                    trace.append(\n                        SelectionTraceEntry(\n                            narrowed[0].cause_id if len(narrowed) == 1 else PRIMARY_MULTIPLE,\n                            \"h3_check_preserving\",\n                            h3_meta.get(\"reason\") or \"h3\",\n                            h3_meta,\n                        )\n                    )",
+          "verified_byte_exact_slice": true
+        },
+        "t1h_helper_quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "1368-1405",
+          "text": "    causes: Sequence[\"DiagnosedCause\"],\n    hypotheses: Any,\n) -> Tuple[List[\"DiagnosedCause\"], Optional[Dict[str, Any]]]:\n    \"\"\"T1H: corrective hypothesis over REMOVE_NODE on the same node id.\"\"\"\n    indexed = [(c, _hypothesis_for_cause(c, hypotheses)) for c in causes]\n    corrective = [(c, h) for c, h in indexed if _is_corrective_cause(c, h)]\n    removes = [(c, h) for c, h in indexed if _is_remove_node_cause(c, h)]\n    drop: List[str] = []\n    pairs: List[Dict[str, str]] = []\n    for candidate, cand_hyp in corrective:\n        node = _target_node_id(cand_hyp)\n        if not node:\n            continue\n        for other, other_hyp in removes:\n            if _target_node_id(other_hyp) != node:\n                continue\n            if other.cause_id not in drop:\n                drop.append(other.cause_id)\n            pairs.append(\n                {\n                    \"corrective\": candidate.cause_id,\n                    \"corrective_type\": str(getattr(cand_hyp, \"hypothesis_type\", \"\") or \"\"),\n                    \"removed\": other.cause_id,\n                    \"removed_type\": str(getattr(other_hyp, \"hypothesis_type\", \"\") or \"\"),\n                    \"node_id\": node,\n                }\n            )\n    if not drop:\n        return list(causes), None\n    kept = [c for c in causes if c.cause_id not in drop]\n    return kept, {\n        \"h3_applied\": True,\n        \"t1h_applied\": True,\n        \"reason\": \"prefer_corrective_over_remove_same_node\",\n        \"dropped\": drop,\n        \"retained\": [c.cause_id for c in kept],\n        \"pairs\": pairs,\n    }",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 5,
+        "fire_scenario_ids": [
+          "SM001",
+          "SM002",
+          "SM003",
+          "SM004",
+          "SM005"
+        ]
+      },
+      {
+        "name": "p1_necessity_preference",
+        "selection_trace_decision": "p1_necessity_preference",
+        "flag": {
+          "flag_short": "P1",
+          "flag_env": "BTRACE_P1_NECESSITY_REPLAY",
+          "value_in_run_index_flags": false,
+          "value_in_env_flags": "absent"
+        },
+        "condition": "len(narrowed)>1 and p1_necessity_preference (P1 enabled)",
+        "effect": "May prefer necessary replay winners",
+        "quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "2377-2390",
+          "text": "            p1_meta = None\n            if len(narrowed) > 1:\n                from btrace.shared.necessity_replay import p1_necessity_preference\n\n                narrowed, p1_meta = p1_necessity_preference(narrowed)\n                if p1_meta is not None:\n                    trace.append(\n                        SelectionTraceEntry(\n                            narrowed[0].cause_id if len(narrowed) == 1 else PRIMARY_MULTIPLE,\n                            \"p1_necessity_preference\",\n                            p1_meta.get(\"reason\") or \"p1\",\n                            p1_meta,\n                        )\n                    )",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 0,
+        "fire_scenario_ids": []
+      },
+      {
+        "name": "multiple_co_roots_retention",
+        "selection_trace_decision": "primary",
+        "primary_reason": "multiple independent eligible root candidates; retained as co-roots",
+        "flag": {
+          "flag_short": "n/a",
+          "flag_env": null,
+          "value_in_run_index_flags": "n/a (default multi-root outcome when narrowing leaves \u22601)",
+          "value_in_env_flags": "n/a"
+        },
+        "condition": "After narrowing, len(narrowed)!=1 and h1_block!='abstain'",
+        "effect": "Sets primary=MULTIPLE with co_root_causes",
+        "quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "2480-2503",
+          "text": "            elif h1_block != \"abstain\":\n                co_roots = list(narrowed)\n                primary_key = PRIMARY_MULTIPLE\n                primary_display = PRIMARY_MULTIPLE\n                out.cause_type = TYPE_MULTIPLE\n                out.validation_class = VALCLASS_UNRESOLVED\n                classes = [c.validation_class for c in co_roots]\n                for preferred in (VALCLASS_REPLAY, VALCLASS_STRUCTURAL, VALCLASS_SYMBOLIC, VALCLASS_MULTI):\n                    if preferred in classes:\n                        out.validation_class = preferred\n                        break\n                for root in co_roots:\n                    if root.causal_position in {POS_UPSTREAM, POS_ENV_ROOT} and all(\n                        c.cause_id != root.cause_id for c in upstream\n                    ):\n                        upstream.append(root)\n                trace.append(\n                    SelectionTraceEntry(\n                        PRIMARY_MULTIPLE,\n                        \"primary\",\n                        \"multiple independent eligible root candidates; retained as co-roots\",\n                        {\"co_root_ids\": [c.cause_id for c in co_roots]},\n                    )\n                )",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 11,
+        "fire_scenario_ids": [
+          "DP007",
+          "RT009",
+          "RT010",
+          "RT011",
+          "RT012",
+          "RT013",
+          "RT014",
+          "RT015",
+          "RT016",
+          "ST005",
+          "ST007"
+        ]
+      },
+      {
+        "name": "no_eligible_root_unknown",
+        "selection_trace_decision": "primary",
+        "primary_reason": "no eligible validated root candidate",
+        "flag": {
+          "flag_short": "n/a",
+          "flag_env": null,
+          "value_in_run_index_flags": "n/a",
+          "value_in_env_flags": "n/a"
+        },
+        "condition": "root_candidates empty after prior filters (and not contradicted-only path)",
+        "effect": "primary=UNKNOWN",
+        "quote": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+          "lines": "2161-2187",
+          "text": "        if not root_candidates:\n            if contradicted and not logical:\n                primary_key = PRIMARY_NO_REPLAY_ROOT\n                primary_display = PRIMARY_NO_REPLAY_ROOT\n                out.validation_class = VALCLASS_UNRESOLVED\n                out.cause_type = TYPE_UNKNOWN\n                trace.append(\n                    SelectionTraceEntry(\n                        PRIMARY_NO_REPLAY_ROOT,\n                        \"primary\",\n                        \"no remaining validated eligible root; contradicted symbolic causes retained separately\",\n                        {\"replay_contradicted\": [c[\"cause_id\"] for c in contradicted]},\n                    )\n                )\n            else:\n                primary_key = PRIMARY_UNKNOWN\n                primary_display = PRIMARY_UNKNOWN\n                out.validation_class = VALCLASS_UNRESOLVED\n                out.cause_type = TYPE_UNKNOWN\n                trace.append(\n                    SelectionTraceEntry(\n                        PRIMARY_UNKNOWN,\n                        \"primary\",\n                        \"no eligible validated root candidate\",\n                        {},\n                    )\n                )",
+          "verified_byte_exact_slice": true
+        },
+        "fire_count_over_120_positives": 17,
+        "fire_scenario_ids": [
+          "DM011",
+          "DM012",
+          "DM013",
+          "DM014",
+          "DM015",
+          "RT003",
+          "RT005",
+          "RT007",
+          "RT008",
+          "RT017",
+          "RT018",
+          "RT019",
+          "SM007",
+          "SM008",
+          "SM009",
+          "SM010",
+          "ST009"
+        ]
+      }
+    ],
+    "n_rules": 18,
+    "label": "transcribed"
+  },
+  "Q2": {
+    "question": "For each Q1 rule, count of 120 positives where selection_trace decision fired",
+    "n_positives": 120,
+    "fires": [
+      {
+        "rule_name": "compensatory_repair_demotion",
+        "selection_trace_decision": "compensatory_repair_demoted",
+        "count_method": "selection_trace.decision == name (unique scenarios)",
+        "n_scenarios": 0,
+        "scenario_ids": [],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (decision present)"
+      },
+      {
+        "rule_name": "f1_protect_param_peers",
+        "selection_trace_decision": "f1_protect_param_peers",
+        "count_method": "selection_trace.decision == name (unique scenarios)",
+        "n_scenarios": 0,
+        "scenario_ids": [],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (decision present)"
+      },
+      {
+        "rule_name": "latent_fault_filter",
+        "selection_trace_decision": "latent_fault",
+        "count_method": "selection_trace.decision == name (unique scenarios)",
+        "n_scenarios": 0,
+        "scenario_ids": [],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (decision present)"
+      },
+      {
+        "rule_name": "q1_supersedes_state_requirement",
+        "selection_trace_decision": "q1_supersedes_state_requirement",
+        "count_method": "selection_trace.decision == name (unique scenarios)",
+        "n_scenarios": 13,
+        "scenario_ids": [
+          "DP008",
+          "DP011",
+          "DP014",
+          "IS001",
+          "IS002",
+          "IS003",
+          "IS004",
+          "IS005",
+          "IS006",
+          "IS007",
+          "IS008",
+          "IS009",
+          "IS010"
+        ],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (decision present)"
+      },
+      {
+        "rule_name": "q1_deferred_to_missing_behavior_root",
+        "selection_trace_decision": "q1_deferred_to_missing_behavior_root",
+        "count_method": "selection_trace.decision == name (unique scenarios)",
+        "n_scenarios": 4,
+        "scenario_ids": [
+          "DP009",
+          "DP010",
+          "DP012",
+          "DP013"
+        ],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (decision present)"
+      },
+      {
+        "rule_name": "q1_wrong_initial_co_roots",
+        "selection_trace_decision": "q1_wrong_initial_co_roots",
+        "count_method": "selection_trace.decision == name (unique scenarios)",
+        "n_scenarios": 6,
+        "scenario_ids": [
+          "DP008",
+          "DP011",
+          "DP014",
+          "IS001",
+          "IS007",
+          "IS008"
+        ],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (decision present)"
+      },
+      {
+        "rule_name": "identical_proposition_collapse",
+        "selection_trace_decision": "identical_proposition_collapse",
+        "count_method": "selection_trace.decision == name (unique scenarios)",
+        "n_scenarios": 5,
+        "scenario_ids": [
+          "RT016",
+          "SM011",
+          "SM013",
+          "SM014",
+          "SM015"
+        ],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (decision present)"
+      },
+      {
+        "rule_name": "ce_bypass_promotion_guard",
+        "selection_trace_decision": "ce_bypass_promotion_guard",
+        "count_method": "selection_trace.decision == name (unique scenarios)",
+        "n_scenarios": 0,
+        "scenario_ids": [],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (decision present)"
+      },
+      {
+        "rule_name": "h1_symbolic_promotion_guard",
+        "selection_trace_decision": "h1_symbolic_promotion_guard",
+        "count_method": "selection_trace.decision == name (unique scenarios)",
+        "n_scenarios": 0,
+        "scenario_ids": [],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (decision present)"
+      },
+      {
+        "rule_name": "a7_validation_strength",
+        "selection_trace_decision": "a7_validation_strength",
+        "count_method": "selection_trace.decision == name (unique scenarios)",
+        "n_scenarios": 12,
+        "scenario_ids": [
+          "DM006",
+          "DM007",
+          "DM008",
+          "DM009",
+          "DM010",
+          "ST005",
+          "ST006",
+          "ST007",
+          "ST017",
+          "ST018",
+          "ST019",
+          "ST020"
+        ],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (decision present)"
+      },
+      {
+        "rule_name": "a6_specificity_tiebreak",
+        "selection_trace_decision": "a6_specificity_tiebreak",
+        "count_method": "selection_trace.decision == name (unique scenarios)",
+        "n_scenarios": 22,
+        "scenario_ids": [
+          "DP007",
+          "RT009",
+          "RT010",
+          "RT011",
+          "RT012",
+          "RT013",
+          "RT014",
+          "RT015",
+          "RT016",
+          "SM001",
+          "SM002",
+          "SM003",
+          "SM004",
+          "SM005",
+          "SM016",
+          "SM017",
+          "SM018",
+          "SM019",
+          "SM020",
+          "ST005",
+          "ST007",
+          "ST008"
+        ],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (decision present)"
+      },
+      {
+        "rule_name": "l3_cross_kind_precedence",
+        "selection_trace_decision": "l3_cross_kind_precedence",
+        "count_method": "selection_trace.decision == name (unique scenarios)",
+        "n_scenarios": 15,
+        "scenario_ids": [
+          "DP007",
+          "RT009",
+          "RT010",
+          "RT011",
+          "RT012",
+          "RT013",
+          "RT014",
+          "RT015",
+          "SM016",
+          "SM017",
+          "SM018",
+          "SM019",
+          "SM020",
+          "ST005",
+          "ST007"
+        ],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (decision present)"
+      },
+      {
+        "rule_name": "l3s_same_kind_structural_precedence",
+        "selection_trace_decision": "l3s_same_kind_structural_precedence",
+        "count_method": "selection_trace.decision == name (unique scenarios)",
+        "n_scenarios": 17,
+        "scenario_ids": [
+          "DP007",
+          "RT009",
+          "RT010",
+          "RT011",
+          "RT012",
+          "RT013",
+          "RT014",
+          "RT015",
+          "RT016",
+          "SM001",
+          "SM002",
+          "SM003",
+          "SM004",
+          "SM005",
+          "ST005",
+          "ST007",
+          "ST008"
+        ],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (decision present)"
+      },
+      {
+        "rule_name": "f1_binding_consensus",
+        "selection_trace_decision": "f1_binding_consensus",
+        "count_method": "selection_trace.decision == name (unique scenarios)",
+        "n_scenarios": 0,
+        "scenario_ids": [],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (decision present)"
+      },
+      {
+        "rule_name": "h3_check_preserving",
+        "selection_trace_decision": "h3_check_preserving",
+        "count_method": "selection_trace.decision == name (unique scenarios)",
+        "n_scenarios": 5,
+        "scenario_ids": [
+          "SM001",
+          "SM002",
+          "SM003",
+          "SM004",
+          "SM005"
+        ],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (decision present)"
+      },
+      {
+        "rule_name": "p1_necessity_preference",
+        "selection_trace_decision": "p1_necessity_preference",
+        "count_method": "selection_trace.decision == name (unique scenarios)",
+        "n_scenarios": 0,
+        "scenario_ids": [],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (decision present)"
+      },
+      {
+        "rule_name": "multiple_co_roots_retention",
+        "selection_trace_decision": "primary",
+        "count_method": "primary_reason_exact_match",
+        "matched_reason": "multiple independent eligible root candidates; retained as co-roots",
+        "n_scenarios": 11,
+        "scenario_ids": [
+          "DP007",
+          "RT009",
+          "RT010",
+          "RT011",
+          "RT012",
+          "RT013",
+          "RT014",
+          "RT015",
+          "RT016",
+          "ST005",
+          "ST007"
+        ],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (primary reason match)"
+      },
+      {
+        "rule_name": "no_eligible_root_unknown",
+        "selection_trace_decision": "primary",
+        "count_method": "primary_reason_exact_match",
+        "matched_reason": "no eligible validated root candidate",
+        "n_scenarios": 17,
+        "scenario_ids": [
+          "DM011",
+          "DM012",
+          "DM013",
+          "DM014",
+          "DM015",
+          "RT003",
+          "RT005",
+          "RT007",
+          "RT008",
+          "RT017",
+          "RT018",
+          "RT019",
+          "SM007",
+          "SM008",
+          "SM009",
+          "SM010",
+          "ST009"
+        ],
+        "label": "computed",
+        "unit": "scenarios among 120 positives",
+        "rows": "scenarios",
+        "columns": "rule fire (primary reason match)"
+      }
+    ],
+    "label": "computed",
+    "unit": "scenarios",
+    "rows": "item-1 rules",
+    "columns": "n_scenarios + scenario_ids",
+    "source_glob": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/*/step16_final_causal_diagnosis.json"
+  },
+  "Q3": {
+    "question": "Over 120 positives, how final output was decided (a)\u2013(e), cross-tab by strict verdict",
+    "classification_method": "From each positive's step16 selection_trace: n_root_candidate = count of decision==root_candidate; item-1 fires = decisions in NARROWING_DECISIONS; final primary entry cause_id/reason. (a) n_root==1, no reducing item-1 decision, primary is a single cause. (b) ended SINGLE and (primary reason contains 'after A7|A6|L3|F1|H3|P1' OR n_root>=2 with a reducing item-1 decision). (c) primary MULTIPLE / co-roots / Q1 locked co-roots. (d) primary UNKNOWN with empty roots / 'no eligible validated root candidate'. (e) other (e.g. H1/CE abstain); none in this run.",
+    "counts": {
+      "a": 50,
+      "b": 36,
+      "c": 17,
+      "d": 17,
+      "e": 0
+    },
+    "cross_tab": [
+      {
+        "class": "a",
+        "description": "(a) one root candidate after ancestry, no further item-1 rule needed",
+        "n": 50,
+        "scenario_ids": [
+          "DM001",
+          "DM002",
+          "DM003",
+          "DM004",
+          "DM005",
+          "DM016",
+          "DM017",
+          "DM018",
+          "DM019",
+          "DM020",
+          "DP001",
+          "DP002",
+          "DP003",
+          "DP004",
+          "DP005",
+          "DP006",
+          "DP015",
+          "DP016",
+          "DP017",
+          "DP018",
+          "DP019",
+          "DP020",
+          "IS011",
+          "IS012",
+          "IS013",
+          "IS014",
+          "IS015",
+          "IS016",
+          "IS017",
+          "IS018",
+          "IS019",
+          "IS020",
+          "RT001",
+          "RT002",
+          "RT004",
+          "RT006",
+          "RT020",
+          "SM006",
+          "SM012",
+          "ST001",
+          "ST002",
+          "ST003",
+          "ST004",
+          "ST010",
+          "ST011",
+          "ST012",
+          "ST013",
+          "ST014",
+          "ST015",
+          "ST016"
+        ],
+        "by_strict_verdict": {
+          "CORRECT": 48,
+          "WRONG": 2,
+          "UNKNOWN": 0,
+          "MULTIPLE": 0
+        }
+      },
+      {
+        "class": "b",
+        "description": "(b) several root candidates reduced to one by an item-1 rule",
+        "n": 36,
+        "scenario_ids": [
+          "DM006",
+          "DM007",
+          "DM008",
+          "DM009",
+          "DM010",
+          "DP009",
+          "DP010",
+          "DP012",
+          "DP013",
+          "IS002",
+          "IS003",
+          "IS004",
+          "IS005",
+          "IS006",
+          "IS009",
+          "IS010",
+          "SM001",
+          "SM002",
+          "SM003",
+          "SM004",
+          "SM005",
+          "SM011",
+          "SM013",
+          "SM014",
+          "SM015",
+          "SM016",
+          "SM017",
+          "SM018",
+          "SM019",
+          "SM020",
+          "ST006",
+          "ST008",
+          "ST017",
+          "ST018",
+          "ST019",
+          "ST020"
+        ],
+        "by_strict_verdict": {
+          "CORRECT": 36,
+          "WRONG": 0,
+          "UNKNOWN": 0,
+          "MULTIPLE": 0
+        }
+      },
+      {
+        "class": "c",
+        "description": "(c) several root candidates kept as MULTIPLE",
+        "n": 17,
+        "scenario_ids": [
+          "DP007",
+          "DP008",
+          "DP011",
+          "DP014",
+          "IS001",
+          "IS007",
+          "IS008",
+          "RT009",
+          "RT010",
+          "RT011",
+          "RT012",
+          "RT013",
+          "RT014",
+          "RT015",
+          "RT016",
+          "ST005",
+          "ST007"
+        ],
+        "by_strict_verdict": {
+          "CORRECT": 0,
+          "WRONG": 0,
+          "UNKNOWN": 0,
+          "MULTIPLE": 17
+        }
+      },
+      {
+        "class": "d",
+        "description": "(d) no root candidate (UNKNOWN)",
+        "n": 17,
+        "scenario_ids": [
+          "DM011",
+          "DM012",
+          "DM013",
+          "DM014",
+          "DM015",
+          "RT003",
+          "RT005",
+          "RT007",
+          "RT008",
+          "RT017",
+          "RT018",
+          "RT019",
+          "SM007",
+          "SM008",
+          "SM009",
+          "SM010",
+          "ST009"
+        ],
+        "by_strict_verdict": {
+          "CORRECT": 0,
+          "WRONG": 0,
+          "UNKNOWN": 17,
+          "MULTIPLE": 0
+        }
+      },
+      {
+        "class": "e",
+        "description": "(e) any other path",
+        "n": 0,
+        "scenario_ids": [],
+        "by_strict_verdict": {
+          "CORRECT": 0,
+          "WRONG": 0,
+          "UNKNOWN": 0,
+          "MULTIPLE": 0
+        }
+      }
+    ],
+    "path_by_scenario": {
+      "DM001": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:GUARD_POLARITY_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM001/step16_final_causal_diagnosis.json",
+          "sha256": "7d2e7bac6bace3cc42a7b5504f02e71a489dac03542e33fb9cc553fb9d7f35ab",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM002": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:GUARD_POLARITY_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM002/step16_final_causal_diagnosis.json",
+          "sha256": "c525e4a4c104a3dffb17f986cc238c40d6a42dae82caa3ad25d10130a28e338b",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM003": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:GUARD_POLARITY_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM003/step16_final_causal_diagnosis.json",
+          "sha256": "a4ad62c9e48045ca0b118fdbdf655b03694a9504918b39c913072019b326f2ff",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM004": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:GUARD_POLARITY_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM004/step16_final_causal_diagnosis.json",
+          "sha256": "91f69f0335320acd8d4b11a1aa5443c962838000188d1e3a878730f619f7f6c8",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM005": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:GUARD_POLARITY_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM005/step16_final_causal_diagnosis.json",
+          "sha256": "b6da4d9c235d5e91e1cfb7a8ecd1d771d27eec208774ab725d0d483737162dfd",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM006": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after A7 validation-strength precedence",
+        "primary_cause_id": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+        "item1_decisions_fired": [
+          "a7_validation_strength"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM006/step16_final_causal_diagnosis.json",
+          "sha256": "834bb49ce3e4bdf78d54705cc4df152331fa1b3db9fe0ac954e569c0fa57b669",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM007": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after A7 validation-strength precedence",
+        "primary_cause_id": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+        "item1_decisions_fired": [
+          "a7_validation_strength"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM007/step16_final_causal_diagnosis.json",
+          "sha256": "42420127a6375d91c152edd519809c22f17e2bd57df75019df8aa0e5155f5dbc",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM008": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after A7 validation-strength precedence",
+        "primary_cause_id": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+        "item1_decisions_fired": [
+          "a7_validation_strength"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM008/step16_final_causal_diagnosis.json",
+          "sha256": "48dabac33c4d6480ac5653f3f5694ef61a2b70eec1f551518e3f071051c0d869",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM009": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after A7 validation-strength precedence",
+        "primary_cause_id": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+        "item1_decisions_fired": [
+          "a7_validation_strength"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM009/step16_final_causal_diagnosis.json",
+          "sha256": "d398ede4aea0f133d547da0f0e769c0f09ce37bba67fc045610cb1b4018688d3",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM010": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after A7 validation-strength precedence",
+        "primary_cause_id": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+        "item1_decisions_fired": [
+          "a7_validation_strength"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM010/step16_final_causal_diagnosis.json",
+          "sha256": "8c2db3cb1fe778bd36092148469ee0a5f219a356db994cefe22cf95a2c893452",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM011": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM011/step16_final_causal_diagnosis.json",
+          "sha256": "e0d9e80dcb223271b42e977937690c3505b83c0f21fec4cbd4256b6986bd95c0",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM012": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM012/step16_final_causal_diagnosis.json",
+          "sha256": "61a73a5b102841f4e00a10b4336049fec60b81f239392aa44fac2a7f0db78448",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM013": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM013/step16_final_causal_diagnosis.json",
+          "sha256": "e0d9e80dcb223271b42e977937690c3505b83c0f21fec4cbd4256b6986bd95c0",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM014": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM014/step16_final_causal_diagnosis.json",
+          "sha256": "15b2793dcf8ffd86f34b53e76b744d1111226609ecb4a956e4f9ca3c3214711a",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM015": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM015/step16_final_causal_diagnosis.json",
+          "sha256": "206a8d893ac92fed52074fdc6144b902cb4636b3c69f310e20d05dcb2f578ba5",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM016": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H7:MEMORY_RECHECK_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM016/step16_final_causal_diagnosis.json",
+          "sha256": "c7d10232424ec6459695991ca538178a0c27b51090e319ed297cd59cc1bb99bd",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM017": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H7:MEMORY_RECHECK_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM017/step16_final_causal_diagnosis.json",
+          "sha256": "10e011c173170c452f6abb288234b389da43b415038085644541dff9f9e7304d",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM018": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H7:MEMORY_RECHECK_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM018/step16_final_causal_diagnosis.json",
+          "sha256": "cae9309753dd703aec57c4c4094d58fbce83f3b2d0f508a732a23e70b8576065",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM019": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H7:MEMORY_RECHECK_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM019/step16_final_causal_diagnosis.json",
+          "sha256": "d7a09b32af70ca6d4c2f0d50011613abf86a851a2b967dc65b8827c704f3ac0b",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DM020": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H7:MEMORY_RECHECK_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DM020/step16_final_causal_diagnosis.json",
+          "sha256": "e019be7611aeca5e4c494b0dd653d136ef67689e659ccd25f65b78db222cd080",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP001": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP001/step16_final_causal_diagnosis.json",
+          "sha256": "088da5d90d93e545c006c83899aa2e06b6377fc30a0911a25bc797e5eee40c64",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP002": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP002/step16_final_causal_diagnosis.json",
+          "sha256": "088da5d90d93e545c006c83899aa2e06b6377fc30a0911a25bc797e5eee40c64",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP003": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP003/step16_final_causal_diagnosis.json",
+          "sha256": "8236c0d32cad0716064ecb1e7a2ba6eceb6963c1bfabbab379014eff3badc9da",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP004": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP004/step16_final_causal_diagnosis.json",
+          "sha256": "8236c0d32cad0716064ecb1e7a2ba6eceb6963c1bfabbab379014eff3badc9da",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP005": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP005/step16_final_causal_diagnosis.json",
+          "sha256": "2156203c5f04b75ac2df7ed3ecffff1cb78cd87bcd4570046e0c3509da5ae086",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP006": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP006/step16_final_causal_diagnosis.json",
+          "sha256": "28094adbb66115c24bb04036cd918a0e75f4196982ee8d7f8b6eb383d3f46a88",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP007": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "multiple independent eligible root candidates; retained as co-roots",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3_cross_kind_precedence",
+          "l3s_same_kind_structural_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP007/step16_final_causal_diagnosis.json",
+          "sha256": "d16d473a61018e39aa98d0ca7a3b0f8b596ca842a2571e13b775a0b7ee6ee139",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP008": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "Q1 locked co-roots: WRONG_INITIAL_STATE and MISSING_BEHAVIOR(change_tool); A7/A6 skipped",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "q1_supersedes_state_requirement",
+          "q1_wrong_initial_co_roots"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP008/step16_final_causal_diagnosis.json",
+          "sha256": "6c4c9e16b4a177e8604521b8ff6d8c025907131b20008d2624f08f429f1cb143",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP009": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+        "item1_decisions_fired": [
+          "q1_deferred_to_missing_behavior_root"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP009/step16_final_causal_diagnosis.json",
+          "sha256": "b60bcd0043053ab15f51ad6c65c184a1d04301740bda8bc1e756548f82be8762",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP010": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+        "item1_decisions_fired": [
+          "q1_deferred_to_missing_behavior_root"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP010/step16_final_causal_diagnosis.json",
+          "sha256": "2ba5f8c8b267a322484a8b9b40af8cdbe4fefb76f6728d774c7ab05e7f586270",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP011": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "Q1 locked co-roots: WRONG_INITIAL_STATE and MISSING_BEHAVIOR(change_tool); A7/A6 skipped",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "q1_supersedes_state_requirement",
+          "q1_wrong_initial_co_roots"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP011/step16_final_causal_diagnosis.json",
+          "sha256": "0faafb73479785f632ac0eb93708f040c00b9800b7e2626c99995a7928c083f2",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP012": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+        "item1_decisions_fired": [
+          "q1_deferred_to_missing_behavior_root"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP012/step16_final_causal_diagnosis.json",
+          "sha256": "b60bcd0043053ab15f51ad6c65c184a1d04301740bda8bc1e756548f82be8762",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP013": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+        "item1_decisions_fired": [
+          "q1_deferred_to_missing_behavior_root"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP013/step16_final_causal_diagnosis.json",
+          "sha256": "31e759583f35e8a6f4ceab0d04c4cdfd6820237e3f7ff5a62f073ad73094f25b",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP014": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "Q1 locked co-roots: WRONG_INITIAL_STATE and MISSING_BEHAVIOR(change_tool); A7/A6 skipped",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "q1_supersedes_state_requirement",
+          "q1_wrong_initial_co_roots"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP014/step16_final_causal_diagnosis.json",
+          "sha256": "6c4c9e16b4a177e8604521b8ff6d8c025907131b20008d2624f08f429f1cb143",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP015": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP015/step16_final_causal_diagnosis.json",
+          "sha256": "621acd0a5a10451b9597b8713516f2a8f2a6b514c780032034240fead616c20d",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP016": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP016/step16_final_causal_diagnosis.json",
+          "sha256": "f2528ac70ee20809f3ab9f0f5122355ae2e4483b2fe446dfada658f20c5841d1",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP017": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP017/step16_final_causal_diagnosis.json",
+          "sha256": "bf64c26797436a3bd9aea40c95ae0f531b385bb570bdadf433fb6517820d7ed9",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP018": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP018/step16_final_causal_diagnosis.json",
+          "sha256": "c7a585f3de682c8a494d165bec8f0f612eb34b0f113a5a3eda2531a4c10be0fa",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP019": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP019/step16_final_causal_diagnosis.json",
+          "sha256": "54b641c747c9c7f08e8796ec08706c5d21179ea4f1b6046123109c50e33816bd",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "DP020": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP020/step16_final_causal_diagnosis.json",
+          "sha256": "54b641c747c9c7f08e8796ec08706c5d21179ea4f1b6046123109c50e33816bd",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS001": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "Q1 locked co-roots: WRONG_INITIAL_STATE and MISSING_BEHAVIOR(change_tool); A7/A6 skipped",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "q1_supersedes_state_requirement",
+          "q1_wrong_initial_co_roots"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS001/step16_final_causal_diagnosis.json",
+          "sha256": "e86b85d9def6645014b5e9fb12a97d63d4a21043dbd28f537d3c93f3427f781d",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS002": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+        "item1_decisions_fired": [
+          "q1_supersedes_state_requirement"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS002/step16_final_causal_diagnosis.json",
+          "sha256": "7fcdd6e6ecee37ddea58d0484339c67d59f4032bf77ebd9a1519b07f339b401f",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS003": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+        "item1_decisions_fired": [
+          "q1_supersedes_state_requirement"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS003/step16_final_causal_diagnosis.json",
+          "sha256": "eacecbe6dfb1e7fddacc672121a805a416cd8e48cd2ed586720a61edf920766b",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS004": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+        "item1_decisions_fired": [
+          "q1_supersedes_state_requirement"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS004/step16_final_causal_diagnosis.json",
+          "sha256": "b02fbbbf147136dfa8d6af3ab277a1fdc1efd6fc335294038d24628af334eb66",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS005": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+        "item1_decisions_fired": [
+          "q1_supersedes_state_requirement"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS005/step16_final_causal_diagnosis.json",
+          "sha256": "5aff7168fd2d594360d533538554089bfaec9511635184ba66030cf05ac53ed3",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS006": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+        "item1_decisions_fired": [
+          "q1_supersedes_state_requirement"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS006/step16_final_causal_diagnosis.json",
+          "sha256": "ff880d4e252e52bd102cc4e1c46c08e8a90eca09b7416293b22d05d4081cc918",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS007": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "Q1 locked co-roots: WRONG_INITIAL_STATE and MISSING_BEHAVIOR(change_tool); A7/A6 skipped",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "q1_supersedes_state_requirement",
+          "q1_wrong_initial_co_roots"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS007/step16_final_causal_diagnosis.json",
+          "sha256": "d5d1e92ef64642723875c0db9211354c63588902bd371f6a15d69d97c1c3f8cc",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS008": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "Q1 locked co-roots: WRONG_INITIAL_STATE and MISSING_BEHAVIOR(change_tool); A7/A6 skipped",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "q1_supersedes_state_requirement",
+          "q1_wrong_initial_co_roots"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS008/step16_final_causal_diagnosis.json",
+          "sha256": "02675778e6149f7fc1f202d8e38e89ce5452643872486846ac2f694a6017d5b6",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS009": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+        "item1_decisions_fired": [
+          "q1_supersedes_state_requirement"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS009/step16_final_causal_diagnosis.json",
+          "sha256": "5a9941067a1040a4a62eef282131cdeaf6daef4b9821adaf1404c1623e2c5aee",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS010": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+        "item1_decisions_fired": [
+          "q1_supersedes_state_requirement"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS010/step16_final_causal_diagnosis.json",
+          "sha256": "694688fd8c959efd6251c56ef31e0424c8c16dd752c634c950c468b00825170f",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS011": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H4:STATE_REQUIREMENT_FAILURE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS011/step16_final_causal_diagnosis.json",
+          "sha256": "1ad5e7f36a66e1014eb0ee366ea6e9ac67b664ec32b47899fe06bc3c30074a0b",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS012": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H4:STATE_REQUIREMENT_FAILURE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS012/step16_final_causal_diagnosis.json",
+          "sha256": "6e1c72cf787af01a1b7e279ca5c38d1ed163442b6061b29679976c92e599ca87",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS013": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H4:STATE_REQUIREMENT_FAILURE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS013/step16_final_causal_diagnosis.json",
+          "sha256": "9b039689f49ef6829c554e3b316a092d549faa8a506149f07b79b21ac9a6d9de",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS014": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H4:STATE_REQUIREMENT_FAILURE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS014/step16_final_causal_diagnosis.json",
+          "sha256": "c67e5b2a00e6b8f9b922461e07f4b56ab14ae3add4a80dbee8964154a2c0ac62",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS015": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H3:STATE_REQUIREMENT_FAILURE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS015/step16_final_causal_diagnosis.json",
+          "sha256": "56ee92300ff592f0d3971591e09eaab97b2d1189091ff04574dbfb4ba2fd21dc",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS016": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H4:STATE_REQUIREMENT_FAILURE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS016/step16_final_causal_diagnosis.json",
+          "sha256": "1ad5e7f36a66e1014eb0ee366ea6e9ac67b664ec32b47899fe06bc3c30074a0b",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS017": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H4:STATE_REQUIREMENT_FAILURE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS017/step16_final_causal_diagnosis.json",
+          "sha256": "d533b3c6ff88f4efcb15afa930763e6e6cd67f8f5b79e6c648146ea8dc9279ce",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS018": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H4:STATE_REQUIREMENT_FAILURE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS018/step16_final_causal_diagnosis.json",
+          "sha256": "0d429fc0cc15cd3877320d817026a3eaa2c85cadd33689741787a13920b4c150",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS019": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H4:STATE_REQUIREMENT_FAILURE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS019/step16_final_causal_diagnosis.json",
+          "sha256": "1ad5e7f36a66e1014eb0ee366ea6e9ac67b664ec32b47899fe06bc3c30074a0b",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "IS020": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H3:STATE_REQUIREMENT_FAILURE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/IS020/step16_final_causal_diagnosis.json",
+          "sha256": "1b8159e9f69440aead961a3ee69d0c93c2e79b32a23f43b41b478478fa7061d4",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT001": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "legacy:action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT001/step16_final_causal_diagnosis.json",
+          "sha256": "40cf731255db526881c3c2f117e15d8e68c51ee0f1c87a747826b2dc45b1d405",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT002": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "legacy:action: insert(left_hand, outwardgripper, gear3, shaft3)",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT002/step16_final_causal_diagnosis.json",
+          "sha256": "02f0e4719fbe4ed10416c397eb844371f013081f2d7be979767f1d5c24df2794",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT003": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT003/step16_final_causal_diagnosis.json",
+          "sha256": "62670dbb717e70d9ca1550bf8105687083530119850da421a85be650cbb708de",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT004": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "legacy:action: insert(left_hand, outwardgripper, gear3, shaft3)",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT004/step16_final_causal_diagnosis.json",
+          "sha256": "c14065597819fadf4f00eb5be17b98d7817d82adddadf30c7620e4f27cafddba",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT005": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT005/step16_final_causal_diagnosis.json",
+          "sha256": "f000e5073b91389ca2706eff654ea0e7f68d524c44343fdb20cdfc6966a531af",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT006": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "WRONG",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT006/step16_final_causal_diagnosis.json",
+          "sha256": "b95e7904f7bd93b5023860b3de2c0b06d04854ed44ec7385d5ce8a38393e1076",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT007": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT007/step16_final_causal_diagnosis.json",
+          "sha256": "78d87357da2a789f3426ce1f39cdc45d55d87b548b7e8a79472e112a08ccd915",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT008": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT008/step16_final_causal_diagnosis.json",
+          "sha256": "c0a09712536b5a5dc67d0e1cee4ad95170b8d4cca13ed59836458d79add0c1ed",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT009": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "multiple independent eligible root candidates; retained as co-roots",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3_cross_kind_precedence",
+          "l3s_same_kind_structural_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT009/step16_final_causal_diagnosis.json",
+          "sha256": "03aa272717f9addac2848d441c308fe6c34e8504120b42def466a9fe7ad6b25c",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT010": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "multiple independent eligible root candidates; retained as co-roots",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3_cross_kind_precedence",
+          "l3s_same_kind_structural_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT010/step16_final_causal_diagnosis.json",
+          "sha256": "62f242dd1982399ee188191f0cf05142ed4ad8b1096d4b369cac2438212dadf9",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT011": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "multiple independent eligible root candidates; retained as co-roots",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3_cross_kind_precedence",
+          "l3s_same_kind_structural_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT011/step16_final_causal_diagnosis.json",
+          "sha256": "196ab7991accf14af65300bda2f3790cb24cface2c9cc005ce6e6efc71413fdd",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT012": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "multiple independent eligible root candidates; retained as co-roots",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3_cross_kind_precedence",
+          "l3s_same_kind_structural_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT012/step16_final_causal_diagnosis.json",
+          "sha256": "9270e2ffb119af93ec68f1810a3d6744c1e881b6e178f4f9b6dd8141d7b9c653",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT013": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 4,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "multiple independent eligible root candidates; retained as co-roots",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3_cross_kind_precedence",
+          "l3s_same_kind_structural_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT013/step16_final_causal_diagnosis.json",
+          "sha256": "fc0fef26fbcf6bb77b1f0da7ed6481d8afc839835480da805101db292e1df596",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT014": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 4,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "multiple independent eligible root candidates; retained as co-roots",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3_cross_kind_precedence",
+          "l3s_same_kind_structural_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT014/step16_final_causal_diagnosis.json",
+          "sha256": "88816a0d6d1104ae09a7035aafad5a6b02b6b501189f166e1eec81fe9c046757",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT015": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 4,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "multiple independent eligible root candidates; retained as co-roots",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3_cross_kind_precedence",
+          "l3s_same_kind_structural_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT015/step16_final_causal_diagnosis.json",
+          "sha256": "ef850686c891649059149d1d71a919741b5fa195f8db4951a87bcf1ad21bde74",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT016": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "multiple independent eligible root candidates; retained as co-roots",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "identical_proposition_collapse",
+          "a6_specificity_tiebreak",
+          "l3s_same_kind_structural_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT016/step16_final_causal_diagnosis.json",
+          "sha256": "04fbb75b290dd9ab58436ea317da5e06f9cc703fb5f6b0dd7beaede0ffd06761",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT017": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT017/step16_final_causal_diagnosis.json",
+          "sha256": "46e4100eb472a847cbbdf59546c5952a6f2d5659e7ec211cbe5631c3b7430aa8",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT018": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT018/step16_final_causal_diagnosis.json",
+          "sha256": "da640ed68eacbb1f547b298099e939cc4cbc04051776641024d4a66c149ef91d",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT019": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT019/step16_final_causal_diagnosis.json",
+          "sha256": "2b0bbaf2fbde9a0bbbe33f0697691c1165d48733637c30cbcd315a58bd56320c",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "RT020": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:BEHAVIOR_EXECUTION_FAILURE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/RT020/step16_final_causal_diagnosis.json",
+          "sha256": "058dc9ea40c66f3552bdc2df331621e493869181450335a4774e56428e013307",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM001": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after H3 check-preserving preference",
+        "primary_cause_id": "semantic:H8:PARAMETER_GROUNDING_MISMATCH",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3s_same_kind_structural_precedence",
+          "h3_check_preserving"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM001/step16_final_causal_diagnosis.json",
+          "sha256": "6e154657d38389cfe2f7d952ef979d087e6f53aab859e3da8bbed173d660fc9d",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM002": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after H3 check-preserving preference",
+        "primary_cause_id": "semantic:H8:PARAMETER_GROUNDING_MISMATCH",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3s_same_kind_structural_precedence",
+          "h3_check_preserving"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM002/step16_final_causal_diagnosis.json",
+          "sha256": "21d0b2b9658b4a1f97b978962ca5e4338b65566cbca6fce165b4d31549df1f38",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM003": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after H3 check-preserving preference",
+        "primary_cause_id": "semantic:H8:PARAMETER_GROUNDING_MISMATCH",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3s_same_kind_structural_precedence",
+          "h3_check_preserving"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM003/step16_final_causal_diagnosis.json",
+          "sha256": "a9939e5d566951a487274a68d187f43495e1442871fb4c3aa92706ae237c4173",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM004": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after H3 check-preserving preference",
+        "primary_cause_id": "semantic:H8:PARAMETER_GROUNDING_MISMATCH",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3s_same_kind_structural_precedence",
+          "h3_check_preserving"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM004/step16_final_causal_diagnosis.json",
+          "sha256": "d3b27201a59975f35361720efbc9f20ad46c379193925dc1f558eeb2b0f870b0",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM005": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after H3 check-preserving preference",
+        "primary_cause_id": "semantic:H8:PARAMETER_GROUNDING_MISMATCH",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3s_same_kind_structural_precedence",
+          "h3_check_preserving"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM005/step16_final_causal_diagnosis.json",
+          "sha256": "871352c6e63852f68d2d6c7c9eac51f0236b33986adbd2cb06db77116cdd4477",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM006": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "WRONG",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H6:PARAMETER_GROUNDING_MISMATCH",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM006/step16_final_causal_diagnosis.json",
+          "sha256": "63b3e1b32e5d874ad06964a82e8f6344c3b51eaf52b115272040d4c81911372a",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM007": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM007/step16_final_causal_diagnosis.json",
+          "sha256": "99d04e8981e7bebe2b6511b0fba7f4af2a5906cbfab145a44492494b035a980b",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM008": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM008/step16_final_causal_diagnosis.json",
+          "sha256": "7bd9ee4033078da86d4799699cf970599752e7079bd49094937efc66b379320d",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM009": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM009/step16_final_causal_diagnosis.json",
+          "sha256": "f06975bf29820d3c679bf73104ed35cd4372c64c6d68a2f09d98b88e32522712",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM010": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM010/step16_final_causal_diagnosis.json",
+          "sha256": "c4d4071de085e3e3bd912bd9aec9e7f01b24dde530b8d04434ce4df30edead93",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM011": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 78,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H83:PARAMETER_GROUNDING_MISMATCH",
+        "item1_decisions_fired": [
+          "identical_proposition_collapse"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM011/step16_final_causal_diagnosis.json",
+          "sha256": "b591cabbb77f7d7bcdc068636fa786d961a98eda2de4e6d579444e3dca31cb6b",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM012": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H7:PARAMETER_GROUNDING_MISMATCH",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM012/step16_final_causal_diagnosis.json",
+          "sha256": "6079459d7e33593abe45488b4b99bdb39bdd44c92769d5eaa154380acbd20bba",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM013": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 74,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H79:PARAMETER_GROUNDING_MISMATCH",
+        "item1_decisions_fired": [
+          "identical_proposition_collapse"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM013/step16_final_causal_diagnosis.json",
+          "sha256": "bf1f3ceb6191fa9544e38793116ab6bf48a02cf64e4542e035f7cfa16926a58f",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM014": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 74,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H79:PARAMETER_GROUNDING_MISMATCH",
+        "item1_decisions_fired": [
+          "identical_proposition_collapse"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM014/step16_final_causal_diagnosis.json",
+          "sha256": "0475d3a3c36fb0477147b0ef3606b0b356808334b6257c0d6bdd49f07268de94",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM015": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 74,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H79:PARAMETER_GROUNDING_MISMATCH",
+        "item1_decisions_fired": [
+          "identical_proposition_collapse"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM015/step16_final_causal_diagnosis.json",
+          "sha256": "95e428dcab4a9049b607a9634a05f9e8a764f96a4553ee03be8440b8765c19d5",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM016": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after L3 cross-kind explanatory precedence",
+        "primary_cause_id": "semantic:H8:BEHAVIOR_SUBSTITUTION_CANDIDATE",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3_cross_kind_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM016/step16_final_causal_diagnosis.json",
+          "sha256": "a379e76db7e93165371cd59b05bd884e83db58182f27f8bc8258d1a2fe8de139",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM017": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after L3 cross-kind explanatory precedence",
+        "primary_cause_id": "semantic:H8:BEHAVIOR_SUBSTITUTION_CANDIDATE",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3_cross_kind_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM017/step16_final_causal_diagnosis.json",
+          "sha256": "1e48d2746a9701ef72d4ce367c745d150942ffee76889037416cf906d7a34d6e",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM018": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after L3 cross-kind explanatory precedence",
+        "primary_cause_id": "semantic:H8:BEHAVIOR_SUBSTITUTION_CANDIDATE",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3_cross_kind_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM018/step16_final_causal_diagnosis.json",
+          "sha256": "a38b9631fe2175dbf6e938d081715412be41d94493fec3bb0d66c450f55755dc",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM019": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after L3 cross-kind explanatory precedence",
+        "primary_cause_id": "semantic:H7:BEHAVIOR_SUBSTITUTION_CANDIDATE",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3_cross_kind_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM019/step16_final_causal_diagnosis.json",
+          "sha256": "b27a5fa0e4b19ba8aa415e2bb86727e1a448f9b374c5aea37c34497b9359be3e",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "SM020": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 2,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after L3 cross-kind explanatory precedence",
+        "primary_cause_id": "semantic:H8:BEHAVIOR_SUBSTITUTION_CANDIDATE",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3_cross_kind_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/SM020/step16_final_causal_diagnosis.json",
+          "sha256": "82534272705a267121f6532377d6883fb0904bd7b8e8c8120d9a4614b17b1ee7",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST001": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H5:ORDERING_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST001/step16_final_causal_diagnosis.json",
+          "sha256": "ae43c005290cf547446bd5f7e46f89242287de28e59c8431700d4d6a60bf74d4",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST002": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H5:ORDERING_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST002/step16_final_causal_diagnosis.json",
+          "sha256": "c82325cfa17d6512301288e3cb52cb093dfcfb9c89f602f5e90f7227805e27a7",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST003": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H5:ORDERING_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST003/step16_final_causal_diagnosis.json",
+          "sha256": "b74ec10ba99c17f5bbb67d027c0090d6821dd7d93a4597dbd40cf4e4e89de159",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST004": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H5:ORDERING_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST004/step16_final_causal_diagnosis.json",
+          "sha256": "c7b369853a9b239eabcb5ea3a01956a35bd95cec81e9765e468a2940b697f678",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST005": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "multiple independent eligible root candidates; retained as co-roots",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "a7_validation_strength",
+          "a6_specificity_tiebreak",
+          "l3_cross_kind_precedence",
+          "l3s_same_kind_structural_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST005/step16_final_causal_diagnosis.json",
+          "sha256": "28f89a0f52fbdd6622cc5f5dcabfd6fc757417eb8a01ae40c53beeeb36998351",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST006": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after A7 validation-strength precedence",
+        "primary_cause_id": "semantic:H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+        "item1_decisions_fired": [
+          "a7_validation_strength"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST006/step16_final_causal_diagnosis.json",
+          "sha256": "2e8c78b08e5de832b9ba1eec54a404051ecc60ebad42f189877b41aecf80fa94",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST007": {
+        "class": "c",
+        "class_description": "several_root_candidates_kept_MULTIPLE",
+        "strict_verdict": "MULTIPLE",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "MULTIPLE",
+        "primary_reason": "multiple independent eligible root candidates; retained as co-roots",
+        "primary_cause_id": "MULTIPLE",
+        "item1_decisions_fired": [
+          "a7_validation_strength",
+          "a6_specificity_tiebreak",
+          "l3_cross_kind_precedence",
+          "l3s_same_kind_structural_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST007/step16_final_causal_diagnosis.json",
+          "sha256": "de1e4cb10a450936aacd06731f42cbf906344a7c764996d390718449732c0e64",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST008": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H10:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+        "item1_decisions_fired": [
+          "a6_specificity_tiebreak",
+          "l3s_same_kind_structural_precedence"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST008/step16_final_causal_diagnosis.json",
+          "sha256": "09c5823e8980afd6d1bccbcb6858e8271831410e220eb1e591405dbab3274c8b",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST009": {
+        "class": "d",
+        "class_description": "no_root_candidate_UNKNOWN",
+        "strict_verdict": "UNKNOWN",
+        "n_root_candidate_trace_entries": 0,
+        "output_kind": "UNKNOWN",
+        "primary_reason": "no eligible validated root candidate",
+        "primary_cause_id": "UNKNOWN",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST009/step16_final_causal_diagnosis.json",
+          "sha256": "8932892435d7ef38873c92f6f5001724c28dd1441e6782e780c9596c00482431",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST010": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:CONTROL_FLOW_SUBSTITUTION_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST010/step16_final_causal_diagnosis.json",
+          "sha256": "d9f29af3a1ac9db2ea81de8877417673c46395eee3b7ddc551de191cf7c526af",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST011": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:CONTROL_FLOW_SUBSTITUTION_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST011/step16_final_causal_diagnosis.json",
+          "sha256": "b03b6a51ce6e25595300ba6d38b0d7669ef08f03f14a2434ccea1701b5489bea",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST012": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H1:CONTROL_FLOW_SUBSTITUTION_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST012/step16_final_causal_diagnosis.json",
+          "sha256": "b652d949e0b45ff03342678656f6e48a289c7d76fffcf9fd36348c8544ea2407",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST013": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H9:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST013/step16_final_causal_diagnosis.json",
+          "sha256": "585b3d00d39092138135e0f5f499a44a836d8c351f3f857ac24333149826fe13",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST014": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST014/step16_final_causal_diagnosis.json",
+          "sha256": "5b61436f8e4c2e906764a3b69631917fd4c523b15bcd3e82e7463f28da2a1729",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST015": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST015/step16_final_causal_diagnosis.json",
+          "sha256": "72492ef6ecb8b856f30e9b44455e00a4968259fd0e88b3d5f1b8b5930f1e7f80",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST016": {
+        "class": "a",
+        "class_description": "one_root_after_ancestry_no_further_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 1,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate",
+        "primary_cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "item1_decisions_fired": [],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST016/step16_final_causal_diagnosis.json",
+          "sha256": "bcc587c066b9bd3c8b1214f76e472226bbdb28fe1400ddc4e6bc6c96642bf2fc",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST017": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after A7 validation-strength precedence",
+        "primary_cause_id": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+        "item1_decisions_fired": [
+          "a7_validation_strength"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST017/step16_final_causal_diagnosis.json",
+          "sha256": "1d168699a29f9547859fc3ea37494b57f648fa8fa6d334f84958a6dfb930657b",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST018": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after A7 validation-strength precedence",
+        "primary_cause_id": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+        "item1_decisions_fired": [
+          "a7_validation_strength"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST018/step16_final_causal_diagnosis.json",
+          "sha256": "48dabac33c4d6480ac5653f3f5694ef61a2b70eec1f551518e3f071051c0d869",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST019": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after A7 validation-strength precedence",
+        "primary_cause_id": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+        "item1_decisions_fired": [
+          "a7_validation_strength"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST019/step16_final_causal_diagnosis.json",
+          "sha256": "d398ede4aea0f133d547da0f0e769c0f09ce37bba67fc045610cb1b4018688d3",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      },
+      "ST020": {
+        "class": "b",
+        "class_description": "several_reduced_to_one_by_item1_rule",
+        "strict_verdict": "CORRECT",
+        "n_root_candidate_trace_entries": 3,
+        "output_kind": "SINGLE",
+        "primary_reason": "unique root candidate after A7 validation-strength precedence",
+        "primary_cause_id": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+        "item1_decisions_fired": [
+          "a7_validation_strength"
+        ],
+        "step16_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST020/step16_final_causal_diagnosis.json",
+          "sha256": "b3439176657947f39cb5e8245f72e2d5a344b79db5568dd736f05b7a4c069f75",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        }
+      }
+    },
+    "label": "computed",
+    "unit": "scenarios",
+    "rows": "path classes (a)\u2013(e)",
+    "columns": "strict_verdict CORRECT/WRONG/UNKNOWN/MULTIPLE",
+    "strict_buckets_artifact": {
+      "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/RUN_INDEX.json",
+      "sha256": "f610203274611730c6900e728c92ff9bcf667a6f16c91dd0e7b43c545b9cc4ee",
+      "unit": "strict_buckets map",
+      "label": "transcribed"
+    }
+  },
+  "Q4": {
+    "question": "DP013 full step16 selection_trace; whether H8 deferred by same rule as DP009",
+    "DP013": {
+      "artifact": {
+        "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP013/step16_final_causal_diagnosis.json",
+        "sha256": "31e759583f35e8a6f4ceab0d04c4cdfd6820237e3f7ff5a62f073ad73094f25b",
+        "unit": "1 diagnosis",
+        "label": "transcribed"
+      },
+      "primary_root_cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+      "full_selection_trace": [
+        {
+          "cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+          "decision": "root_candidate",
+          "reason": "eligible actual cause; admissible; no eligible ancestor",
+          "details": {
+            "replay": "CONFIRMS_SYMBOLIC_CAUSE",
+            "execution_validation": "CONFIRMED",
+            "position": "UPSTREAM"
+          }
+        },
+        {
+          "cause_id": "semantic:H7:STATE_REQUIREMENT_FAILURE",
+          "decision": "non_root",
+          "reason": "eligible but has eligible ancestor(s)",
+          "details": {
+            "ancestors": [
+              "semantic:H1:MISSING_BEHAVIOR_CANDIDATE"
+            ],
+            "position": "INTERMEDIATE"
+          }
+        },
+        {
+          "cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+          "decision": "root_candidate",
+          "reason": "eligible actual cause; admissible; no eligible ancestor",
+          "details": {
+            "replay": "CONFIRMS_SYMBOLIC_CAUSE",
+            "execution_validation": "CONFIRMED",
+            "position": "UPSTREAM"
+          }
+        },
+        {
+          "cause_id": "semantic:H7:STATE_REQUIREMENT_FAILURE",
+          "decision": "intermediate",
+          "reason": "eligible descendant of root candidate / intermediate position",
+          "details": {
+            "ancestors": [
+              "semantic:H1:MISSING_BEHAVIOR_CANDIDATE"
+            ]
+          }
+        },
+        {
+          "cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+          "decision": "q1_deferred_to_missing_behavior_root",
+          "reason": "MISSING_BEHAVIOR(change_tool) already a root; WRONG_INITIAL_STATE kept in package only",
+          "details": {
+            "mb_root_ids": [
+              "semantic:H1:MISSING_BEHAVIOR_CANDIDATE"
+            ]
+          }
+        },
+        {
+          "cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+          "decision": "primary",
+          "reason": "unique root candidate",
+          "details": {
+            "validation_class": "EXECUTABLE_REPLAY_CONFIRMED"
+          }
+        },
+        {
+          "cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+          "decision": "alternative",
+          "reason": "eligible actual cause not on selected primary causal chain",
+          "details": {}
+        }
+      ],
+      "q1_deferred_entries": [
+        {
+          "cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+          "decision": "q1_deferred_to_missing_behavior_root",
+          "reason": "MISSING_BEHAVIOR(change_tool) already a root; WRONG_INITIAL_STATE kept in package only",
+          "details": {
+            "mb_root_ids": [
+              "semantic:H1:MISSING_BEHAVIOR_CANDIDATE"
+            ]
+          }
+        }
+      ],
+      "label": "transcribed"
+    },
+    "DP009": {
+      "artifact": {
+        "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP009/step16_final_causal_diagnosis.json",
+        "sha256": "b60bcd0043053ab15f51ad6c65c184a1d04301740bda8bc1e756548f82be8762",
+        "unit": "1 diagnosis",
+        "label": "transcribed"
+      },
+      "q1_deferred_entries": [
+        {
+          "cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+          "decision": "q1_deferred_to_missing_behavior_root",
+          "reason": "MISSING_BEHAVIOR(change_tool) already a root; WRONG_INITIAL_STATE kept in package only",
+          "details": {
+            "mb_root_ids": [
+              "semantic:H1:MISSING_BEHAVIOR_CANDIDATE"
+            ]
+          }
+        }
+      ],
+      "label": "transcribed"
+    },
+    "same_rule_as_DP009": {
+      "value": true,
+      "rule": "q1_deferred_to_missing_behavior_root",
+      "DP013_decision": "q1_deferred_to_missing_behavior_root",
+      "DP013_reason": "MISSING_BEHAVIOR(change_tool) already a root; WRONG_INITIAL_STATE kept in package only",
+      "DP009_decision": "q1_deferred_to_missing_behavior_root",
+      "DP009_reason": "MISSING_BEHAVIOR(change_tool) already a root; WRONG_INITIAL_STATE kept in package only",
+      "H8_cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+      "label": "computed",
+      "unit": "boolean",
+      "rows": "DP013 vs DP009",
+      "columns": "same q1 deferral decision"
+    }
+  },
+  "Q5": {
+    "question": "For DP009 and DP013, is there any recorded rationale (docstring, comment, design note) for preferring a missing-behavior root over a wrong-initial-state root?",
+    "searches": [
+      "final_causal_diagnosis.py: _apply_q1_wrong_initial_co_roots docstring and body",
+      "feature_flags.py: BTRACE_Q1_WRONG_INITIAL_HOLD module header + q1_enabled",
+      "wrong_initial_hold.py: module docstring and helpers",
+      "grep prefer|defer|missing_behavior|WRONG_INITIAL|change_tool in those three files"
+    ],
+    "verdict": "stated",
+    "quotes": [
+      {
+        "role": "FCD Q1 docstring (keeps MPS CORRECT when MB already root)",
+        "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+        "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+        "lines": "1526-1536",
+        "text": "    \"\"\"Q1 co-root policy for WRONG_INITIAL_STATE vs MISSING_BEHAVIOR(change_tool).\n\n    Returns ``(roots, force_multiple)``.\n\n    - Drop competing STATE_REQUIREMENT_FAILURE roots when WRONG_INITIAL is live\n      (required-hold symptom; Q1 names the planted initial predicate).\n    - If change_tool missing-behavior is already a root, drop WRONG_INITIAL from\n      roots (keeps MPS CORRECT; package still carries the Q1 hyp).\n    - If WRONG_INITIAL would be a root and change_tool MB is only in the package,\n      elevate that MB alongside Q1 and set ``force_multiple`` so A7/A6 cannot\n      collapse the pair.",
+        "verified_byte_exact_slice": true
+      },
+      {
+        "role": "FCD deferred-branch reason string",
+        "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+        "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+        "lines": "1586-1594",
+        "text": "            trace.append(\n                SelectionTraceEntry(\n                    c.cause_id,\n                    \"q1_deferred_to_missing_behavior_root\",\n                    \"MISSING_BEHAVIOR(change_tool) already a root; \"\n                    \"WRONG_INITIAL_STATE kept in package only\",\n                    {\"mb_root_ids\": [m.cause_id for m in mb_roots]},\n                )\n            )",
+        "verified_byte_exact_slice": true
+      },
+      {
+        "role": "feature_flags module header for BTRACE_Q1_WRONG_INITIAL_HOLD",
+        "file": "coral_pipeline/btrace/shared/feature_flags.py",
+        "sha256": "94e6fb5c6abde25db76c6fd5c4ad6e95b890680ffd34c769c363407c557f5b32",
+        "lines": "41-46",
+        "text": "  BTRACE_Q1_WRONG_INITIAL_HOLD \u2014 at tick 0, unsatisfied hold(hand,X) with BB\n      hold(hand,Y) Y\u2260X and Y unexpected in faulted tree/contracts \u2192 emit\n      WRONG_INITIAL_STATE (subject hold(hand,Y), SET_INITIAL_STATE Y\u2192X).\n      If package also has MISSING_BEHAVIOR_CANDIDATE subject change_tool and\n      Q1 would be the sole root, keep both as co-roots (MULTIPLE); when the\n      change_tool missing-behavior is already a root, leave it (default OFF)",
+        "verified_byte_exact_slice": true
+      }
+    ],
+    "wrong_initial_hold_py": {
+      "searches": [
+        "wrong_initial_hold.py module docstring; is_change_tool_missing_behavior"
+      ],
+      "prefer_rationale": "not stated (helpers only; no prefer/defer design note beyond type predicates)",
+      "artifact": {
+        "path": "coral_pipeline/btrace/shared/wrong_initial_hold.py",
+        "sha256": "f5d2af1dc63cb640fe935242e2ef2cba331a3cf8ce35730007df742974a858c8",
+        "unit": "1 module",
+        "label": "transcribed"
+      }
+    },
+    "label": "transcribed"
+  }
+}

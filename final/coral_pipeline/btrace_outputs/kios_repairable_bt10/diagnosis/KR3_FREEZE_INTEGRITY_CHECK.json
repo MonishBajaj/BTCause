@@ -1,0 +1,7 @@
+{
+  "benchmark_id": "KIOS_REPAIRABLE_BT10_V1",
+  "date": "2026-08-29T15:19:02.069579+00:00",
+  "mismatches": [],
+  "pass": true,
+  "verdict": "KR3_FREEZE_INTEGRITY_PASS"
+}

@@ -1,0 +1,22 @@
+{
+  "total_configs": 2,
+  "successful_runs": 2,
+  "failed_runs": 0,
+  "applied_faults": 1,
+  "no_op_faults": 1,
+  "detectable_faults": 1,
+  "undetectable_faults": 1,
+  "comparisons_available": 2,
+  "root_cause_matches": 0,
+  "root_cause_mismatches": 2,
+  "average_merit_delta": 0.0,
+  "average_tick_delta": -5.0,
+  "fault_application_rate": 0.5,
+  "detectability_rate": 0.5,
+  "root_cause_match_rate": 0.0,
+  "baseline_subprocess_exit_code": 0,
+  "baseline_row_present": true,
+  "configs_failed_to_run": [],
+  "generated_utc": "2026-05-14T02:19:41.139700+00:00",
+  "fault_suite_output_dir": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/vh/fault_suite"
+}

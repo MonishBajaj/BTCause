@@ -1,0 +1,84 @@
+{
+ "job": "ST001__repaired_la__s0",
+ "name": "repaired_la",
+ "video": "repaired_la.mp4",
+ "trace_sha256": "436dd13578921ae40a2c913b7f364a2d1caaee7f9d64f27991cc0c76a4c02ae7",
+ "twin_hash": "436dd13578921ae40a2c913b7f364a2d1caaee7f9d64f27991cc0c76a4c02ae7",
+ "hash_match": true,
+ "success": true,
+ "status": "ok",
+ "events": [
+  {
+   "event": "start",
+   "tick": 0
+  },
+  {
+   "event": "skill1_put_down_ok",
+   "tick": 3
+  },
+  {
+   "event": "skill2_change_tool_ok",
+   "tick": 7
+  },
+  {
+   "event": "skill3_pick_up_ok",
+   "tick": 11
+  },
+  {
+   "event": "passes_manifest_point",
+   "tick": 12
+  },
+  {
+   "event": "skill4_insert_ok",
+   "tick": 15
+  },
+  {
+   "event": "end",
+   "tick": 16
+  }
+ ],
+ "n_actions": 4,
+ "manifest_tick": 12,
+ "snapshots": [
+  "snapshots/repaired_la_00_0000_start_overview.png",
+  "snapshots/repaired_la_00_0000_start_closeup.png",
+  "snapshots/repaired_la_01_0003_skill1_put_down_ok_overview.png",
+  "snapshots/repaired_la_01_0003_skill1_put_down_ok_closeup.png",
+  "snapshots/repaired_la_02_0007_skill2_change_tool_ok_overview.png",
+  "snapshots/repaired_la_02_0007_skill2_change_tool_ok_closeup.png",
+  "snapshots/repaired_la_03_0011_skill3_pick_up_ok_overview.png",
+  "snapshots/repaired_la_03_0011_skill3_pick_up_ok_closeup.png",
+  "snapshots/repaired_la_04_0012_passes_manifest_point_overview.png",
+  "snapshots/repaired_la_04_0012_passes_manifest_point_closeup.png",
+  "snapshots/repaired_la_05_0015_skill4_insert_ok_overview.png",
+  "snapshots/repaired_la_05_0015_skill4_insert_ok_closeup.png",
+  "snapshots/repaired_la_06_0016_end_overview.png",
+  "snapshots/repaired_la_06_0016_end_closeup.png"
+ ],
+ "execution_png": "repaired_la_execution.png",
+ "fail_node": null,
+ "statuses": {
+  "bt:/0": "SUCCESS",
+  "bt:/1/0/0": "SUCCESS",
+  "bt:/1/0/1/0": "SUCCESS",
+  "bt:/1/0/1/1/0": "SUCCESS",
+  "bt:/1/0/1/1/1/0": "SUCCESS",
+  "bt:/1/0/1/1/1/1": "SUCCESS",
+  "bt:/1/0/1/1/1/2": "RUNNING",
+  "bt:/1/0/1/1/1": "RUNNING",
+  "bt:/1/0/1/1": "SUCCESS",
+  "bt:/1/0/1": "RUNNING",
+  "bt:/1/0": "SUCCESS",
+  "bt:/1": "RUNNING",
+  "bt:/": "SUCCESS",
+  "bt:/1/0/1/2": "RUNNING",
+  "bt:/1/1/0": "SUCCESS",
+  "bt:/1/1/1/0": "SUCCESS",
+  "bt:/1/1/1/1": "SUCCESS",
+  "bt:/1/1/1/2": "RUNNING",
+  "bt:/1/1/1": "RUNNING",
+  "bt:/1/1": "SUCCESS",
+  "bt:/1/2": "RUNNING"
+ },
+ "trace_file": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace_outputs/physics/tlb/scenarios/ST001/media/_rows/traces/ST001__repaired_la__s0.json.gz"
+}

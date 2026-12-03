@@ -1,0 +1,6 @@
+{
+  "generated_at_utc": "2026-05-03T18:50:56.003677+00:00",
+  "scenario": "stress1_latent_map_corruption_delayed_failure",
+  "ticks": 90,
+  "llm_enabled": false
+}

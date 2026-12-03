@@ -1,0 +1,877 @@
+scenario,set,method,stored_claim,stored_strict,stored_loose,rescore_strict,rescore_loose,rescore_strict_reason,rescore_loose_reason,disagree_strict,disagree_loose
+HO-DM01,HO-120,M0,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no decorator-inserted match,no decorator-inserted match,False,False
+HO-DM01,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM01,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM01,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM01,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM01,HO-120,M2,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no decorator-inserted match,no decorator-inserted match,False,False
+HO-DM02,HO-120,M0,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no decorator-inserted match,no decorator-inserted match,False,False
+HO-DM02,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM02,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM02,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM02,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM02,HO-120,M2,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no decorator-inserted match,no decorator-inserted match,False,False
+HO-DM03,HO-120,M0,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no decorator-inserted match,no decorator-inserted match,False,False
+HO-DM03,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM03,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM03,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM03,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM03,HO-120,M2,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no decorator-inserted match,no decorator-inserted match,False,False
+HO-DM04,HO-120,M0,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no decorator-inserted match,no decorator-inserted match,False,False
+HO-DM04,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM04,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM04,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM04,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM04,HO-120,M2,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no decorator-inserted match,no decorator-inserted match,False,False
+HO-DM05,HO-120,M0,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no decorator-inserted match,no decorator-inserted match,False,False
+HO-DM05,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM05,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM05,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM05,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM05,HO-120,M2,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no decorator-inserted match,no decorator-inserted match,False,False
+HO-DM06,HO-120,M0,"precondition: hold(clampgripper, shaft1)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM06,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM06,HO-120,B1,"precondition: hold(clampgripper, shaft1)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM06,HO-120,B1P,"hold(clampgripper, shaft1)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM06,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM06,HO-120,M2,"precondition: hold(clampgripper, shaft1)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM07,HO-120,M0,"precondition: hold(clampgripper, lampbulb)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM07,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM07,HO-120,B1,"precondition: hold(clampgripper, lampbulb)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM07,HO-120,B1P,"hold(clampgripper, lampbulb)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM07,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM07,HO-120,M2,"precondition: hold(clampgripper, lampbulb)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM08,HO-120,M0,"precondition: hold(clampgripper, lampbulb)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM08,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM08,HO-120,B1,"precondition: hold(clampgripper, lampbulb)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM08,HO-120,B1P,"hold(clampgripper, lampbulb)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM08,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM08,HO-120,M2,"precondition: hold(clampgripper, lampbulb)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM09,HO-120,M0,"precondition: hold(inwardgripper, chairnut1)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM09,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM09,HO-120,B1,"precondition: hold(inwardgripper, chairnut1)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM09,HO-120,B1P,"hold(inwardgripper, chairnut1)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM09,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM09,HO-120,M2,"precondition: hold(inwardgripper, chairnut1)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM10,HO-120,M0,"precondition: hold(inwardgripper, chairnut2)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM10,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM10,HO-120,B1,"precondition: hold(inwardgripper, chairnut2)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM10,HO-120,B1P,"hold(inwardgripper, chairnut2)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM10,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM10,HO-120,M2,"precondition: hold(inwardgripper, chairnut2)",WRONG,WRONG,WRONG,WRONG,no decorator-removed match,no decorator-removed match,False,False
+HO-DM11,HO-120,M0,timeout: pick_bound_shaft1,WRONG,CORRECT,WRONG,CORRECT,decorator_parameter_value_mismatch planted=1 correct=12 blamed=[] corrected=[],decorator parameter subject,False,False
+HO-DM11,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM11,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM11,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM11,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM11,HO-120,M2,timeout: pick_bound_shaft1,WRONG,CORRECT,WRONG,CORRECT,decorator_parameter_value_mismatch planted=1 correct=12 blamed=[] corrected=[],decorator parameter subject,False,False
+HO-DM12,HO-120,M0,timeout: pick_bound_gear3,WRONG,CORRECT,WRONG,CORRECT,decorator_parameter_value_mismatch planted=1 correct=12 blamed=[] corrected=[],decorator parameter subject,False,False
+HO-DM12,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM12,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM12,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM12,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM12,HO-120,M2,timeout: pick_bound_gear3,WRONG,CORRECT,WRONG,CORRECT,decorator_parameter_value_mismatch planted=1 correct=12 blamed=[] corrected=[],decorator parameter subject,False,False
+HO-DM13,HO-120,M0,timeout: pick_bound_lampshade,WRONG,CORRECT,WRONG,CORRECT,decorator_parameter_value_mismatch planted=1 correct=12 blamed=[] corrected=[],decorator parameter subject,False,False
+HO-DM13,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM13,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM13,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM13,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM13,HO-120,M2,timeout: pick_bound_lampshade,WRONG,CORRECT,WRONG,CORRECT,decorator_parameter_value_mismatch planted=1 correct=12 blamed=[] corrected=[],decorator parameter subject,False,False
+HO-DM14,HO-120,M0,timeout: pick_bound_lampbulb,WRONG,CORRECT,WRONG,CORRECT,decorator_parameter_value_mismatch planted=1 correct=12 blamed=[] corrected=[],decorator parameter subject,False,False
+HO-DM14,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM14,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM14,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM14,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM14,HO-120,M2,timeout: pick_bound_lampbulb,WRONG,CORRECT,WRONG,CORRECT,decorator_parameter_value_mismatch planted=1 correct=12 blamed=[] corrected=[],decorator parameter subject,False,False
+HO-DM15,HO-120,M0,timeout: pick_bound_chairleg2,WRONG,CORRECT,WRONG,CORRECT,decorator_parameter_value_mismatch planted=1 correct=12 blamed=[] corrected=[],decorator parameter subject,False,False
+HO-DM15,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM15,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM15,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM15,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM15,HO-120,M2,timeout: pick_bound_chairleg2,WRONG,CORRECT,WRONG,CORRECT,decorator_parameter_value_mismatch planted=1 correct=12 blamed=[] corrected=[],decorator parameter subject,False,False
+HO-DM16,HO-120,M0,precondition: is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM16,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM16,HO-120,B1,precondition: is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM16,HO-120,B1P,is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM16,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM16,HO-120,M2,precondition: is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM17,HO-120,M0,precondition: is_empty(clampgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM17,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM17,HO-120,B1,precondition: is_empty(clampgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM17,HO-120,B1P,is_empty(clampgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM17,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM17,HO-120,M2,precondition: is_empty(clampgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM18,HO-120,M0,precondition: is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM18,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM18,HO-120,B1,precondition: is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM18,HO-120,B1P,is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM18,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM18,HO-120,M2,precondition: is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM19,HO-120,M0,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM19,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM19,HO-120,B1,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM19,HO-120,B1P,is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM19,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM19,HO-120,M2,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM20,HO-120,M0,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM20,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM20,HO-120,B1,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM20,HO-120,B1P,is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DM20,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DM20,HO-120,M2,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no memory-substitution match,no memory-substitution match,False,False
+HO-DP01,HO-120,M0,"precondition: hold(left_hand, parallelgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP01,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP01,HO-120,B1,"precondition: hold(left_hand, parallelgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP01,HO-120,B1P,"hold(left_hand, parallelgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP01,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP01,HO-120,M2,"precondition: hold(left_hand, parallelgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP02,HO-120,M0,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP02,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP02,HO-120,B1,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP02,HO-120,B1P,"hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP02,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP02,HO-120,M2,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP03,HO-120,M0,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP03,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP03,HO-120,B1,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP03,HO-120,B1P,"hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP03,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP03,HO-120,M2,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP04,HO-120,M0,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP04,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP04,HO-120,B1,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP04,HO-120,B1P,"hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP04,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP04,HO-120,M2,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP05,HO-120,M0,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP05,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP05,HO-120,B1,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP05,HO-120,B1P,"hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP05,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP05,HO-120,M2,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP06,HO-120,M0,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP06,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP06,HO-120,B1,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP06,HO-120,B1P,"hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP06,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP06,HO-120,M2,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP07,HO-120,M0,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP07,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP07,HO-120,B1,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP07,HO-120,B1P,"hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP07,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP07,HO-120,M2,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP08,HO-120,M0,precondition: is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP08,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP08,HO-120,B1,precondition: is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP08,HO-120,B1P,is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP08,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP08,HO-120,M2,precondition: is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP09,HO-120,M0,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP09,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP09,HO-120,B1,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP09,HO-120,B1P,"hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP09,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP09,HO-120,M2,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP10,HO-120,M0,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP10,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP10,HO-120,B1,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP10,HO-120,B1P,"hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP10,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP10,HO-120,M2,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP11,HO-120,M0,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP11,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP11,HO-120,B1,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP11,HO-120,B1P,"hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP11,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP11,HO-120,M2,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP12,HO-120,M0,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP12,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP12,HO-120,B1,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP12,HO-120,B1P,"hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP12,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP12,HO-120,M2,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP13,HO-120,M0,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP13,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP13,HO-120,B1,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP13,HO-120,B1P,"hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP13,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP13,HO-120,M2,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP14,HO-120,M0,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP14,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP14,HO-120,B1,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP14,HO-120,B1P,"hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP14,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP14,HO-120,M2,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,not identified as absent,not identified as absent,False,False
+HO-DP15,HO-120,M0,"precondition: hold(left_hand, parallelgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP15,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP15,HO-120,B1,"precondition: hold(left_hand, parallelgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP15,HO-120,B1P,"hold(left_hand, parallelgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP15,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP15,HO-120,M2,"precondition: hold(left_hand, parallelgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP16,HO-120,M0,"precondition: hold(left_hand, parallelgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP16,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP16,HO-120,B1,"precondition: hold(left_hand, parallelgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP16,HO-120,B1P,"hold(left_hand, parallelgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP16,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP16,HO-120,M2,"precondition: hold(left_hand, parallelgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP17,HO-120,M0,"precondition: hold(left_hand, parallelgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP17,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP17,HO-120,B1,"precondition: hold(left_hand, parallelgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP17,HO-120,B1P,"hold(left_hand, parallelgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP17,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP17,HO-120,M2,"precondition: hold(left_hand, parallelgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP18,HO-120,M0,"precondition: hold(left_hand, inwardgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP18,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP18,HO-120,B1,"precondition: hold(left_hand, inwardgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP18,HO-120,B1P,"hold(left_hand, inwardgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP18,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP18,HO-120,M2,"precondition: hold(left_hand, inwardgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP19,HO-120,M0,"precondition: hold(left_hand, parallelgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP19,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP19,HO-120,B1,"precondition: hold(left_hand, parallelgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP19,HO-120,B1P,"hold(left_hand, parallelgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP19,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP19,HO-120,M2,"precondition: hold(left_hand, parallelgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP20,HO-120,M0,"precondition: hold(left_hand, clampgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP20,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP20,HO-120,B1,"precondition: hold(left_hand, clampgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP20,HO-120,B1P,"hold(left_hand, clampgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DP20,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-DP20,HO-120,M2,"precondition: hold(left_hand, clampgripper)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-IS01,HO-120,M0,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS01,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS01,HO-120,B1,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS01,HO-120,B1P,"hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS01,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS01,HO-120,M2,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS02,HO-120,M0,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS02,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS02,HO-120,B1,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS02,HO-120,B1P,"hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS02,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS02,HO-120,M2,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS03,HO-120,M0,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS03,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS03,HO-120,B1,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS03,HO-120,B1P,"hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS03,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS03,HO-120,M2,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS04,HO-120,M0,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS04,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS04,HO-120,B1,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS04,HO-120,B1P,"hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS04,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS04,HO-120,M2,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS05,HO-120,M0,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS05,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS05,HO-120,B1,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS05,HO-120,B1P,"hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS05,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS05,HO-120,M2,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS06,HO-120,M0,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS06,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS06,HO-120,B1,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS06,HO-120,B1P,"hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS06,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS06,HO-120,M2,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS07,HO-120,M0,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS07,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS07,HO-120,B1,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS07,HO-120,B1P,"hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS07,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS07,HO-120,M2,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS08,HO-120,M0,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS08,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS08,HO-120,B1,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS08,HO-120,B1P,"hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS08,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS08,HO-120,M2,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS09,HO-120,M0,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS09,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS09,HO-120,B1,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS09,HO-120,B1P,"hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS09,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS09,HO-120,M2,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS10,HO-120,M0,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS10,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS10,HO-120,B1,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS10,HO-120,B1P,"hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS10,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS10,HO-120,M2,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS11,HO-120,M0,precondition: is_empty(clampgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS11,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS11,HO-120,B1,precondition: is_empty(clampgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS11,HO-120,B1P,is_empty(clampgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS11,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS11,HO-120,M2,precondition: is_empty(clampgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS12,HO-120,M0,precondition: is_empty(defaultgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS12,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS12,HO-120,B1,precondition: is_empty(defaultgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS12,HO-120,B1P,is_empty(defaultgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS12,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS12,HO-120,M2,precondition: is_empty(defaultgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS13,HO-120,M0,precondition: is_empty(parallelgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS13,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS13,HO-120,B1,precondition: is_empty(parallelgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS13,HO-120,B1P,is_empty(parallelgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS13,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS13,HO-120,M2,precondition: is_empty(parallelgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS14,HO-120,M0,precondition: is_empty(clampgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS14,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS14,HO-120,B1,precondition: is_empty(clampgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS14,HO-120,B1P,is_empty(clampgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS14,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS14,HO-120,M2,precondition: is_empty(clampgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS15,HO-120,M0,precondition: is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS15,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS15,HO-120,B1,precondition: is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS15,HO-120,B1P,is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS15,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS15,HO-120,M2,precondition: is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS16,HO-120,M0,precondition: is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS16,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS16,HO-120,B1,precondition: is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS16,HO-120,B1P,is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS16,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS16,HO-120,M2,precondition: is_empty(outwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS17,HO-120,M0,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS17,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS17,HO-120,B1,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS17,HO-120,B1P,is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS17,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS17,HO-120,M2,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS18,HO-120,M0,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS18,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS18,HO-120,B1,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS18,HO-120,B1P,is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS18,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS18,HO-120,M2,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS19,HO-120,M0,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS19,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS19,HO-120,B1,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS19,HO-120,B1P,is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS19,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS19,HO-120,M2,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS20,HO-120,M0,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS20,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS20,HO-120,B1,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS20,HO-120,B1P,is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-IS20,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-IS20,HO-120,M2,precondition: is_empty(inwardgripper),WRONG,WRONG,WRONG,WRONG,no initial-state match,no initial-state match,False,False
+HO-RT01,HO-120,M0,"action: insert(left_hand, outwardgripper, gear2, shaft2)",WRONG,WRONG,WRONG,WRONG,no execution match,no execution match,False,False
+HO-RT01,HO-120,M1,"action: insert(left_hand, outwardgripper, gear2, shaft2)",WRONG,WRONG,WRONG,WRONG,no execution match,no execution match,False,False
+HO-RT01,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT01,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT01,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT01,HO-120,M2,"action: insert(left_hand, outwardgripper, gear2, shaft2)",WRONG,WRONG,WRONG,WRONG,no execution match,no execution match,False,False
+HO-RT02,HO-120,M0,"action: place(left_hand, outwardgripper, lampshade, lampbulb)",WRONG,WRONG,WRONG,WRONG,no execution match,no execution match,False,False
+HO-RT02,HO-120,M1,"action: place(left_hand, outwardgripper, lampshade, lampbulb)",WRONG,WRONG,WRONG,WRONG,no execution match,no execution match,False,False
+HO-RT02,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT02,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT02,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT02,HO-120,M2,"action: place(left_hand, outwardgripper, lampshade, lampbulb)",WRONG,WRONG,WRONG,WRONG,no execution match,no execution match,False,False
+HO-RT03,HO-120,M0,"action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",WRONG,WRONG,WRONG,WRONG,no execution match,no execution match,False,False
+HO-RT03,HO-120,M1,"action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",WRONG,WRONG,WRONG,WRONG,no execution match,no execution match,False,False
+HO-RT03,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT03,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT03,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT03,HO-120,M2,"action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",WRONG,WRONG,WRONG,WRONG,no execution match,no execution match,False,False
+HO-RT04,HO-120,M0,"action: change_tool(left_hand, clampgripper, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no execution match,no execution match,False,False
+HO-RT04,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT04,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT04,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT04,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT04,HO-120,M2,"action: change_tool(left_hand, clampgripper, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no execution match,no execution match,False,False
+HO-RT05,HO-120,M0,"action: change_tool(left_hand, clampgripper, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no effect match,no effect match,False,False
+HO-RT05,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT05,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT05,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT05,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT05,HO-120,M2,"action: change_tool(left_hand, clampgripper, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no effect match,no effect match,False,False
+HO-RT06,HO-120,M0,"action: change_tool(left_hand, defaultgripper, clampgripper)",WRONG,WRONG,WRONG,WRONG,no effect match,no effect match,False,False
+HO-RT06,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT06,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT06,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT06,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT06,HO-120,M2,"action: change_tool(left_hand, defaultgripper, clampgripper)",WRONG,WRONG,WRONG,WRONG,no effect match,no effect match,False,False
+HO-RT07,HO-120,M0,"action: place(left_hand, outwardgripper, lampshade, lampbulb)",WRONG,WRONG,WRONG,WRONG,no effect match,no effect match,False,False
+HO-RT07,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT07,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT07,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT07,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT07,HO-120,M2,"action: place(left_hand, outwardgripper, lampshade, lampbulb)",WRONG,WRONG,WRONG,WRONG,no effect match,no effect match,False,False
+HO-RT08,HO-120,M0,"action: pick_up(left_hand, defaultgripper, chairleg1)",WRONG,WRONG,WRONG,WRONG,no effect match,no effect match,False,False
+HO-RT08,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT08,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT08,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT08,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT08,HO-120,M2,"action: pick_up(left_hand, defaultgripper, chairleg1)",WRONG,WRONG,WRONG,WRONG,no effect match,no effect match,False,False
+HO-RT09,HO-120,M0,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT09,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT09,HO-120,B1,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT09,HO-120,B1P,"hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT09,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT09,HO-120,M2,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT10,HO-120,M0,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT10,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT10,HO-120,B1,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT10,HO-120,B1P,"hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT10,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT10,HO-120,M2,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT11,HO-120,M0,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT11,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT11,HO-120,B1,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT11,HO-120,B1P,"hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT11,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT11,HO-120,M2,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT12,HO-120,M0,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT12,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT12,HO-120,B1,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT12,HO-120,B1P,"hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT12,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT12,HO-120,M2,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT13,HO-120,M0,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT13,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT13,HO-120,B1,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT13,HO-120,B1P,"hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT13,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT13,HO-120,M2,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT14,HO-120,M0,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT14,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT14,HO-120,B1,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT14,HO-120,B1P,"hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT14,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT14,HO-120,M2,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT15,HO-120,M0,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT15,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT15,HO-120,B1,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT15,HO-120,B1P,"hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT15,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT15,HO-120,M2,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT16,HO-120,M0,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT16,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT16,HO-120,B1,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT16,HO-120,B1P,"hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT16,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT16,HO-120,M2,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no mid-run match,no mid-run match,False,False
+HO-RT17,HO-120,M0,"action: insert(left_hand, outwardgripper, gear3, shaft3)",CORRECT,CORRECT,CORRECT,CORRECT,running stall subject,running stall subject,False,False
+HO-RT17,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT17,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT17,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT17,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT17,HO-120,M2,"action: insert(left_hand, outwardgripper, gear3, shaft3)",CORRECT,CORRECT,CORRECT,CORRECT,running stall subject,running stall subject,False,False
+HO-RT18,HO-120,M0,"action: pick_up(left_hand, outwardgripper, gear3)",CORRECT,CORRECT,CORRECT,CORRECT,running stall subject,running stall subject,False,False
+HO-RT18,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT18,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT18,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT18,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT18,HO-120,M2,"action: pick_up(left_hand, outwardgripper, gear3)",CORRECT,CORRECT,CORRECT,CORRECT,running stall subject,running stall subject,False,False
+HO-RT19,HO-120,M0,"action: pick_up(left_hand, clampgripper, lampbulb)",CORRECT,CORRECT,CORRECT,CORRECT,running stall subject,running stall subject,False,False
+HO-RT19,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT19,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT19,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT19,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT19,HO-120,M2,"action: pick_up(left_hand, clampgripper, lampbulb)",CORRECT,CORRECT,CORRECT,CORRECT,running stall subject,running stall subject,False,False
+HO-RT20,HO-120,M0,"action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",CORRECT,CORRECT,CORRECT,CORRECT,running stall subject,running stall subject,False,False
+HO-RT20,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT20,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT20,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT20,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-RT20,HO-120,M2,"action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",CORRECT,CORRECT,CORRECT,CORRECT,running stall subject,running stall subject,False,False
+HO-SM01,HO-120,M0,"precondition: hold(left_hand, parallelgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=parallelgripper oracle=clampgripper,parameter schema,False,False
+HO-SM01,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM01,HO-120,B1,"precondition: hold(left_hand, parallelgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=parallelgripper oracle=clampgripper,parameter schema,False,False
+HO-SM01,HO-120,B1P,"hold(left_hand, parallelgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=parallelgripper oracle=clampgripper,parameter schema,False,False
+HO-SM01,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM01,HO-120,M2,"precondition: hold(left_hand, parallelgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=parallelgripper oracle=clampgripper,parameter schema,False,False
+HO-SM02,HO-120,M0,"precondition: hold(left_hand, outwardgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=outwardgripper oracle=clampgripper,parameter schema,False,False
+HO-SM02,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM02,HO-120,B1,"precondition: hold(left_hand, outwardgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=outwardgripper oracle=clampgripper,parameter schema,False,False
+HO-SM02,HO-120,B1P,"hold(left_hand, outwardgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=outwardgripper oracle=clampgripper,parameter schema,False,False
+HO-SM02,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM02,HO-120,M2,"precondition: hold(left_hand, outwardgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=outwardgripper oracle=clampgripper,parameter schema,False,False
+HO-SM03,HO-120,M0,"precondition: hold(left_hand, inwardgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=inwardgripper oracle=clampgripper,parameter schema,False,False
+HO-SM03,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM03,HO-120,B1,"precondition: hold(left_hand, inwardgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=inwardgripper oracle=clampgripper,parameter schema,False,False
+HO-SM03,HO-120,B1P,"hold(left_hand, inwardgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=inwardgripper oracle=clampgripper,parameter schema,False,False
+HO-SM03,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM03,HO-120,M2,"precondition: hold(left_hand, inwardgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=inwardgripper oracle=clampgripper,parameter schema,False,False
+HO-SM04,HO-120,M0,"precondition: hold(left_hand, clampgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=clampgripper oracle=inwardgripper,parameter schema,False,False
+HO-SM04,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM04,HO-120,B1,"precondition: hold(left_hand, clampgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=clampgripper oracle=inwardgripper,parameter schema,False,False
+HO-SM04,HO-120,B1P,"hold(left_hand, clampgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=clampgripper oracle=inwardgripper,parameter schema,False,False
+HO-SM04,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM04,HO-120,M2,"precondition: hold(left_hand, clampgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=clampgripper oracle=inwardgripper,parameter schema,False,False
+HO-SM05,HO-120,M0,"precondition: hold(left_hand, parallelgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=parallelgripper oracle=inwardgripper,parameter schema,False,False
+HO-SM05,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM05,HO-120,B1,"precondition: hold(left_hand, parallelgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=parallelgripper oracle=inwardgripper,parameter schema,False,False
+HO-SM05,HO-120,B1P,"hold(left_hand, parallelgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=parallelgripper oracle=inwardgripper,parameter schema,False,False
+HO-SM05,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM05,HO-120,M2,"precondition: hold(left_hand, parallelgripper)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=parallelgripper oracle=inwardgripper,parameter schema,False,False
+HO-SM06,HO-120,M0,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM06,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM06,HO-120,B1,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM06,HO-120,B1P,"hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM06,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM06,HO-120,M2,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM07,HO-120,M0,"precondition: hold(left_hand, parallelgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM07,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM07,HO-120,B1,"precondition: hold(left_hand, parallelgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM07,HO-120,B1P,"hold(left_hand, parallelgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM07,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM07,HO-120,M2,"precondition: hold(left_hand, parallelgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM08,HO-120,M0,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM08,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM08,HO-120,B1,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM08,HO-120,B1P,"hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM08,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM08,HO-120,M2,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM09,HO-120,M0,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM09,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM09,HO-120,B1,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM09,HO-120,B1P,"hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM09,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM09,HO-120,M2,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM10,HO-120,M0,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM10,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM10,HO-120,B1,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM10,HO-120,B1P,"hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM10,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM10,HO-120,M2,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,no parameter match,no parameter match,False,False
+HO-SM11,HO-120,M0,"action: pick_up(left_hand, parallelgripper, shaft3)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=parallelgripper oracle=defaultgripper,parameter schema,False,False
+HO-SM11,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM11,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM11,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM11,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM11,HO-120,M2,"action: pick_up(left_hand, parallelgripper, shaft3)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=parallelgripper oracle=defaultgripper,parameter schema,False,False
+HO-SM12,HO-120,M0,"action: pick_up(left_hand, clampgripper, lampshade)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=clampgripper oracle=outwardgripper,parameter schema,False,False
+HO-SM12,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM12,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM12,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM12,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM12,HO-120,M2,"action: pick_up(left_hand, clampgripper, lampshade)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=clampgripper oracle=outwardgripper,parameter schema,False,False
+HO-SM13,HO-120,M0,"action: pick_up(left_hand, parallelgripper, lampbulb)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=parallelgripper oracle=clampgripper,parameter schema,False,False
+HO-SM13,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM13,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM13,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM13,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM13,HO-120,M2,"action: pick_up(left_hand, parallelgripper, lampbulb)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=parallelgripper oracle=clampgripper,parameter schema,False,False
+HO-SM14,HO-120,M0,"action: pick_up(left_hand, clampgripper, chairnut1)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=clampgripper oracle=inwardgripper,parameter schema,False,False
+HO-SM14,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM14,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM14,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM14,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM14,HO-120,M2,"action: pick_up(left_hand, clampgripper, chairnut1)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=clampgripper oracle=inwardgripper,parameter schema,False,False
+HO-SM15,HO-120,M0,"action: pick_up(left_hand, inwardgripper, chairleg1)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=inwardgripper oracle=defaultgripper,parameter schema,False,False
+HO-SM15,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM15,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM15,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM15,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM15,HO-120,M2,"action: pick_up(left_hand, inwardgripper, chairleg1)",WRONG,CORRECT,WRONG,CORRECT,parameter_value_mismatch corrected=inwardgripper oracle=defaultgripper,parameter schema,False,False
+HO-SM16,HO-120,M0,"action: put_down(left_hand, defaultgripper, shaft3)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM16,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM16,HO-120,B1,"action: put_down(left_hand, defaultgripper, shaft3)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM16,HO-120,B1P,"hold(defaultgripper, shaft3)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM16,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM16,HO-120,M2,"action: put_down(left_hand, defaultgripper, shaft3)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM17,HO-120,M0,"action: put_down(left_hand, outwardgripper, compoundgear)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM17,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM17,HO-120,B1,"action: put_down(left_hand, outwardgripper, compoundgear)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM17,HO-120,B1P,"hold(outwardgripper, compoundgear)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM17,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM17,HO-120,M2,"action: put_down(left_hand, outwardgripper, compoundgear)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM18,HO-120,M0,"action: put_down(left_hand, outwardgripper, lampshade)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM18,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM18,HO-120,B1,"action: put_down(left_hand, outwardgripper, lampshade)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM18,HO-120,B1P,"hold(outwardgripper, lampshade)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM18,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM18,HO-120,M2,"action: put_down(left_hand, outwardgripper, lampshade)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM19,HO-120,M0,"action: put_down(left_hand, inwardgripper, chairnut1)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM19,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM19,HO-120,B1,"action: put_down(left_hand, inwardgripper, chairnut1)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM19,HO-120,B1P,"hold(inwardgripper, chairnut1)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM19,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM19,HO-120,M2,"action: put_down(left_hand, inwardgripper, chairnut1)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM20,HO-120,M0,"action: put_down(left_hand, inwardgripper, chairnut2)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM20,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM20,HO-120,B1,"action: put_down(left_hand, inwardgripper, chairnut2)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM20,HO-120,B1P,"hold(inwardgripper, chairnut2)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-SM20,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-SM20,HO-120,M2,"action: put_down(left_hand, inwardgripper, chairnut2)",WRONG,WRONG,WRONG,WRONG,substitution did not name the wrong behavior and the remedy,substitution did not name the wrong behavior and the remedy,False,False
+HO-ST01,HO-120,M0,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,ordering did not name both swapped behaviors,ordering did not name both swapped behaviors,False,False
+HO-ST01,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST01,HO-120,B1,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,ordering did not name both swapped behaviors,ordering did not name both swapped behaviors,False,False
+HO-ST01,HO-120,B1P,"hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,ordering did not name both swapped behaviors,ordering did not name both swapped behaviors,False,False
+HO-ST01,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST01,HO-120,M2,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,ordering did not name both swapped behaviors,ordering did not name both swapped behaviors,False,False
+HO-ST02,HO-120,M0,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,ordering did not name both swapped behaviors,ordering did not name both swapped behaviors,False,False
+HO-ST02,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST02,HO-120,B1,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,ordering did not name both swapped behaviors,ordering did not name both swapped behaviors,False,False
+HO-ST02,HO-120,B1P,"hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,ordering did not name both swapped behaviors,ordering did not name both swapped behaviors,False,False
+HO-ST02,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST02,HO-120,M2,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,ordering did not name both swapped behaviors,ordering did not name both swapped behaviors,False,False
+HO-ST03,HO-120,M0,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,ordering did not name both swapped behaviors,ordering did not name both swapped behaviors,False,False
+HO-ST03,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST03,HO-120,B1,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,ordering did not name both swapped behaviors,ordering did not name both swapped behaviors,False,False
+HO-ST03,HO-120,B1P,"hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,ordering did not name both swapped behaviors,ordering did not name both swapped behaviors,False,False
+HO-ST03,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST03,HO-120,M2,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,ordering did not name both swapped behaviors,ordering did not name both swapped behaviors,False,False
+HO-ST04,HO-120,M0,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,ordering did not name both swapped behaviors,ordering did not name both swapped behaviors,False,False
+HO-ST04,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST04,HO-120,B1,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,ordering did not name both swapped behaviors,ordering did not name both swapped behaviors,False,False
+HO-ST04,HO-120,B1P,"hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,ordering did not name both swapped behaviors,ordering did not name both swapped behaviors,False,False
+HO-ST04,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST04,HO-120,M2,"precondition: hold(left_hand, defaultgripper)",WRONG,WRONG,WRONG,WRONG,ordering did not name both swapped behaviors,ordering did not name both swapped behaviors,False,False
+HO-ST05,HO-120,M0,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no misplacement match,no misplacement match,False,False
+HO-ST05,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST05,HO-120,B1,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no misplacement match,no misplacement match,False,False
+HO-ST05,HO-120,B1P,"hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no misplacement match,no misplacement match,False,False
+HO-ST05,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST05,HO-120,M2,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no misplacement match,no misplacement match,False,False
+HO-ST06,HO-120,M0,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no misplacement match,no misplacement match,False,False
+HO-ST06,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST06,HO-120,B1,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no misplacement match,no misplacement match,False,False
+HO-ST06,HO-120,B1P,"hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no misplacement match,no misplacement match,False,False
+HO-ST06,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST06,HO-120,M2,"precondition: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no misplacement match,no misplacement match,False,False
+HO-ST07,HO-120,M0,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no misplacement match,no misplacement match,False,False
+HO-ST07,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST07,HO-120,B1,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no misplacement match,no misplacement match,False,False
+HO-ST07,HO-120,B1P,"hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no misplacement match,no misplacement match,False,False
+HO-ST07,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST07,HO-120,M2,"precondition: hold(left_hand, outwardgripper)",WRONG,WRONG,WRONG,WRONG,no misplacement match,no misplacement match,False,False
+HO-ST08,HO-120,M0,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no misplacement match,no misplacement match,False,False
+HO-ST08,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST08,HO-120,B1,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no misplacement match,no misplacement match,False,False
+HO-ST08,HO-120,B1P,"hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no misplacement match,no misplacement match,False,False
+HO-ST08,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST08,HO-120,M2,"precondition: hold(left_hand, inwardgripper)",WRONG,WRONG,WRONG,WRONG,no misplacement match,no misplacement match,False,False
+HO-ST09,HO-120,M0,"target: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no control-flow match,no control-flow match,False,False
+HO-ST09,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST09,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST09,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST09,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST09,HO-120,M2,"target: hold(left_hand, clampgripper)",WRONG,WRONG,WRONG,WRONG,no control-flow match,no control-flow match,False,False
+HO-ST10,HO-120,M0,"target: hold(clampgripper, lampbulb)",WRONG,WRONG,WRONG,WRONG,no control-flow match,no control-flow match,False,False
+HO-ST10,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST10,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST10,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST10,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST10,HO-120,M2,"target: hold(clampgripper, lampbulb)",WRONG,WRONG,WRONG,WRONG,no control-flow match,no control-flow match,False,False
+HO-ST11,HO-120,M0,"target: is_screwed_to(chairnut1, chairseatbolt1)",WRONG,WRONG,WRONG,WRONG,no control-flow match,no control-flow match,False,False
+HO-ST11,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST11,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST11,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST11,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST11,HO-120,M2,"target: is_screwed_to(chairnut1, chairseatbolt1)",WRONG,WRONG,WRONG,WRONG,no control-flow match,no control-flow match,False,False
+HO-ST12,HO-120,M0,"target: hold(defaultgripper, chairleg1)",WRONG,WRONG,WRONG,WRONG,no control-flow match,no control-flow match,False,False
+HO-ST12,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST12,HO-120,B1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST12,HO-120,B1P,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST12,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST12,HO-120,M2,"target: hold(defaultgripper, chairleg1)",WRONG,WRONG,WRONG,WRONG,no control-flow match,no control-flow match,False,False
+HO-ST13,HO-120,M0,"action: put_down(left_hand, outwardgripper, gear2)",WRONG,WRONG,WRONG,WRONG,no inserted-behavior match,no inserted-behavior match,False,False
+HO-ST13,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST13,HO-120,B1,"action: put_down(left_hand, outwardgripper, gear2)",WRONG,WRONG,WRONG,WRONG,no inserted-behavior match,no inserted-behavior match,False,False
+HO-ST13,HO-120,B1P,"hold(outwardgripper, gear2)",WRONG,WRONG,WRONG,WRONG,no inserted-behavior match,no inserted-behavior match,False,False
+HO-ST13,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST13,HO-120,M2,"action: put_down(left_hand, outwardgripper, gear2)",WRONG,WRONG,WRONG,WRONG,no inserted-behavior match,no inserted-behavior match,False,False
+HO-ST14,HO-120,M0,"action: put_down(left_hand, outwardgripper, gear3)",WRONG,WRONG,WRONG,WRONG,no inserted-behavior match,no inserted-behavior match,False,False
+HO-ST14,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST14,HO-120,B1,"action: put_down(left_hand, outwardgripper, gear3)",WRONG,WRONG,WRONG,WRONG,no inserted-behavior match,no inserted-behavior match,False,False
+HO-ST14,HO-120,B1P,"hold(outwardgripper, gear3)",WRONG,WRONG,WRONG,WRONG,no inserted-behavior match,no inserted-behavior match,False,False
+HO-ST14,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST14,HO-120,M2,"action: put_down(left_hand, outwardgripper, gear3)",WRONG,WRONG,WRONG,WRONG,no inserted-behavior match,no inserted-behavior match,False,False
+HO-ST15,HO-120,M0,"action: put_down(left_hand, clampgripper, lampbulb)",WRONG,WRONG,WRONG,WRONG,no inserted-behavior match,no inserted-behavior match,False,False
+HO-ST15,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST15,HO-120,B1,"action: put_down(left_hand, clampgripper, lampbulb)",WRONG,WRONG,WRONG,WRONG,no inserted-behavior match,no inserted-behavior match,False,False
+HO-ST15,HO-120,B1P,"hold(clampgripper, lampbulb)",WRONG,WRONG,WRONG,WRONG,no inserted-behavior match,no inserted-behavior match,False,False
+HO-ST15,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST15,HO-120,M2,"action: put_down(left_hand, clampgripper, lampbulb)",WRONG,WRONG,WRONG,WRONG,no inserted-behavior match,no inserted-behavior match,False,False
+HO-ST16,HO-120,M0,"action: put_down(left_hand, inwardgripper, chairnut1)",WRONG,WRONG,WRONG,WRONG,no inserted-behavior match,no inserted-behavior match,False,False
+HO-ST16,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST16,HO-120,B1,"action: put_down(left_hand, inwardgripper, chairnut1)",WRONG,WRONG,WRONG,WRONG,no inserted-behavior match,no inserted-behavior match,False,False
+HO-ST16,HO-120,B1P,"hold(inwardgripper, chairnut1)",WRONG,WRONG,WRONG,WRONG,no inserted-behavior match,no inserted-behavior match,False,False
+HO-ST16,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST16,HO-120,M2,"action: put_down(left_hand, inwardgripper, chairnut1)",WRONG,WRONG,WRONG,WRONG,no inserted-behavior match,no inserted-behavior match,False,False
+HO-ST17,HO-120,M0,"precondition: hold(outwardgripper, gear3)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-ST17,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST17,HO-120,B1,"precondition: hold(outwardgripper, gear3)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-ST17,HO-120,B1P,"hold(outwardgripper, gear3)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-ST17,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST17,HO-120,M2,"precondition: hold(outwardgripper, gear3)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-ST18,HO-120,M0,"precondition: hold(outwardgripper, gear3)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-ST18,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST18,HO-120,B1,"precondition: hold(outwardgripper, gear3)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-ST18,HO-120,B1P,"hold(outwardgripper, gear3)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-ST18,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST18,HO-120,M2,"precondition: hold(outwardgripper, gear3)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-ST19,HO-120,M0,"precondition: hold(outwardgripper, lampshade)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-ST19,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST19,HO-120,B1,"precondition: hold(outwardgripper, lampshade)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-ST19,HO-120,B1P,"hold(outwardgripper, lampshade)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-ST19,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST19,HO-120,M2,"precondition: hold(outwardgripper, lampshade)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-ST20,HO-120,M0,"precondition: hold(inwardgripper, chairnut1)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-ST20,HO-120,M1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST20,HO-120,B1,"precondition: hold(inwardgripper, chairnut1)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-ST20,HO-120,B1P,"hold(inwardgripper, chairnut1)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-ST20,HO-120,B2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,abstention,False,False
+HO-ST20,HO-120,M2,"precondition: hold(inwardgripper, chairnut1)",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,blocking subject,False,False
+HO-DM01,HO-120,BTCause,"GuardPolarity(inverter: flip_hold(left_hand, clampgripper); action: pick_up(left_hand, clampgripper, shaft1))=INVERTED",CORRECT,CORRECT,CORRECT,CORRECT,decorator inserted,,False,False
+HO-DM02,HO-120,BTCause,"GuardPolarity(inverter: flip_hold(left_hand, outwardgripper); action: pick_up(left_hand, outwardgripper, gear2))=INVERTED",CORRECT,CORRECT,CORRECT,CORRECT,decorator inserted,,False,False
+HO-DM03,HO-120,BTCause,"GuardPolarity(inverter: flip_hold(left_hand, clampgripper); action: pick_up(left_hand, clampgripper, lampbulb))=INVERTED",CORRECT,CORRECT,CORRECT,CORRECT,decorator inserted,,False,False
+HO-DM04,HO-120,BTCause,"GuardPolarity(inverter: flip_hold(left_hand, inwardgripper); action: pick_up(left_hand, inwardgripper, chairnut1))=INVERTED",CORRECT,CORRECT,CORRECT,CORRECT,decorator inserted,,False,False
+HO-DM05,HO-120,BTCause,"GuardPolarity(inverter: flip_hold(left_hand, defaultgripper); action: pick_up(left_hand, defaultgripper, chairleg1))=INVERTED",CORRECT,CORRECT,CORRECT,CORRECT,decorator inserted,,False,False
+HO-DM06,HO-120,BTCause,"GuardPolarity(precondition: hold(clampgripper, shaft1); action: pick_up(left_hand, clampgripper, shaft1))=BARE",CORRECT,CORRECT,CORRECT,CORRECT,decorator removed,,False,False
+HO-DM07,HO-120,BTCause,"GuardPolarity(precondition: hold(clampgripper, lampbulb); action: pick_up(left_hand, clampgripper, lampbulb))=BARE",CORRECT,CORRECT,CORRECT,CORRECT,decorator removed,,False,False
+HO-DM08,HO-120,BTCause,"GuardPolarity(precondition: hold(clampgripper, lampbulb); action: pick_up(left_hand, clampgripper, lampbulb))=BARE",CORRECT,CORRECT,CORRECT,CORRECT,decorator removed,,False,False
+HO-DM09,HO-120,BTCause,"GuardPolarity(precondition: hold(inwardgripper, chairnut1); action: pick_up(left_hand, inwardgripper, chairnut1))=BARE",CORRECT,CORRECT,CORRECT,CORRECT,decorator removed,,False,False
+HO-DM10,HO-120,BTCause,"GuardPolarity(precondition: hold(inwardgripper, chairnut2); action: pick_up(left_hand, inwardgripper, chairnut2))=BARE",CORRECT,CORRECT,CORRECT,CORRECT,decorator removed,,False,False
+HO-DM11,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-DM12,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-DM13,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-DM14,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-DM15,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-DM16,HO-120,BTCause,"Memory(sequence: insert(left_hand, outwardgripper, gear2, shaft2); action: pick_up(left_hand, outwardgripper, gear2))=FALSE",CORRECT,CORRECT,CORRECT,CORRECT,memory substitution,,False,False
+HO-DM17,HO-120,BTCause,"Memory(sequence: screw(left_hand, clampgripper, lampbulb, lampbase); action: pick_up(left_hand, clampgripper, lampbulb))=FALSE",CORRECT,CORRECT,CORRECT,CORRECT,memory substitution,,False,False
+HO-DM18,HO-120,BTCause,"Memory(sequence: place(left_hand, outwardgripper, lampshade, lampbulb); action: pick_up(left_hand, outwardgripper, lampshade))=FALSE",CORRECT,CORRECT,CORRECT,CORRECT,memory substitution,,False,False
+HO-DM19,HO-120,BTCause,"Memory(sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand); action: pick_up(left_hand, inwardgripper, chairnut1))=FALSE",CORRECT,CORRECT,CORRECT,CORRECT,memory substitution,,False,False
+HO-DM20,HO-120,BTCause,"Memory(sequence: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1); action: pick_up(left_hand, inwardgripper, chairnut1))=FALSE",CORRECT,CORRECT,CORRECT,CORRECT,memory substitution,,False,False
+HO-DP01,HO-120,BTCause,Present(change_tool)=FALSE,CORRECT,WRONG,CORRECT,WRONG,present instance,,False,False
+HO-DP02,HO-120,BTCause,Present(change_tool)=FALSE,CORRECT,WRONG,CORRECT,WRONG,present instance,,False,False
+HO-DP03,HO-120,BTCause,Present(change_tool)=FALSE,CORRECT,WRONG,CORRECT,WRONG,present instance,,False,False
+HO-DP04,HO-120,BTCause,Present(change_tool)=FALSE,CORRECT,WRONG,CORRECT,WRONG,present instance,,False,False
+HO-DP05,HO-120,BTCause,Present(change_tool)=FALSE,CORRECT,WRONG,CORRECT,WRONG,present instance,,False,False
+HO-DP06,HO-120,BTCause,Present(change_tool)=FALSE,CORRECT,WRONG,CORRECT,WRONG,present instance,,False,False
+HO-DP07,HO-120,BTCause,Present(change_tool)=FALSE,CORRECT,WRONG,CORRECT,WRONG,present instance,,False,False
+HO-DP08,HO-120,BTCause,Present(put_down)=FALSE,CORRECT,WRONG,CORRECT,WRONG,present instance,,False,False
+HO-DP09,HO-120,BTCause,Present(change_tool)=FALSE,CORRECT,WRONG,CORRECT,WRONG,present instance,,False,False
+HO-DP10,HO-120,BTCause,Present(change_tool)=FALSE,CORRECT,WRONG,CORRECT,WRONG,present instance,,False,False
+HO-DP11,HO-120,BTCause,Present(change_tool)=FALSE,CORRECT,WRONG,CORRECT,WRONG,present instance,,False,False
+HO-DP12,HO-120,BTCause,Present(change_tool)=FALSE,CORRECT,WRONG,CORRECT,WRONG,present instance,,False,False
+HO-DP13,HO-120,BTCause,Present(change_tool)=FALSE,CORRECT,WRONG,CORRECT,WRONG,present instance,,False,False
+HO-DP14,HO-120,BTCause,Present(change_tool)=FALSE,CORRECT,WRONG,CORRECT,WRONG,present instance,,False,False
+HO-DP15,HO-120,BTCause,"NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,,False,False
+HO-DP16,HO-120,BTCause,"NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,,False,False
+HO-DP17,HO-120,BTCause,"NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,,False,False
+HO-DP18,HO-120,BTCause,"NodePresence(precondition: hold(left_hand, inwardgripper))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,,False,False
+HO-DP19,HO-120,BTCause,"NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,,False,False
+HO-DP20,HO-120,BTCause,"NodePresence(precondition: hold(left_hand, clampgripper))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,,False,False
+HO-IS01,HO-120,BTCause,"State(hold(left_hand, inwardgripper))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-IS02,HO-120,BTCause,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,abstention,,False,False
+HO-IS03,HO-120,BTCause,"State(hold(left_hand, outwardgripper))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-IS04,HO-120,BTCause,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,abstention,,False,False
+HO-IS05,HO-120,BTCause,"State(hold(left_hand, inwardgripper))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-IS06,HO-120,BTCause,"State(hold(left_hand, parallelgripper))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-IS07,HO-120,BTCause,"State(hold(left_hand, parallelgripper))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-IS08,HO-120,BTCause,"State(hold(left_hand, parallelgripper))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-IS09,HO-120,BTCause,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,abstention,,False,False
+HO-IS10,HO-120,BTCause,"State(hold(left_hand, parallelgripper))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-IS11,HO-120,BTCause,State(is_empty(clampgripper))=FALSE,CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-IS12,HO-120,BTCause,State(is_empty(defaultgripper))=FALSE,CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-IS13,HO-120,BTCause,State(is_empty(parallelgripper))=FALSE,CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-IS14,HO-120,BTCause,State(is_empty(clampgripper))=FALSE,CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-IS15,HO-120,BTCause,State(is_empty(outwardgripper))=FALSE,CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-IS16,HO-120,BTCause,State(is_empty(outwardgripper))=FALSE,CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-IS17,HO-120,BTCause,State(is_empty(inwardgripper))=FALSE,CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-IS18,HO-120,BTCause,State(is_empty(inwardgripper))=FALSE,CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-IS19,HO-120,BTCause,State(is_empty(inwardgripper))=FALSE,CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-IS20,HO-120,BTCause,State(is_empty(inwardgripper))=FALSE,CORRECT,CORRECT,CORRECT,CORRECT,initial state subject,,False,False
+HO-RT01,HO-120,BTCause,"BehaviorOutcome(action: insert(left_hand, outwardgripper, gear2, shaft2))=FAILURE",CORRECT,CORRECT,CORRECT,CORRECT,execution subject,,False,False
+HO-RT02,HO-120,BTCause,"BehaviorOutcome(action: place(left_hand, outwardgripper, lampshade, lampbulb))=FAILURE",CORRECT,CORRECT,CORRECT,CORRECT,execution subject,,False,False
+HO-RT03,HO-120,BTCause,"BehaviorOutcome(action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1))=FAILURE",CORRECT,CORRECT,CORRECT,CORRECT,execution subject,,False,False
+HO-RT04,HO-120,BTCause,"BehaviorOutcome(action: change_tool(left_hand, clampgripper, inwardgripper))=FAILURE",CORRECT,CORRECT,CORRECT,CORRECT,execution subject,,False,False
+HO-RT05,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-RT06,HO-120,BTCause,"BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",WRONG,WRONG,WRONG,WRONG,no effect match,,False,False
+HO-RT07,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-RT08,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-RT09,HO-120,BTCause,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,abstention,,False,False
+HO-RT10,HO-120,BTCause,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,abstention,,False,False
+HO-RT11,HO-120,BTCause,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,abstention,,False,False
+HO-RT12,HO-120,BTCause,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,abstention,,False,False
+HO-RT13,HO-120,BTCause,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,abstention,,False,False
+HO-RT14,HO-120,BTCause,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,abstention,,False,False
+HO-RT15,HO-120,BTCause,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,abstention,,False,False
+HO-RT16,HO-120,BTCause,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,MULTIPLE,abstention,,False,False
+HO-RT17,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-RT18,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-RT19,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-RT20,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-SM01,HO-120,BTCause,"Parameter(hold,arg1)=parallelgripper",CORRECT,CORRECT,CORRECT,CORRECT,parameter_strict,,False,False
+HO-SM02,HO-120,BTCause,"Parameter(hold,arg1)=outwardgripper",CORRECT,CORRECT,CORRECT,CORRECT,parameter_strict,,False,False
+HO-SM03,HO-120,BTCause,"Parameter(hold,arg1)=inwardgripper",CORRECT,CORRECT,CORRECT,CORRECT,parameter_strict,,False,False
+HO-SM04,HO-120,BTCause,"Parameter(hold,arg1)=clampgripper",CORRECT,CORRECT,CORRECT,CORRECT,parameter_strict,,False,False
+HO-SM05,HO-120,BTCause,"Parameter(hold,arg1)=parallelgripper",CORRECT,CORRECT,CORRECT,CORRECT,parameter_strict,,False,False
+HO-SM06,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-SM07,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-SM08,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-SM09,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-SM10,HO-120,BTCause,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-SM11,HO-120,BTCause,"Parameter(pick_up,tool)=parallelgripper",CORRECT,CORRECT,CORRECT,CORRECT,parameter_strict,,False,False
+HO-SM12,HO-120,BTCause,"Parameter(pick_up,tool)=clampgripper",CORRECT,CORRECT,CORRECT,CORRECT,parameter_strict,,False,False
+HO-SM13,HO-120,BTCause,"Parameter(pick_up,tool)=parallelgripper",CORRECT,CORRECT,CORRECT,CORRECT,parameter_strict,,False,False
+HO-SM14,HO-120,BTCause,"Parameter(pick_up,tool)=clampgripper",CORRECT,CORRECT,CORRECT,CORRECT,parameter_strict,,False,False
+HO-SM15,HO-120,BTCause,"Parameter(pick_up,tool)=inwardgripper",CORRECT,CORRECT,CORRECT,CORRECT,parameter_strict,,False,False
+HO-SM16,HO-120,BTCause,"BehaviorSelection(action: put_down(left_hand, defaultgripper, shaft3))=action: put_down(left_hand, defaultgripper, shaft3)",CORRECT,CORRECT,CORRECT,CORRECT,substitution roles,,False,False
+HO-SM17,HO-120,BTCause,"BehaviorSelection(action: put_down(left_hand, outwardgripper, compoundgear))=action: put_down(left_hand, outwardgripper, compoundgear)",CORRECT,CORRECT,CORRECT,CORRECT,substitution roles,,False,False
+HO-SM18,HO-120,BTCause,"BehaviorSelection(action: put_down(left_hand, outwardgripper, lampshade))=action: put_down(left_hand, outwardgripper, lampshade)",CORRECT,CORRECT,CORRECT,CORRECT,substitution roles,,False,False
+HO-SM19,HO-120,BTCause,"BehaviorSelection(action: put_down(left_hand, inwardgripper, chairnut1))=action: put_down(left_hand, inwardgripper, chairnut1)",CORRECT,CORRECT,CORRECT,CORRECT,substitution roles,,False,False
+HO-SM20,HO-120,BTCause,"BehaviorSelection(action: put_down(left_hand, inwardgripper, chairnut2))=action: put_down(left_hand, inwardgripper, chairnut2)",CORRECT,CORRECT,CORRECT,CORRECT,substitution roles,,False,False
+HO-ST01,HO-120,BTCause,"Order(action: change_tool(left_hand, clampgripper, outwardgripper))",CORRECT,CORRECT,CORRECT,CORRECT,ordering pair,,False,False
+HO-ST02,HO-120,BTCause,"Order(action: change_tool(left_hand, inwardgripper, clampgripper))",CORRECT,CORRECT,CORRECT,CORRECT,ordering pair,,False,False
+HO-ST03,HO-120,BTCause,"Order(action: change_tool(left_hand, parallelgripper, outwardgripper))",CORRECT,CORRECT,CORRECT,CORRECT,ordering pair,,False,False
+HO-ST04,HO-120,BTCause,"Order(action: change_tool(left_hand, clampgripper, defaultgripper))",CORRECT,CORRECT,CORRECT,CORRECT,ordering pair,,False,False
+HO-ST05,HO-120,BTCause,"Order(selector: pick_up(left_hand, clampgripper, shaft1))",CORRECT,CORRECT,CORRECT,CORRECT,misplacement subject,,False,False
+HO-ST06,HO-120,BTCause,"Order(selector: pick_up(left_hand, clampgripper, lampbulb))",CORRECT,CORRECT,CORRECT,CORRECT,misplacement subject,,False,False
+HO-ST07,HO-120,BTCause,"Order(selector: pick_up(left_hand, outwardgripper, lampshade))",CORRECT,CORRECT,CORRECT,CORRECT,misplacement subject,,False,False
+HO-ST08,HO-120,BTCause,"Order(selector: pick_up(left_hand, inwardgripper, chairnut2))",CORRECT,CORRECT,CORRECT,CORRECT,misplacement subject,,False,False
+HO-ST09,HO-120,BTCause,"ControlFlowType(sequence: change_tool(left_hand, outwardgripper, clampgripper))=Sequence",CORRECT,CORRECT,CORRECT,CORRECT,control flow subject,,False,False
+HO-ST10,HO-120,BTCause,"ControlFlowType(sequence: pick_up(left_hand, clampgripper, lampbulb))=Sequence",CORRECT,CORRECT,CORRECT,CORRECT,control flow subject,,False,False
+HO-ST11,HO-120,BTCause,"ControlFlowType(sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand))=Sequence",CORRECT,CORRECT,CORRECT,CORRECT,control flow subject,,False,False
+HO-ST12,HO-120,BTCause,"ControlFlowType(sequence: pick_up(left_hand, defaultgripper, chairleg1))=Sequence",CORRECT,CORRECT,CORRECT,CORRECT,control flow subject,,False,False
+HO-ST13,HO-120,BTCause,"NodePresence(action: put_down(left_hand, outwardgripper, gear2))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,inserted subject,,False,False
+HO-ST14,HO-120,BTCause,"NodePresence(action: put_down(left_hand, outwardgripper, gear3))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,inserted subject,,False,False
+HO-ST15,HO-120,BTCause,"NodePresence(action: put_down(left_hand, clampgripper, lampbulb))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,inserted subject,,False,False
+HO-ST16,HO-120,BTCause,"NodePresence(action: put_down(left_hand, inwardgripper, chairnut1))=TRUE",CORRECT,CORRECT,CORRECT,CORRECT,inserted subject,,False,False
+HO-ST17,HO-120,BTCause,"GuardPolarity(precondition: hold(outwardgripper, gear3); action: pick_up(left_hand, outwardgripper, gear3))=BARE",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,,False,False
+HO-ST18,HO-120,BTCause,"GuardPolarity(precondition: hold(outwardgripper, gear3); action: pick_up(left_hand, outwardgripper, gear3))=BARE",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,,False,False
+HO-ST19,HO-120,BTCause,"GuardPolarity(precondition: hold(outwardgripper, lampshade); action: pick_up(left_hand, outwardgripper, lampshade))=BARE",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,,False,False
+HO-ST20,HO-120,BTCause,"GuardPolarity(precondition: hold(inwardgripper, chairnut1); action: pick_up(left_hand, inwardgripper, chairnut1))=BARE",CORRECT,CORRECT,CORRECT,CORRECT,blocking subject,,False,False
+HO-NC01,controls,M2,"action: change_tool(left_hand, inwardgripper, outwardgripper)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC01,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC02,controls,M2,"action: put_down(left_hand, outwardgripper, gear2)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC02,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC03,controls,M2,"action: pick_up(left_hand, outwardgripper, compoundgear)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC03,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC04,controls,M2,"action: change_tool(left_hand, inwardgripper, defaultgripper)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC04,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC05,controls,M2,"action: put_down(left_hand, clampgripper, chairback)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC05,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC06,controls,M2,"action: change_tool(left_hand, defaultgripper, clampgripper)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC06,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC07,controls,M2,"action: put_down(left_hand, outwardgripper, gear2)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC07,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC08,controls,M2,"action: put_down(left_hand, clampgripper, shaft1)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC08,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC09,controls,M2,"action: pick_up(left_hand, outwardgripper, compoundgear)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC09,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC10,controls,M2,"action: put_down(left_hand, clampgripper, chairback)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC10,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC11,controls,M2,"action: change_tool(left_hand, defaultgripper, clampgripper)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC11,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC12,controls,M2,"action: pick_up(left_hand, outwardgripper, compoundgear)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC12,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC13,controls,M2,"action: put_down(left_hand, outwardgripper, gear2)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC13,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC14,controls,M2,"action: put_down(left_hand, defaultgripper, chairleg1)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC14,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC15,controls,M2,"action: change_tool(left_hand, inwardgripper, outwardgripper)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC15,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC16,controls,M2,"action: put_down(left_hand, defaultgripper, shaft3)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC16,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC17,controls,M2,"action: put_down(left_hand, outwardgripper, gear2)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC17,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False
+HO-NC18,controls,M2,"action: put_down(left_hand, defaultgripper, chairleg1)",WRONG,WRONG,WRONG,WRONG,unhandled,unhandled,False,False
+HO-NC18,controls,BTCause,UNKNOWN,ABSTAIN,ABSTAIN,UNKNOWN,UNKNOWN,abstention,,False,False

@@ -1,0 +1,119 @@
+{
+  "paper_recommendation": {
+    "do_not_mix": true,
+    "optional_inset": "slot-level funnel: 24 \u2192 15 \u2192 15 \u2192 5 \u2192 5 \u2192 0",
+    "primary_figure": "scenario-level pipeline funnel: 8 \u2192 5 \u2192 5 \u2192 2 \u2192 2 \u2192 0"
+  },
+  "scenario_funnel": [
+    {
+      "cumulative": true,
+      "denominator_context": "8 faulty scenarios",
+      "description": "Reproduced injected faults",
+      "numerator": 8,
+      "stage": "S1"
+    },
+    {
+      "cumulative": true,
+      "denominator_context": "of 8 faults",
+      "description": "BTRACE true cause represented",
+      "numerator": 5,
+      "stage": "S2"
+    },
+    {
+      "cumulative": true,
+      "denominator_context": "of 8 faults",
+      "description": "True-compatible guidance forwarded",
+      "numerator": 5,
+      "stage": "S3"
+    },
+    {
+      "cumulative": true,
+      "denominator_context": "of 8 faults",
+      "description": "\u22651 oracle-aligned KIOS repair per scenario",
+      "numerator": 2,
+      "scenarios": [
+        "BT04",
+        "BT05"
+      ],
+      "stage": "S4"
+    },
+    {
+      "cumulative": true,
+      "denominator_context": "of 8 faults",
+      "description": "\u22651 valid oracle-aligned repair",
+      "numerator": 2,
+      "scenarios": [
+        "BT04",
+        "BT05"
+      ],
+      "stage": "S5"
+    },
+    {
+      "cumulative": true,
+      "denominator_context": "of 8 faults",
+      "description": "\u22651 strict mission-successful oracle-aligned repair",
+      "numerator": 0,
+      "scenarios": [],
+      "stage": "S6"
+    }
+  ],
+  "slot_funnel": [
+    {
+      "cumulative": true,
+      "denominator_context": "24 formal KIOS trials",
+      "description": "All repair slots attempted",
+      "numerator": 24,
+      "stage": "P1"
+    },
+    {
+      "cumulative": true,
+      "denominator_context": "true-cause-represented scenarios \u00d7 3",
+      "description": "Slots in true-cause-represented scenarios",
+      "numerator": 15,
+      "stage": "P2"
+    },
+    {
+      "cumulative": true,
+      "denominator_context": "true-compatible scenarios \u00d7 3",
+      "description": "Slots with true-compatible guidance",
+      "numerator": 15,
+      "stage": "P3"
+    },
+    {
+      "cumulative": true,
+      "denominator_context": "of 15 true-compatible slots",
+      "description": "Oracle-aligned repairs",
+      "numerator": 5,
+      "slots": [
+        "BT04_R1",
+        "BT04_R2",
+        "BT05_R1",
+        "BT05_R2",
+        "BT05_R3"
+      ],
+      "stage": "P4"
+    },
+    {
+      "cumulative": true,
+      "denominator_context": "of 15 true-compatible slots",
+      "description": "Oracle-aligned + valid",
+      "numerator": 5,
+      "slots": [
+        "BT04_R1",
+        "BT04_R2",
+        "BT05_R1",
+        "BT05_R2",
+        "BT05_R3"
+      ],
+      "stage": "P5"
+    },
+    {
+      "cumulative": true,
+      "denominator_context": "of 15 true-compatible slots",
+      "description": "Strict E2E success",
+      "numerator": 0,
+      "slots": [],
+      "stage": "P6"
+    }
+  ]
+}

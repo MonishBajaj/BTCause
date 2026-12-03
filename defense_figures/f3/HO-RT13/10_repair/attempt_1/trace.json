@@ -1,0 +1,18 @@
+{
+  "result": "failure",
+  "mission_succeeded": false,
+  "tick_count": 15,
+  "final_node": {
+    "summary": "a precondition is left_hand is holding defaultgripper",
+    "identifier": 3,
+    "name": "precondition: hold(left_hand, defaultgripper)",
+    "conditions": [
+      {
+        "object_name": "left_hand",
+        "property_name": "hold",
+        "property_value": "defaultgripper",
+        "status": true
+      }
+    ]
+  }
+}

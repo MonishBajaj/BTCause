@@ -1,0 +1,7 @@
+{
+  "scenario_name": "vh_remove_isin_cutlets_after_putin",
+  "fault_type": "block_action",
+  "action": "LeftPutIn(cutlets,microwave)",
+  "expected_root_cause": "LeftPutIn(cutlets,microwave)",
+  "_redesign_note": "Original remove_predicate recovered — planner replanned goal. Changed to block_action on the establishing action for a guaranteed fatal fault."
+}

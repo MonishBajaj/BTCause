@@ -1,0 +1,45 @@
+{
+  "holdout_id": "HO07",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "benchmark_version": "final_untouched_holdout_v1",
+  "source_tree_id": "G2_TREE_PLACE_SHADE",
+  "topology_label": "lamp_place_shade",
+  "taxonomy_family": "DEPENDENCY",
+  "fault_type": "MISSING_BEHAVIOR_OR_PRODUCER",
+  "fault_subtype": "delete_subtree",
+  "mutation_operator": "delete_subtree",
+  "mutation_args": {
+    "match_name_contains": "change_tool(left_hand, inwardgripper, outwardgripper)"
+  },
+  "mutation_meta": {
+    "operator": "delete_subtree",
+    "removed_name": "selector: change_tool(left_hand, inwardgripper, outwardgripper)",
+    "parent_name": "sequence: place(left_hand, outwardgripper, lampshade, lampbulb)",
+    "path": [
+      1,
+      0
+    ]
+  },
+  "runtime_faults": {},
+  "oracle_causal_subject": "change_tool(left_hand, inwardgripper, outwardgripper)",
+  "oracle_causal_variable": "Present(change_tool)=FALSE",
+  "observed_failed_node": "precondition: hold(left_hand, outwardgripper)",
+  "failed_node_equals_cause": false,
+  "structural_distance_category": "NOT_COMPUTABLE",
+  "structural_parent_chain_distance": null,
+  "dependency_distance": null,
+  "ambiguity": "IDENTIFIABLE",
+  "replayability_class": "EXECUTABLE_INTERVENTION_EXPECTED",
+  "compensatory_structure": null,
+  "ambiguity_detail": null,
+  "rationale": "Removes outwardgripper acquisition producer on place tree.",
+  "human_name": "place_missing_change_tool_producer",
+  "oracle_reversal_note": "Restore change_tool subtree from clean tree",
+  "identifiability_note": "hold(left_hand,outwardgripper) failure explained only by missing producer.",
+  "btrace_not_run": true,
+  "clean_tree_hash": "e0aebfab70496ebf08208a5139ac0cba515db3d597d59a27557fcdbb1ef1f01d",
+  "faulty_tree_hash": "5f89884c7dd3e4cc84c0ea352f4f074d564e4e754bca3f9226e093c3b8e77842",
+  "clean_tree_path": "btrace_outputs/final_holdout/scenarios/HO07/clean/HO07_clean.json",
+  "faulty_tree_path": "btrace_outputs/final_holdout/scenarios/HO07/faulty/HO07_faulty.json",
+  "oracle_hash": "fe2932c0c3f5656b3bbe12d9ccc9ea856d4ac682ae437628a69956dddb3930ca"
+}

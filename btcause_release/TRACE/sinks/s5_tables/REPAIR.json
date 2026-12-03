@@ -1,0 +1,964 @@
+{
+  "loops": {
+    "loop_18flag_diagnosis (main)": {
+      "behaves_like_clean_all_runs": 87,
+      "behaves_like_clean_at_least_one": 88,
+      "fault_removed_all_runs": 97,
+      "fault_removed_at_least_one": 100,
+      "mean": {
+        "behaves_like_clean": 87.6667,
+        "completion": 0.9169,
+        "deployed": 103.3333,
+        "fault_removed": 98.3333,
+        "mission_complete": 103.3333,
+        "sidesteps": 5.0
+      },
+      "model": {
+        "api_errors": 0,
+        "calls": 239,
+        "completion_tokens": 236730,
+        "prompt_tokens": 1673541,
+        "usd": 6.55
+      },
+      "per_run": [
+        {
+          "behaves_like_clean": 88,
+          "completion": 0.9201,
+          "deployed": 104,
+          "fault_removed": 99,
+          "mission_complete": 104,
+          "sidesteps": 5
+        },
+        {
+          "behaves_like_clean": 87,
+          "completion": 0.9132,
+          "deployed": 103,
+          "fault_removed": 98,
+          "mission_complete": 103,
+          "sidesteps": 5
+        },
+        {
+          "behaves_like_clean": 88,
+          "completion": 0.9174,
+          "deployed": 103,
+          "fault_removed": 98,
+          "mission_complete": 103,
+          "sidesteps": 5
+        }
+      ],
+      "runs": 3,
+      "source": "reused: heldout120/v1_2_18flag/hybrid_diag18 + v1_2_18flag/COLUMN_ho18s_la_run1-3.json"
+    },
+    "loop_canonical_diagnosis": {
+      "behaves_like_clean_all_runs": 87,
+      "behaves_like_clean_at_least_one": 87,
+      "fault_removed_all_runs": 96,
+      "fault_removed_at_least_one": 100,
+      "mean": {
+        "behaves_like_clean": 87.0,
+        "completion": 0.9123,
+        "deployed": 103.6667,
+        "fault_removed": 98.0,
+        "mission_complete": 103.6667,
+        "sidesteps": 5.6667
+      },
+      "model": {
+        "api_errors": 0,
+        "calls": 252,
+        "completion_tokens": 241025,
+        "prompt_tokens": 1755012,
+        "usd": 6.8
+      },
+      "per_run": [
+        {
+          "behaves_like_clean": 87,
+          "completion": 0.9076,
+          "deployed": 104,
+          "fault_removed": 97,
+          "mission_complete": 104,
+          "sidesteps": 7
+        },
+        {
+          "behaves_like_clean": 87,
+          "completion": 0.916,
+          "deployed": 104,
+          "fault_removed": 99,
+          "mission_complete": 104,
+          "sidesteps": 5
+        },
+        {
+          "behaves_like_clean": 87,
+          "completion": 0.9132,
+          "deployed": 103,
+          "fault_removed": 98,
+          "mission_complete": 103,
+          "sidesteps": 5
+        }
+      ],
+      "runs": 3,
+      "source": "reused: heldout120/v1_2_18flag/hybrid + v1_2_18flag/COLUMN_ho18_la_run1-3.json"
+    }
+  },
+  "model_only": {
+    "behaves_like_clean_all_runs": 54,
+    "behaves_like_clean_at_least_one": 65,
+    "fault_removed_all_runs": 58,
+    "fault_removed_at_least_one": 67,
+    "mean": {
+      "behaves_like_clean": 59.0,
+      "completion": 0.7125,
+      "deployed": 64.6667,
+      "fault_removed": 62.0,
+      "mission_complete": 64.6667,
+      "sidesteps": 2.6667
+    },
+    "model": {
+      "calls": 360,
+      "completion_tokens": 364742,
+      "prompt_tokens": 2306406,
+      "usd": 9.41
+    },
+    "per_run": [
+      {
+        "behaves_like_clean": 62,
+        "completion": 0.7292,
+        "deployed": 68,
+        "fault_removed": 63,
+        "mission_complete": 68,
+        "sidesteps": 5
+      },
+      {
+        "behaves_like_clean": 59,
+        "completion": 0.7063,
+        "deployed": 64,
+        "fault_removed": 62,
+        "mission_complete": 64,
+        "sidesteps": 2
+      },
+      {
+        "behaves_like_clean": 56,
+        "completion": 0.7021,
+        "deployed": 62,
+        "fault_removed": 61,
+        "mission_complete": 62,
+        "sidesteps": 1
+      }
+    ],
+    "runs": 3,
+    "source": "reused: heldout120/loop/*/llm/A/rep1-3 round 1 (closed_loop_120 LA flags, canonical diagnosis prompt) + paper_tables/COLUMN_ho_llm_A_rep1-3.json"
+  },
+  "one_shot": {
+    "behaves_like_clean_all_runs": 84,
+    "behaves_like_clean_at_least_one": 87,
+    "connection_errors_retried": [
+      "oneshot18_invoke_errors/run1/HO-RT01",
+      "oneshot18_invoke_errors/run1/HO-RT02",
+      "oneshot18_invoke_errors/run1/HO-RT03",
+      "oneshot18_invoke_errors/run1/HO-RT04",
+      "oneshot18_invoke_errors/run2/HO-RT01",
+      "oneshot18_invoke_errors/run2/HO-RT02",
+      "oneshot18_invoke_errors/run2/HO-RT03",
+      "oneshot18_invoke_errors/run2/HO-RT04",
+      "oneshot18_invoke_errors/run3/HO-RT01",
+      "oneshot18_invoke_errors/run3/HO-RT02",
+      "oneshot18_invoke_errors/run3/HO-RT03",
+      "oneshot18_invoke_errors/run3/HO-RT04"
+    ],
+    "fault_removed_all_runs": 93,
+    "fault_removed_at_least_one": 97,
+    "mean": {
+      "behaves_like_clean": 85.3333,
+      "completion": 0.8967,
+      "deployed": 99.6667,
+      "fault_removed": 94.6667,
+      "mission_complete": 99.6667,
+      "sidesteps": 5.0
+    },
+    "model": {
+      "api_errors": 0,
+      "calls": 75,
+      "completion_tokens": 72194,
+      "prompt_tokens": 521517,
+      "usd": 2.03
+    },
+    "per_run": [
+      {
+        "behaves_like_clean": 85,
+        "completion": 0.8958,
+        "deployed": 99,
+        "fault_removed": 94,
+        "mission_complete": 99,
+        "sidesteps": 5
+      },
+      {
+        "behaves_like_clean": 86,
+        "completion": 0.8979,
+        "deployed": 100,
+        "fault_removed": 95,
+        "mission_complete": 100,
+        "sidesteps": 5
+      },
+      {
+        "behaves_like_clean": 85,
+        "completion": 0.8965,
+        "deployed": 100,
+        "fault_removed": 95,
+        "mission_complete": 100,
+        "sidesteps": 5
+      }
+    ],
+    "runs": 3,
+    "source": "new: heldout_paper/raw/oneshot18/run1-3, scored in heldout_paper/step5/columns"
+  },
+  "per_family": {
+    "loop_18flag_diagnosis": {
+      "DECORATOR_MEMORY": {
+        "behaves_like_clean_mean": 20.0,
+        "fault_removed_mean": 20.0,
+        "n": 20
+      },
+      "DEPENDENCY": {
+        "behaves_like_clean_mean": 7.0,
+        "fault_removed_mean": 20.0,
+        "n": 20
+      },
+      "INITIAL_STATE": {
+        "behaves_like_clean_mean": 20.0,
+        "fault_removed_mean": 20.0,
+        "n": 20
+      },
+      "RUNTIME": {
+        "behaves_like_clean_mean": 4.0,
+        "fault_removed_mean": 5.67,
+        "n": 20
+      },
+      "SEMANTIC": {
+        "behaves_like_clean_mean": 16.67,
+        "fault_removed_mean": 16.67,
+        "n": 20
+      },
+      "STRUCTURAL": {
+        "behaves_like_clean_mean": 20.0,
+        "fault_removed_mean": 16.0,
+        "n": 20
+      }
+    },
+    "model_only": {
+      "DECORATOR_MEMORY": {
+        "behaves_like_clean_mean": 11.0,
+        "fault_removed_mean": 11.0,
+        "n": 20
+      },
+      "DEPENDENCY": {
+        "behaves_like_clean_mean": 15.33,
+        "fault_removed_mean": 20.0,
+        "n": 20
+      },
+      "INITIAL_STATE": {
+        "behaves_like_clean_mean": 2.0,
+        "fault_removed_mean": 0.0,
+        "n": 20
+      },
+      "RUNTIME": {
+        "behaves_like_clean_mean": 1.67,
+        "fault_removed_mean": 2.0,
+        "n": 20
+      },
+      "SEMANTIC": {
+        "behaves_like_clean_mean": 13.33,
+        "fault_removed_mean": 13.33,
+        "n": 20
+      },
+      "STRUCTURAL": {
+        "behaves_like_clean_mean": 15.67,
+        "fault_removed_mean": 15.67,
+        "n": 20
+      }
+    },
+    "one_shot": {
+      "DECORATOR_MEMORY": {
+        "behaves_like_clean_mean": 20.0,
+        "fault_removed_mean": 20.0,
+        "n": 20
+      },
+      "DEPENDENCY": {
+        "behaves_like_clean_mean": 7.0,
+        "fault_removed_mean": 20.0,
+        "n": 20
+      },
+      "INITIAL_STATE": {
+        "behaves_like_clean_mean": 20.0,
+        "fault_removed_mean": 20.0,
+        "n": 20
+      },
+      "RUNTIME": {
+        "behaves_like_clean_mean": 3.0,
+        "fault_removed_mean": 3.33,
+        "n": 20
+      },
+      "SEMANTIC": {
+        "behaves_like_clean_mean": 15.33,
+        "fault_removed_mean": 15.33,
+        "n": 20
+      },
+      "STRUCTURAL": {
+        "behaves_like_clean_mean": 20.0,
+        "fault_removed_mean": 16.0,
+        "n": 20
+      }
+    },
+    "typed": {
+      "DECORATOR_MEMORY": {
+        "behaves_like_clean_mean": 20.0,
+        "fault_removed_mean": 20.0,
+        "n": 20
+      },
+      "DEPENDENCY": {
+        "behaves_like_clean_mean": 7.0,
+        "fault_removed_mean": 20.0,
+        "n": 20
+      },
+      "INITIAL_STATE": {
+        "behaves_like_clean_mean": 20.0,
+        "fault_removed_mean": 20.0,
+        "n": 20
+      },
+      "RUNTIME": {
+        "behaves_like_clean_mean": 0.0,
+        "fault_removed_mean": 0.0,
+        "n": 20
+      },
+      "SEMANTIC": {
+        "behaves_like_clean_mean": 15.0,
+        "fault_removed_mean": 15.0,
+        "n": 20
+      },
+      "STRUCTURAL": {
+        "behaves_like_clean_mean": 20.0,
+        "fault_removed_mean": 16.0,
+        "n": 20
+      }
+    }
+  },
+  "typed": {
+    "behaves_like_clean": 82,
+    "completion": 0.8819,
+    "deployed": 95,
+    "edits_built": 95,
+    "fault_removed": 91,
+    "fault_removed_by_diagnosis": {
+      "CORRECT": 83,
+      "MULTIPLE": 3,
+      "UNKNOWN": 5
+    },
+    "mission_complete": 95,
+    "model_calls": 0,
+    "no_edit_by_reason": {
+      "kind_has_no_applier": 12,
+      "multiple_applicable_none_selected": 13
+    },
+    "no_edit_ids_by_reason": {
+      "kind_has_no_applier": [
+        "HO-RT01",
+        "HO-RT02",
+        "HO-RT03",
+        "HO-RT04",
+        "HO-RT05",
+        "HO-RT06",
+        "HO-RT07",
+        "HO-RT08",
+        "HO-RT17",
+        "HO-RT18",
+        "HO-RT19",
+        "HO-RT20"
+      ],
+      "multiple_applicable_none_selected": [
+        "HO-RT09",
+        "HO-RT10",
+        "HO-RT11",
+        "HO-RT12",
+        "HO-RT13",
+        "HO-RT14",
+        "HO-RT15",
+        "HO-RT16",
+        "HO-SM06",
+        "HO-SM07",
+        "HO-SM08",
+        "HO-SM09",
+        "HO-SM10"
+      ]
+    },
+    "sidestep_detail": [
+      {
+        "behaves_like_clean": true,
+        "edit_kind": "WRAP_INVERTER",
+        "edit_node": "bt:/1/1/1/2",
+        "fault_type": "inserted_condition",
+        "planted_fault": "precondition: hold(outwardgripper, gear3)",
+        "scenario": "HO-ST17",
+        "v3_rule": "inserted_node",
+        "what_the_edit_did": "added `precondition: hold(outwardgripper, gear3)` at bt:/1/1/1/2/0; changed bt:/1/1/1/2 `precondition: hold(outwardgripper, gear3)` -> `inverter: guard_polarity`"
+      },
+      {
+        "behaves_like_clean": true,
+        "edit_kind": "WRAP_INVERTER",
+        "edit_node": "bt:/1/1/1/2",
+        "fault_type": "inserted_condition",
+        "planted_fault": "precondition: hold(outwardgripper, gear3)",
+        "scenario": "HO-ST18",
+        "v3_rule": "inserted_node",
+        "what_the_edit_did": "added `precondition: hold(outwardgripper, gear3)` at bt:/1/1/1/2/0; changed bt:/1/1/1/2 `precondition: hold(outwardgripper, gear3)` -> `inverter: guard_polarity`"
+      },
+      {
+        "behaves_like_clean": true,
+        "edit_kind": "WRAP_INVERTER",
+        "edit_node": "bt:/1/1/1/2",
+        "fault_type": "inserted_condition",
+        "planted_fault": "precondition: hold(outwardgripper, lampshade)",
+        "scenario": "HO-ST19",
+        "v3_rule": "inserted_node",
+        "what_the_edit_did": "added `precondition: hold(outwardgripper, lampshade)` at bt:/1/1/1/2/0; changed bt:/1/1/1/2 `precondition: hold(outwardgripper, lampshade)` -> `inverter: guard_polarity`"
+      },
+      {
+        "behaves_like_clean": true,
+        "edit_kind": "WRAP_INVERTER",
+        "edit_node": "bt:/1/1/1/2",
+        "fault_type": "inserted_condition",
+        "planted_fault": "precondition: hold(inwardgripper, chairnut1)",
+        "scenario": "HO-ST20",
+        "v3_rule": "inserted_node",
+        "what_the_edit_did": "added `precondition: hold(inwardgripper, chairnut1)` at bt:/1/1/1/2/0; changed bt:/1/1/1/2 `precondition: hold(inwardgripper, chairnut1)` -> `inverter: guard_polarity`"
+      }
+    ],
+    "sidesteps": 4,
+    "source": "reused: v1_2_18flag/arms/frozen + v1_2_18flag/COLUMN_ho18_det.json",
+    "tiebreak": {
+      "cases": [
+        {
+          "behaves_like_clean": true,
+          "candidates_after_execution": 1,
+          "candidates_entering": 1,
+          "chosen_index": 0,
+          "decided_by": "execution",
+          "deployed": true,
+          "diagnosis": "UNKNOWN",
+          "execution_step_narrowed": false,
+          "fault_removed": true,
+          "n_candidates": 1,
+          "real_tie": false,
+          "reason": null,
+          "scenario": "HO-DM11",
+          "trail": [
+            [
+              "topology",
+              1,
+              1
+            ],
+            [
+              "execution",
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": true,
+          "candidates_after_execution": 1,
+          "candidates_entering": 1,
+          "chosen_index": 0,
+          "decided_by": "execution",
+          "deployed": true,
+          "diagnosis": "UNKNOWN",
+          "execution_step_narrowed": false,
+          "fault_removed": true,
+          "n_candidates": 1,
+          "real_tie": false,
+          "reason": null,
+          "scenario": "HO-DM12",
+          "trail": [
+            [
+              "topology",
+              1,
+              1
+            ],
+            [
+              "execution",
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": true,
+          "candidates_after_execution": 1,
+          "candidates_entering": 1,
+          "chosen_index": 0,
+          "decided_by": "execution",
+          "deployed": true,
+          "diagnosis": "UNKNOWN",
+          "execution_step_narrowed": false,
+          "fault_removed": true,
+          "n_candidates": 1,
+          "real_tie": false,
+          "reason": null,
+          "scenario": "HO-DM13",
+          "trail": [
+            [
+              "topology",
+              1,
+              1
+            ],
+            [
+              "execution",
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": true,
+          "candidates_after_execution": 1,
+          "candidates_entering": 1,
+          "chosen_index": 0,
+          "decided_by": "execution",
+          "deployed": true,
+          "diagnosis": "UNKNOWN",
+          "execution_step_narrowed": false,
+          "fault_removed": true,
+          "n_candidates": 1,
+          "real_tie": false,
+          "reason": null,
+          "scenario": "HO-DM14",
+          "trail": [
+            [
+              "topology",
+              1,
+              1
+            ],
+            [
+              "execution",
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": true,
+          "candidates_after_execution": 1,
+          "candidates_entering": 1,
+          "chosen_index": 0,
+          "decided_by": "execution",
+          "deployed": true,
+          "diagnosis": "UNKNOWN",
+          "execution_step_narrowed": false,
+          "fault_removed": true,
+          "n_candidates": 1,
+          "real_tie": false,
+          "reason": null,
+          "scenario": "HO-DM15",
+          "trail": [
+            [
+              "topology",
+              1,
+              1
+            ],
+            [
+              "execution",
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": false,
+          "candidates_after_execution": 0,
+          "candidates_entering": 2,
+          "chosen_index": null,
+          "decided_by": null,
+          "deployed": false,
+          "diagnosis": "MULTIPLE",
+          "execution_step_narrowed": true,
+          "fault_removed": false,
+          "n_candidates": 2,
+          "real_tie": true,
+          "reason": "declined_no_candidate_survived_execution",
+          "scenario": "HO-RT09",
+          "trail": [
+            [
+              "topology",
+              2,
+              1
+            ],
+            [
+              "execution",
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": false,
+          "candidates_after_execution": 0,
+          "candidates_entering": 2,
+          "chosen_index": null,
+          "decided_by": null,
+          "deployed": false,
+          "diagnosis": "MULTIPLE",
+          "execution_step_narrowed": true,
+          "fault_removed": false,
+          "n_candidates": 2,
+          "real_tie": true,
+          "reason": "declined_no_candidate_survived_execution",
+          "scenario": "HO-RT10",
+          "trail": [
+            [
+              "topology",
+              2,
+              1
+            ],
+            [
+              "execution",
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": false,
+          "candidates_after_execution": 0,
+          "candidates_entering": 2,
+          "chosen_index": null,
+          "decided_by": null,
+          "deployed": false,
+          "diagnosis": "MULTIPLE",
+          "execution_step_narrowed": true,
+          "fault_removed": false,
+          "n_candidates": 2,
+          "real_tie": true,
+          "reason": "declined_no_candidate_survived_execution",
+          "scenario": "HO-RT11",
+          "trail": [
+            [
+              "topology",
+              2,
+              1
+            ],
+            [
+              "execution",
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": false,
+          "candidates_after_execution": 0,
+          "candidates_entering": 2,
+          "chosen_index": null,
+          "decided_by": null,
+          "deployed": false,
+          "diagnosis": "MULTIPLE",
+          "execution_step_narrowed": true,
+          "fault_removed": false,
+          "n_candidates": 2,
+          "real_tie": true,
+          "reason": "declined_no_candidate_survived_execution",
+          "scenario": "HO-RT12",
+          "trail": [
+            [
+              "topology",
+              2,
+              1
+            ],
+            [
+              "execution",
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": false,
+          "candidates_after_execution": 0,
+          "candidates_entering": 3,
+          "chosen_index": null,
+          "decided_by": null,
+          "deployed": false,
+          "diagnosis": "MULTIPLE",
+          "execution_step_narrowed": true,
+          "fault_removed": false,
+          "n_candidates": 3,
+          "real_tie": true,
+          "reason": "declined_no_candidate_survived_execution",
+          "scenario": "HO-RT13",
+          "trail": [
+            [
+              "topology",
+              3,
+              1
+            ],
+            [
+              "execution",
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": false,
+          "candidates_after_execution": 0,
+          "candidates_entering": 3,
+          "chosen_index": null,
+          "decided_by": null,
+          "deployed": false,
+          "diagnosis": "MULTIPLE",
+          "execution_step_narrowed": true,
+          "fault_removed": false,
+          "n_candidates": 3,
+          "real_tie": true,
+          "reason": "declined_no_candidate_survived_execution",
+          "scenario": "HO-RT14",
+          "trail": [
+            [
+              "topology",
+              3,
+              1
+            ],
+            [
+              "execution",
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": false,
+          "candidates_after_execution": 0,
+          "candidates_entering": 3,
+          "chosen_index": null,
+          "decided_by": null,
+          "deployed": false,
+          "diagnosis": "MULTIPLE",
+          "execution_step_narrowed": true,
+          "fault_removed": false,
+          "n_candidates": 3,
+          "real_tie": true,
+          "reason": "declined_no_candidate_survived_execution",
+          "scenario": "HO-RT15",
+          "trail": [
+            [
+              "topology",
+              3,
+              1
+            ],
+            [
+              "execution",
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": false,
+          "candidates_after_execution": 0,
+          "candidates_entering": 3,
+          "chosen_index": null,
+          "decided_by": null,
+          "deployed": false,
+          "diagnosis": "MULTIPLE",
+          "execution_step_narrowed": true,
+          "fault_removed": false,
+          "n_candidates": 3,
+          "real_tie": true,
+          "reason": "declined_no_candidate_survived_execution",
+          "scenario": "HO-RT16",
+          "trail": [
+            [
+              "topology",
+              3,
+              1
+            ],
+            [
+              "execution",
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": false,
+          "candidates_after_execution": 0,
+          "candidates_entering": 3,
+          "chosen_index": null,
+          "decided_by": null,
+          "deployed": false,
+          "diagnosis": "UNKNOWN",
+          "execution_step_narrowed": true,
+          "fault_removed": false,
+          "n_candidates": 3,
+          "real_tie": true,
+          "reason": "declined_no_candidate_survived_execution",
+          "scenario": "HO-SM06",
+          "trail": [
+            [
+              "topology",
+              3,
+              3
+            ],
+            [
+              "execution",
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": false,
+          "candidates_after_execution": 0,
+          "candidates_entering": 3,
+          "chosen_index": null,
+          "decided_by": null,
+          "deployed": false,
+          "diagnosis": "UNKNOWN",
+          "execution_step_narrowed": true,
+          "fault_removed": false,
+          "n_candidates": 3,
+          "real_tie": true,
+          "reason": "declined_no_candidate_survived_execution",
+          "scenario": "HO-SM07",
+          "trail": [
+            [
+              "topology",
+              3,
+              3
+            ],
+            [
+              "execution",
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": false,
+          "candidates_after_execution": 0,
+          "candidates_entering": 3,
+          "chosen_index": null,
+          "decided_by": null,
+          "deployed": false,
+          "diagnosis": "UNKNOWN",
+          "execution_step_narrowed": true,
+          "fault_removed": false,
+          "n_candidates": 3,
+          "real_tie": true,
+          "reason": "declined_no_candidate_survived_execution",
+          "scenario": "HO-SM08",
+          "trail": [
+            [
+              "topology",
+              3,
+              3
+            ],
+            [
+              "execution",
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": false,
+          "candidates_after_execution": 0,
+          "candidates_entering": 3,
+          "chosen_index": null,
+          "decided_by": null,
+          "deployed": false,
+          "diagnosis": "UNKNOWN",
+          "execution_step_narrowed": true,
+          "fault_removed": false,
+          "n_candidates": 3,
+          "real_tie": true,
+          "reason": "declined_no_candidate_survived_execution",
+          "scenario": "HO-SM09",
+          "trail": [
+            [
+              "topology",
+              3,
+              3
+            ],
+            [
+              "execution",
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "behaves_like_clean": false,
+          "candidates_after_execution": 0,
+          "candidates_entering": 3,
+          "chosen_index": null,
+          "decided_by": null,
+          "deployed": false,
+          "diagnosis": "UNKNOWN",
+          "execution_step_narrowed": true,
+          "fault_removed": false,
+          "n_candidates": 3,
+          "real_tie": true,
+          "reason": "declined_no_candidate_survived_execution",
+          "scenario": "HO-SM10",
+          "trail": [
+            [
+              "topology",
+              3,
+              3
+            ],
+            [
+              "execution",
+              3,
+              0
+            ]
+          ]
+        }
+      ],
+      "decided_by": {
+        "None": 13,
+        "execution": 5
+      },
+      "decided_ids": [
+        "HO-DM11",
+        "HO-DM12",
+        "HO-DM13",
+        "HO-DM14",
+        "HO-DM15"
+      ],
+      "decided_single_candidate": 5,
+      "declined_by_reason": {
+        "declined_no_candidate_survived_execution": 13
+      },
+      "declined_ids": [
+        "HO-RT09",
+        "HO-RT10",
+        "HO-RT11",
+        "HO-RT12",
+        "HO-RT13",
+        "HO-RT14",
+        "HO-RT15",
+        "HO-RT16",
+        "HO-SM06",
+        "HO-SM07",
+        "HO-SM08",
+        "HO-SM09",
+        "HO-SM10"
+      ],
+      "execution_chose_among_several": 0,
+      "execution_chose_edit": 5,
+      "execution_step_narrowed": 13,
+      "outcome_when_execution_chose": {
+        "fault removed": 5
+      },
+      "records": 18,
+      "source": "new: heldout_paper/raw/typed_rerun (final/drive.py re-run, reproduces the stored arm)"
+    }
+  }
+}

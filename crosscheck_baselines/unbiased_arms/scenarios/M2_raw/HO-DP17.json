@@ -1,0 +1,202 @@
+{
+  "abstain": true,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "MULTIPLE",
+      "metadata": {
+        "subject": "MULTIPLE",
+        "subject_required": "MULTIPLE"
+      }
+    },
+    "primary_root_cause_v2": "MULTIPLE",
+    "primary_root_cause_v2_display": "MULTIPLE"
+  },
+  "identity": {
+    "loose_bucket": "MULTIPLE",
+    "loose_reason": "abstention",
+    "mapping": "abstain token",
+    "named_a_cause": false,
+    "planted": "precondition: hold(left_hand, parallelgripper)",
+    "reported": "MULTIPLE",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "MULTIPLE",
+    "strict_reason": "abstention"
+  },
+  "method": "M2_raw",
+  "primary_root_cause": {
+    "display": "MULTIPLE",
+    "metadata": {
+      "subject": "MULTIPLE",
+      "subject_required": "MULTIPLE"
+    },
+    "node_id": null,
+    "node_name": null
+  },
+  "primary_root_cause_v2": "MULTIPLE",
+  "primary_root_cause_v2_display": "MULTIPLE",
+  "scenario_id": "HO-DP17",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "MULTIPLE",
+      "matched": false,
+      "matcher_rule": "abstention",
+      "outcome": "MULTIPLE"
+    },
+    "strict": {
+      "bucket": "MULTIPLE",
+      "matched": false,
+      "matcher_rule": "abstention",
+      "outcome": "MULTIPLE"
+    }
+  },
+  "selection_detail": {
+    "aggregation": {
+      "abstention_count": 0,
+      "aggregated_abstain": true,
+      "aggregated_label": "MULTIPLE",
+      "consistency_class": "ALL DIFFERENT",
+      "modal_prediction": null,
+      "repetition_predictions": [
+        "clampgripper",
+        "selector: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "left_hand"
+      ],
+      "unique_mode_exists": false,
+      "unique_semantic_predictions": [
+        "clampgripper",
+        "left_hand",
+        "screw(left_hand, clampgripper, lampbulb, lampbase)"
+      ]
+    },
+    "n_gaps": null,
+    "trials": [
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.4422637369998483
+        ],
+        "confidence": 0.7,
+        "elapsed_s": 1.4554,
+        "error": null,
+        "evidence_hash": "a1d01eb31aa1fb2957a2d5c2f1a510bee8349493a32c9c8358c8d23ae41da313",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": 0.7,
+          "predicted_causal_subject": "clampgripper",
+          "predicted_causal_variable": "is_empty",
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": "is_empty",
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "clampgripper",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 1,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-DP17",
+        "system_fingerprints": [
+          "fp_3a3c79652c"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.2810473469999124
+        ],
+        "confidence": null,
+        "elapsed_s": 1.3366,
+        "error": null,
+        "evidence_hash": "a1d01eb31aa1fb2957a2d5c2f1a510bee8349493a32c9c8358c8d23ae41da313",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "selector: screw(left_hand, clampgripper, lampbulb, lampbase)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "selector: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 2,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-DP17",
+        "system_fingerprints": [
+          "fp_b11ef98e16"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.08559446199979
+        ],
+        "confidence": null,
+        "elapsed_s": 1.0953,
+        "error": null,
+        "evidence_hash": "a1d01eb31aa1fb2957a2d5c2f1a510bee8349493a32c9c8358c8d23ae41da313",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "left_hand",
+          "predicted_causal_variable": "clampgripper",
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": "clampgripper",
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "left_hand",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 3,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-DP17",
+        "system_fingerprints": [
+          "fp_b11ef98e16"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      }
+    ]
+  },
+  "selection_rule": "PAPER-LLM-DX-v1-raw / gpt-4o-mini / temp 0.0 / 3 reps / modal",
+  "timing": {
+    "diagnose_if_3way_parallel_s": 1.4554,
+    "diagnose_s": 3.8873,
+    "execution_s": 0.000886,
+    "n_llm_calls": 3,
+    "per_trial_s": [
+      1.4554,
+      1.3366,
+      1.0953
+    ],
+    "total_s": 3.888186
+  }
+}

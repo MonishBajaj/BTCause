@@ -1,0 +1,346 @@
+{
+  "behavior_tree": {
+    "children": [
+      {
+        "name": "target: is_screwed_to(chairleg1, chairseatthread1)",
+        "summary": "the target is to make the chairleg1 be screwed into the chairseatthread1"
+      },
+      {
+        "children": [
+          {
+            "name": "precondition: hold(left_hand, defaultgripper)",
+            "summary": "a precondition is the left_hand is holding defaultgripper"
+          },
+          {
+            "children": [
+              {
+                "name": "target: hold(defaultgripper, chairleg1)",
+                "summary": "the target is to make the defaultgripper hold the chairleg1"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: is_empty(defaultgripper)",
+                    "summary": "a precondition is the defaultgripper is empty"
+                  },
+                  {
+                    "name": "precondition: hold(left_hand, defaultgripper)",
+                    "summary": "a precondition is the left_hand is holding defaultgripper"
+                  },
+                  {
+                    "name": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+                    "summary": "the action to pick up the chairleg1 with the defaultgripper in the left_hand"
+                  }
+                ],
+                "name": "sequence: pick_up(left_hand, defaultgripper, chairleg1)",
+                "summary": "sequence to pick up the chairleg1 with the defaultgripper in the left_hand"
+              }
+            ],
+            "name": "selector: pick_up(left_hand, defaultgripper, chairleg1)",
+            "summary": "selector to pick up the chairleg1 with the defaultgripper in the left_hand"
+          },
+          {
+            "name": "action: screw(left_hand, defaultgripper, chairleg1, chairseatthread1)",
+            "summary": "the action to screw the chairleg1 into the chairseatthread1 with the defaultgripper in the left_hand"
+          }
+        ],
+        "name": "sequence: screw(left_hand, defaultgripper, chairleg1, chairseatthread1)",
+        "summary": "sequence to screw the chairleg1 into the chairseatthread1 with the defaultgripper in the left_hand"
+      }
+    ],
+    "name": "selector: screw(left_hand, defaultgripper, chairleg1, chairseatthread1)",
+    "summary": "selector to screw the chairleg1 into the chairseatthread1 with the defaultgripper in the left_hand"
+  },
+  "execution_result": "failure",
+  "tick_trace_summary": [
+    {
+      "events": [],
+      "tick": 71
+    },
+    {
+      "events": [],
+      "tick": 72
+    },
+    {
+      "events": [],
+      "tick": 73
+    },
+    {
+      "events": [],
+      "tick": 74
+    },
+    {
+      "events": [],
+      "tick": 75
+    },
+    {
+      "events": [],
+      "tick": 76
+    },
+    {
+      "events": [],
+      "tick": 77
+    },
+    {
+      "events": [],
+      "tick": 78
+    },
+    {
+      "events": [],
+      "tick": 79
+    },
+    {
+      "events": [],
+      "tick": 80
+    },
+    {
+      "events": [],
+      "tick": 81
+    },
+    {
+      "events": [],
+      "tick": 82
+    },
+    {
+      "events": [],
+      "tick": 83
+    },
+    {
+      "events": [],
+      "tick": 84
+    },
+    {
+      "events": [],
+      "tick": 85
+    },
+    {
+      "events": [],
+      "tick": 86
+    },
+    {
+      "events": [],
+      "tick": 87
+    },
+    {
+      "events": [],
+      "tick": 88
+    },
+    {
+      "events": [],
+      "tick": 89
+    },
+    {
+      "events": [],
+      "tick": 90
+    },
+    {
+      "events": [],
+      "tick": 91
+    },
+    {
+      "events": [],
+      "tick": 92
+    },
+    {
+      "events": [],
+      "tick": 93
+    },
+    {
+      "events": [],
+      "tick": 94
+    },
+    {
+      "events": [],
+      "tick": 95
+    },
+    {
+      "events": [],
+      "tick": 96
+    },
+    {
+      "events": [],
+      "tick": 97
+    },
+    {
+      "events": [],
+      "tick": 98
+    },
+    {
+      "events": [],
+      "tick": 99
+    },
+    {
+      "events": [],
+      "tick": 100
+    },
+    {
+      "events": [],
+      "tick": 101
+    },
+    {
+      "events": [],
+      "tick": 102
+    },
+    {
+      "events": [],
+      "tick": 103
+    },
+    {
+      "events": [],
+      "tick": 104
+    },
+    {
+      "events": [],
+      "tick": 105
+    },
+    {
+      "events": [],
+      "tick": 106
+    },
+    {
+      "events": [],
+      "tick": 107
+    },
+    {
+      "events": [],
+      "tick": 108
+    },
+    {
+      "events": [],
+      "tick": 109
+    },
+    {
+      "events": [],
+      "tick": 110
+    },
+    {
+      "events": [],
+      "tick": 111
+    },
+    {
+      "events": [],
+      "tick": 112
+    },
+    {
+      "events": [],
+      "tick": 113
+    },
+    {
+      "events": [],
+      "tick": 114
+    },
+    {
+      "events": [],
+      "tick": 115
+    },
+    {
+      "events": [],
+      "tick": 116
+    },
+    {
+      "events": [],
+      "tick": 117
+    },
+    {
+      "events": [],
+      "tick": 118
+    },
+    {
+      "events": [],
+      "tick": 119
+    },
+    {
+      "events": [],
+      "tick": 120
+    }
+  ],
+  "world_state_snapshot": {
+    "objects": [
+      {
+        "name": "clampgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "parallelgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "inwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "outwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "defaultgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "chairnut1",
+        "properties": []
+      },
+      {
+        "name": "chairnut2",
+        "properties": []
+      },
+      {
+        "name": "chairseat",
+        "properties": []
+      },
+      {
+        "name": "chairseatbolt1",
+        "properties": []
+      },
+      {
+        "name": "chairseatbolt2",
+        "properties": []
+      },
+      {
+        "name": "chairseatconnector",
+        "properties": []
+      },
+      {
+        "name": "chairseatthread1",
+        "properties": []
+      },
+      {
+        "name": "chairseatthread2",
+        "properties": []
+      },
+      {
+        "name": "chairback",
+        "properties": []
+      },
+      {
+        "name": "chairleg1",
+        "properties": []
+      },
+      {
+        "name": "chairleg2",
+        "properties": []
+      },
+      {
+        "name": "left_hand",
+        "properties": []
+      }
+    ],
+    "relations": [
+      {
+        "name": "hold",
+        "source": "left_hand",
+        "target": "defaultgripper"
+      }
+    ]
+  }
+}

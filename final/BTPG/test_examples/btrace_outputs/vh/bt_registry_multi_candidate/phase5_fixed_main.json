@@ -1,0 +1,69 @@
+{
+  "phase": "5_fixed_main_case",
+  "query_predicates": [
+    "IsClose(kitchencabinet)",
+    "IsIn(condimentshaker,kitchencabinet)",
+    "IsOn(book,desk)"
+  ],
+  "request_key_objects": [
+    "condimentshaker",
+    "kitchencabinet",
+    "book",
+    "desk",
+    "tv"
+  ],
+  "score_detail": [
+    {
+      "bt_id": "tree_x_high",
+      "jaccard": 1.0,
+      "historical": 0.8,
+      "combined": 0.94,
+      "success_rate": 0.8,
+      "history_len": 5
+    },
+    {
+      "bt_id": "tree_y_low",
+      "jaccard": 0.5,
+      "historical": 0.2,
+      "combined": 0.41,
+      "success_rate": 0.2,
+      "history_len": 5
+    },
+    {
+      "bt_id": "tree_z_mid",
+      "jaccard": 1.0,
+      "historical": 0.4,
+      "combined": 0.82,
+      "success_rate": 0.4,
+      "history_len": 5
+    }
+  ],
+  "chosen_bt_id": "tree_x_high",
+  "shuffle_winners": [
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high"
+  ],
+  "unique_winners_across_shuffles": [
+    "tree_x_high"
+  ],
+  "deterministic": true,
+  "prefers_x_over_z": true
+}

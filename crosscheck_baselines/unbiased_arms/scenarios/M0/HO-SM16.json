@@ -1,0 +1,62 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "action: put_down(left_hand, defaultgripper, shaft3)",
+      "metadata": {
+        "subject": "action: put_down(left_hand, defaultgripper, shaft3)",
+        "subject_required": "action: put_down(left_hand, defaultgripper, shaft3)"
+      }
+    },
+    "primary_root_cause_v2": "action: put_down(left_hand, defaultgripper, shaft3)",
+    "primary_root_cause_v2_display": "action: put_down(left_hand, defaultgripper, shaft3)"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "equal",
+    "mapping": "norm(reported)='put_down(left_hand, defaultgripper, shaft3)' vs norm(planted)='put_down(left_hand, defaultgripper, shaft3)'",
+    "named_a_cause": true,
+    "planted": "action: put_down(left_hand, defaultgripper, shaft3)",
+    "reported": "action: put_down(left_hand, defaultgripper, shaft3)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "equal"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "action: put_down(left_hand, defaultgripper, shaft3)",
+    "metadata": {
+      "subject": "action: put_down(left_hand, defaultgripper, shaft3)",
+      "subject_required": "action: put_down(left_hand, defaultgripper, shaft3)"
+    },
+    "node_id": "bt:/1/1/1/2",
+    "node_name": "action: put_down(left_hand, defaultgripper, shaft3)"
+  },
+  "primary_root_cause_v2": "action: put_down(left_hand, defaultgripper, shaft3)",
+  "primary_root_cause_v2_display": "action: put_down(left_hand, defaultgripper, shaft3)",
+  "scenario_id": "HO-SM16",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "substitution did not name the wrong behavior and the remedy",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "substitution did not name the wrong behavior and the remedy",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 1e-06,
+    "execution_s": 0.014918,
+    "n_llm_calls": 0,
+    "total_s": 0.014919
+  }
+}

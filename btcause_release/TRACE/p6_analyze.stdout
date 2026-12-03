@@ -1,0 +1,5 @@
+{'seeds': [0, 1, 2, 3, 4], 'runs_per_leg': 5, 'capture_runs_per_scenario': 1, 'capture_seed': 0, 'n_scenarios': 54, 'rollout_rows': 760, 'capture_hash_neutral': 54, 'clean_outcomes': {'all succeed': 54}, 'faulted_outcomes': {'all fail': 54}, 'faulted_succeeded_ids': [], 'STOP_clean_logic_failures': [], 'excluded_scenarios_clean_environment': {}, 'faulted_environment_failures': {}, 'failures_by_class': {'faulted|logic|blocked (planted fault or part already fixed)': 15, 'faulted|logic|condition_failure': 230, 'faulted|logic|not_held': 20, 'faulted|logic|running_to_horizon': 5}}
+agreement {'pool': 54, 'same_cause_and_bucket': 53, 'same_bucket': 53, 'physics_buckets': {'CORRECT': 42, 'MULTIPLE': 7, 'UNKNOWN': 5}, 'symbolic_buckets': {'CORRECT': 43, 'MULTIPLE': 7, 'UNKNOWN': 4}}
+disagreements [('HO-SM16', 'UNKNOWN', 'CORRECT')]
+repaired {'scenarios_with_typed_repair': 44, 'outcomes_all_runs': {'all succeed': 44}, 'counted': 44, 'outcomes_counted': {'all succeed': 44}} env-excluded: []
+TRACE p6_analyze.json exit=0 modules=2067 opens=1961 err=None

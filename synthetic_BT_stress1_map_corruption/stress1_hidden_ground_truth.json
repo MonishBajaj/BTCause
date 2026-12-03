@@ -1,0 +1,12 @@
+{
+  "true_root_cause_node": "MapFusion",
+  "cause_description": "MapFusion corruption introduces degraded global map state.",
+  "first_visible_symptom_nodes": [
+    "FollowPath",
+    "Replan"
+  ],
+  "decoy_factors": [
+    "Battery warning flips",
+    "Intermittent lidar noise"
+  ]
+}

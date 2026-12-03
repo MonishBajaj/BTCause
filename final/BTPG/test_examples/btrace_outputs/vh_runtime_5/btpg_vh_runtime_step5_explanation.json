@@ -1,0 +1,6348 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-17T02:56:09.247858+00:00",
+    "scenario": "btpg_virtualhome_runtime",
+    "goal_str": "IsSwitchedOn_tv & IsSwitchedOn_computer & IsIn_cutlets_microwave & IsClose_microwave ",
+    "btml_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/tree.btml",
+    "tick_records_count": 11,
+    "llm_enabled": false,
+    "headless": false,
+    "planning_time_total": 0.014197587966918945,
+    "time_limit_exceeded": false,
+    "runtime_steps_executed": 11,
+    "runtime_goal_predicates": [
+      "IsClose(microwave)",
+      "IsIn(cutlets,microwave)",
+      "IsSwitchedOn(computer)",
+      "IsSwitchedOn(tv)"
+    ],
+    "runtime_final_condition_set": [
+      "IsClose(cabinet)",
+      "IsClose(dishwasher)",
+      "IsClose(fridge)",
+      "IsClose(garbagecan)",
+      "IsClose(kitchencabinet)",
+      "IsClose(microwave)",
+      "IsClose(stove)",
+      "IsIn(cutlets,microwave)",
+      "IsLeftHandEmpty(self)",
+      "IsLeftHandFull(self)",
+      "IsNear(self,computer)",
+      "IsRightHandEmpty(self)",
+      "IsStanding(self)",
+      "IsSwitchedOff(coffeemaker)",
+      "IsSwitchedOff(dishwasher)",
+      "IsSwitchedOff(faucet)",
+      "IsSwitchedOff(lightswitch)",
+      "IsSwitchedOff(microwave)",
+      "IsSwitchedOff(stove)",
+      "IsSwitchedOff(tablelamp)",
+      "IsSwitchedOff(toaster)",
+      "IsSwitchedOn(computer)",
+      "IsSwitchedOn(tv)"
+    ],
+    "runtime_mission_goal_met": true,
+    "runtime_mission_outcome": "SUCCESS",
+    "runtime_success_source": "virtualhome_condition_set",
+    "runtime_final_success_marker": true,
+    "btrace_reported_outcome": "SUCCESS",
+    "outcome_alignment": true,
+    "outcome_mismatch_reason": null,
+    "goal_scoped_filter_applied": true,
+    "filtered_final_failures_count": 1,
+    "suppressed_complementary_conditions_count": 1,
+    "suppressed_complementary_conditions": [
+      {
+        "node_name": "IsSwitchedOff(computer)",
+        "node_type": "Condition",
+        "status": "FAILURE",
+        "reason": "complementary_absence_predicate",
+        "satisfied_opposite": "IsSwitchedOn(computer)"
+      }
+    ],
+    "preserved_goal_failures": [],
+    "final_tick_goal_aligned": true,
+    "btrace_mission_outcome_before_filter": "FAILURE",
+    "btrace_mission_outcome_after_filter": "SUCCESS",
+    "outcome_alignment_before_filter": false,
+    "outcome_alignment_after_filter": true,
+    "outcome_changed_after_filter": true,
+    "structure_map_event_coverage": {
+      "matched_node_events": 132,
+      "total_node_events": 132,
+      "ratio": 1.0,
+      "unique_missing_names": 0
+    },
+    "runtime_step_metadata": [
+      {
+        "step_index": 0,
+        "agent_step_result": true,
+        "env_step_result": false,
+        "runtime_script_success": true,
+        "runtime_script_message": "{'0': {'message': 'Success'}}",
+        "runtime_last_action": "<char0> [walk] <microwave> (1)",
+        "runtime_last_action_success": true,
+        "runtime_last_action_message": "{'0': {'message': 'Success'}}",
+        "node_events_count": 14,
+        "raw_node_events_count": 14,
+        "runtime_capture_mode": "visitor_active_subset",
+        "active_node_capture_success": true,
+        "stale_status_risk": false,
+        "stale_failure_corrected": 1,
+        "stale_running_replaced": 1,
+        "refreshed_condition_count": 1,
+        "action_completion_applied": 1,
+        "action_failure_marked": 0,
+        "active_nodes_per_tick": 14,
+        "visitor_active_nodes": [
+          "IsClose(microwave)",
+          "IsIn(cutlets,microwave)",
+          "IsLeftHandEmpty(self)",
+          "IsLeftHolding(self,cutlets)",
+          "IsNear(self,cutlets)",
+          "IsNear(self,microwave)",
+          "IsNear(self,tv)",
+          "IsOpen(microwave)",
+          "IsStanding(self)",
+          "IsSwitchedOff(computer)",
+          "IsSwitchedOff(tv)",
+          "IsSwitchedOn(computer)",
+          "IsSwitchedOn(microwave)",
+          "Walk(microwave)"
+        ]
+      },
+      {
+        "step_index": 1,
+        "agent_step_result": true,
+        "env_step_result": false,
+        "runtime_script_success": true,
+        "runtime_script_message": "{'0': {'message': 'Success'}}",
+        "runtime_last_action": "<char0> [open] <microwave> (1)",
+        "runtime_last_action_success": true,
+        "runtime_last_action_message": "{'0': {'message': 'Success'}}",
+        "node_events_count": 13,
+        "raw_node_events_count": 13,
+        "runtime_capture_mode": "visitor_active_subset",
+        "active_node_capture_success": true,
+        "stale_status_risk": false,
+        "stale_failure_corrected": 1,
+        "stale_running_replaced": 1,
+        "refreshed_condition_count": 2,
+        "action_completion_applied": 1,
+        "action_failure_marked": 0,
+        "active_nodes_per_tick": 13,
+        "visitor_active_nodes": [
+          "IsClose(microwave)",
+          "IsIn(cutlets,microwave)",
+          "IsLeftHandEmpty(self)",
+          "IsLeftHolding(self,cutlets)",
+          "IsNear(self,cutlets)",
+          "IsNear(self,microwave)",
+          "IsNear(self,tv)",
+          "IsOpen(microwave)",
+          "IsStanding(self)",
+          "IsSwitchedOff(computer)",
+          "IsSwitchedOff(tv)",
+          "IsSwitchedOn(computer)",
+          "Open(microwave)"
+        ]
+      },
+      {
+        "step_index": 2,
+        "agent_step_result": true,
+        "env_step_result": false,
+        "runtime_script_success": true,
+        "runtime_script_message": "{'0': {'message': 'Success'}}",
+        "runtime_last_action": "<char0> [walk] <cutlets> (1)",
+        "runtime_last_action_success": true,
+        "runtime_last_action_message": "{'0': {'message': 'Success'}}",
+        "node_events_count": 14,
+        "raw_node_events_count": 14,
+        "runtime_capture_mode": "visitor_active_subset",
+        "active_node_capture_success": true,
+        "stale_status_risk": false,
+        "stale_failure_corrected": 1,
+        "stale_running_replaced": 1,
+        "refreshed_condition_count": 2,
+        "action_completion_applied": 1,
+        "action_failure_marked": 0,
+        "active_nodes_per_tick": 14,
+        "visitor_active_nodes": [
+          "IsClose(microwave)",
+          "IsIn(cutlets,microwave)",
+          "IsLeftHandEmpty(self)",
+          "IsLeftHolding(self,cutlets)",
+          "IsNear(self,cutlets)",
+          "IsNear(self,microwave)",
+          "IsNear(self,tv)",
+          "IsOpen(microwave)",
+          "IsRightHolding(self,cutlets)",
+          "IsStanding(self)",
+          "IsSwitchedOff(computer)",
+          "IsSwitchedOff(tv)",
+          "IsSwitchedOn(computer)",
+          "Walk(cutlets)"
+        ]
+      },
+      {
+        "step_index": 3,
+        "agent_step_result": true,
+        "env_step_result": false,
+        "runtime_script_success": true,
+        "runtime_script_message": "{'0': {'message': 'Success'}}",
+        "runtime_last_action": "<char0> [grab] <cutlets> (1)",
+        "runtime_last_action_success": true,
+        "runtime_last_action_message": "{'0': {'message': 'Success'}}",
+        "node_events_count": 13,
+        "raw_node_events_count": 13,
+        "runtime_capture_mode": "visitor_active_subset",
+        "active_node_capture_success": true,
+        "stale_status_risk": false,
+        "stale_failure_corrected": 1,
+        "stale_running_replaced": 0,
+        "refreshed_condition_count": 2,
+        "action_completion_applied": 0,
+        "action_failure_marked": 0,
+        "active_nodes_per_tick": 13,
+        "visitor_active_nodes": [
+          "IsClose(microwave)",
+          "IsIn(cutlets,microwave)",
+          "IsLeftHandEmpty(self)",
+          "IsLeftHolding(self,cutlets)",
+          "IsNear(self,cutlets)",
+          "IsNear(self,microwave)",
+          "IsNear(self,tv)",
+          "IsOpen(microwave)",
+          "IsStanding(self)",
+          "IsSwitchedOff(computer)",
+          "IsSwitchedOff(tv)",
+          "IsSwitchedOn(computer)",
+          "LeftGrab(cutlets)"
+        ]
+      },
+      {
+        "step_index": 4,
+        "agent_step_result": true,
+        "env_step_result": false,
+        "runtime_script_success": true,
+        "runtime_script_message": "{'0': {'message': 'Success'}}",
+        "runtime_last_action": "<char0> [walk] <microwave> (1)",
+        "runtime_last_action_success": true,
+        "runtime_last_action_message": "{'0': {'message': 'Success'}}",
+        "node_events_count": 12,
+        "raw_node_events_count": 12,
+        "runtime_capture_mode": "visitor_active_subset",
+        "active_node_capture_success": true,
+        "stale_status_risk": false,
+        "stale_failure_corrected": 1,
+        "stale_running_replaced": 1,
+        "refreshed_condition_count": 1,
+        "action_completion_applied": 1,
+        "action_failure_marked": 0,
+        "active_nodes_per_tick": 12,
+        "visitor_active_nodes": [
+          "IsClose(microwave)",
+          "IsIn(cutlets,microwave)",
+          "IsLeftHandEmpty(self)",
+          "IsLeftHolding(self,cutlets)",
+          "IsNear(self,microwave)",
+          "IsNear(self,tv)",
+          "IsOpen(microwave)",
+          "IsStanding(self)",
+          "IsSwitchedOff(computer)",
+          "IsSwitchedOff(tv)",
+          "IsSwitchedOn(computer)",
+          "Walk(microwave)"
+        ]
+      },
+      {
+        "step_index": 5,
+        "agent_step_result": true,
+        "env_step_result": false,
+        "runtime_script_success": true,
+        "runtime_script_message": "{'0': {'message': 'Success'}}",
+        "runtime_last_action": "<char0> [putin] <cutlets> (1) <microwave> (1)",
+        "runtime_last_action_success": true,
+        "runtime_last_action_message": "{'0': {'message': 'Success'}}",
+        "node_events_count": 11,
+        "raw_node_events_count": 11,
+        "runtime_capture_mode": "visitor_active_subset",
+        "active_node_capture_success": true,
+        "stale_status_risk": false,
+        "stale_failure_corrected": 1,
+        "stale_running_replaced": 0,
+        "refreshed_condition_count": 2,
+        "action_completion_applied": 0,
+        "action_failure_marked": 0,
+        "active_nodes_per_tick": 11,
+        "visitor_active_nodes": [
+          "IsClose(microwave)",
+          "IsIn(cutlets,microwave)",
+          "IsLeftHolding(self,cutlets)",
+          "IsNear(self,microwave)",
+          "IsNear(self,tv)",
+          "IsOpen(microwave)",
+          "IsStanding(self)",
+          "IsSwitchedOff(computer)",
+          "IsSwitchedOff(tv)",
+          "IsSwitchedOn(computer)",
+          "LeftPutIn(cutlets,microwave)"
+        ]
+      },
+      {
+        "step_index": 6,
+        "agent_step_result": true,
+        "env_step_result": false,
+        "runtime_script_success": true,
+        "runtime_script_message": "{'0': {'message': 'Success'}}",
+        "runtime_last_action": "<char0> [close] <microwave> (1)",
+        "runtime_last_action_success": true,
+        "runtime_last_action_message": "{'0': {'message': 'Success'}}",
+        "node_events_count": 13,
+        "raw_node_events_count": 13,
+        "runtime_capture_mode": "visitor_active_subset",
+        "active_node_capture_success": true,
+        "stale_status_risk": false,
+        "stale_failure_corrected": 1,
+        "stale_running_replaced": 1,
+        "refreshed_condition_count": 2,
+        "action_completion_applied": 1,
+        "action_failure_marked": 0,
+        "active_nodes_per_tick": 13,
+        "visitor_active_nodes": [
+          "Close(microwave)",
+          "IsClose(microwave)",
+          "IsIn(cutlets,microwave)",
+          "IsLeftHandEmpty(self)",
+          "IsNear(self,computer)",
+          "IsNear(self,microwave)",
+          "IsNear(self,tv)",
+          "IsOpen(microwave)",
+          "IsStanding(self)",
+          "IsSwitchedOff(computer)",
+          "IsSwitchedOff(tv)",
+          "IsSwitchedOn(microwave)",
+          "IsSwitchedOn(tv)"
+        ]
+      },
+      {
+        "step_index": 7,
+        "agent_step_result": true,
+        "env_step_result": false,
+        "runtime_script_success": true,
+        "runtime_script_message": "{'0': {'message': 'Success'}}",
+        "runtime_last_action": "<char0> [walk] <tv> (1)",
+        "runtime_last_action_success": true,
+        "runtime_last_action_message": "{'0': {'message': 'Success'}}",
+        "node_events_count": 13,
+        "raw_node_events_count": 13,
+        "runtime_capture_mode": "visitor_active_subset",
+        "active_node_capture_success": true,
+        "stale_status_risk": false,
+        "stale_failure_corrected": 1,
+        "stale_running_replaced": 1,
+        "refreshed_condition_count": 1,
+        "action_completion_applied": 1,
+        "action_failure_marked": 0,
+        "active_nodes_per_tick": 13,
+        "visitor_active_nodes": [
+          "IsClose(microwave)",
+          "IsIn(cutlets,microwave)",
+          "IsLeftHandEmpty(self)",
+          "IsNear(self,computer)",
+          "IsNear(self,tv)",
+          "IsOpen(microwave)",
+          "IsStanding(self)",
+          "IsSwitchedOff(computer)",
+          "IsSwitchedOff(tv)",
+          "IsSwitchedOn(computer)",
+          "IsSwitchedOn(microwave)",
+          "IsSwitchedOn(tv)",
+          "Walk(tv)"
+        ]
+      },
+      {
+        "step_index": 8,
+        "agent_step_result": true,
+        "env_step_result": false,
+        "runtime_script_success": true,
+        "runtime_script_message": "{'0': {'message': 'Success'}}",
+        "runtime_last_action": "<char0> [switchon] <tv> (1)",
+        "runtime_last_action_success": true,
+        "runtime_last_action_message": "{'0': {'message': 'Success'}}",
+        "node_events_count": 13,
+        "raw_node_events_count": 13,
+        "runtime_capture_mode": "visitor_active_subset",
+        "active_node_capture_success": true,
+        "stale_status_risk": false,
+        "stale_failure_corrected": 1,
+        "stale_running_replaced": 1,
+        "refreshed_condition_count": 2,
+        "action_completion_applied": 1,
+        "action_failure_marked": 0,
+        "active_nodes_per_tick": 13,
+        "visitor_active_nodes": [
+          "IsClose(microwave)",
+          "IsIn(cutlets,microwave)",
+          "IsLeftHandEmpty(self)",
+          "IsNear(self,computer)",
+          "IsNear(self,tv)",
+          "IsOpen(microwave)",
+          "IsStanding(self)",
+          "IsSwitchedOff(computer)",
+          "IsSwitchedOff(tv)",
+          "IsSwitchedOn(computer)",
+          "IsSwitchedOn(microwave)",
+          "IsSwitchedOn(tv)",
+          "SwitchOn(tv)"
+        ]
+      },
+      {
+        "step_index": 9,
+        "agent_step_result": true,
+        "env_step_result": false,
+        "runtime_script_success": true,
+        "runtime_script_message": "{'0': {'message': 'Success'}}",
+        "runtime_last_action": "<char0> [walk] <computer> (1)",
+        "runtime_last_action_success": true,
+        "runtime_last_action_message": "{'0': {'message': 'Success'}}",
+        "node_events_count": 9,
+        "raw_node_events_count": 9,
+        "runtime_capture_mode": "visitor_active_subset",
+        "active_node_capture_success": true,
+        "stale_status_risk": false,
+        "stale_failure_corrected": 1,
+        "stale_running_replaced": 1,
+        "refreshed_condition_count": 1,
+        "action_completion_applied": 1,
+        "action_failure_marked": 0,
+        "active_nodes_per_tick": 9,
+        "visitor_active_nodes": [
+          "IsClose(microwave)",
+          "IsIn(cutlets,microwave)",
+          "IsLeftHandEmpty(self)",
+          "IsNear(self,computer)",
+          "IsStanding(self)",
+          "IsSwitchedOff(computer)",
+          "IsSwitchedOn(computer)",
+          "IsSwitchedOn(tv)",
+          "Walk(computer)"
+        ]
+      },
+      {
+        "step_index": 10,
+        "agent_step_result": true,
+        "env_step_result": false,
+        "runtime_script_success": true,
+        "runtime_script_message": "{'0': {'message': 'Success'}}",
+        "runtime_last_action": "<char0> [switchon] <computer> (1)",
+        "runtime_last_action_success": true,
+        "runtime_last_action_message": "{'0': {'message': 'Success'}}",
+        "node_events_count": 8,
+        "raw_node_events_count": 8,
+        "runtime_capture_mode": "visitor_active_subset",
+        "active_node_capture_success": true,
+        "stale_status_risk": false,
+        "stale_failure_corrected": 1,
+        "stale_running_replaced": 1,
+        "refreshed_condition_count": 2,
+        "action_completion_applied": 1,
+        "action_failure_marked": 0,
+        "active_nodes_per_tick": 8,
+        "visitor_active_nodes": [
+          "IsClose(microwave)",
+          "IsIn(cutlets,microwave)",
+          "IsLeftHandEmpty(self)",
+          "IsNear(self,computer)",
+          "IsSwitchedOff(computer)",
+          "IsSwitchedOn(computer)",
+          "IsSwitchedOn(tv)",
+          "SwitchOn(computer)"
+        ]
+      }
+    ],
+    "runtime_unity_failures": 0,
+    "runtime_capture_mode": "visitor_active_subset",
+    "stale_status_risk": false,
+    "runtime_trace_cleaning_applied": true,
+    "stale_failure_count": 11,
+    "stale_running_count": 9,
+    "refreshed_condition_count": 18,
+    "active_nodes_per_tick_avg": 12.09,
+    "fallback_snapshot_ticks": 0,
+    "active_node_capture_success": true,
+    "action_completion_ticks": 9,
+    "authoritative_outcome": "SUCCESS",
+    "report_warning": null,
+    "report_overlay_applied": true,
+    "inferred_goal_candidates": [
+      {
+        "key": "IsClose(microwave)",
+        "source": "metadata.runtime_goal_predicates",
+        "confidence": 0.98,
+        "evidence": "Explicit goal predicate in metadata field 'runtime_goal_predicates'."
+      },
+      {
+        "key": "IsIn(cutlets,microwave)",
+        "source": "metadata.runtime_goal_predicates",
+        "confidence": 0.98,
+        "evidence": "Explicit goal predicate in metadata field 'runtime_goal_predicates'."
+      },
+      {
+        "key": "IsSwitchedOn(computer)",
+        "source": "metadata.runtime_goal_predicates",
+        "confidence": 0.98,
+        "evidence": "Explicit goal predicate in metadata field 'runtime_goal_predicates'."
+      },
+      {
+        "key": "IsSwitchedOn(tv)",
+        "source": "metadata.runtime_goal_predicates",
+        "confidence": 0.98,
+        "evidence": "Explicit goal predicate in metadata field 'runtime_goal_predicates'."
+      },
+      {
+        "key": "IsLeftHandEmpty(self)",
+        "source": "blackboard_update.false_to_true",
+        "confidence": 0.88,
+        "evidence": "Blackboard key `IsLeftHandEmpty(self)` became true at tick 5."
+      },
+      {
+        "key": "IsNear(self,computer)",
+        "source": "blackboard_update.false_to_true",
+        "confidence": 0.88,
+        "evidence": "Blackboard key `IsNear(self,computer)` became true at tick 9."
+      },
+      {
+        "key": "IsClose_microwave",
+        "source": "metadata.goal_str",
+        "confidence": 0.85,
+        "evidence": "Token from metadata goal_str expression."
+      },
+      {
+        "key": "IsIn_cutlets_microwave",
+        "source": "metadata.goal_str",
+        "confidence": 0.85,
+        "evidence": "Token from metadata goal_str expression."
+      },
+      {
+        "key": "IsSwitchedOn_computer",
+        "source": "metadata.goal_str",
+        "confidence": 0.85,
+        "evidence": "Token from metadata goal_str expression."
+      },
+      {
+        "key": "IsSwitchedOn_tv",
+        "source": "metadata.goal_str",
+        "confidence": 0.85,
+        "evidence": "Token from metadata goal_str expression."
+      },
+      {
+        "key": "IsLeftHandFull(self)",
+        "source": "blackboard_update.false_to_true",
+        "confidence": 0.65,
+        "evidence": "Blackboard key `IsLeftHandFull(self)` became true at tick 3."
+      },
+      {
+        "key": "IsLeftHolding(self,cutlets)",
+        "source": "blackboard_update.false_to_true",
+        "confidence": 0.55,
+        "evidence": "Blackboard key `IsLeftHolding(self,cutlets)` became true at tick 3."
+      },
+      {
+        "key": "IsNear(self,cutlets)",
+        "source": "blackboard_update.false_to_true",
+        "confidence": 0.55,
+        "evidence": "Blackboard key `IsNear(self,cutlets)` became true at tick 2."
+      },
+      {
+        "key": "IsNear(self,microwave)",
+        "source": "blackboard_update.false_to_true",
+        "confidence": 0.55,
+        "evidence": "Blackboard key `IsNear(self,microwave)` became true at tick 0."
+      },
+      {
+        "key": "IsNear(self,tv)",
+        "source": "blackboard_update.false_to_true",
+        "confidence": 0.55,
+        "evidence": "Blackboard key `IsNear(self,tv)` became true at tick 7."
+      },
+      {
+        "key": "IsOpen(microwave)",
+        "source": "blackboard_update.false_to_true",
+        "confidence": 0.55,
+        "evidence": "Blackboard key `IsOpen(microwave)` became true at tick 1."
+      }
+    ],
+    "achievement_timeline": [
+      {
+        "tick": 0,
+        "node": "IsClose(microwave)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "condition_success",
+        "related_goal": "IsClose(microwave)",
+        "confidence": 0.9,
+        "meaning": "Condition `IsClose(microwave)` success."
+      },
+      {
+        "tick": 0,
+        "node": "IsLeftHandEmpty(self)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "condition_success",
+        "related_goal": "IsLeftHandEmpty(self)",
+        "confidence": 0.9,
+        "meaning": "Condition `IsLeftHandEmpty(self)` success."
+      },
+      {
+        "tick": 0,
+        "node": "IsNear(self,microwave)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "condition_success",
+        "related_goal": "IsNear(self,microwave)",
+        "confidence": 0.9,
+        "meaning": "Condition `IsNear(self,microwave)` success."
+      },
+      {
+        "tick": 0,
+        "node": "Walk(microwave)",
+        "node_type": "Action",
+        "status": "SUCCESS",
+        "evidence_type": "action_success",
+        "related_goal": null,
+        "confidence": 0.7,
+        "meaning": "Action `Walk(microwave)` success."
+      },
+      {
+        "tick": 1,
+        "node": "IsOpen(microwave)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "condition_success",
+        "related_goal": "IsOpen(microwave)",
+        "confidence": 0.9,
+        "meaning": "Condition `IsOpen(microwave)` success."
+      },
+      {
+        "tick": 1,
+        "node": "Open(microwave)",
+        "node_type": "Action",
+        "status": "SUCCESS",
+        "evidence_type": "action_success",
+        "related_goal": null,
+        "confidence": 0.7,
+        "meaning": "Action `Open(microwave)` success."
+      },
+      {
+        "tick": 2,
+        "node": "IsNear(self,cutlets)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "condition_success",
+        "related_goal": "IsNear(self,cutlets)",
+        "confidence": 0.9,
+        "meaning": "Condition `IsNear(self,cutlets)` success."
+      },
+      {
+        "tick": 2,
+        "node": "Walk(cutlets)",
+        "node_type": "Action",
+        "status": "SUCCESS",
+        "evidence_type": "action_success",
+        "related_goal": null,
+        "confidence": 0.7,
+        "meaning": "Action `Walk(cutlets)` success."
+      },
+      {
+        "tick": 3,
+        "node": "IsLeftHandFull(self)",
+        "node_type": "Blackboard",
+        "status": "SUCCESS",
+        "evidence_type": "blackboard_update",
+        "related_goal": "IsLeftHandFull(self)",
+        "confidence": 0.88,
+        "meaning": "Blackboard `IsLeftHandFull(self)` success."
+      },
+      {
+        "tick": 3,
+        "node": "IsLeftHolding(self,cutlets)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "condition_success",
+        "related_goal": "IsLeftHolding(self,cutlets)",
+        "confidence": 0.9,
+        "meaning": "Condition `IsLeftHolding(self,cutlets)` success."
+      },
+      {
+        "tick": 4,
+        "node": "Walk(microwave)",
+        "node_type": "Action",
+        "status": "SUCCESS",
+        "evidence_type": "action_success",
+        "related_goal": null,
+        "confidence": 0.7,
+        "meaning": "Action `Walk(microwave)` success."
+      },
+      {
+        "tick": 5,
+        "node": "IsIn(cutlets,microwave)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "condition_success",
+        "related_goal": "IsIn(cutlets,microwave)",
+        "confidence": 0.9,
+        "meaning": "Condition `IsIn(cutlets,microwave)` success."
+      },
+      {
+        "tick": 6,
+        "node": "Close(microwave)",
+        "node_type": "Action",
+        "status": "SUCCESS",
+        "evidence_type": "action_success",
+        "related_goal": null,
+        "confidence": 0.7,
+        "meaning": "Action `Close(microwave)` success."
+      },
+      {
+        "tick": 7,
+        "node": "IsNear(self,tv)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "condition_success",
+        "related_goal": "IsNear(self,tv)",
+        "confidence": 0.9,
+        "meaning": "Condition `IsNear(self,tv)` success."
+      },
+      {
+        "tick": 7,
+        "node": "Walk(tv)",
+        "node_type": "Action",
+        "status": "SUCCESS",
+        "evidence_type": "action_success",
+        "related_goal": null,
+        "confidence": 0.7,
+        "meaning": "Action `Walk(tv)` success."
+      },
+      {
+        "tick": 8,
+        "node": "IsSwitchedOn(tv)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "condition_success",
+        "related_goal": "IsSwitchedOn(tv)",
+        "confidence": 0.9,
+        "meaning": "Condition `IsSwitchedOn(tv)` success."
+      },
+      {
+        "tick": 8,
+        "node": "SwitchOn(tv)",
+        "node_type": "Action",
+        "status": "SUCCESS",
+        "evidence_type": "action_success",
+        "related_goal": null,
+        "confidence": 0.7,
+        "meaning": "Action `SwitchOn(tv)` success."
+      },
+      {
+        "tick": 9,
+        "node": "IsNear(self,computer)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "condition_success",
+        "related_goal": "IsNear(self,computer)",
+        "confidence": 0.9,
+        "meaning": "Condition `IsNear(self,computer)` success."
+      },
+      {
+        "tick": 9,
+        "node": "Walk(computer)",
+        "node_type": "Action",
+        "status": "SUCCESS",
+        "evidence_type": "action_success",
+        "related_goal": null,
+        "confidence": 0.7,
+        "meaning": "Action `Walk(computer)` success."
+      },
+      {
+        "tick": 10,
+        "node": "IsClose(microwave)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "final_goal_confirmation",
+        "related_goal": "IsClose(microwave)",
+        "confidence": 0.92,
+        "meaning": "Condition `IsClose(microwave)` success."
+      },
+      {
+        "tick": 10,
+        "node": "IsIn(cutlets,microwave)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "final_goal_confirmation",
+        "related_goal": "IsIn(cutlets,microwave)",
+        "confidence": 0.92,
+        "meaning": "Condition `IsIn(cutlets,microwave)` success."
+      },
+      {
+        "tick": 10,
+        "node": "IsLeftHandEmpty(self)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "final_goal_confirmation",
+        "related_goal": "IsLeftHandEmpty(self)",
+        "confidence": 0.92,
+        "meaning": "Condition `IsLeftHandEmpty(self)` success."
+      },
+      {
+        "tick": 10,
+        "node": "IsLeftHandFull(self)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "final_goal_confirmation",
+        "related_goal": "IsLeftHandFull(self)",
+        "confidence": 0.92,
+        "meaning": "Condition `IsLeftHandFull(self)` success."
+      },
+      {
+        "tick": 10,
+        "node": "IsNear(self,computer)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "final_goal_confirmation",
+        "related_goal": "IsNear(self,computer)",
+        "confidence": 0.92,
+        "meaning": "Condition `IsNear(self,computer)` success."
+      },
+      {
+        "tick": 10,
+        "node": "IsSwitchedOn(computer)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "condition_success",
+        "related_goal": "IsSwitchedOn(computer)",
+        "confidence": 0.9,
+        "meaning": "Condition `IsSwitchedOn(computer)` success."
+      },
+      {
+        "tick": 10,
+        "node": "IsSwitchedOn(computer)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "final_goal_confirmation",
+        "related_goal": "IsSwitchedOn(computer)",
+        "confidence": 0.92,
+        "meaning": "Condition `IsSwitchedOn(computer)` success."
+      },
+      {
+        "tick": 10,
+        "node": "IsSwitchedOn(tv)",
+        "node_type": "Condition",
+        "status": "SUCCESS",
+        "evidence_type": "final_goal_confirmation",
+        "related_goal": "IsSwitchedOn(tv)",
+        "confidence": 0.92,
+        "meaning": "Condition `IsSwitchedOn(tv)` success."
+      },
+      {
+        "tick": 10,
+        "node": "SwitchOn(computer)",
+        "node_type": "Action",
+        "status": "SUCCESS",
+        "evidence_type": "action_success",
+        "related_goal": null,
+        "confidence": 0.7,
+        "meaning": "Action `SwitchOn(computer)` success."
+      }
+    ],
+    "event_relevance_counts": {
+      "goal_candidate": 42,
+      "failed_condition": 45,
+      "non_goal_condition": 34,
+      "achievement_action": 9,
+      "unknown": 2
+    },
+    "evidence_summary": {
+      "final_blackboard_keys_true": [
+        "IsClose(cabinet)",
+        "IsClose(dishwasher)",
+        "IsClose(fridge)",
+        "IsClose(garbagecan)",
+        "IsClose(kitchencabinet)",
+        "IsClose(microwave)",
+        "IsClose(stove)",
+        "IsIn(cutlets,microwave)",
+        "IsLeftHandEmpty(self)",
+        "IsLeftHandFull(self)",
+        "IsNear(self,computer)",
+        "IsRightHandEmpty(self)",
+        "IsStanding(self)",
+        "IsSwitchedOff(coffeemaker)",
+        "IsSwitchedOff(dishwasher)",
+        "IsSwitchedOff(faucet)",
+        "IsSwitchedOff(lightswitch)",
+        "IsSwitchedOff(microwave)",
+        "IsSwitchedOff(stove)",
+        "IsSwitchedOff(tablelamp)",
+        "IsSwitchedOff(toaster)",
+        "IsSwitchedOn(computer)",
+        "IsSwitchedOn(tv)"
+      ],
+      "final_tick": 10,
+      "first_achievement_tick": 0,
+      "successful_action_count": 9,
+      "achievement_entry_count": 28,
+      "inferred_goal_count": 16,
+      "high_confidence_goal_count": 10,
+      "unresolved_failed_conditions": [],
+      "goal_inference_low_confidence": false
+    },
+    "semantics_source": "generic_bt_records",
+    "domain_name": "virtualhome",
+    "goal_satisfaction_proof": [
+      {
+        "predicate": "IsClose(microwave)",
+        "satisfied": true
+      },
+      {
+        "predicate": "IsIn(cutlets,microwave)",
+        "satisfied": true
+      },
+      {
+        "predicate": "IsSwitchedOn(computer)",
+        "satisfied": true
+      },
+      {
+        "predicate": "IsSwitchedOn(tv)",
+        "satisfied": true
+      }
+    ],
+    "trace_interpretation_warning": "Early tick FAILURE statuses on condition leaves often mean 'not yet satisfied' or inactive branches, not a failed mission. Achievement timeline and goals are inferred from tick_records, structure_map, and blackboard evidence (Phase 5F generic extraction).",
+    "failure_centric_btrace_note": null,
+    "domain_semantics_applied": true,
+    "generic_bt_semantics_applied": true
+  },
+  "explanation": {
+    "mission_outcome": "SUCCESS",
+    "root_cause": null,
+    "causal_chain": [],
+    "node_summaries": [
+      {
+        "node_name": "Close(microwave)",
+        "node_type": "Action",
+        "success_count": 1,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsClose(microwave)",
+        "node_type": "Action",
+        "success_count": 6,
+        "failure_count": 5,
+        "running_count": 0,
+        "total_ticks_active": 11,
+        "first_failure_tick": 1,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsIn(cutlets,microwave)",
+        "node_type": "Action",
+        "success_count": 6,
+        "failure_count": 5,
+        "running_count": 0,
+        "total_ticks_active": 11,
+        "first_failure_tick": 0,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsLeftHandEmpty(self)",
+        "node_type": "Action",
+        "success_count": 8,
+        "failure_count": 2,
+        "running_count": 0,
+        "total_ticks_active": 10,
+        "first_failure_tick": 3,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsLeftHolding(self,cutlets)",
+        "node_type": "Action",
+        "success_count": 2,
+        "failure_count": 4,
+        "running_count": 0,
+        "total_ticks_active": 6,
+        "first_failure_tick": 0,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsNear(self,computer)",
+        "node_type": "Action",
+        "success_count": 2,
+        "failure_count": 3,
+        "running_count": 0,
+        "total_ticks_active": 5,
+        "first_failure_tick": 6,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsNear(self,cutlets)",
+        "node_type": "Action",
+        "success_count": 2,
+        "failure_count": 2,
+        "running_count": 0,
+        "total_ticks_active": 4,
+        "first_failure_tick": 0,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsNear(self,microwave)",
+        "node_type": "Action",
+        "success_count": 5,
+        "failure_count": 2,
+        "running_count": 0,
+        "total_ticks_active": 7,
+        "first_failure_tick": 2,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsNear(self,tv)",
+        "node_type": "Action",
+        "success_count": 2,
+        "failure_count": 7,
+        "running_count": 0,
+        "total_ticks_active": 9,
+        "first_failure_tick": 0,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsOpen(microwave)",
+        "node_type": "Action",
+        "success_count": 5,
+        "failure_count": 4,
+        "running_count": 0,
+        "total_ticks_active": 9,
+        "first_failure_tick": 0,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsRightHandEmpty(self)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsRightHolding(self,cutlets)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 1,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": 2,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsStanding(self)",
+        "node_type": "Action",
+        "success_count": 10,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 10,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsSwitchedOff(computer)",
+        "node_type": "Action",
+        "success_count": 10,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 10,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsSwitchedOff(tv)",
+        "node_type": "Action",
+        "success_count": 8,
+        "failure_count": 1,
+        "running_count": 0,
+        "total_ticks_active": 9,
+        "first_failure_tick": 8,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsSwitchedOn(computer)",
+        "node_type": "Action",
+        "success_count": 1,
+        "failure_count": 9,
+        "running_count": 0,
+        "total_ticks_active": 10,
+        "first_failure_tick": 0,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsSwitchedOn(microwave)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 4,
+        "running_count": 0,
+        "total_ticks_active": 4,
+        "first_failure_tick": 0,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsSwitchedOn(tv)",
+        "node_type": "Action",
+        "success_count": 3,
+        "failure_count": 2,
+        "running_count": 0,
+        "total_ticks_active": 5,
+        "first_failure_tick": 6,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "LeftGrab(cutlets)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 1,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "RUNNING",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "LeftPutIn(cutlets,microwave)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 1,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "RUNNING",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "Open(microwave)",
+        "node_type": "Action",
+        "success_count": 1,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "RightGrab(cutlets)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "RightPutIn(cutlets,microwave)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "SwitchOff(computer)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "SwitchOff(microwave)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "SwitchOff(tv)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "SwitchOn(computer)",
+        "node_type": "Action",
+        "success_count": 1,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "SwitchOn(microwave)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "SwitchOn(tv)",
+        "node_type": "Action",
+        "success_count": 1,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "Walk(computer)",
+        "node_type": "Action",
+        "success_count": 1,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "Walk(cutlets)",
+        "node_type": "Action",
+        "success_count": 1,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "Walk(microwave)",
+        "node_type": "Action",
+        "success_count": 2,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 2,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "Walk(tv)",
+        "node_type": "Action",
+        "success_count": 1,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      }
+    ],
+    "timeline": [
+      {
+        "tick": 0,
+        "failures": [
+          "IsIn(cutlets,microwave)",
+          "IsOpen(microwave)",
+          "IsNear(self,tv)",
+          "IsSwitchedOn(computer)",
+          "IsLeftHolding(self,cutlets)",
+          "IsNear(self,cutlets)",
+          "IsSwitchedOn(microwave)"
+        ],
+        "summary": "Tick 0: failed nodes ['IsIn(cutlets,microwave)', 'IsOpen(microwave)', 'IsNear(self,tv)', 'IsSwitchedOn(computer)', 'IsLeftHolding(self,cutlets)', 'IsNear(self,cutlets)', 'IsSwitchedOn(microwave)'].",
+        "significance": "first_failure"
+      },
+      {
+        "tick": 1,
+        "failures": [
+          "IsClose(microwave)",
+          "IsIn(cutlets,microwave)",
+          "IsNear(self,tv)",
+          "IsSwitchedOn(computer)",
+          "IsLeftHolding(self,cutlets)",
+          "IsNear(self,cutlets)"
+        ],
+        "summary": "Tick 1: failed nodes ['IsClose(microwave)', 'IsIn(cutlets,microwave)', 'IsNear(self,tv)', 'IsSwitchedOn(computer)', 'IsLeftHolding(self,cutlets)', 'IsNear(self,cutlets)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 2,
+        "failures": [
+          "IsClose(microwave)",
+          "IsIn(cutlets,microwave)",
+          "IsNear(self,tv)",
+          "IsSwitchedOn(computer)",
+          "IsLeftHolding(self,cutlets)",
+          "IsNear(self,microwave)",
+          "IsRightHolding(self,cutlets)"
+        ],
+        "summary": "Tick 2: failed nodes ['IsClose(microwave)', 'IsIn(cutlets,microwave)', 'IsNear(self,tv)', 'IsSwitchedOn(computer)', 'IsLeftHolding(self,cutlets)', 'IsNear(self,microwave)', 'IsRightHolding(self,cutlets)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 3,
+        "failures": [
+          "IsClose(microwave)",
+          "IsIn(cutlets,microwave)",
+          "IsNear(self,tv)",
+          "IsSwitchedOn(computer)",
+          "IsLeftHandEmpty(self)",
+          "IsNear(self,microwave)"
+        ],
+        "summary": "Tick 3: failed nodes ['IsClose(microwave)', 'IsIn(cutlets,microwave)', 'IsNear(self,tv)', 'IsSwitchedOn(computer)', 'IsLeftHandEmpty(self)', 'IsNear(self,microwave)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 4,
+        "failures": [
+          "IsClose(microwave)",
+          "IsIn(cutlets,microwave)",
+          "IsNear(self,tv)",
+          "IsSwitchedOn(computer)",
+          "IsLeftHandEmpty(self)"
+        ],
+        "summary": "Tick 4: failed nodes ['IsClose(microwave)', 'IsIn(cutlets,microwave)', 'IsNear(self,tv)', 'IsSwitchedOn(computer)', 'IsLeftHandEmpty(self)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 5,
+        "failures": [
+          "IsClose(microwave)",
+          "IsNear(self,tv)",
+          "IsSwitchedOn(computer)",
+          "IsLeftHolding(self,cutlets)"
+        ],
+        "summary": "Tick 5: failed nodes ['IsClose(microwave)', 'IsNear(self,tv)', 'IsSwitchedOn(computer)', 'IsLeftHolding(self,cutlets)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 6,
+        "failures": [
+          "IsNear(self,computer)",
+          "IsOpen(microwave)",
+          "IsSwitchedOn(tv)",
+          "IsSwitchedOn(microwave)",
+          "IsNear(self,tv)"
+        ],
+        "summary": "Tick 6: failed nodes ['IsNear(self,computer)', 'IsOpen(microwave)', 'IsSwitchedOn(tv)', 'IsSwitchedOn(microwave)', 'IsNear(self,tv)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 7,
+        "failures": [
+          "IsSwitchedOn(computer)",
+          "IsNear(self,computer)",
+          "IsSwitchedOn(tv)",
+          "IsOpen(microwave)",
+          "IsSwitchedOn(microwave)"
+        ],
+        "summary": "Tick 7: failed nodes ['IsSwitchedOn(computer)', 'IsNear(self,computer)', 'IsSwitchedOn(tv)', 'IsOpen(microwave)', 'IsSwitchedOn(microwave)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 8,
+        "failures": [
+          "IsSwitchedOn(computer)",
+          "IsNear(self,computer)",
+          "IsOpen(microwave)",
+          "IsSwitchedOn(microwave)",
+          "IsSwitchedOff(tv)"
+        ],
+        "summary": "Tick 8: failed nodes ['IsSwitchedOn(computer)', 'IsNear(self,computer)', 'IsOpen(microwave)', 'IsSwitchedOn(microwave)', 'IsSwitchedOff(tv)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 9,
+        "failures": [
+          "IsSwitchedOn(computer)"
+        ],
+        "summary": "Tick 9: failed nodes ['IsSwitchedOn(computer)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick_range": [
+          10,
+          10
+        ],
+        "summary": "Ticks 10-10: normal execution.",
+        "significance": "normal"
+      }
+    ],
+    "temporal_context": {
+      "recurring_patterns": [],
+      "phase_transition": [
+        {
+          "tick": 5,
+          "magnitude": 0.33333333333333304,
+          "before_mean": 2.3333333333333335,
+          "after_mean": 2.6666666666666665
+        }
+      ],
+      "failure_classification": "sudden"
+    },
+    "blackboard_narrative": []
+  },
+  "pipeline_context": {
+    "mission_summary": {
+      "mission_outcome": "SUCCESS",
+      "root_cause": null,
+      "causal_chain": [],
+      "node_summaries": [
+        {
+          "node_name": "Close(microwave)",
+          "node_type": "Action",
+          "success_count": 1,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 1,
+          "first_failure_tick": null,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsClose(microwave)",
+          "node_type": "Action",
+          "success_count": 6,
+          "failure_count": 5,
+          "running_count": 0,
+          "total_ticks_active": 11,
+          "first_failure_tick": 1,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsIn(cutlets,microwave)",
+          "node_type": "Action",
+          "success_count": 6,
+          "failure_count": 5,
+          "running_count": 0,
+          "total_ticks_active": 11,
+          "first_failure_tick": 0,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsLeftHandEmpty(self)",
+          "node_type": "Action",
+          "success_count": 8,
+          "failure_count": 2,
+          "running_count": 0,
+          "total_ticks_active": 10,
+          "first_failure_tick": 3,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsLeftHolding(self,cutlets)",
+          "node_type": "Action",
+          "success_count": 2,
+          "failure_count": 4,
+          "running_count": 0,
+          "total_ticks_active": 6,
+          "first_failure_tick": 0,
+          "status_at_end": "FAILURE",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsNear(self,computer)",
+          "node_type": "Action",
+          "success_count": 2,
+          "failure_count": 3,
+          "running_count": 0,
+          "total_ticks_active": 5,
+          "first_failure_tick": 6,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsNear(self,cutlets)",
+          "node_type": "Action",
+          "success_count": 2,
+          "failure_count": 2,
+          "running_count": 0,
+          "total_ticks_active": 4,
+          "first_failure_tick": 0,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsNear(self,microwave)",
+          "node_type": "Action",
+          "success_count": 5,
+          "failure_count": 2,
+          "running_count": 0,
+          "total_ticks_active": 7,
+          "first_failure_tick": 2,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsNear(self,tv)",
+          "node_type": "Action",
+          "success_count": 2,
+          "failure_count": 7,
+          "running_count": 0,
+          "total_ticks_active": 9,
+          "first_failure_tick": 0,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsOpen(microwave)",
+          "node_type": "Action",
+          "success_count": 5,
+          "failure_count": 4,
+          "running_count": 0,
+          "total_ticks_active": 9,
+          "first_failure_tick": 0,
+          "status_at_end": "FAILURE",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsRightHandEmpty(self)",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 0,
+          "first_failure_tick": null,
+          "status_at_end": null,
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsRightHolding(self,cutlets)",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 1,
+          "running_count": 0,
+          "total_ticks_active": 1,
+          "first_failure_tick": 2,
+          "status_at_end": "FAILURE",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsStanding(self)",
+          "node_type": "Action",
+          "success_count": 10,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 10,
+          "first_failure_tick": null,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsSwitchedOff(computer)",
+          "node_type": "Action",
+          "success_count": 10,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 10,
+          "first_failure_tick": null,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsSwitchedOff(tv)",
+          "node_type": "Action",
+          "success_count": 8,
+          "failure_count": 1,
+          "running_count": 0,
+          "total_ticks_active": 9,
+          "first_failure_tick": 8,
+          "status_at_end": "FAILURE",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsSwitchedOn(computer)",
+          "node_type": "Action",
+          "success_count": 1,
+          "failure_count": 9,
+          "running_count": 0,
+          "total_ticks_active": 10,
+          "first_failure_tick": 0,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsSwitchedOn(microwave)",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 4,
+          "running_count": 0,
+          "total_ticks_active": 4,
+          "first_failure_tick": 0,
+          "status_at_end": "FAILURE",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "IsSwitchedOn(tv)",
+          "node_type": "Action",
+          "success_count": 3,
+          "failure_count": 2,
+          "running_count": 0,
+          "total_ticks_active": 5,
+          "first_failure_tick": 6,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "LeftGrab(cutlets)",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 1,
+          "total_ticks_active": 1,
+          "first_failure_tick": null,
+          "status_at_end": "RUNNING",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "LeftPutIn(cutlets,microwave)",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 1,
+          "total_ticks_active": 1,
+          "first_failure_tick": null,
+          "status_at_end": "RUNNING",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "Open(microwave)",
+          "node_type": "Action",
+          "success_count": 1,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 1,
+          "first_failure_tick": null,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "RightGrab(cutlets)",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 0,
+          "first_failure_tick": null,
+          "status_at_end": null,
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "RightPutIn(cutlets,microwave)",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 0,
+          "first_failure_tick": null,
+          "status_at_end": null,
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "SwitchOff(computer)",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 0,
+          "first_failure_tick": null,
+          "status_at_end": null,
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "SwitchOff(microwave)",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 0,
+          "first_failure_tick": null,
+          "status_at_end": null,
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "SwitchOff(tv)",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 0,
+          "first_failure_tick": null,
+          "status_at_end": null,
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "SwitchOn(computer)",
+          "node_type": "Action",
+          "success_count": 1,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 1,
+          "first_failure_tick": null,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "SwitchOn(microwave)",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 0,
+          "first_failure_tick": null,
+          "status_at_end": null,
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "SwitchOn(tv)",
+          "node_type": "Action",
+          "success_count": 1,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 1,
+          "first_failure_tick": null,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "Walk(computer)",
+          "node_type": "Action",
+          "success_count": 1,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 1,
+          "first_failure_tick": null,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "Walk(cutlets)",
+          "node_type": "Action",
+          "success_count": 1,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 1,
+          "first_failure_tick": null,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "Walk(microwave)",
+          "node_type": "Action",
+          "success_count": 2,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 2,
+          "first_failure_tick": null,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "Walk(tv)",
+          "node_type": "Action",
+          "success_count": 1,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 1,
+          "first_failure_tick": null,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        }
+      ],
+      "timeline": [
+        {
+          "tick": 0,
+          "failures": [
+            "IsIn(cutlets,microwave)",
+            "IsOpen(microwave)",
+            "IsNear(self,tv)",
+            "IsSwitchedOn(computer)",
+            "IsLeftHolding(self,cutlets)",
+            "IsNear(self,cutlets)",
+            "IsSwitchedOn(microwave)"
+          ],
+          "summary": "Tick 0: failed nodes ['IsIn(cutlets,microwave)', 'IsOpen(microwave)', 'IsNear(self,tv)', 'IsSwitchedOn(computer)', 'IsLeftHolding(self,cutlets)', 'IsNear(self,cutlets)', 'IsSwitchedOn(microwave)'].",
+          "significance": "first_failure"
+        },
+        {
+          "tick": 1,
+          "failures": [
+            "IsClose(microwave)",
+            "IsIn(cutlets,microwave)",
+            "IsNear(self,tv)",
+            "IsSwitchedOn(computer)",
+            "IsLeftHolding(self,cutlets)",
+            "IsNear(self,cutlets)"
+          ],
+          "summary": "Tick 1: failed nodes ['IsClose(microwave)', 'IsIn(cutlets,microwave)', 'IsNear(self,tv)', 'IsSwitchedOn(computer)', 'IsLeftHolding(self,cutlets)', 'IsNear(self,cutlets)'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 2,
+          "failures": [
+            "IsClose(microwave)",
+            "IsIn(cutlets,microwave)",
+            "IsNear(self,tv)",
+            "IsSwitchedOn(computer)",
+            "IsLeftHolding(self,cutlets)",
+            "IsNear(self,microwave)",
+            "IsRightHolding(self,cutlets)"
+          ],
+          "summary": "Tick 2: failed nodes ['IsClose(microwave)', 'IsIn(cutlets,microwave)', 'IsNear(self,tv)', 'IsSwitchedOn(computer)', 'IsLeftHolding(self,cutlets)', 'IsNear(self,microwave)', 'IsRightHolding(self,cutlets)'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 3,
+          "failures": [
+            "IsClose(microwave)",
+            "IsIn(cutlets,microwave)",
+            "IsNear(self,tv)",
+            "IsSwitchedOn(computer)",
+            "IsLeftHandEmpty(self)",
+            "IsNear(self,microwave)"
+          ],
+          "summary": "Tick 3: failed nodes ['IsClose(microwave)', 'IsIn(cutlets,microwave)', 'IsNear(self,tv)', 'IsSwitchedOn(computer)', 'IsLeftHandEmpty(self)', 'IsNear(self,microwave)'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 4,
+          "failures": [
+            "IsClose(microwave)",
+            "IsIn(cutlets,microwave)",
+            "IsNear(self,tv)",
+            "IsSwitchedOn(computer)",
+            "IsLeftHandEmpty(self)"
+          ],
+          "summary": "Tick 4: failed nodes ['IsClose(microwave)', 'IsIn(cutlets,microwave)', 'IsNear(self,tv)', 'IsSwitchedOn(computer)', 'IsLeftHandEmpty(self)'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 5,
+          "failures": [
+            "IsClose(microwave)",
+            "IsNear(self,tv)",
+            "IsSwitchedOn(computer)",
+            "IsLeftHolding(self,cutlets)"
+          ],
+          "summary": "Tick 5: failed nodes ['IsClose(microwave)', 'IsNear(self,tv)', 'IsSwitchedOn(computer)', 'IsLeftHolding(self,cutlets)'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 6,
+          "failures": [
+            "IsNear(self,computer)",
+            "IsOpen(microwave)",
+            "IsSwitchedOn(tv)",
+            "IsSwitchedOn(microwave)",
+            "IsNear(self,tv)"
+          ],
+          "summary": "Tick 6: failed nodes ['IsNear(self,computer)', 'IsOpen(microwave)', 'IsSwitchedOn(tv)', 'IsSwitchedOn(microwave)', 'IsNear(self,tv)'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 7,
+          "failures": [
+            "IsSwitchedOn(computer)",
+            "IsNear(self,computer)",
+            "IsSwitchedOn(tv)",
+            "IsOpen(microwave)",
+            "IsSwitchedOn(microwave)"
+          ],
+          "summary": "Tick 7: failed nodes ['IsSwitchedOn(computer)', 'IsNear(self,computer)', 'IsSwitchedOn(tv)', 'IsOpen(microwave)', 'IsSwitchedOn(microwave)'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 8,
+          "failures": [
+            "IsSwitchedOn(computer)",
+            "IsNear(self,computer)",
+            "IsOpen(microwave)",
+            "IsSwitchedOn(microwave)",
+            "IsSwitchedOff(tv)"
+          ],
+          "summary": "Tick 8: failed nodes ['IsSwitchedOn(computer)', 'IsNear(self,computer)', 'IsOpen(microwave)', 'IsSwitchedOn(microwave)', 'IsSwitchedOff(tv)'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 9,
+          "failures": [
+            "IsSwitchedOn(computer)"
+          ],
+          "summary": "Tick 9: failed nodes ['IsSwitchedOn(computer)'].",
+          "significance": "cascade"
+        },
+        {
+          "tick_range": [
+            10,
+            10
+          ],
+          "summary": "Ticks 10-10: normal execution.",
+          "significance": "normal"
+        }
+      ],
+      "temporal_context": {
+        "recurring_patterns": [],
+        "phase_transition": [
+          {
+            "tick": 5,
+            "magnitude": 0.33333333333333304,
+            "before_mean": 2.3333333333333335,
+            "after_mean": 2.6666666666666665
+          }
+        ],
+        "failure_classification": "sudden"
+      },
+      "blackboard_narrative": []
+    },
+    "tick_summary": {
+      "tick_count": 11,
+      "first_failure_tick": 0
+    },
+    "temporal_patterns": [],
+    "changepoints": [
+      {
+        "tick": 5,
+        "magnitude": 0.33333333333333304,
+        "before_mean": 2.3333333333333335,
+        "after_mean": 2.6666666666666665
+      }
+    ],
+    "causal_graph_edges": [
+      {
+        "source": "IsIn(cutlets,microwave)",
+        "target": "IsClose(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 1,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsIn(cutlets,microwave)",
+        "target": "IsNear(self,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 2,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsIn(cutlets,microwave)",
+        "target": "IsRightHolding(self,cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 2,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsIn(cutlets,microwave)",
+        "target": "IsNear(self,computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 6,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsIn(cutlets,microwave)",
+        "target": "IsSwitchedOn(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 6,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsIn(cutlets,microwave)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "IsIn(cutlets,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "IsSwitchedOn(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "IsClose(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 1,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "IsNear(self,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 2,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "IsRightHolding(self,cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 2,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "IsLeftHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 3,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "IsNear(self,computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 6,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "IsSwitchedOn(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 6,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "IsSwitchedOff(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 8,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "Close(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "LeftGrab(cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "LeftPutIn(cutlets,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "Open(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "RightGrab(cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "RightPutIn(cutlets,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "SwitchOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "SwitchOff(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "SwitchOff(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "SwitchOn(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "SwitchOn(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "SwitchOn(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "Walk(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "Walk(cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "Walk(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHolding(self,cutlets)",
+        "target": "Walk(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "IsIn(cutlets,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "IsSwitchedOn(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "IsClose(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 1,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "IsNear(self,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 2,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "IsRightHolding(self,cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 2,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "IsLeftHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 3,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "IsNear(self,computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 6,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "IsSwitchedOn(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 6,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "IsSwitchedOff(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 8,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "Close(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "LeftGrab(cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "LeftPutIn(cutlets,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "Open(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "RightGrab(cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "RightPutIn(cutlets,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "SwitchOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "SwitchOff(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "SwitchOff(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "SwitchOn(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "SwitchOn(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "SwitchOn(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "Walk(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "Walk(cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "Walk(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,cutlets)",
+        "target": "Walk(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "IsIn(cutlets,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "IsSwitchedOn(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "IsClose(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 1,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "IsNear(self,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 2,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "IsRightHolding(self,cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 2,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "IsLeftHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 3,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "IsNear(self,computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 6,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "IsSwitchedOn(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 6,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "IsSwitchedOff(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 8,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "Close(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "LeftGrab(cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "LeftPutIn(cutlets,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "Open(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "RightGrab(cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "RightPutIn(cutlets,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "SwitchOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "SwitchOff(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "SwitchOff(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "SwitchOn(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "SwitchOn(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "SwitchOn(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "Walk(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "Walk(cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "Walk(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,tv)",
+        "target": "Walk(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "IsIn(cutlets,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "IsSwitchedOn(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "IsClose(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 1,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "IsNear(self,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 2,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "IsRightHolding(self,cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 2,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "IsLeftHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 3,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "IsNear(self,computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 6,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "IsSwitchedOn(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 6,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "IsSwitchedOff(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 8,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "Close(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "LeftGrab(cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "LeftPutIn(cutlets,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "Open(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "RightGrab(cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "RightPutIn(cutlets,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "SwitchOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "SwitchOff(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "SwitchOff(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "SwitchOn(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "SwitchOn(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "SwitchOn(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "Walk(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "Walk(cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "Walk(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsOpen(microwave)",
+        "target": "Walk(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "IsIn(cutlets,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "IsSwitchedOn(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "IsClose(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 1,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "IsNear(self,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 2,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "IsRightHolding(self,cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 2,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "IsLeftHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 3,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "IsNear(self,computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 6,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "IsSwitchedOn(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 6,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "IsSwitchedOff(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 8,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "Close(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "LeftGrab(cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "LeftPutIn(cutlets,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "Open(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "RightGrab(cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "RightPutIn(cutlets,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "SwitchOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "SwitchOff(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "SwitchOff(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "SwitchOn(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "SwitchOn(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "SwitchOn(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "Walk(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "Walk(cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "Walk(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(computer)",
+        "target": "Walk(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(microwave)",
+        "target": "IsIn(cutlets,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(microwave)",
+        "target": "IsClose(microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 1,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(microwave)",
+        "target": "IsNear(self,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 2,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(microwave)",
+        "target": "IsRightHolding(self,cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 2,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(microwave)",
+        "target": "IsLeftHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 3,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(microwave)",
+        "target": "IsNear(self,computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 6,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(microwave)",
+        "target": "IsSwitchedOn(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 6,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(microwave)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 11,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsClose(microwave)",
+        "target": "IsNear(self,microwave)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 1,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsClose(microwave)",
+        "target": "IsRightHolding(self,cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 1,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsClose(microwave)",
+        "target": "IsSwitchedOn(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 5,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsClose(microwave)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 10,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,microwave)",
+        "target": "IsRightHolding(self,cutlets)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,microwave)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 9,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHandEmpty(self)",
+        "target": "IsNear(self,computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 3,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHandEmpty(self)",
+        "target": "IsSwitchedOn(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 3,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsLeftHandEmpty(self)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 8,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,computer)",
+        "target": "IsSwitchedOn(tv)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsNear(self,computer)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 5,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOn(tv)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 5,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOff(tv)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 3,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOff(tv)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 3,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "Close(microwave)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "Close(microwave)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "IsSwitchedOff(computer)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "LeftGrab(cutlets)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "LeftGrab(cutlets)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "LeftPutIn(cutlets,microwave)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "LeftPutIn(cutlets,microwave)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "Open(microwave)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "Open(microwave)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "RightGrab(cutlets)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "RightGrab(cutlets)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "RightPutIn(cutlets,microwave)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "RightPutIn(cutlets,microwave)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "SwitchOff(computer)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "SwitchOff(computer)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "SwitchOff(microwave)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "SwitchOff(microwave)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "SwitchOff(tv)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "SwitchOff(tv)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "SwitchOn(computer)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "SwitchOn(computer)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "SwitchOn(microwave)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "SwitchOn(microwave)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "SwitchOn(tv)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "SwitchOn(tv)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "Walk(computer)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "Walk(computer)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "Walk(cutlets)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "Walk(cutlets)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "Walk(microwave)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "Walk(microwave)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "Walk(tv)",
+        "target": "IsRightHandEmpty(self)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "Walk(tv)",
+        "target": "IsSwitchedOff(computer)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      }
+    ],
+    "causality_verdicts": [
+      {
+        "node_name": "IsIn(cutlets,microwave)",
+        "tick": 0,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "IsLeftHolding(self,cutlets)",
+        "tick": 0,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "IsNear(self,cutlets)",
+        "tick": 0,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "IsNear(self,tv)",
+        "tick": 0,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "IsOpen(microwave)",
+        "tick": 0,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "IsSwitchedOn(computer)",
+        "tick": 0,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "IsSwitchedOn(microwave)",
+        "tick": 0,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "IsClose(microwave)",
+        "tick": 1,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "IsNear(self,microwave)",
+        "tick": 2,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "IsRightHolding(self,cutlets)",
+        "tick": 2,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "IsLeftHandEmpty(self)",
+        "tick": 3,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "IsNear(self,computer)",
+        "tick": 6,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "IsSwitchedOn(tv)",
+        "tick": 6,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "IsSwitchedOff(tv)",
+        "tick": 8,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "Close(microwave)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "IsRightHandEmpty(self)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "IsSwitchedOff(computer)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "LeftGrab(cutlets)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "LeftPutIn(cutlets,microwave)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "Open(microwave)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "RightGrab(cutlets)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "RightPutIn(cutlets,microwave)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "SwitchOff(computer)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "SwitchOff(microwave)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "SwitchOff(tv)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "SwitchOn(computer)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "SwitchOn(microwave)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "SwitchOn(tv)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "Walk(computer)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "Walk(cutlets)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "Walk(microwave)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "Walk(tv)",
+        "tick": 11,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      }
+    ],
+    "chain_ordering": {
+      "topological_order": [],
+      "propagation_depth": {},
+      "downstream_chain": {}
+    }
+  },
+  "llm_report": null
+}

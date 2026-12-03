@@ -1,0 +1,6 @@
+{
+  "scenario_name": "vh_block_close_microwave",
+  "fault_type": "block_action",
+  "action": "Close(microwave)",
+  "expected_root_cause": "Close(microwave)"
+}

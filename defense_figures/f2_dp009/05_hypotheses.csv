@@ -1,0 +1,9 @@
+hypothesis_id,kind,subject,ac1_passed,ac2_passed,ac3_passed,causal_status,W_contingency,n_tests_stored,responsibility,inconclusive_or_note
+H1:MISSING_BEHAVIOR_CANDIDATE,MISSING_BEHAVIOR_CANDIDATE,change_tool,True,True,True,ACTUAL_CAUSE,[],,1.0,"PREVENTS_FAILURE is necessary evidence for semantic causality, not itself an HP actual-cause result."
+H2:MISSING_BEHAVIOR_CANDIDATE,MISSING_BEHAVIOR_CANDIDATE,detach,True,False,False,INCONCLUSIVE,[],,0.0,"PREVENTS_FAILURE is necessary evidence for semantic causality, not itself an HP actual-cause result."
+H3:MISSING_BEHAVIOR_CANDIDATE,MISSING_BEHAVIOR_CANDIDATE,load_tool,True,False,False,NOT_ACTUAL_CAUSE,[],,0.0,Phase-16: executable replay of the do-intervention yielded mission FAILURE; replay_ac2=VIOLATED. Symbolic AC2 remained inconclusive.
+H4:MISSING_BEHAVIOR_CANDIDATE,MISSING_BEHAVIOR_CANDIDATE,pull,True,False,False,INCONCLUSIVE,[],,0.0,"PREVENTS_FAILURE is necessary evidence for semantic causality, not itself an HP actual-cause result."
+H5:MISSING_BEHAVIOR_CANDIDATE,MISSING_BEHAVIOR_CANDIDATE,unscrew,True,False,False,INCONCLUSIVE,[],,0.0,"PREVENTS_FAILURE is necessary evidence for semantic causality, not itself an HP actual-cause result."
+H6:REACHABILITY_CANDIDATE,REACHABILITY_CANDIDATE,pick_up,True,False,False,INCONCLUSIVE,[],,0.0,"PREVENTS_FAILURE is necessary evidence for semantic causality, not itself an HP actual-cause result."
+H7:STATE_REQUIREMENT_FAILURE,STATE_REQUIREMENT_FAILURE,"hold(left_hand, outwardgripper)",True,True,True,ACTUAL_CAUSE,[],,1.0,"PREVENTS_FAILURE is necessary evidence for semantic causality, not itself an HP actual-cause result."
+H8:WRONG_INITIAL_STATE,WRONG_INITIAL_STATE,"hold(left_hand, defaultgripper)",True,True,True,ACTUAL_CAUSE,[],,1.0,"PREVENTS_FAILURE is necessary evidence for semantic causality, not itself an HP actual-cause result."

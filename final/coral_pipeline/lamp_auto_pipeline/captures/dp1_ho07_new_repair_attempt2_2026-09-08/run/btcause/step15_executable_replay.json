@@ -1,0 +1,777 @@
+{
+  "analysis_available": true,
+  "results": [
+    {
+      "cause_id": "semantic:H1:STATE_REQUIREMENT_FAILURE",
+      "supported": true,
+      "replay_started": true,
+      "replay_completed": true,
+      "mission_outcome": "SUCCESS",
+      "runtime_outcome": "SUCCESS",
+      "btrace_outcome": "SUCCESS",
+      "outcome_alignment": true,
+      "execution_trace_ticks": 9,
+      "execution_trace": [
+        {
+          "tick": 0,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, lampshade)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 1,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, lampshade)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 2,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, lampshade)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 3,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, lampshade)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 4,
+          "events": [
+            {
+              "node": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 5,
+          "events": [
+            {
+              "node": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 6,
+          "events": [
+            {
+              "node": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 7,
+          "events": [
+            {
+              "node": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 8,
+          "events": []
+        }
+      ],
+      "state_changes": {
+        "final_world": {
+          "objects": [
+            {
+              "name": "clampgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "parallelgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "inwardgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "outwardgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "defaultgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "lampbase",
+              "properties": []
+            },
+            {
+              "name": "lampshade",
+              "properties": []
+            },
+            {
+              "name": "lampbulb",
+              "properties": []
+            },
+            {
+              "name": "cube",
+              "properties": []
+            },
+            {
+              "name": "designring",
+              "properties": []
+            },
+            {
+              "name": "left_hand",
+              "properties": []
+            }
+          ],
+          "constraints": [
+            {
+              "source": "clampgripper",
+              "name": "can_manipulate",
+              "target": "lampbulb"
+            },
+            {
+              "source": "lampshade",
+              "name": "can_place_to",
+              "target": "lampbulb"
+            },
+            {
+              "source": "outwardgripper",
+              "name": "can_manipulate",
+              "target": "lampshade"
+            },
+            {
+              "source": "lampbulb",
+              "name": "can_screw_to",
+              "target": "lampbase"
+            }
+          ],
+          "relations": [
+            {
+              "source": "lampshade",
+              "name": "is_placed_to",
+              "target": "lampbulb"
+            },
+            {
+              "source": "lampbulb",
+              "name": "is_screwed_to",
+              "target": "lampbase"
+            },
+            {
+              "source": "left_hand",
+              "name": "hold",
+              "target": "outwardgripper"
+            }
+          ]
+        },
+        "applied": {
+          "kind": "STATE_INITIALIZATION_REPAIR",
+          "state_key": "hold(left_hand, outwardgripper)",
+          "state_value": true,
+          "bt_unchanged": true
+        }
+      },
+      "intervention_applied": true,
+      "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE",
+      "initial_state_equivalence": "VERIFIED",
+      "limitations": [],
+      "provenance": [
+        "KIOS_COUNTERFACTUAL_EXECUTOR",
+        "EXECUTABLE_REPLAY"
+      ],
+      "first_divergence_tick": 0,
+      "first_divergence_behavior": "action: pick_up(left_hand, outwardgripper, lampshade)",
+      "changed_state_predicates": [
+        "hold(left_hand, inwardgripper)",
+        "hold(left_hand, outwardgripper)",
+        "is_placed_to(lampshade, lampbulb)"
+      ],
+      "mission_divergence": true,
+      "symbolic_evidence_method": "MULTI_STEP_CONTRACT_SIMULATION",
+      "replay_evidence_method": "EXECUTABLE_REPLAY",
+      "symbolic_replay_conflict": false,
+      "insertion_context": null,
+      "trials": [],
+      "metadata": {
+        "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+        "intervention": {
+          "kind": "STATE_INITIALIZATION_REPAIR",
+          "subject": "hold(left_hand, outwardgripper)",
+          "parameters": {},
+          "insertion_before": null,
+          "binding": {},
+          "observed_binding": {},
+          "state_key": "hold(left_hand, outwardgripper)",
+          "state_value": true,
+          "effect_keys": [],
+          "producer": null,
+          "consumer": null,
+          "replacement_behavior": null,
+          "limitations": [],
+          "provenance": [
+            "SEMANTIC_HYPOTHESIS",
+            "STATE_REPAIR"
+          ],
+          "metadata": {
+            "translation_source": "translate_entry_to_intervention",
+            "planner": "HypothesisInterventionPlanner",
+            "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+            "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+            "required_predicate": "hold(left_hand, outwardgripper)",
+            "related_requirement": "hold(left_hand, outwardgripper)",
+            "source_gap_ids": [
+              "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+              "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0"
+            ]
+          }
+        },
+        "inferred_not_planted_restore": true,
+        "kios_result": "success",
+        "tick_count": 9,
+        "applied": {
+          "kind": "STATE_INITIALIZATION_REPAIR",
+          "state_key": "hold(left_hand, outwardgripper)",
+          "state_value": true,
+          "bt_unchanged": true
+        },
+        "execution_mode": "COUNTERFACTUAL_REPLAY",
+        "intervention_kind": "STATE_INITIALIZATION_REPAIR",
+        "structural_control": false
+      },
+      "execution_mode": "COUNTERFACTUAL_REPLAY"
+    },
+    {
+      "cause_id": "semantic:H8:MISSING_BEHAVIOR_CANDIDATE",
+      "supported": true,
+      "replay_started": true,
+      "replay_completed": true,
+      "mission_outcome": "SUCCESS",
+      "runtime_outcome": "SUCCESS",
+      "btrace_outcome": "SUCCESS",
+      "outcome_alignment": true,
+      "execution_trace_ticks": 13,
+      "execution_trace": [
+        {
+          "tick": 0,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, inwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: is_empty(inwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: change_tool(left_hand, inwardgripper, outwardgripper)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 1,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, inwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: is_empty(inwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: change_tool(left_hand, inwardgripper, outwardgripper)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 2,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, inwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: is_empty(inwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: change_tool(left_hand, inwardgripper, outwardgripper)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 3,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, inwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: is_empty(inwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: change_tool(left_hand, inwardgripper, outwardgripper)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 4,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, lampshade)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 5,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, lampshade)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 6,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, lampshade)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 7,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, lampshade)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 8,
+          "events": [
+            {
+              "node": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 9,
+          "events": [
+            {
+              "node": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 10,
+          "events": [
+            {
+              "node": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 11,
+          "events": [
+            {
+              "node": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 12,
+          "events": []
+        }
+      ],
+      "state_changes": {
+        "final_world": {
+          "objects": [
+            {
+              "name": "clampgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "parallelgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "inwardgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "outwardgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "defaultgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "lampbase",
+              "properties": []
+            },
+            {
+              "name": "lampshade",
+              "properties": []
+            },
+            {
+              "name": "lampbulb",
+              "properties": []
+            },
+            {
+              "name": "cube",
+              "properties": []
+            },
+            {
+              "name": "designring",
+              "properties": []
+            },
+            {
+              "name": "left_hand",
+              "properties": []
+            }
+          ],
+          "constraints": [
+            {
+              "source": "clampgripper",
+              "name": "can_manipulate",
+              "target": "lampbulb"
+            },
+            {
+              "source": "lampshade",
+              "name": "can_place_to",
+              "target": "lampbulb"
+            },
+            {
+              "source": "outwardgripper",
+              "name": "can_manipulate",
+              "target": "lampshade"
+            },
+            {
+              "source": "lampbulb",
+              "name": "can_screw_to",
+              "target": "lampbase"
+            }
+          ],
+          "relations": [
+            {
+              "source": "lampshade",
+              "name": "is_placed_to",
+              "target": "lampbulb"
+            },
+            {
+              "source": "lampbulb",
+              "name": "is_screwed_to",
+              "target": "lampbase"
+            },
+            {
+              "source": "left_hand",
+              "name": "hold",
+              "target": "outwardgripper"
+            }
+          ]
+        },
+        "applied": {
+          "parent_name": "sequence: pick_up(left_hand, outwardgripper, lampshade)",
+          "index": 1,
+          "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+          "inserted_name": "selector: change_tool(left_hand, inwardgripper, outwardgripper)",
+          "constructed_from": "INFERRED_HYPOTHESIS",
+          "not_planted_reference_restore": true
+        }
+      },
+      "intervention_applied": true,
+      "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE",
+      "initial_state_equivalence": "VERIFIED",
+      "limitations": [],
+      "provenance": [
+        "KIOS_COUNTERFACTUAL_EXECUTOR",
+        "EXECUTABLE_REPLAY"
+      ],
+      "first_divergence_tick": 0,
+      "first_divergence_behavior": "action: change_tool(left_hand, inwardgripper, outwardgripper)",
+      "changed_state_predicates": [
+        "hold(left_hand, inwardgripper)",
+        "hold(left_hand, outwardgripper)",
+        "is_placed_to(lampshade, lampbulb)"
+      ],
+      "mission_divergence": true,
+      "symbolic_evidence_method": "MULTI_STEP_CONTRACT_SIMULATION",
+      "replay_evidence_method": "EXECUTABLE_REPLAY",
+      "symbolic_replay_conflict": false,
+      "insertion_context": {
+        "parent_name": "sequence: pick_up(left_hand, outwardgripper, lampshade)",
+        "index": 1,
+        "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+        "inserted_name": "selector: change_tool(left_hand, inwardgripper, outwardgripper)",
+        "constructed_from": "INFERRED_HYPOTHESIS",
+        "not_planted_reference_restore": true
+      },
+      "trials": [],
+      "metadata": {
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "intervention": {
+          "kind": "INSERT_BEHAVIOR",
+          "subject": "change_tool",
+          "parameters": {},
+          "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+          "binding": {
+            "hand": "left_hand",
+            "tool2": "outwardgripper",
+            "tool1": "inwardgripper"
+          },
+          "observed_binding": {},
+          "state_key": null,
+          "state_value": null,
+          "effect_keys": [],
+          "producer": null,
+          "consumer": null,
+          "replacement_behavior": null,
+          "limitations": [],
+          "provenance": [
+            "SEMANTIC_HYPOTHESIS",
+            "REQUIREMENT_GRAPH"
+          ],
+          "metadata": {
+            "translation_source": "translate_entry_to_intervention",
+            "planner": "HypothesisInterventionPlanner",
+            "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+            "hypothesis_id": "H8:MISSING_BEHAVIOR_CANDIDATE",
+            "inferred_not_planted_restore": true,
+            "related_requirement": "hold(left_hand, outwardgripper)",
+            "source_gap_ids": [
+              "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+              "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+              "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, outwardgripper):pick_up:hold(left_hand, outwardgripper):0"
+            ],
+            "consumer": "precondition: hold(left_hand, outwardgripper)"
+          }
+        },
+        "inferred_not_planted_restore": true,
+        "materialization_source": "EXISTING_INFERRED",
+        "kios_result": "success",
+        "tick_count": 13,
+        "applied": {
+          "parent_name": "sequence: pick_up(left_hand, outwardgripper, lampshade)",
+          "index": 1,
+          "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+          "inserted_name": "selector: change_tool(left_hand, inwardgripper, outwardgripper)",
+          "constructed_from": "INFERRED_HYPOTHESIS",
+          "not_planted_reference_restore": true
+        },
+        "execution_mode": "COUNTERFACTUAL_REPLAY",
+        "intervention_kind": "INSERT_BEHAVIOR",
+        "structural_control": false
+      },
+      "execution_mode": "COUNTERFACTUAL_REPLAY"
+    }
+  ],
+  "metrics": {
+    "replay_candidates": 2,
+    "replay_supported": 2,
+    "replay_confirmed": 2,
+    "replay_contradicted": 0,
+    "replay_inconclusive": 0,
+    "replay_unsupported": 0,
+    "replay_execution_errors": 0,
+    "by_cause_type": {
+      "STATE_REQUIREMENT_FAILURE": {
+        "candidates": 1,
+        "confirmed": 1,
+        "contradicted": 0,
+        "inconclusive": 0,
+        "unsupported": 0
+      },
+      "MISSING_BEHAVIOR_CANDIDATE": {
+        "candidates": 1,
+        "confirmed": 1,
+        "contradicted": 0,
+        "inconclusive": 0,
+        "unsupported": 0
+      }
+    },
+    "initial_state_verified": 2,
+    "initial_state_partial": 0,
+    "initial_state_unverified": 0,
+    "symbolic_vs_replay_agreement": 2,
+    "symbolic_vs_replay_conflict": 0,
+    "structural_control_agreement": 0,
+    "structural_control_conflict": 0
+  },
+  "note": "Executable replay is an additive evidence layer. It does not rewrite Phase-11 actual_cause or Phase-12 admissibility.",
+  "consumed_by_root_selection": false
+}

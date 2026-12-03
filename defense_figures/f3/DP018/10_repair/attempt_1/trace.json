@@ -1,0 +1,18 @@
+{
+  "result": "failure",
+  "mission_succeeded": false,
+  "tick_count": 1,
+  "final_node": {
+    "summary": "blocking guard",
+    "identifier": 1,
+    "name": "precondition: hold(left_hand, parallelgripper)",
+    "conditions": [
+      {
+        "object_name": "left_hand",
+        "property_name": "hold",
+        "property_value": "parallelgripper",
+        "status": true
+      }
+    ]
+  }
+}

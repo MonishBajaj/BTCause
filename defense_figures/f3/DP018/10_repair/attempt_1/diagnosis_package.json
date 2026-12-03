@@ -1,0 +1,198 @@
+{
+  "diagnosis_id": "k1:unknown",
+  "trace_run_id": "unknown",
+  "final_status": "CONFIRMED",
+  "confirmed_root_cause": {
+    "hypothesis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+    "hypothesis_type": "UNEXPECTED_STRUCTURE_CANDIDATE",
+    "cause_type": "BT_STRUCTURE",
+    "subject": "precondition: hold(left_hand, parallelgripper)",
+    "implicated_node": "precondition: hold(left_hand, parallelgripper)",
+    "implicated_state": null,
+    "observed_value": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+    "counterfactual_value": "NodePresence(precondition: hold(left_hand, parallelgripper))=FALSE",
+    "binding": {},
+    "producer": null,
+    "consumer": null,
+    "supporting_gap_ids": [
+      "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):pick_up:hold(left_hand, parallelgripper):0"
+    ],
+    "causal_status": "INCONCLUSIVE",
+    "btrace_causal_status": null,
+    "guidance_reason": null,
+    "validated_intervention_kind": "REMOVE_NODE",
+    "validated_intervention_payload": {},
+    "repairability": "DIRECTLY_REPAIRABLE",
+    "evidence_summary": "confidence=INCONCLUSIVE; validation_class=UNRESOLVED; execution_validation=NOT_ATTEMPTED",
+    "limitations": [],
+    "provenance": [
+      "BTRACE_DIAGNOSIS",
+      "SEMANTIC_HP",
+      "PHASE11",
+      "EXECUTABLE_REPLAY",
+      "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+    ],
+    "cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+    "display": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+    "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+    "execution_validation": "NOT_ATTEMPTED",
+    "selection_eligibility": "ELIGIBLE",
+    "actual_proposition": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+    "counterfactual_repair": "NodePresence(precondition: hold(left_hand, parallelgripper))=FALSE"
+  },
+  "possible_root_causes": [
+    {
+      "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+      "hypothesis_type": "REACHABILITY_CANDIDATE",
+      "cause_type": null,
+      "subject": "pick_up",
+      "implicated_node": null,
+      "implicated_state": null,
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {
+        "tool": "left_hand",
+        "part": "parallelgripper"
+      },
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, parallelgripper):hold(left_hand, parallelgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, parallelgripper):hold(left_hand, parallelgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):pick_up:hold(left_hand, parallelgripper):0"
+      ],
+      "causal_status": "INCONCLUSIVE",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "REACHABILITY_REPAIR",
+      "validated_intervention_payload": {},
+      "repairability": "REPAIR_HINT_ONLY",
+      "evidence_summary": "ac_status=INCONCLUSIVE; hyp=UNTESTED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H6:REACHABILITY_CANDIDATE",
+      "display": "REACHABILITY_CANDIDATE(pick_up)",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    },
+    {
+      "hypothesis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "hypothesis_type": "UNEXPECTED_STRUCTURE_CANDIDATE",
+      "cause_type": null,
+      "subject": "precondition: hold(left_hand, parallelgripper)",
+      "implicated_node": null,
+      "implicated_state": null,
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {},
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):pick_up:hold(left_hand, parallelgripper):0"
+      ],
+      "causal_status": "POSSIBLE",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "REMOVE_NODE",
+      "validated_intervention_payload": {},
+      "repairability": "DIRECTLY_REPAIRABLE",
+      "evidence_summary": "ac_status=ACTUAL_CAUSE; hyp=UNTESTED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "display": "UNEXPECTED_STRUCTURE_CANDIDATE(precondition: hold(left_hand, parallelgripper))",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    }
+  ],
+  "excluded_root_causes": [],
+  "failed_execution_node": {
+    "name": "precondition: hold(left_hand, parallelgripper)",
+    "identifier": null,
+    "node_type": "precondition",
+    "status": "FAILURE",
+    "summary": null,
+    "tick": 0,
+    "structural_path": null,
+    "raw": {
+      "node_name": "precondition: hold(left_hand, parallelgripper)",
+      "node_type": "Condition",
+      "status": "FAILURE",
+      "bt_path": [
+        1,
+        0
+      ],
+      "node_id": "bt:/1/0",
+      "halt_reason": null,
+      "halted_by": null,
+      "prior_status": null
+    },
+    "provenance": "RUNTIME_EXECUTION"
+  },
+  "limitations": [],
+  "provenance": [
+    "BTRACE_DIAGNOSIS",
+    "K1_ADAPTER"
+  ],
+  "schema_version": "k1.1.0",
+  "primary_root_cause_v2": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+  "validation_class": "UNRESOLVED",
+  "causal_guidance_available": true,
+  "metadata": {
+    "scenario_id": "unknown",
+    "cause_type": "BT_STRUCTURE",
+    "note": "failed_execution_node is RUNTIME_EXECUTION context only; causal authority is confirmed_root_cause / possible_root_causes."
+  },
+  "structural_interventions": [
+    {
+      "hypothesis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "intervention_kind": "REMOVE_NODE",
+      "causal_status": "INCONCLUSIVE",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "validation_source": "escalation_validation",
+        "confidence_class": "UNCONFIRMED"
+      },
+      "subject": "precondition: hold(left_hand, parallelgripper)",
+      "structural_target": {
+        "node_name": "precondition: hold(left_hand, parallelgripper)",
+        "node_id": "bt:/1/0",
+        "bt_path": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+      "intervention_kind": "REACHABILITY_REPAIR",
+      "causal_status": "INCONCLUSIVE",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "confidence_class": "UNCONFIRMED"
+      },
+      "subject": "pick_up",
+      "binding": {
+        "tool": "left_hand",
+        "part": "parallelgripper"
+      }
+    }
+  ],
+  "remedy_pairing": null
+}

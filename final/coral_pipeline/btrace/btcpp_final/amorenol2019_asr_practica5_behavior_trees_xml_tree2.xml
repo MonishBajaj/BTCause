@@ -1,0 +1,11 @@
+<root main_tree_to_execute = "MainTree" >
+    <BehaviorTree ID="MainTree">
+      <SequenceStar name="root_sequence">
+        <Go_point   name="Go_point" goal="{destination}"/>
+        <Sequence name="root_sequence">
+          <Turn   name="Turn"/>
+          <Go_object   name="Go_object" target="{object}"/>
+        </Sequence>
+      </SequenceStar>
+    </BehaviorTree>
+</root>

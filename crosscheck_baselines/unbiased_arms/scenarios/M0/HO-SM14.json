@@ -1,0 +1,62 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": "Parameter(action: pick_up(left_hand, clampgripper, chairnut1))=action: pick_up(left_hand, clampgripper, chairnut1)",
+      "display": "action: pick_up(left_hand, clampgripper, chairnut1)",
+      "metadata": {
+        "subject": "action: pick_up(left_hand, clampgripper, chairnut1)",
+        "subject_required": "action: pick_up(left_hand, clampgripper, chairnut1)"
+      }
+    },
+    "primary_root_cause_v2": "action: pick_up(left_hand, clampgripper, chairnut1)",
+    "primary_root_cause_v2_display": "action: pick_up(left_hand, clampgripper, chairnut1)"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "equal",
+    "mapping": "norm(reported)='pick_up(left_hand, clampgripper, chairnut1)' vs norm(planted)='pick_up(left_hand, clampgripper, chairnut1)'",
+    "named_a_cause": true,
+    "planted": "action: pick_up(left_hand, clampgripper, chairnut1)",
+    "reported": "action: pick_up(left_hand, clampgripper, chairnut1)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "equal"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "action: pick_up(left_hand, clampgripper, chairnut1)",
+    "metadata": {
+      "subject": "action: pick_up(left_hand, clampgripper, chairnut1)",
+      "subject_required": "action: pick_up(left_hand, clampgripper, chairnut1)"
+    },
+    "node_id": "bt:/1/2/1/2",
+    "node_name": "action: pick_up(left_hand, clampgripper, chairnut1)"
+  },
+  "primary_root_cause_v2": "action: pick_up(left_hand, clampgripper, chairnut1)",
+  "primary_root_cause_v2_display": "action: pick_up(left_hand, clampgripper, chairnut1)",
+  "scenario_id": "HO-SM14",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "parameter schema",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "parameter_value_mismatch corrected=clampgripper oracle=inwardgripper",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 1e-06,
+    "execution_s": 0.016409,
+    "n_llm_calls": 0,
+    "total_s": 0.01641
+  }
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "scenario_id": "g2_chair_01",
+    "family_label": "EXISTING_FAMILY_NEW_TREE",
+    "fault_family": "MISSING_BEHAVIOR",
+    "outcome": "CORRECT_CONFIRMED",
+    "correct": true
+  },
+  {
+    "scenario_id": "g2_chair_02",
+    "family_label": "EXISTING_FAMILY_NEW_TREE",
+    "fault_family": "UNEXPECTED_BLOCKING_CONDITION",
+    "outcome": "CORRECT_CONFIRMED",
+    "correct": true
+  },
+  {
+    "scenario_id": "g2_chair_03",
+    "family_label": "EXISTING_FAMILY_NEW_TREE",
+    "fault_family": "ACTION_EXECUTION_BLOCK",
+    "outcome": "CORRECT_CONFIRMED",
+    "correct": true
+  },
+  {
+    "scenario_id": "g2_chair_04",
+    "family_label": "NEW_FAMILY_NEW_TREE",
+    "fault_family": "REORDERING",
+    "outcome": "WRONG_AVAILABLE",
+    "correct": false
+  },
+  {
+    "scenario_id": "g2_gear_01",
+    "family_label": "EXISTING_FAMILY_NEW_TREE",
+    "fault_family": "NULL_EFFECT",
+    "outcome": "CORRECT_CONFIRMED",
+    "correct": true
+  },
+  {
+    "scenario_id": "g2_gear_02",
+    "family_label": "EXISTING_FAMILY_NEW_TREE",
+    "fault_family": "MISSING_BEHAVIOR",
+    "outcome": "CORRECT_CONFIRMED",
+    "correct": true
+  },
+  {
+    "scenario_id": "g2_gear_03",
+    "family_label": "EXISTING_FAMILY_NEW_TREE",
+    "fault_family": "WRONG_BEHAVIOR_SUBSTITUTION",
+    "outcome": "HEALTHY_UNKNOWN",
+    "correct": false
+  },
+  {
+    "scenario_id": "g2_gear_04",
+    "family_label": "EXISTING_FAMILY_NEW_TREE",
+    "fault_family": "MID_RUN_STATE_LOSS",
+    "outcome": "HEALTHY_UNKNOWN",
+    "correct": false
+  },
+  {
+    "scenario_id": "g2_place_01",
+    "family_label": "EXISTING_FAMILY_NEW_TREE",
+    "fault_family": "WRONG_BEHAVIOR_SUBSTITUTION",
+    "outcome": "HEALTHY_UNKNOWN",
+    "correct": false
+  },
+  {
+    "scenario_id": "g2_place_02",
+    "family_label": "EXISTING_FAMILY_NEW_TREE",
+    "fault_family": "WRONG_PARAMETER_BINDING",
+    "outcome": "HEALTHY_UNKNOWN",
+    "correct": false
+  },
+  {
+    "scenario_id": "g2_place_03",
+    "family_label": "EXISTING_FAMILY_NEW_TREE",
+    "fault_family": "NULL_EFFECT",
+    "outcome": "CORRECT_CONFIRMED",
+    "correct": true
+  },
+  {
+    "scenario_id": "g2_place_04",
+    "family_label": "EXISTING_FAMILY_NEW_TREE",
+    "fault_family": "INITIAL_STATE_REMOVAL",
+    "outcome": "CORRECT_CONFIRMED",
+    "correct": true
+  }
+]

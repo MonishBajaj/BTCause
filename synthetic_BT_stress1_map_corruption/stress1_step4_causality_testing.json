@@ -1,0 +1,104 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-03T18:50:56.003677+00:00",
+    "scenario": "stress1_latent_map_corruption_delayed_failure",
+    "ticks": 90,
+    "llm_enabled": false
+  },
+  "causality_results": [
+    {
+      "node_name": "LidarNoiseCheck",
+      "tick": 0,
+      "is_actual_cause": false,
+      "responsibility": 0.0,
+      "contingency_set": [],
+      "ac1_passed": true,
+      "ac2_passed": false,
+      "ac3_passed": true,
+      "intervention_result": "no_effect",
+      "root_cause_result": null
+    },
+    {
+      "node_name": "MapFusion",
+      "tick": 12,
+      "is_actual_cause": true,
+      "responsibility": 1.0,
+      "contingency_set": [],
+      "ac1_passed": true,
+      "ac2_passed": true,
+      "ac3_passed": true,
+      "intervention_result": "mission_success",
+      "root_cause_result": {
+        "root_cause": "MapFusion",
+        "proximate_cause": "MapFusion",
+        "is_concurrent": false,
+        "concurrent_root_cause": null,
+        "recursion_depth": 0,
+        "unresolvable_predecessors": []
+      }
+    },
+    {
+      "node_name": "BatteryMonitor",
+      "tick": 22,
+      "is_actual_cause": false,
+      "responsibility": 0.0,
+      "contingency_set": [],
+      "ac1_passed": true,
+      "ac2_passed": false,
+      "ac3_passed": true,
+      "intervention_result": "no_effect",
+      "root_cause_result": null
+    },
+    {
+      "node_name": "FollowPath",
+      "tick": 46,
+      "is_actual_cause": false,
+      "responsibility": 0.0,
+      "contingency_set": [],
+      "ac1_passed": true,
+      "ac2_passed": false,
+      "ac3_passed": true,
+      "intervention_result": "no_effect",
+      "root_cause_result": null
+    },
+    {
+      "node_name": "Replan",
+      "tick": 46,
+      "is_actual_cause": false,
+      "responsibility": 0.0,
+      "contingency_set": [],
+      "ac1_passed": true,
+      "ac2_passed": false,
+      "ac3_passed": true,
+      "intervention_result": "no_effect",
+      "root_cause_result": null
+    },
+    {
+      "node_name": "PlanPath",
+      "tick": 62,
+      "is_actual_cause": false,
+      "responsibility": 0.0,
+      "contingency_set": [],
+      "ac1_passed": true,
+      "ac2_passed": false,
+      "ac3_passed": true,
+      "intervention_result": "no_effect",
+      "root_cause_result": null
+    }
+  ],
+  "chain_ordering": {
+    "topological_order": [
+      "MapFusion"
+    ],
+    "propagation_depth": {
+      "MapFusion": 2
+    },
+    "downstream_chain": {
+      "MapFusion": [
+        "FollowPath",
+        "PlanPath",
+        "Replan"
+      ]
+    }
+  }
+}

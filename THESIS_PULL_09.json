@@ -1,0 +1,3131 @@
+{
+  "document": "THESIS_PULL_09",
+  "generated": "2026-10-20",
+  "mode": "read-only extraction; no model calls, no code changes, no reruns",
+  "purpose": "Confidence and scores in selection",
+  "configuration": {
+    "source_run": "coral_pipeline/btrace_outputs/closed_loop_120_run/",
+    "diagnosis": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/",
+    "provenance": {
+      "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/RUN_PROVENANCE.json",
+      "sha256": "e52c7c4e95d4e59a72227f952185f3cf30b1e9f51fac7bb13576b7e053596210",
+      "unit": "1 provenance",
+      "label": "transcribed"
+    },
+    "run_index": {
+      "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/RUN_INDEX.json",
+      "sha256": "f610203274611730c6900e728c92ff9bcf667a6f16c91dd0e7b43c545b9cc4ee",
+      "unit": "138 scenarios",
+      "label": "transcribed"
+    },
+    "algorithm_overlay": "v13+H4+B2_REMEDY+J1+K1+L1+L3+I2+M2+L3S+CE+P2+P2S+Q1+R1+Q1R+A9C+S1+S2+S3+T1+T1H+H2T+U1+L4+U2+W1+X1A+X1C+X2+X2A (H5 off, I1 off, L2 off)",
+    "flags_of_interest": {
+      "M1": false,
+      "P2": true,
+      "P2S": true,
+      "T2": false,
+      "N1": false,
+      "A7": true,
+      "A6": true,
+      "label": "transcribed",
+      "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/RUN_INDEX.json",
+      "sha256": "f610203274611730c6900e728c92ff9bcf667a6f16c91dd0e7b43c545b9cc4ee",
+      "unit": "flag booleans",
+      "rows": "flags",
+      "columns": "value",
+      "configuration": "closed_loop_120_run diagnosis RUN_INDEX"
+    }
+  },
+  "Q1": {
+    "question": "What confidence_layer.py does; call sites; reach step16 / repair selector",
+    "module": {
+      "path": "coral_pipeline/btrace/shared/confidence_layer.py",
+      "sha256": "82968ff09e7d8a52a7cc126687d67d2a357cef1aec2e8cd5ba849ae5c8e3830e",
+      "unit": "1 module",
+      "label": "transcribed"
+    },
+    "what_it_does": {
+      "summary": "Post-hoc ranking over an existing BTCause package: feature vectorization, logistic scores, softmax with NONE_OF_THESE, optional T2 top-2 report. Explicitly does not select a root or rewrite primary_root_cause_v2.",
+      "docstring_quote": {
+        "file": "coral_pipeline/btrace/shared/confidence_layer.py",
+        "sha256": "82968ff09e7d8a52a7cc126687d67d2a357cef1aec2e8cd5ba849ae5c8e3830e",
+        "lines": "1-6",
+        "text": "\"\"\"Confidence ranking over an existing BTCause package.\n\nThe layer scores candidates the pipeline already produced. It does not select\na root, does not rewrite ``primary_root_cause_v2``, and does not read the\noracle. A caller attaches the ranking beside the diagnosis.\n\"\"\"",
+        "verified_byte_exact_slice": true
+      },
+      "attach_ranking_quote": {
+        "file": "coral_pipeline/btrace/shared/confidence_layer.py",
+        "sha256": "82968ff09e7d8a52a7cc126687d67d2a357cef1aec2e8cd5ba849ae5c8e3830e",
+        "lines": "455-477",
+        "text": "def attach_ranking(diagnosis: Mapping[str, Any], ranking: Sequence[Mapping[str, Any]]) -> Dict[str, Any]:\n    \"\"\"Copy the diagnosis and add the ranking. The promoted cause is not rewritten.\"\"\"\n    attached = dict(diagnosis)\n    payload: Dict[str, Any] = {\n        \"reports_only\": True,\n        \"promotes\": False,\n        \"temperature_applied\": True,\n        \"none_of_these\": NONE_OF_THESE,\n        \"ranked\": [dict(row) for row in ranking],\n    }\n    from btrace.shared.feature_flags import t2_enabled\n\n    if t2_enabled():\n        report = top2_report(ranking)\n        payload[\"top2_reporting\"] = True\n        payload[\"top_real\"] = report[\"top_real\"]\n        payload[\"none_of_these_line\"] = report[\"none_of_these\"]\n        payload[\"n_real\"] = report[\"n_real\"]\n    attached[\"confidence_ranking\"] = payload\n    for key in (\"primary_root_cause_v2\", \"primary_root_cause_v2_display\", \"validation_class\", \"cause_type\"):\n        if key in diagnosis and attached.get(key) != diagnosis.get(key):\n            raise RuntimeError(f\"confidence layer changed {key}\")\n    return attached",
+        "verified_byte_exact_slice": true
+      },
+      "rank_candidates_quote": {
+        "file": "coral_pipeline/btrace/shared/confidence_layer.py",
+        "sha256": "82968ff09e7d8a52a7cc126687d67d2a357cef1aec2e8cd5ba849ae5c8e3830e",
+        "lines": "378-418",
+        "text": "def rank_candidates(\n    matrix: np.ndarray,\n    candidate_ids: Sequence[str],\n    theta: np.ndarray,\n    temperature: float,\n    mean: np.ndarray,\n    scale: np.ndarray,\n) -> List[Dict[str, Any]]:\n    \"\"\"Ranked list. The none-of-these row is included. Promotion is not.\"\"\"\n    scaled = _apply_standard(matrix, mean, scale)\n    scores = scaled @ theta[:-1]\n    none_score = float(theta[-1])\n    from btrace.shared.feature_flags import N1_NULL_DELTA, n1_enabled\n\n    if n1_enabled():\n        none_score = none_score - float(N1_NULL_DELTA)\n    probabilities = softmax_with_none(scores, none_score, temperature)\n    rows = []\n    for index, candidate_id in enumerate(candidate_ids):\n        rows.append(\n            {\n                \"candidate_id\": candidate_id,\n                \"probability\": float(probabilities[index]),\n                \"score\": float(scores[index]),\n                \"rank\": 0,\n                \"none_of_these\": False,\n            }\n        )\n    rows.append(\n        {\n            \"candidate_id\": NONE_OF_THESE,\n            \"probability\": float(probabilities[-1]),\n            \"score\": none_score,\n            \"rank\": 0,\n            \"none_of_these\": True,\n        }\n    )\n    rows.sort(key=lambda row: (-row[\"probability\"], row[\"candidate_id\"]))\n    for rank, row in enumerate(rows, start=1):\n        row[\"rank\"] = rank\n    return rows",
+        "verified_byte_exact_slice": true
+      },
+      "label": "transcribed"
+    },
+    "called_from": {
+      "production_callers_non_test": [
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v9/report_sealed60.py",
+          "sha256": "99fb15bdc279ca534de3c9f8de228b073353e37b77ed79233f4a27ae2bf1ec3b",
+          "hits": [
+            {
+              "line": 31,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 33,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 36,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 40,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 130,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 135,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 137,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 144,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 1300,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 1368,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 1399,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v9/run_sealed60.py",
+          "sha256": "ea16a631e9e55f8bcf0907889e441a293ce621916256698f824b06edaca35254",
+          "hits": [
+            {
+              "line": 264,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 265,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 268,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 272,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 307,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 310,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 314,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_l2_regression.py",
+          "sha256": "dd257b554fc9b2b0dafdef93fa358e71ba8424bcce8c383a45aca55363efb45d",
+          "hits": [
+            {
+              "line": 246,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 247,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 253,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 285,
+              "text": "ranking = rank_candidates(matrix, ids, theta, temperature, mean, scale)"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_p2_seal.py",
+          "sha256": "a0aca8b03120348e8f8a7025a76062bf697a366023439c85c4abde1d574e5a4e",
+          "hits": [
+            {
+              "line": 38,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 41,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 45,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 276,
+              "text": "import run_confidence_layer as rcl  # noqa: WPS433"
+            },
+            {
+              "line": 305,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 334,
+              "text": "attached = attach_ranking(pkg[\"step16\"], pkg[\"ranking\"])"
+            },
+            {
+              "line": 338,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_l1_regression.py",
+          "sha256": "4a4431abc4ce4130b477482ac2a3c946d34ef61a8bbce0844be4af69ae884dea",
+          "hits": [
+            {
+              "line": 238,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 239,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 245,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 277,
+              "text": "ranking = rank_candidates(matrix, ids, theta, temperature, mean, scale)"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_p2_regression.py",
+          "sha256": "8aeff662bd248c05fe4a09bfa2b3f96e17ce3448f743f03e1aa786513864d75b",
+          "hits": [
+            {
+              "line": 35,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 37,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 40,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 44,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 94,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 114,
+              "text": "attached = attach_ranking(pkg[\"step16\"], pkg[\"ranking\"])"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_discriminators_eval.py",
+          "sha256": "55f4525c220093a97867e1147e9d1b08ba3fe5fff0553cb31927f6b2305d6248",
+          "hits": [
+            {
+              "line": 38,
+              "text": "from btrace.shared.confidence_layer import intervention_character  # noqa: E402"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_p2s_seal.py",
+          "sha256": "9c60b3b96c45cc481bb15c0b98fa1a037646a0e54fc379ff7fe47b11bb01c195",
+          "hits": [
+            {
+              "line": 49,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 52,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 56,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 298,
+              "text": "import run_confidence_layer as rcl  # noqa: WPS433"
+            },
+            {
+              "line": 327,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 404,
+              "text": "attached = attach_ranking(pkg[\"step16\"], pkg[\"ranking\"])"
+            },
+            {
+              "line": 408,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 534,
+              "text": "import run_confidence_layer as rcl  # noqa: WPS433"
+            },
+            {
+              "line": 577,
+              "text": "pkg[\"ranking\"] = rank_candidates("
+            },
+            {
+              "line": 585,
+              "text": "attached = attach_ranking(pkg[\"step16\"], pkg[\"ranking\"])"
+            },
+            {
+              "line": 587,
+              "text": "cr[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_p2s_regression.py",
+          "sha256": "2167b08ed039e90ee1bdad7dcd1df5c964b20c27753a7b45a01a00523b37bf01",
+          "hits": [
+            {
+              "line": 35,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 37,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 40,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 44,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 95,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 114,
+              "text": "attached = attach_ranking(pkg[\"step16\"], pkg[\"ranking\"])"
+            },
+            {
+              "line": 225,
+              "text": "_arm_sealed()  # T2 on so attach_ranking records top_real"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_l3_regression.py",
+          "sha256": "d0c006d32cf0d2cc1ed81a82a4ca2c5c2338bc4bbd1102e6f291d38472319d5e",
+          "hits": [
+            {
+              "line": 248,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 249,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 255,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 287,
+              "text": "ranking = rank_candidates(matrix, ids, theta, temperature, mean, scale)"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_i2_m2_seal.py",
+          "sha256": "df79a97f6a04289429c5d2d893d8067640e39fc65917474b6f26effed332e492",
+          "hits": [
+            {
+              "line": 257,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 258,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 264,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 296,
+              "text": "ranking = rank_candidates(matrix, ids, theta, temperature, mean, scale)"
+            },
+            {
+              "line": 504,
+              "text": "\"t2\": \"confidence readout only; run BTRACE_T2_TOP2_REPORTING=1 run_confidence_layer.py after\","
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_q1_seal.py",
+          "sha256": "3057a673513a480e082d62cf4d41916115730fd9179604ea3087e4a9d26c0695",
+          "hits": [
+            {
+              "line": 48,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 50,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 53,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 336,
+              "text": "import run_confidence_layer as rcl  # noqa: WPS433"
+            },
+            {
+              "line": 371,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, 1.0, mean, scale)"
+            },
+            {
+              "line": 373,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 375,
+              "text": "cr[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v4/report_sealed60.py",
+          "sha256": "7cde070209e44706036059ddde5ceb28619f733ad3ce96ce33cbc0b639bf745e",
+          "hits": [
+            {
+              "line": 28,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 30,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 33,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 37,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 127,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 132,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 134,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 141,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 531,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 558,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 576,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v12/report_sealed60.py",
+          "sha256": "85c837ab929b1e860651e8398782c3cf0944adb9019678a9151351dc50cc6539",
+          "hits": [
+            {
+              "line": 35,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 37,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 40,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 44,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 138,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 143,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 145,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 152,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 1572,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 1660,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 1691,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v12/run_sealed60.py",
+          "sha256": "b77f7e25d63a65f277faf46cbdf2b94cb6a45a0a2d632250b3ddc77cc9c6e021",
+          "hits": [
+            {
+              "line": 271,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 272,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 275,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 279,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 314,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 317,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 321,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v2/report_sealed60.py",
+          "sha256": "d6ffa88c275ee64c58499065d7f2196ac0d8c713936cf3782a0f09de5f7f5278",
+          "hits": [
+            {
+              "line": 24,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 25,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 28,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 32,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 122,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 127,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 129,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 521,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 548,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 566,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v5/report_sealed60.py",
+          "sha256": "19c97924662f9efbaabeb4554e884ae9f2e5f6b4212ab74af5828505b5850c7f",
+          "hits": [
+            {
+              "line": 29,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 31,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 34,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 38,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 128,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 133,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 135,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 142,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 700,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 729,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 747,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v5/run_sealed60.py",
+          "sha256": "7db12e640218ad69ca2295a50bdba84983ce910bf18c119806547ca84c6b750c",
+          "hits": [
+            {
+              "line": 262,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 263,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 266,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 270,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 304,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 307,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 311,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v1/report_sealed60.py",
+          "sha256": "63249c7ca88e5ecba683e83b49f3806f8992fc4edbdb83884af62b0d4208cc84",
+          "hits": [
+            {
+              "line": 24,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 25,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 28,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 32,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 113,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 118,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 120,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 322,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 346,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 364,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v3/report_sealed60.py",
+          "sha256": "764b18c50e9150e3424c8d57ad10c0c174ba3aee80eb57cfe673878abe374ecb",
+          "hits": [
+            {
+              "line": 24,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 25,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 28,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 32,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 122,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 127,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 129,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 523,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 550,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 568,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v7/report_sealed60.py",
+          "sha256": "2222b706d4edad969bfa7eef011bb95804c4141d31e66931cc446ee37566a9b5",
+          "hits": [
+            {
+              "line": 30,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 32,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 35,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 39,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 129,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 134,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 136,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 143,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 1010,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 1058,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 1082,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v7/run_sealed60.py",
+          "sha256": "7a0f86e645fa82b3157163a53c18ed1973d8d3502e436690ff060a43fedbe7db",
+          "hits": [
+            {
+              "line": 264,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 265,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 268,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 272,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 307,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 310,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 314,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v11/report_sealed60.py",
+          "sha256": "e37390f823b0d07bad8ebea313201d8d8081d07bc712b95651bd0eed58f8efa4",
+          "hits": [
+            {
+              "line": 31,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 33,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 36,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 40,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 130,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 135,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 137,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 144,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 1405,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 1480,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 1511,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v11/run_sealed60.py",
+          "sha256": "c67d3c63e00aab23a87aecb054df457178537cb761444cc00cba685268dc484e",
+          "hits": [
+            {
+              "line": 267,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 268,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 271,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 275,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 310,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 313,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 317,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v8/report_sealed60.py",
+          "sha256": "1cdaec4abfbdd6e593beac352c21a1b47de1dbc8705454bae4fe9a3952c00ef0",
+          "hits": [
+            {
+              "line": 31,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 33,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 36,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 40,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 130,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 135,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 137,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 144,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 1240,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 1304,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 1335,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v8/run_sealed60.py",
+          "sha256": "13812a55b4f34a06e1796c82435f5f3108fe808824fe42abb9b06333f8a20b4b",
+          "hits": [
+            {
+              "line": 264,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 265,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 268,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 272,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 307,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 310,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 314,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/closed_loop_v1/fit_t2.py",
+          "sha256": "4bdd0a773af500771fa22c3a0f45dc774edee4b47ce93030ae7f2e28f8157d8a",
+          "hits": [
+            {
+              "line": 6,
+              "text": "readout only: ``attach_ranking`` raises if the promoted cause would change, and"
+            },
+            {
+              "line": 9,
+              "text": "Weights are fitted leave-one-out, exactly as ``run_confidence_layer`` does for"
+            },
+            {
+              "line": 28,
+              "text": "import run_confidence_layer as RCL  # noqa: E402"
+            },
+            {
+              "line": 30,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 33,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 36,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 37,
+              "text": "top2_report,"
+            },
+            {
+              "line": 76,
+              "text": "fit[hold][\"ranking\"] = rank_candidates("
+            },
+            {
+              "line": 90,
+              "text": "attached = attach_ranking(pkg[\"step16\"], pkg[\"ranking\"])"
+            },
+            {
+              "line": 93,
+              "text": "report = top2_report(pkg[\"ranking\"])"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v10/report_sealed60.py",
+          "sha256": "af29c6b31eb9f422dfd1b505b1555bc24c53f3fa52fc81f71226bb5f8f9d7341",
+          "hits": [
+            {
+              "line": 31,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 33,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 36,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 40,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 130,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 135,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 137,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 144,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 1358,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 1429,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 1460,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v10/run_sealed60.py",
+          "sha256": "6404fae3eb2ade7a160608c6fec6fac91c145a3bdba1cbfc5c5bf3307553eb8d",
+          "hits": [
+            {
+              "line": 267,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 268,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 271,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 275,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 310,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 313,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 317,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v6/report_sealed60.py",
+          "sha256": "76a61bbb20b1c84c40645230ea2a826c104f9f856f13a5eb3b8f6fc7208a2f26",
+          "hits": [
+            {
+              "line": 30,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 32,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 35,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 39,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 129,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 134,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 136,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 143,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 927,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 972,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 996,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v6/run_sealed60.py",
+          "sha256": "c5fb8b484a5d0c327cf6bbf217349c93d9d8647e63b948bd8d801c2e9a70fbc1",
+          "hits": [
+            {
+              "line": 264,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 265,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 268,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 272,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 307,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 310,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 314,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_c120_v1_run/run_once.py",
+          "sha256": "f7728e34aa7794463b6b912849e847aea5f1599a66cf8e84ac765c8bddf7fcd8",
+          "hits": [
+            {
+              "line": 36,
+              "text": "MODEL = CORAL / \"btrace_outputs\" / \"sealed60_v11\" / \"confidence_layer\" / \"MODEL_FROM_120.json\""
+            },
+            {
+              "line": 103,
+              "text": "if model_hash != EXPECT_MODEL or repair[\"confidence_layer\"][\"sha256\"] != EXPECT_MODEL:"
+            },
+            {
+              "line": 151,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 152,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 154,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 155,
+              "text": "top2_report,"
+            },
+            {
+              "line": 158,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 172,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 180,
+              "text": "report = top2_report(ranking)"
+            },
+            {
+              "line": 183,
+              "text": "attached = attach_ranking(step16, ranking)"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/vh_combined40_v1/report_vh_combined40.py",
+          "sha256": "047f37a59ba587f7e168adbf0badcea6babf4be1f8b3d90e8a03de203107c4cd",
+          "hits": [
+            {
+              "line": 417,
+              "text": "CORAL / \"btrace_outputs\" / \"sealed60_v5\" / \"confidence_layer\" / \"MODEL_FROM_120.json\""
+            },
+            {
+              "line": 422,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 423,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 424,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 427,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 449,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 477,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 480,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 612,
+              "text": "conf = rep[\"confidence_layer\"]"
+            },
+            {
+              "line": 921,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 926,
+              "text": "write(HERE / \"confidence_layer\" / \"REPORT.json\", conf)"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace/integrations/kios_repair/remedy_pairing.py",
+          "sha256": "1301a4d74082aef4c11e417d7ec223add85ef117e2787d7148b40be6815b3eff",
+          "hits": [
+            {
+              "line": 1200,
+              "text": "from btrace.shared.confidence_layer import top2_report"
+            },
+            {
+              "line": 1213,
+              "text": "if require_t2 and not (t2_enabled() or ranking.get(\"top2_reporting\") or ranking.get(\"top_real\")):"
+            },
+            {
+              "line": 1216,
+              "text": "\"provisional_reason\": \"p2_requires_t2_top2_reporting\","
+            },
+            {
+              "line": 1224,
+              "text": "top_real = list(top2_report(ranked).get(\"top_real\") or [])"
+            }
+          ]
+        }
+      ],
+      "all_non_test_files_mentioning": [
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v9/report_sealed60.py",
+          "sha256": "99fb15bdc279ca534de3c9f8de228b073353e37b77ed79233f4a27ae2bf1ec3b",
+          "hits": [
+            {
+              "line": 31,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 33,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 36,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 40,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 130,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 135,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 137,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 144,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 1300,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 1368,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 1399,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v9/run_sealed60.py",
+          "sha256": "ea16a631e9e55f8bcf0907889e441a293ce621916256698f824b06edaca35254",
+          "hits": [
+            {
+              "line": 264,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 265,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 268,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 272,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 307,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 310,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 314,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_l2_regression.py",
+          "sha256": "dd257b554fc9b2b0dafdef93fa358e71ba8424bcce8c383a45aca55363efb45d",
+          "hits": [
+            {
+              "line": 246,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 247,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 253,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 285,
+              "text": "ranking = rank_candidates(matrix, ids, theta, temperature, mean, scale)"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_p2_seal.py",
+          "sha256": "a0aca8b03120348e8f8a7025a76062bf697a366023439c85c4abde1d574e5a4e",
+          "hits": [
+            {
+              "line": 38,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 41,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 45,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 276,
+              "text": "import run_confidence_layer as rcl  # noqa: WPS433"
+            },
+            {
+              "line": 305,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 334,
+              "text": "attached = attach_ranking(pkg[\"step16\"], pkg[\"ranking\"])"
+            },
+            {
+              "line": 338,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_l1_regression.py",
+          "sha256": "4a4431abc4ce4130b477482ac2a3c946d34ef61a8bbce0844be4af69ae884dea",
+          "hits": [
+            {
+              "line": 238,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 239,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 245,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 277,
+              "text": "ranking = rank_candidates(matrix, ids, theta, temperature, mean, scale)"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_p2_regression.py",
+          "sha256": "8aeff662bd248c05fe4a09bfa2b3f96e17ce3448f743f03e1aa786513864d75b",
+          "hits": [
+            {
+              "line": 35,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 37,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 40,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 44,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 94,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 114,
+              "text": "attached = attach_ranking(pkg[\"step16\"], pkg[\"ranking\"])"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_discriminators_eval.py",
+          "sha256": "55f4525c220093a97867e1147e9d1b08ba3fe5fff0553cb31927f6b2305d6248",
+          "hits": [
+            {
+              "line": 38,
+              "text": "from btrace.shared.confidence_layer import intervention_character  # noqa: E402"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_p2s_seal.py",
+          "sha256": "9c60b3b96c45cc481bb15c0b98fa1a037646a0e54fc379ff7fe47b11bb01c195",
+          "hits": [
+            {
+              "line": 49,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 52,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 56,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 298,
+              "text": "import run_confidence_layer as rcl  # noqa: WPS433"
+            },
+            {
+              "line": 327,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 404,
+              "text": "attached = attach_ranking(pkg[\"step16\"], pkg[\"ranking\"])"
+            },
+            {
+              "line": 408,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 534,
+              "text": "import run_confidence_layer as rcl  # noqa: WPS433"
+            },
+            {
+              "line": 577,
+              "text": "pkg[\"ranking\"] = rank_candidates("
+            },
+            {
+              "line": 585,
+              "text": "attached = attach_ranking(pkg[\"step16\"], pkg[\"ranking\"])"
+            },
+            {
+              "line": 587,
+              "text": "cr[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_p2s_regression.py",
+          "sha256": "2167b08ed039e90ee1bdad7dcd1df5c964b20c27753a7b45a01a00523b37bf01",
+          "hits": [
+            {
+              "line": 35,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 37,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 40,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 44,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 95,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 114,
+              "text": "attached = attach_ranking(pkg[\"step16\"], pkg[\"ranking\"])"
+            },
+            {
+              "line": 225,
+              "text": "_arm_sealed()  # T2 on so attach_ranking records top_real"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_l3_regression.py",
+          "sha256": "d0c006d32cf0d2cc1ed81a82a4ca2c5c2338bc4bbd1102e6f291d38472319d5e",
+          "hits": [
+            {
+              "line": 248,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 249,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 255,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 287,
+              "text": "ranking = rank_candidates(matrix, ids, theta, temperature, mean, scale)"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_i2_m2_seal.py",
+          "sha256": "df79a97f6a04289429c5d2d893d8067640e39fc65917474b6f26effed332e492",
+          "hits": [
+            {
+              "line": 257,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 258,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 264,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 296,
+              "text": "ranking = rank_candidates(matrix, ids, theta, temperature, mean, scale)"
+            },
+            {
+              "line": 504,
+              "text": "\"t2\": \"confidence readout only; run BTRACE_T2_TOP2_REPORTING=1 run_confidence_layer.py after\","
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/h_flag_eval/run_q1_seal.py",
+          "sha256": "3057a673513a480e082d62cf4d41916115730fd9179604ea3087e4a9d26c0695",
+          "hits": [
+            {
+              "line": 48,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 50,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 53,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 336,
+              "text": "import run_confidence_layer as rcl  # noqa: WPS433"
+            },
+            {
+              "line": 371,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, 1.0, mean, scale)"
+            },
+            {
+              "line": 373,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 375,
+              "text": "cr[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v4/report_sealed60.py",
+          "sha256": "7cde070209e44706036059ddde5ceb28619f733ad3ce96ce33cbc0b639bf745e",
+          "hits": [
+            {
+              "line": 28,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 30,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 33,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 37,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 127,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 132,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 134,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 141,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 531,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 558,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 576,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v12/report_sealed60.py",
+          "sha256": "85c837ab929b1e860651e8398782c3cf0944adb9019678a9151351dc50cc6539",
+          "hits": [
+            {
+              "line": 35,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 37,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 40,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 44,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 138,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 143,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 145,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 152,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 1572,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 1660,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 1691,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v12/run_sealed60.py",
+          "sha256": "b77f7e25d63a65f277faf46cbdf2b94cb6a45a0a2d632250b3ddc77cc9c6e021",
+          "hits": [
+            {
+              "line": 271,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 272,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 275,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 279,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 314,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 317,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 321,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v2/report_sealed60.py",
+          "sha256": "d6ffa88c275ee64c58499065d7f2196ac0d8c713936cf3782a0f09de5f7f5278",
+          "hits": [
+            {
+              "line": 24,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 25,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 28,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 32,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 122,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 127,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 129,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 521,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 548,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 566,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v5/report_sealed60.py",
+          "sha256": "19c97924662f9efbaabeb4554e884ae9f2e5f6b4212ab74af5828505b5850c7f",
+          "hits": [
+            {
+              "line": 29,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 31,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 34,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 38,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 128,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 133,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 135,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 142,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 700,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 729,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 747,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v5/run_sealed60.py",
+          "sha256": "7db12e640218ad69ca2295a50bdba84983ce910bf18c119806547ca84c6b750c",
+          "hits": [
+            {
+              "line": 262,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 263,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 266,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 270,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 304,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 307,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 311,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v1/report_sealed60.py",
+          "sha256": "63249c7ca88e5ecba683e83b49f3806f8992fc4edbdb83884af62b0d4208cc84",
+          "hits": [
+            {
+              "line": 24,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 25,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 28,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 32,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 113,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 118,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 120,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 322,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 346,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 364,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v3/report_sealed60.py",
+          "sha256": "764b18c50e9150e3424c8d57ad10c0c174ba3aee80eb57cfe673878abe374ecb",
+          "hits": [
+            {
+              "line": 24,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 25,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 28,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 32,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 122,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 127,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 129,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 523,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 550,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 568,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/v13_benchmark_120/run_confidence_layer.py",
+          "sha256": "e7150265842aab43677deafcc80dced990d0918a82a1113822e91e87dfbe08f3",
+          "hits": [
+            {
+              "line": 21,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 25,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 30,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 42,
+              "text": "OUT = BENCH / \"confidence_layer\""
+            },
+            {
+              "line": 326,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 497,
+              "text": "attached = attach_ranking(step16, pkg[\"ranking\"])"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v7/report_sealed60.py",
+          "sha256": "2222b706d4edad969bfa7eef011bb95804c4141d31e66931cc446ee37566a9b5",
+          "hits": [
+            {
+              "line": 30,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 32,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 35,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 39,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 129,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 134,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 136,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 143,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 1010,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 1058,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 1082,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v7/run_sealed60.py",
+          "sha256": "7a0f86e645fa82b3157163a53c18ed1973d8d3502e436690ff060a43fedbe7db",
+          "hits": [
+            {
+              "line": 264,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 265,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 268,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 272,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 307,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 310,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 314,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v11/report_sealed60.py",
+          "sha256": "e37390f823b0d07bad8ebea313201d8d8081d07bc712b95651bd0eed58f8efa4",
+          "hits": [
+            {
+              "line": 31,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 33,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 36,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 40,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 130,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 135,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 137,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 144,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 1405,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 1480,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 1511,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v11/run_sealed60.py",
+          "sha256": "c67d3c63e00aab23a87aecb054df457178537cb761444cc00cba685268dc484e",
+          "hits": [
+            {
+              "line": 267,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 268,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 271,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 275,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 310,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 313,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 317,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v8/report_sealed60.py",
+          "sha256": "1cdaec4abfbdd6e593beac352c21a1b47de1dbc8705454bae4fe9a3952c00ef0",
+          "hits": [
+            {
+              "line": 31,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 33,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 36,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 40,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 130,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 135,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 137,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 144,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 1240,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 1304,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 1335,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v8/run_sealed60.py",
+          "sha256": "13812a55b4f34a06e1796c82435f5f3108fe808824fe42abb9b06333f8a20b4b",
+          "hits": [
+            {
+              "line": 264,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 265,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 268,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 272,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 307,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 310,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 314,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/closed_loop_v1/fit_t2.py",
+          "sha256": "4bdd0a773af500771fa22c3a0f45dc774edee4b47ce93030ae7f2e28f8157d8a",
+          "hits": [
+            {
+              "line": 6,
+              "text": "readout only: ``attach_ranking`` raises if the promoted cause would change, and"
+            },
+            {
+              "line": 9,
+              "text": "Weights are fitted leave-one-out, exactly as ``run_confidence_layer`` does for"
+            },
+            {
+              "line": 28,
+              "text": "import run_confidence_layer as RCL  # noqa: E402"
+            },
+            {
+              "line": 30,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 33,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 36,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 37,
+              "text": "top2_report,"
+            },
+            {
+              "line": 76,
+              "text": "fit[hold][\"ranking\"] = rank_candidates("
+            },
+            {
+              "line": 90,
+              "text": "attached = attach_ranking(pkg[\"step16\"], pkg[\"ranking\"])"
+            },
+            {
+              "line": 93,
+              "text": "report = top2_report(pkg[\"ranking\"])"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v10/report_sealed60.py",
+          "sha256": "af29c6b31eb9f422dfd1b505b1555bc24c53f3fa52fc81f71226bb5f8f9d7341",
+          "hits": [
+            {
+              "line": 31,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 33,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 36,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 40,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 130,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 135,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 137,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 144,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 1358,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 1429,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 1460,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v10/run_sealed60.py",
+          "sha256": "6404fae3eb2ade7a160608c6fec6fac91c145a3bdba1cbfc5c5bf3307553eb8d",
+          "hits": [
+            {
+              "line": 267,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 268,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 271,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 275,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 310,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 313,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 317,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v6/report_sealed60.py",
+          "sha256": "76a61bbb20b1c84c40645230ea2a826c104f9f856f13a5eb3b8f6fc7208a2f26",
+          "hits": [
+            {
+              "line": 30,
+              "text": "import run_confidence_layer as rcl  # noqa: E402"
+            },
+            {
+              "line": 32,
+              "text": "from btrace.shared.confidence_layer import (  # noqa: E402"
+            },
+            {
+              "line": 35,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 39,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 129,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 134,
+              "text": "ranking = rank_candidates(pkg[\"matrix\"], pkg[\"ids\"], theta, temperature, mean, scale)"
+            },
+            {
+              "line": 136,
+              "text": "attached = attach_ranking(pkg[\"step16\"], ranking)"
+            },
+            {
+              "line": 143,
+              "text": "payload[\"top2_reporting\"] = True"
+            },
+            {
+              "line": 927,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 972,
+              "text": "(HERE / \"confidence_layer\" / \"REPORT.json\").write_text(json.dumps(_jsonable(conf), indent=2) + \"\\n\")"
+            },
+            {
+              "line": 996,
+              "text": "out = HERE / \"confidence_layer\""
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_v6/run_sealed60.py",
+          "sha256": "c5fb8b484a5d0c327cf6bbf217349c93d9d8647e63b948bd8d801c2e9a70fbc1",
+          "hits": [
+            {
+              "line": 264,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 265,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 268,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 272,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 307,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 310,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 314,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/sealed60_c120_v1_run/run_once.py",
+          "sha256": "f7728e34aa7794463b6b912849e847aea5f1599a66cf8e84ac765c8bddf7fcd8",
+          "hits": [
+            {
+              "line": 36,
+              "text": "MODEL = CORAL / \"btrace_outputs\" / \"sealed60_v11\" / \"confidence_layer\" / \"MODEL_FROM_120.json\""
+            },
+            {
+              "line": 103,
+              "text": "if model_hash != EXPECT_MODEL or repair[\"confidence_layer\"][\"sha256\"] != EXPECT_MODEL:"
+            },
+            {
+              "line": 151,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 152,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 154,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 155,
+              "text": "top2_report,"
+            },
+            {
+              "line": 158,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 172,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 180,
+              "text": "report = top2_report(ranking)"
+            },
+            {
+              "line": 183,
+              "text": "attached = attach_ranking(step16, ranking)"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace_outputs/vh_combined40_v1/report_vh_combined40.py",
+          "sha256": "047f37a59ba587f7e168adbf0badcea6babf4be1f8b3d90e8a03de203107c4cd",
+          "hits": [
+            {
+              "line": 417,
+              "text": "CORAL / \"btrace_outputs\" / \"sealed60_v5\" / \"confidence_layer\" / \"MODEL_FROM_120.json\""
+            },
+            {
+              "line": 422,
+              "text": "import run_confidence_layer as rcl"
+            },
+            {
+              "line": 423,
+              "text": "from btrace.shared.confidence_layer import ("
+            },
+            {
+              "line": 424,
+              "text": "attach_ranking,"
+            },
+            {
+              "line": 427,
+              "text": "rank_candidates,"
+            },
+            {
+              "line": 449,
+              "text": "out_dir = HERE / \"confidence_layer\""
+            },
+            {
+              "line": 477,
+              "text": "ranking = rank_candidates("
+            },
+            {
+              "line": 480,
+              "text": "attached = attach_ranking(step16, ranking)"
+            },
+            {
+              "line": 612,
+              "text": "conf = rep[\"confidence_layer\"]"
+            },
+            {
+              "line": 921,
+              "text": "\"confidence_layer\": conf,"
+            },
+            {
+              "line": 926,
+              "text": "write(HERE / \"confidence_layer\" / \"REPORT.json\", conf)"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace/shared/confidence_layer.py",
+          "sha256": "82968ff09e7d8a52a7cc126687d67d2a357cef1aec2e8cd5ba849ae5c8e3830e",
+          "hits": [
+            {
+              "line": 378,
+              "text": "def rank_candidates("
+            },
+            {
+              "line": 421,
+              "text": "def top2_report(ranking: Sequence[Mapping[str, Any]]) -> Dict[str, Any]:"
+            },
+            {
+              "line": 426,
+              "text": "Scores and probabilities are unchanged from ``rank_candidates``."
+            },
+            {
+              "line": 455,
+              "text": "def attach_ranking(diagnosis: Mapping[str, Any], ranking: Sequence[Mapping[str, Any]]) -> Dict[str, Any]:"
+            },
+            {
+              "line": 468,
+              "text": "report = top2_report(ranking)"
+            },
+            {
+              "line": 469,
+              "text": "payload[\"top2_reporting\"] = True"
+            }
+          ]
+        },
+        {
+          "file": "coral_pipeline/btrace/integrations/kios_repair/remedy_pairing.py",
+          "sha256": "1301a4d74082aef4c11e417d7ec223add85ef117e2787d7148b40be6815b3eff",
+          "hits": [
+            {
+              "line": 1200,
+              "text": "from btrace.shared.confidence_layer import top2_report"
+            },
+            {
+              "line": 1213,
+              "text": "if require_t2 and not (t2_enabled() or ranking.get(\"top2_reporting\") or ranking.get(\"top_real\")):"
+            },
+            {
+              "line": 1216,
+              "text": "\"provisional_reason\": \"p2_requires_t2_top2_reporting\","
+            },
+            {
+              "line": 1224,
+              "text": "top_real = list(top2_report(ranked).get(\"top_real\") or [])"
+            }
+          ]
+        }
+      ],
+      "note": "closed_loop_120_run does not call attach_ranking/rank_candidates (grep of that tree's *.py: no matches). Separate eval harnesses do (e.g. btrace_outputs/v13_benchmark_120/run_confidence_layer.py, sealed60_*/run_sealed60.py). Production diagnosis path into repair only sees ranking if already attached; remedy_pairing imports top2_report for provisional P2/M1 pairing.",
+      "remedy_pairing_read": {
+        "quote": {
+          "file": "coral_pipeline/btrace/integrations/kios_repair/remedy_pairing.py",
+          "sha256": "1301a4d74082aef4c11e417d7ec223add85ef117e2787d7148b40be6815b3eff",
+          "lines": "1176-1209",
+          "text": "def _provisional_pairing_from_confidence(\n    pkg: CausalDiagnosisPackage,\n    artifacts: Mapping[str, Any],\n    *,\n    skeleton: Optional[Mapping[str, Any]],\n    max_retries: int,\n    prefer_top_real: bool = False,\n    require_t2: bool = False,\n    top_real_first_only: bool = False,\n    structural_fallback: bool = False,\n    provenance_tag: str = \"BTRACE_M1_PROVISIONAL_REMEDY\",\n) -> Optional[Dict[str, Any]]:\n    \"\"\"Build a provisional remedy_pairing from confidence ranking, or None.\n\n    When ``prefer_top_real`` is set (P2), contenders are T2 ``top_real`` rows\n    (NONE_OF_THESE never occupies the slot). Otherwise (M1) uses full ``ranked``\n    including possible NONE_OF_THESE at rank-1.\n\n    When ``top_real_first_only`` (P2S), only ``top_real[0]`` is considered \u2014 no\n    fall-through to lower reals. When ``structural_fallback`` is set and remedy\n    pairing is not applicable, the candidate's STRUCTURAL_INTERVENTION is\n    elevated instead.\n    \"\"\"\n    from btrace.shared.feature_flags import t2_enabled\n    from btrace.shared.confidence_layer import top2_report\n\n    ranking = (\n        artifacts.get(\"confidence_ranking\")\n        or (artifacts.get(\"step16_final_causal_diagnosis\") or {}).get(\"confidence_ranking\")\n        or {}\n    )\n    ranked = list(ranking.get(\"ranked\") or [])\n    if not ranked:\n        return None",
+          "verified_byte_exact_slice": true
+        },
+        "attach_remedy_pairing_p2": {
+          "file": "coral_pipeline/btrace/integrations/kios_repair/remedy_pairing.py",
+          "sha256": "1301a4d74082aef4c11e417d7ec223add85ef117e2787d7148b40be6815b3eff",
+          "lines": "1034-1056",
+          "text": "    # P2: abstention / non-confirmed \u2192 provisional pairing on T2 top-real.\n    if p2_enabled() and str(pkg.final_status or \"\").upper() != \"CONFIRMED\":\n        block = _provisional_pairing_from_confidence(\n            pkg,\n            artifacts,\n            skeleton=sk,\n            max_retries=max_retries,\n            prefer_top_real=True,\n            require_t2=True,\n            top_real_first_only=p2s_enabled(),\n            structural_fallback=p2s_enabled(),\n            provenance_tag=\"BTRACE_P2_ABSTENTION_REMEDY\",\n        )\n        pkg.remedy_pairing = block\n        return pkg\n\n    # M1: abstention \u2192 provisional pairing on confidence rank-1.\n    if m1_enabled() and str(pkg.final_status or \"\").upper() in {\"UNKNOWN\", \"MULTIPLE\"}:\n        block = _provisional_pairing_from_confidence(\n            pkg, artifacts, skeleton=sk, max_retries=max_retries\n        )\n        pkg.remedy_pairing = block\n        return pkg",
+          "verified_byte_exact_slice": true
+        }
+      },
+      "label": "transcribed"
+    },
+    "reaches_step16": {
+      "value": false,
+      "evidence": {
+        "n_step16_checked": {
+          "value": 138,
+          "label": "computed",
+          "unit": "step16 files",
+          "rows": "scenarios",
+          "columns": "count",
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/*/step16_final_causal_diagnosis.json",
+          "sha256": "n/a (directory scan)",
+          "configuration": "closed_loop_120_run diagnosis"
+        },
+        "n_with_confidence_ranking": {
+          "value": 0,
+          "label": "computed",
+          "unit": "step16 files",
+          "rows": "scenarios",
+          "columns": "count",
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/*/step16_final_causal_diagnosis.json",
+          "sha256": "n/a (directory scan)",
+          "configuration": "closed_loop_120_run diagnosis"
+        },
+        "sample_DP009": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP009/step16_final_causal_diagnosis.json",
+          "sha256": "b60bcd0043053ab15f51ad6c65c184a1d04301740bda8bc1e756548f82be8762",
+          "unit": "1 diagnosis",
+          "label": "transcribed"
+        },
+        "sample_has_confidence_ranking": false
+      },
+      "label": "computed"
+    },
+    "reaches_repair_selector": {
+      "select_direct_edit_reads_confidence_ranking": false,
+      "select_direct_edit_file": {
+        "path": "coral_pipeline/experiments/repair_smoke/run_r1_r3.py",
+        "sha256": "d04e83298de55fcd6f735a14514e8bafcb217a4a8794bffc9fd3f06e8342b57f",
+        "unit": "1 module",
+        "label": "transcribed"
+      },
+      "searches": [
+        "grep confidence|confidence_ranking|responsibility in run_r1_r3.select_direct_edit \u2014 no matches"
+      ],
+      "provisional_remedy_path": {
+        "note": "attach_remedy_pairing may call _provisional_pairing_from_confidence when P2/M1 on, reading confidence_ranking from artifacts/step16 if present. In this run P2=True, M1=False, T2=False; step16 has no confidence_ranking, so ranked=[] \u2192 function returns None (no ranking).",
+        "quote": {
+          "file": "coral_pipeline/btrace/integrations/kios_repair/remedy_pairing.py",
+          "sha256": "1301a4d74082aef4c11e417d7ec223add85ef117e2787d7148b40be6815b3eff",
+          "lines": "1202-1209",
+          "text": "    ranking = (\n        artifacts.get(\"confidence_ranking\")\n        or (artifacts.get(\"step16_final_causal_diagnosis\") or {}).get(\"confidence_ranking\")\n        or {}\n    )\n    ranked = list(ranking.get(\"ranked\") or [])\n    if not ranked:\n        return None",
+          "verified_byte_exact_slice": true
+        },
+        "flags": {
+          "P2": true,
+          "M1": false,
+          "T2": false
+        }
+      },
+      "verdict": "confidence_layer ranking does not drive select_direct_edit. It can feed provisional remedy_pairing only when a ranking is attached; closed_loop_120_run step16 artifacts have none.",
+      "label": "transcribed"
+    },
+    "label": "transcribed"
+  },
+  "Q2": {
+    "question": "Numeric/graded values on gaps, hypotheses, causes; set site; read for selection?",
+    "fields": [
+      {
+        "name": "CausalGap.confidence",
+        "entity": "gap",
+        "type": "float",
+        "where_set": {
+          "file": "coral_pipeline/btrace/shared/causal_gap_analyzer.py",
+          "quote": {
+            "file": "coral_pipeline/btrace/shared/causal_gap_analyzer.py",
+            "sha256": "c7e5e97439b08e3e75150f31a6ad0557c1a837697b91877314a2d8a6977ef2fc",
+            "lines": "430-462",
+            "text": "    def _requirement_gap(\n        self,\n        gap_type: str,\n        consumer: str,\n        pred: StatePredicate,\n        tick: int,\n        available: bool,\n        value: Any,\n        status: str,\n        confidence: float,\n    ) -> CausalGap:\n        contract = next((c for c in self._tree_contracts if c.behavior_id == consumer), None)\n        return CausalGap(\n            gap_id=f\"{gap_type}:{consumer}:{pred.key}:{tick}\",\n            gap_type=gap_type,\n            consumer_behavior=consumer,\n            state_predicate=pred,\n            expected=expected_from_predicate(pred),\n            observed=value if available else None,\n            observed_available=available,\n            tick=tick,\n            confidence=confidence,\n            status=status,\n            state_role=self._role(pred.key),\n            semantic_role=self._semantic_role(consumer, pred),\n            evidence={\n                \"requirement_source\": None if contract is None else contract.source,\n                \"observed_state_source\": \"TickRecord.blackboard_state\",\n                \"producer_source\": \"BehaviorContractProvider\",\n                \"temporal_resolution\": TEMPORAL_TICK_LEVEL,\n                \"state_tick\": self._before_tick(tick, self.view.ticks() or [tick]),\n                \"execution_tick\": tick,\n            },",
+            "verified_byte_exact_slice": true
+          }
+        },
+        "example_artifact": {
+          "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/DP009/step9_causal_gaps.json",
+          "sha256": "cd92adfb9c4deb416b900767422502fc5243f8b5c5c9e1370d9e5c6c880a4542",
+          "unit": "1 gaps json",
+          "label": "transcribed"
+        },
+        "example_value_DP009_gaps0": 0.9,
+        "read_in_step16_selection": "not read for selection",
+        "read_in_repair_edit_selector": "not read for selection",
+        "searches": [
+          "grep confidence in final_causal_diagnosis selection path \u2014 only DiagnosedCause.confidence string",
+          "grep gap confidence in run_r1_r3.select_direct_edit \u2014 none"
+        ],
+        "label": "transcribed"
+      },
+      {
+        "name": "SemanticHypothesis.confidence_class",
+        "entity": "hypothesis",
+        "type": "graded string (STRONG_MODEL_SUPPORTED / MODEL_SUPPORTED / AMBIGUOUS / INSUFFICIENT_EVIDENCE)",
+        "where_set": {
+          "file": "coral_pipeline/btrace/shared/semantic_fault.py",
+          "constants_quote": {
+            "file": "coral_pipeline/btrace/shared/semantic_fault.py",
+            "sha256": "ddaa226ca51277eaed495d4b72a9ea8b76f10430aa561fc779d67527b02d32f7",
+            "lines": "120-123",
+            "text": "CONF_STRONG = \"STRONG_MODEL_SUPPORTED\"\nCONF_MODEL = \"MODEL_SUPPORTED\"\nCONF_AMBIGUOUS = \"AMBIGUOUS\"\nCONF_INSUFFICIENT = \"INSUFFICIENT_EVIDENCE\"",
+            "verified_byte_exact_slice": true
+          },
+          "field_quote": {
+            "file": "coral_pipeline/btrace/shared/semantic_fault.py",
+            "sha256": "ddaa226ca51277eaed495d4b72a9ea8b76f10430aa561fc779d67527b02d32f7",
+            "lines": "149-170",
+            "text": "    confidence_class: str = CONF_MODEL\n    causal_status: str = ACTUAL_CAUSE_UNTESTED\n    source_gap_ids: List[str] = field(default_factory=list)\n    source_requirement_graph_nodes: List[str] = field(default_factory=list)\n    alternatives: List[str] = field(default_factory=list)\n    evidence_class: Optional[str] = None\n    provenance: List[str] = field(default_factory=list)\n    objective: Optional[str] = None\n\n    def __post_init__(self) -> None:\n        self.causal_status = ACTUAL_CAUSE_UNTESTED\n\n    def to_dict(self) -> Dict[str, Any]:\n        return {\n            \"hypothesis_id\": self.hypothesis_id,\n            \"hypothesis_type\": self.hypothesis_type,\n            \"subject\": self.subject,\n            \"related_requirement\": self.related_requirement,\n            \"related_behavior\": self.related_behavior,\n            \"proposed_binding\": dict(self.proposed_binding),\n            \"evidence\": dict(self.evidence),\n            \"confidence_class\": self.confidence_class,",
+            "verified_byte_exact_slice": true
+          }
+        },
+        "example_value_DP009_H1": "STRONG_MODEL_SUPPORTED",
+        "read_in_step16_selection": "not read for selection",
+        "read_in_repair_edit_selector": "not read for selection",
+        "note": "structural_intervention.py sets a different confidence_class (CONFIRMED/UNCONFIRMED) on StructuralIntervention records; that is status labeling, not hyp confidence_class, and select_direct_edit does not branch on it.",
+        "label": "transcribed"
+      },
+      {
+        "name": "SemanticHypothesis.evidence_class",
+        "entity": "hypothesis",
+        "type": "graded/categorical string",
+        "where_set": {
+          "file": "coral_pipeline/btrace/shared/semantic_fault.py",
+          "note": "set alongside confidence_class in hyp constructors"
+        },
+        "read_in_step16_selection": "not read for selection",
+        "read_in_repair_edit_selector": "not read for selection",
+        "label": "transcribed"
+      },
+      {
+        "name": "DiagnosedCause.validation_class",
+        "entity": "cause (step16)",
+        "type": "graded string (EXECUTABLE_REPLAY_CONFIRMED > STRUCTURAL > SYMBOLIC > MULTI > UNRESOLVED)",
+        "where_set": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "quote": {
+            "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+            "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+            "lines": "287-307",
+            "text": "def _validation_class(entry: CausalEvidenceEntry) -> str:\n    if _execution_validation(entry) == EXEC_CONFIRMED:\n        return VALCLASS_REPLAY\n    method = normalize_evidence_method(entry.evidence_method)\n    if method == EVIDENCE_STRUCTURAL:\n        return VALCLASS_STRUCTURAL\n    if method in {EVIDENCE_DIRECT_STATE, EVIDENCE_DIRECT_EFFECT, EVIDENCE_CONTRACT}:\n        return VALCLASS_SYMBOLIC\n    if method == EVIDENCE_MULTI_STEP_CONTRACT:\n        return VALCLASS_MULTI\n    return VALCLASS_UNRESOLVED\n\n\ndef _confidence(entry: CausalEvidenceEntry) -> str:\n    klass = _validation_class(entry)\n    return {\n        VALCLASS_REPLAY: CONF_REPLAY,\n        VALCLASS_STRUCTURAL: CONF_STRUCTURAL,\n        VALCLASS_SYMBOLIC: CONF_SYMBOLIC,\n        VALCLASS_MULTI: CONF_MULTI,\n    }.get(klass, CONF_INCONCLUSIVE)",
+            "verified_byte_exact_slice": true
+          }
+        },
+        "read_in_step16_selection": {
+          "verdict": "yes \u2014 A7 drops weaker tiers; A6 requires shared class",
+          "quote_a7": {
+            "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+            "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+            "lines": "463-505",
+            "text": "def _a7_validation_strength_precedence(\n    root_candidates: List[\"DiagnosedCause\"],\n) -> Tuple[List[\"DiagnosedCause\"], Optional[Dict[str, Any]]]:\n    \"\"\"When validation_class differs, keep only the strongest tier (no MULTIPLE dilution).\n\n    Strength ladder (high \u2192 low):\n      EXECUTABLE_REPLAY_CONFIRMED\n      > STRUCTURAL_COUNTERFACTUAL_VALIDATED\n      > SYMBOLIC_CAUSAL_VALIDATED\n      > MULTI_STEP_SYMBOLIC_VALIDATED\n      > UNRESOLVED\n\n    If several candidates share the top tier, all are retained (A6 may still break ties).\n    \"\"\"\n    from btrace.shared.feature_flags import a7_enabled\n\n    if not a7_enabled() or len(root_candidates) < 2:\n        return root_candidates, None\n    classes = {c.validation_class for c in root_candidates}\n    if len(classes) <= 1:\n        return root_candidates, None\n    strength = {\n        VALCLASS_REPLAY: 4,\n        VALCLASS_STRUCTURAL: 3,\n        VALCLASS_SYMBOLIC: 2,\n        VALCLASS_MULTI: 1,\n        VALCLASS_UNRESOLVED: 0,\n    }\n    best = max(strength.get(c.validation_class, 0) for c in root_candidates)\n    winners = [c for c in root_candidates if strength.get(c.validation_class, 0) == best]\n    if len(winners) == len(root_candidates):\n        return root_candidates, None\n    return winners, {\n        \"a7_applied\": True,\n        \"reason\": \"prefer_stronger_validation_class\",\n        \"best_strength\": best,\n        \"best_classes\": sorted({c.validation_class for c in winners}),\n        \"dropped\": [\n            {\"cause_id\": c.cause_id, \"validation_class\": c.validation_class}\n            for c in root_candidates\n            if c not in winners\n        ],\n        \"retained\": [c.cause_id for c in winners],",
+            "verified_byte_exact_slice": true
+          },
+          "call_site": {
+            "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+            "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+            "lines": "2270-2280",
+            "text": "            # A7 first: drop weaker validation_class tiers when classes differ.\n            after_a7, a7_meta = _a7_validation_strength_precedence(root_candidates)\n            if a7_meta is not None:\n                trace.append(\n                    SelectionTraceEntry(\n                        after_a7[0].cause_id if len(after_a7) == 1 else PRIMARY_MULTIPLE,\n                        \"a7_validation_strength\",\n                        a7_meta.get(\"reason\") or \"a7\",\n                        a7_meta,\n                    )\n                )",
+            "verified_byte_exact_slice": true
+          }
+        },
+        "read_in_repair_edit_selector": {
+          "verdict": "indirectly \u2014 map_candidate_status_from_diagnosed uses validation_class (and confidence) to label CONFIRMED vs INCONCLUSIVE/POSSIBLE; confirmed role then wins in select_direct_edit",
+          "quote": {
+            "file": "coral_pipeline/btrace/integrations/kios_repair/status_mapping.py",
+            "sha256": "ca4c970884fbc4dbd76c9b71a1d583738f049aa961f5eb37f4c01bc77c7fc79a",
+            "lines": "57-94",
+            "text": "def map_candidate_status_from_diagnosed(cause: Mapping[str, Any]) -> str:\n    \"\"\"Map a DiagnosedCause / step16 cause dict to candidate causal_status.\"\"\"\n    exec_v = str(cause.get(\"execution_validation\") or \"\")\n    replay = str(cause.get(\"replay_status\") or \"\")\n    elig = str(cause.get(\"selection_eligibility\") or \"\")\n    conf = str(cause.get(\"confidence\") or \"\")\n    vclass = str(cause.get(\"validation_class\") or \"\")\n\n    if (\n        exec_v in _CONTRADICT_MARKERS\n        or replay in _CONTRADICT_MARKERS\n        or elig in _CONTRADICT_MARKERS\n    ):\n        return STATUS_CONTRADICTED\n\n    if (\n        exec_v == \"CONFIRMED\"\n        or conf in _CONFIRM_CONFIDENCE\n        or vclass in _CONFIRM_VALIDATION\n    ):\n        return STATUS_CONFIRMED\n\n    # Symbolically / multi-step validated but not replay-confirmed\n    if conf in {\n        \"SYMBOLICALLY_VALIDATED\",\n        \"MULTI_STEP_SYMBOLIC_VALIDATED\",\n        \"INCONCLUSIVE\",\n    } or vclass in {\n        \"SYMBOLIC_CAUSAL_VALIDATED\",\n        \"MULTI_STEP_SYMBOLIC_VALIDATED\",\n        \"UNRESOLVED\",\n    }:\n        # Selected primary still \"confirmed\" at package level; candidate strength:\n        if conf == \"INCONCLUSIVE\" or vclass == \"UNRESOLVED\":\n            return STATUS_INCONCLUSIVE\n        return STATUS_INCONCLUSIVE\n\n    return STATUS_POSSIBLE",
+            "verified_byte_exact_slice": true
+          }
+        },
+        "label": "transcribed"
+      },
+      {
+        "name": "DiagnosedCause.confidence",
+        "entity": "cause (step16)",
+        "type": "graded string derived from validation_class (REPLAY_CONFIRMED, STRUCTURALLY_VALIDATED, \u2026)",
+        "where_set": {
+          "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+          "quote": {
+            "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+            "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+            "lines": "300-307",
+            "text": "def _confidence(entry: CausalEvidenceEntry) -> str:\n    klass = _validation_class(entry)\n    return {\n        VALCLASS_REPLAY: CONF_REPLAY,\n        VALCLASS_STRUCTURAL: CONF_STRUCTURAL,\n        VALCLASS_SYMBOLIC: CONF_SYMBOLIC,\n        VALCLASS_MULTI: CONF_MULTI,\n    }.get(klass, CONF_INCONCLUSIVE)",
+            "verified_byte_exact_slice": true
+          },
+          "to_diagnosed": {
+            "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+            "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+            "lines": "2734-2740",
+            "text": "            execution_validation=_execution_validation(canonical),\n            validation_class=_validation_class(canonical),\n            confidence=_confidence(canonical),\n            minimality=\"singleton\" if len(canonical.causal_variables or []) <= 1 else \"conjunctive_set\",\n            responsibility=max(float(m.responsibility or 0.0) for m in members),\n            causal_position=canonical.causal_position,\n            selection_eligibility=eligibility,",
+            "verified_byte_exact_slice": true
+          }
+        },
+        "read_in_step16_selection": "not read for selection (A7/A6 use validation_class, not this string)",
+        "read_in_repair_edit_selector": {
+          "verdict": "yes for packaging status \u2014 map_candidate_status_from_diagnosed reads confidence",
+          "quote": {
+            "file": "coral_pipeline/btrace/integrations/kios_repair/status_mapping.py",
+            "sha256": "ca4c970884fbc4dbd76c9b71a1d583738f049aa961f5eb37f4c01bc77c7fc79a",
+            "lines": "57-77",
+            "text": "def map_candidate_status_from_diagnosed(cause: Mapping[str, Any]) -> str:\n    \"\"\"Map a DiagnosedCause / step16 cause dict to candidate causal_status.\"\"\"\n    exec_v = str(cause.get(\"execution_validation\") or \"\")\n    replay = str(cause.get(\"replay_status\") or \"\")\n    elig = str(cause.get(\"selection_eligibility\") or \"\")\n    conf = str(cause.get(\"confidence\") or \"\")\n    vclass = str(cause.get(\"validation_class\") or \"\")\n\n    if (\n        exec_v in _CONTRADICT_MARKERS\n        or replay in _CONTRADICT_MARKERS\n        or elig in _CONTRADICT_MARKERS\n    ):\n        return STATUS_CONTRADICTED\n\n    if (\n        exec_v == \"CONFIRMED\"\n        or conf in _CONFIRM_CONFIDENCE\n        or vclass in _CONFIRM_VALIDATION\n    ):\n        return STATUS_CONFIRMED",
+            "verified_byte_exact_slice": true
+          }
+        },
+        "label": "transcribed"
+      },
+      {
+        "name": "DiagnosedCause.responsibility / CausalEvidenceEntry.responsibility",
+        "entity": "cause / ledger entry",
+        "type": "float",
+        "where_set": {
+          "ledger": {
+            "file": "coral_pipeline/btrace/shared/causal_evidence.py",
+            "sha256": "59169c485fb5229175ad21ea0021b7172a311bfb83543c68b1a875aa36718156",
+            "lines": "145-179",
+            "text": "    responsibility: float = 0.0\n    semantic_role: str = ROLE_UNKNOWN\n    causal_position: str = POS_UNKNOWN\n    admissibility: str = ADMISSIBILITY_UNKNOWN\n    evidence_method: str = EVIDENCE_TRACE\n    assumptions: List[str] = field(default_factory=list)\n    ancestry: List[str] = field(default_factory=list)\n    descendants: List[str] = field(default_factory=list)\n    alternatives: List[str] = field(default_factory=list)\n    provenance: List[str] = field(default_factory=list)\n    subject: Optional[str] = None\n    stable_identity: Optional[str] = None\n    group_id: Optional[str] = None\n    same_underlying_event: bool = False\n    minimal_set_id: Optional[str] = None\n    hypothesis_id: Optional[str] = None\n    node_name: Optional[str] = None\n    needs_stronger_validation: bool = False\n    metadata: Dict[str, Any] = field(default_factory=dict)\n    replay_validation: Optional[str] = None\n    replay_outcome: Optional[str] = None\n    initial_state_equivalence: Optional[str] = None\n    replay_trace_reference: Optional[str] = None\n    symbolic_replay_conflict: bool = False\n\n    def to_dict(self) -> Dict[str, Any]:\n        return {\n            \"cause_id\": self.cause_id,\n            \"source\": self.source,\n            \"causal_variables\": list(self.causal_variables),\n            \"actual_cause\": self.actual_cause,\n            \"ac1\": self.ac1,\n            \"ac2\": self.ac2,\n            \"ac3\": self.ac3,\n            \"responsibility\": self.responsibility,",
+            "verified_byte_exact_slice": true
+          },
+          "escalation": {
+            "file": "coral_pipeline/btrace/shared/counterfactual_escalation.py",
+            "sha256": "8a5f7ee9784889c2edf0087cf28dfbbc4e1bd22d93cd47efebaba66263568e2d",
+            "lines": "1153-1153",
+            "text": "                responsibility=(1.0 / (1.0 + len(row.contingency))) if is_cause else 0.0,",
+            "verified_byte_exact_slice": true
+          },
+          "merge_in_fcd": {
+            "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+            "sha256": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+            "lines": "2736-2739",
+            "text": "            confidence=_confidence(canonical),\n            minimality=\"singleton\" if len(canonical.causal_variables or []) <= 1 else \"conjunctive_set\",\n            responsibility=max(float(m.responsibility or 0.0) for m in members),\n            causal_position=canonical.causal_position,",
+            "verified_byte_exact_slice": true
+          },
+          "causality_result": {
+            "file": "coral_pipeline/btrace/shared/data_types.py",
+            "sha256": "d5285833b861023de9d8bc52f07cebab9452f98441c84626650e4615dea7afff",
+            "lines": "195-204",
+            "text": "@dataclass\nclass CausalityResult:\n    node_name: str\n    tick: int\n    is_actual_cause: bool\n    responsibility: float\n    contingency_set: List[str]\n    ac1_passed: bool\n    ac2_passed: bool\n    ac3_passed: bool",
+            "verified_byte_exact_slice": true
+          }
+        },
+        "read_in_step16_selection": "not read for selection",
+        "read_in_repair_edit_selector": "not read for selection",
+        "label": "transcribed"
+      },
+      {
+        "name": "CausalityResult.responsibility (step4)",
+        "entity": "HP causality test",
+        "type": "float",
+        "where_set": {
+          "file": "coral_pipeline/btrace/shared/data_types.py",
+          "quote": {
+            "file": "coral_pipeline/btrace/shared/data_types.py",
+            "sha256": "d5285833b861023de9d8bc52f07cebab9452f98441c84626650e4615dea7afff",
+            "lines": "195-204",
+            "text": "@dataclass\nclass CausalityResult:\n    node_name: str\n    tick: int\n    is_actual_cause: bool\n    responsibility: float\n    contingency_set: List[str]\n    ac1_passed: bool\n    ac2_passed: bool\n    ac3_passed: bool",
+            "verified_byte_exact_slice": true
+          }
+        },
+        "read_in_step16_selection": "not read for selection",
+        "read_in_repair_edit_selector": "not read for selection",
+        "label": "transcribed"
+      },
+      {
+        "name": "confidence_ranking.{probability,score,rank}",
+        "entity": "attached ranking (optional)",
+        "type": "float probability/score + int rank",
+        "where_set": {
+          "file": "coral_pipeline/btrace/shared/confidence_layer.py",
+          "quote": {
+            "file": "coral_pipeline/btrace/shared/confidence_layer.py",
+            "sha256": "82968ff09e7d8a52a7cc126687d67d2a357cef1aec2e8cd5ba849ae5c8e3830e",
+            "lines": "378-418",
+            "text": "def rank_candidates(\n    matrix: np.ndarray,\n    candidate_ids: Sequence[str],\n    theta: np.ndarray,\n    temperature: float,\n    mean: np.ndarray,\n    scale: np.ndarray,\n) -> List[Dict[str, Any]]:\n    \"\"\"Ranked list. The none-of-these row is included. Promotion is not.\"\"\"\n    scaled = _apply_standard(matrix, mean, scale)\n    scores = scaled @ theta[:-1]\n    none_score = float(theta[-1])\n    from btrace.shared.feature_flags import N1_NULL_DELTA, n1_enabled\n\n    if n1_enabled():\n        none_score = none_score - float(N1_NULL_DELTA)\n    probabilities = softmax_with_none(scores, none_score, temperature)\n    rows = []\n    for index, candidate_id in enumerate(candidate_ids):\n        rows.append(\n            {\n                \"candidate_id\": candidate_id,\n                \"probability\": float(probabilities[index]),\n                \"score\": float(scores[index]),\n                \"rank\": 0,\n                \"none_of_these\": False,\n            }\n        )\n    rows.append(\n        {\n            \"candidate_id\": NONE_OF_THESE,\n            \"probability\": float(probabilities[-1]),\n            \"score\": none_score,\n            \"rank\": 0,\n            \"none_of_these\": True,\n        }\n    )\n    rows.sort(key=lambda row: (-row[\"probability\"], row[\"candidate_id\"]))\n    for rank, row in enumerate(rows, start=1):\n        row[\"rank\"] = rank\n    return rows",
+            "verified_byte_exact_slice": true
+          }
+        },
+        "in_closed_loop_120_run_step16": false,
+        "read_in_step16_selection": "not read for selection (absent; layer does not promote)",
+        "read_in_repair_edit_selector": "not read for selection (select_direct_edit ignores it)",
+        "read_elsewhere_in_repair": {
+          "site": "remedy_pairing._provisional_pairing_from_confidence",
+          "when": "P2/M1 provisional remedy when ranking present",
+          "quote": {
+            "file": "coral_pipeline/btrace/integrations/kios_repair/remedy_pairing.py",
+            "sha256": "1301a4d74082aef4c11e417d7ec223add85ef117e2787d7148b40be6815b3eff",
+            "lines": "1202-1209",
+            "text": "    ranking = (\n        artifacts.get(\"confidence_ranking\")\n        or (artifacts.get(\"step16_final_causal_diagnosis\") or {}).get(\"confidence_ranking\")\n        or {}\n    )\n    ranked = list(ranking.get(\"ranked\") or [])\n    if not ranked:\n        return None",
+            "verified_byte_exact_slice": true
+          },
+          "in_this_run": "ranking absent \u2192 no effect"
+        },
+        "label": "transcribed"
+      }
+    ],
+    "label": "transcribed"
+  },
+  "Q3": {
+    "question": "How repair edit selector chooses one edit among several diagnosis candidates",
+    "selector": "experiments.repair_smoke.run_r1_r3.select_direct_edit",
+    "invoked_from_closed_loop": {
+      "quote": {
+        "file": "coral_pipeline/btrace_outputs/closed_loop_120_run/repair_loop120.py",
+        "sha256": "0a893e648d08131b94005670acc2bc352afc5aa7964cefd5cdf1514e7de47213",
+        "lines": "155-169",
+        "text": "def direct_edit(prepared: Dict[str, Any], input_tree: Dict[str, Any],\n                world: Dict[str, Any]) -> Dict[str, Any]:\n    \"\"\"The typed edit the sealed one-shot path would apply, with its world.\n\n    Mirrors ``eval_repair_gate.live_direct``: confirmed or primary role only,\n    ``promote_order=True``, and a W1 world-direct edit changes the world through\n    ``apply_state_key`` rather than the tree.\n    \"\"\"\n    from experiments.repair_smoke.run_r1_r3 import apply_chosen, select_direct_edit\n\n    info: Dict[str, Any] = {\"status\": None, \"kind\": None, \"role\": None, \"node_id\": None,\n                            \"applied\": False, \"tree\": None, \"world\": None,\n                            \"world_direct\": False, \"state_key\": None, \"meta\": None}\n    try:\n        selection = select_direct_edit(prepared, promote_order=True)",
+        "verified_byte_exact_slice": true
+      },
+      "artifact_example": {
+        "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/oneshot/DP009/direct_edit.json",
+        "sha256": "746ef2bbb3643938bb1561cf386890f19c2d6bae58f3034c0932c40fb26c2b66",
+        "unit": "1 direct_edit",
+        "label": "transcribed"
+      }
+    },
+    "rule_docstring_quote": {
+      "file": "coral_pipeline/experiments/repair_smoke/run_r1_r3.py",
+      "sha256": "d04e83298de55fcd6f735a14514e8bafcb217a4a8794bffc9fd3f06e8342b57f",
+      "lines": "511-520",
+      "text": "def select_direct_edit(prepared: Dict[str, Any], *, promote_order: bool = False) -> Dict[str, Any]:\n    \"\"\"One DIRECTLY_REPAIRABLE edit whose node id resolves on the faulted tree.\n\n    Confirmed candidate wins when it qualifies. Otherwise a single qualifying\n    possible candidate is used, unless BTRACE_R3_NO_FALLBACK is on. Several\n    qualifying possibles are not collapsed.\n\n    promote_order treats a fully specified ORDER_REPAIR as directly applicable\n    for this experiment only. The stored repairability label is left as written.\n    \"\"\"",
+      "verified_byte_exact_slice": true
+    },
+    "choice_rule_quote": {
+      "file": "coral_pipeline/experiments/repair_smoke/run_r1_r3.py",
+      "sha256": "d04e83298de55fcd6f735a14514e8bafcb217a4a8794bffc9fd3f06e8342b57f",
+      "lines": "781-820",
+      "text": "    confirmed_q = [q for q in qualifying if q[0] == \"confirmed\"]\n    chosen = None\n    status = \"none\"\n\n    def _z4_world_state(q) -> bool:\n        \"\"\"Z4: a single qualifying world-direct STATE_INITIALIZATION_REPAIR.\"\"\"\n        row = q[-1]\n        return bool(\n            row.get(\"world_direct\")\n            and row.get(\"kind\") == \"STATE_INITIALIZATION_REPAIR\"\n            and str(row.get(\"node_id\") or \"\") == \"world:/\"\n        )\n\n    if confirmed_q:\n        chosen = confirmed_q[0]\n        status = \"selected\"\n    elif (r3_no_fallback_enabled() and z4_enabled()\n          and len(qualifying) == 1 and _z4_world_state(qualifying[0])):\n        chosen = qualifying[0]\n        # Marked so the downstream role gate can recognise this one case. The\n        # role itself stays \"possible\" -- it is not relabelled.\n        chosen[-1][\"z4_world_state_fallback\"] = True\n        status = \"selected\"\n    elif not r3_no_fallback_enabled():\n        if len(qualifying) == 1:\n            chosen = qualifying[0]\n            status = \"selected\"\n        elif len(qualifying) > 1:\n            status = \"ambiguous\"\n    # T1, default off. Runs ONLY where the selector above produced nothing and no\n    # qualifying candidate is confirmed, so \"a confirmed candidate wins\" is intact.\n    tiebreak = None\n    if ((t1_tiebreak_enabled() or t1b_tiebreak_enabled())\n            and chosen is None and qualifying and not confirmed_q):\n        tiebreak = _t1_tiebreak(prepared, qualifying,\n                                mandatory_execution=t1b_tiebreak_enabled())\n        if tiebreak.get(\"chosen_index\") is not None:\n            chosen = qualifying[tiebreak[\"chosen_index\"]]\n            chosen[-1][\"t1_tiebreak\"] = {k: tiebreak[k] for k in (\"decided_by\", \"trail\")}\n            status = \"selected\"",
+      "verified_byte_exact_slice": true
+    },
+    "authority_pool_quote": {
+      "file": "coral_pipeline/experiments/repair_smoke/run_r1_r3.py",
+      "sha256": "d04e83298de55fcd6f735a14514e8bafcb217a4a8794bffc9fd3f06e8342b57f",
+      "lines": "555-565",
+      "text": "    pkg = prepared[\"pkg\"]\n    auth = resolve_assisted_authority(pkg)\n    structs = {}\n    for raw in pkg.structural_interventions or []:\n        payload = _payload(raw)\n        structs[str(payload.get(\"hypothesis_id\"))] = payload\n    pool = []\n    if pkg.confirmed_root_cause is not None:\n        pool.append((\"confirmed\", pkg.confirmed_root_cause))\n    for cand in pkg.possible_root_causes:\n        pool.append((\"possible\", cand))",
+      "verified_byte_exact_slice": true
+    },
+    "guidance_confirmed_first_quote": {
+      "file": "coral_pipeline/btrace/integrations/kios_repair/guidance.py",
+      "sha256": "15b08604c21010102a7c8702ae33d11596df3bda68a583620950fbed14d012a8",
+      "lines": "59-69",
+      "text": "    if pkg.confirmed_root_cause is not None:\n        notes.append(\n            \"Primary repair target authority = CONFIRMED BTRACE root cause.\"\n        )\n        return AssistedAuthority(\n            guidance_status=GUIDANCE_CONFIRMED,\n            primary_candidates=[pkg.confirmed_root_cause],\n            excluded_candidates=list(pkg.excluded_root_causes),\n            failed_execution_node_name=failed_name,\n            notes=notes,\n        )",
+      "verified_byte_exact_slice": true
+    },
+    "rule_summary": [
+      "Pool = confirmed_root_cause (role=confirmed) then possible_root_causes (role=possible).",
+      "Qualify each by DIRECTLY_REPAIRABLE (or promote_order ORDER_REPAIR hint, world-direct, flag-gated appliers) and resolvable locator.",
+      "If any confirmed qualifies \u2192 choose confirmed_q[0] (first confirmed).",
+      "Else if R3_NO_FALLBACK off and exactly one qualifying \u2192 select it (possible allowed).",
+      "Else if several qualifying possibles \u2192 status=ambiguous (no collapse).",
+      "Else optional T1/T1B tiebreak among qualifying non-confirmed when enabled.",
+      "Does not use confidence_ranking, responsibility, or hyp confidence_class."
+    ],
+    "label": "transcribed"
+  }
+}

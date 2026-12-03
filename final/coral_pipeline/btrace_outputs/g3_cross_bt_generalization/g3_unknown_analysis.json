@@ -1,0 +1,53 @@
+[
+  {
+    "scenario_id": "g2_gear_03",
+    "class": "HEALTHY_UNKNOWN",
+    "fault_family": "WRONG_BEHAVIOR_SUBSTITUTION",
+    "hyps": [
+      "MISSING_BEHAVIOR_CANDIDATE",
+      "PARAMETER_GROUNDING_MISMATCH",
+      "STATE_REQUIREMENT_FAILURE"
+    ],
+    "why": "abstained; see family analysis",
+    "oracle": "BehaviorSelection(insert)=place"
+  },
+  {
+    "scenario_id": "g2_gear_04",
+    "class": "HEALTHY_UNKNOWN",
+    "fault_family": "MID_RUN_STATE_LOSS",
+    "hyps": [
+      "MID_RUN_STATE_LOSS",
+      "MISSING_BEHAVIOR_CANDIDATE",
+      "PARAMETER_GROUNDING_MISMATCH",
+      "STATE_REQUIREMENT_FAILURE",
+      "UNMODELED_CAUSE"
+    ],
+    "why": "abstained; see family analysis",
+    "oracle": "State(hold(clampgripper, shaft1))=FALSE @tick>=12"
+  },
+  {
+    "scenario_id": "g2_place_01",
+    "class": "HEALTHY_UNKNOWN",
+    "fault_family": "WRONG_BEHAVIOR_SUBSTITUTION",
+    "hyps": [
+      "MISSING_BEHAVIOR_CANDIDATE",
+      "PARAMETER_GROUNDING_MISMATCH",
+      "STATE_REQUIREMENT_FAILURE"
+    ],
+    "why": "abstained; see family analysis",
+    "oracle": "BehaviorSelection(place)=screw"
+  },
+  {
+    "scenario_id": "g2_place_02",
+    "class": "HEALTHY_UNKNOWN",
+    "fault_family": "WRONG_PARAMETER_BINDING",
+    "hyps": [
+      "MISSING_BEHAVIOR_CANDIDATE",
+      "PARAMETER_GROUNDING_MISMATCH",
+      "REACHABILITY_CANDIDATE",
+      "STATE_REQUIREMENT_FAILURE"
+    ],
+    "why": "abstained; see family analysis",
+    "oracle": "ParameterBinding(pick_up.tool)=parallelgripper (should be outwardgripper)"
+  }
+]

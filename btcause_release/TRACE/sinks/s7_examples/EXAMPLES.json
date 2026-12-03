@@ -1,0 +1,1285 @@
+{
+  "a_correct_with_intermediate_and_deferred": {
+    "candidates": [
+      {
+        "AC1": true,
+        "AC2": true,
+        "AC3": true,
+        "actual_cause": true,
+        "causal_status": "ACTUAL_CAUSE",
+        "causal_variables": [
+          "Present(change_tool)"
+        ],
+        "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "selection_roles": [
+          "root_candidate",
+          "primary"
+        ]
+      },
+      {
+        "AC1": true,
+        "AC2": false,
+        "AC3": false,
+        "actual_cause": false,
+        "causal_status": "INCONCLUSIVE",
+        "causal_variables": [
+          "Present(detach)"
+        ],
+        "hypothesis_id": "H2:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "selection_roles": []
+      },
+      {
+        "AC1": true,
+        "AC2": false,
+        "AC3": false,
+        "actual_cause": false,
+        "causal_status": "NOT_ACTUAL_CAUSE",
+        "causal_variables": [
+          "Present(load_tool)"
+        ],
+        "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "selection_roles": []
+      },
+      {
+        "AC1": true,
+        "AC2": false,
+        "AC3": false,
+        "actual_cause": false,
+        "causal_status": "INCONCLUSIVE",
+        "causal_variables": [
+          "Present(pull)"
+        ],
+        "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "selection_roles": []
+      },
+      {
+        "AC1": true,
+        "AC2": false,
+        "AC3": false,
+        "actual_cause": false,
+        "causal_status": "INCONCLUSIVE",
+        "causal_variables": [
+          "Present(unscrew)"
+        ],
+        "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "selection_roles": []
+      },
+      {
+        "AC1": true,
+        "AC2": false,
+        "AC3": false,
+        "actual_cause": false,
+        "causal_status": "INCONCLUSIVE",
+        "causal_variables": [
+          "Executed(pick_up)"
+        ],
+        "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+        "hypothesis_type": "REACHABILITY_CANDIDATE",
+        "selection_roles": []
+      },
+      {
+        "AC1": true,
+        "AC2": true,
+        "AC3": true,
+        "actual_cause": true,
+        "causal_status": "ACTUAL_CAUSE",
+        "causal_variables": [
+          "State(hold(left_hand, outwardgripper))"
+        ],
+        "hypothesis_id": "H7:STATE_REQUIREMENT_FAILURE",
+        "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+        "selection_roles": [
+          "non_root",
+          "intermediate"
+        ]
+      },
+      {
+        "AC1": true,
+        "AC2": true,
+        "AC3": true,
+        "actual_cause": true,
+        "causal_status": "ACTUAL_CAUSE",
+        "causal_variables": [
+          "State(hold(left_hand, defaultgripper))"
+        ],
+        "hypothesis_id": "H8:WRONG_INITIAL_STATE",
+        "hypothesis_type": "WRONG_INITIAL_STATE",
+        "selection_roles": [
+          "root_candidate",
+          "q1_deferred_to_missing_behavior_root",
+          "alternative"
+        ]
+      }
+    ],
+    "deciding_rule": "q1_deferred_to_missing_behavior_root",
+    "diagnosis_bucket": "CORRECT",
+    "failed_node": {
+      "identifier": null,
+      "name": "precondition: hold(left_hand, outwardgripper)",
+      "node_type": "precondition",
+      "provenance": "RUNTIME_EXECUTION",
+      "raw": {
+        "bt_path": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "halt_reason": null,
+        "halted_by": null,
+        "node_id": "bt:/1/0/1/1",
+        "node_name": "precondition: hold(left_hand, outwardgripper)",
+        "node_type": "Condition",
+        "prior_status": null,
+        "status": "FAILURE"
+      },
+      "status": "FAILURE",
+      "structural_path": null,
+      "summary": null,
+      "tick": 0
+    },
+    "family": "DEPENDENCY",
+    "fault_type": "missing_prerequisite_subtree",
+    "faulted_tree": {
+      "children": [
+        {
+          "name": "target: is_inserted_to(gear2, shaft2)",
+          "summary": "the target is to make the gear2 be inserted into the shaft2"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "name": "target: hold(outwardgripper, gear2)",
+                  "summary": "the target is to make the outwardgripper hold the gear2"
+                },
+                {
+                  "children": [
+                    {
+                      "name": "precondition: is_empty(outwardgripper)",
+                      "summary": "a precondition is the outwardgripper is empty"
+                    },
+                    {
+                      "name": "precondition: hold(left_hand, outwardgripper)",
+                      "summary": "a precondition is the left_hand is holding outwardgripper"
+                    },
+                    {
+                      "name": "action: pick_up(left_hand, outwardgripper, gear2)",
+                      "summary": "the action to pick up the gear2 with the outwardgripper in the left_hand"
+                    }
+                  ],
+                  "name": "sequence: pick_up(left_hand, outwardgripper, gear2)",
+                  "summary": "sequence to pick up the gear2 with the outwardgripper in the left_hand"
+                }
+              ],
+              "name": "selector: pick_up(left_hand, outwardgripper, gear2)",
+              "summary": "selector to pick up the gear2 with the outwardgripper in the left_hand"
+            },
+            {
+              "name": "action: insert(left_hand, outwardgripper, gear2, shaft2)",
+              "summary": "the action to insert the gear2 into the shaft2 with the outwardgripper in the left_hand"
+            }
+          ],
+          "name": "sequence: insert(left_hand, outwardgripper, gear2, shaft2)",
+          "summary": "sequence to insert the gear2 into the shaft2 with the outwardgripper in the left_hand"
+        }
+      ],
+      "name": "selector: insert(left_hand, outwardgripper, gear2, shaft2)",
+      "summary": "selector to insert the gear2 into the shaft2 with the outwardgripper in the left_hand"
+    },
+    "line": "GEAR",
+    "loop_runs": [
+      {
+        "fault_removed": true,
+        "loop_iteration": 1,
+        "run": 1,
+        "verdict": "VALIDATED"
+      },
+      {
+        "fault_removed": true,
+        "loop_iteration": 1,
+        "run": 2,
+        "verdict": "VALIDATED"
+      },
+      {
+        "fault_removed": true,
+        "loop_iteration": 1,
+        "run": 3,
+        "verdict": "VALIDATED"
+      }
+    ],
+    "oracle_cause": "selector: change_tool(left_hand, defaultgripper, outwardgripper)",
+    "oracle_variable": "Present(selector: change_tool(left_hand, defaultgripper, outwardgripper))=false",
+    "planted_change": {
+      "runtime_fault_added": {},
+      "scenario_id": "HO-DP10",
+      "tree": {
+        "by_node_id": {
+          "added": [],
+          "changed": [
+            {
+              "clean": {
+                "attrs": {
+                  "name": "sequence: insert(left_hand, outwardgripper, gear2, shaft2)",
+                  "summary": "sequence to insert the gear2 into the shaft2 with the outwardgripper in the left_hand"
+                },
+                "n_children": 3,
+                "name": "sequence: insert(left_hand, outwardgripper, gear2, shaft2)",
+                "path": [
+                  1
+                ]
+              },
+              "faulty": {
+                "attrs": {
+                  "name": "sequence: insert(left_hand, outwardgripper, gear2, shaft2)",
+                  "summary": "sequence to insert the gear2 into the shaft2 with the outwardgripper in the left_hand"
+                },
+                "n_children": 2,
+                "name": "sequence: insert(left_hand, outwardgripper, gear2, shaft2)",
+                "path": [
+                  1
+                ]
+              },
+              "node_id": "bt:/1"
+            },
+            {
+              "clean": {
+                "attrs": {
+                  "name": "selector: change_tool(left_hand, defaultgripper, outwardgripper)",
+                  "summary": "selector to change tool in left_hand from defaultgripper to outwardgripper"
+                },
+                "n_children": 2,
+                "name": "selector: change_tool(left_hand, defaultgripper, outwardgripper)",
+                "path": [
+                  1,
+                  0
+                ]
+              },
+              "faulty": {
+                "attrs": {
+                  "name": "selector: pick_up(left_hand, outwardgripper, gear2)",
+                  "summary": "selector to pick up the gear2 with the outwardgripper in the left_hand"
+                },
+                "n_children": 2,
+                "name": "selector: pick_up(left_hand, outwardgripper, gear2)",
+                "path": [
+                  1,
+                  0
+                ]
+              },
+              "node_id": "bt:/1/0"
+            },
+            {
+              "clean": {
+                "attrs": {
+                  "name": "target: hold(left_hand, outwardgripper)",
+                  "summary": "the target is to make left_hand hold outwardgripper"
+                },
+                "n_children": 0,
+                "name": "target: hold(left_hand, outwardgripper)",
+                "path": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              "faulty": {
+                "attrs": {
+                  "name": "target: hold(outwardgripper, gear2)",
+                  "summary": "the target is to make the outwardgripper hold the gear2"
+                },
+                "n_children": 0,
+                "name": "target: hold(outwardgripper, gear2)",
+                "path": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              "node_id": "bt:/1/0/0"
+            },
+            {
+              "clean": {
+                "attrs": {
+                  "name": "sequence: change_tool(left_hand, defaultgripper, outwardgripper)",
+                  "summary": "sequence to change tool in left_hand from defaultgripper to outwardgripper"
+                },
+                "n_children": 3,
+                "name": "sequence: change_tool(left_hand, defaultgripper, outwardgripper)",
+                "path": [
+                  1,
+                  0,
+                  1
+                ]
+              },
+              "faulty": {
+                "attrs": {
+                  "name": "sequence: pick_up(left_hand, outwardgripper, gear2)",
+                  "summary": "sequence to pick up the gear2 with the outwardgripper in the left_hand"
+                },
+                "n_children": 3,
+                "name": "sequence: pick_up(left_hand, outwardgripper, gear2)",
+                "path": [
+                  1,
+                  0,
+                  1
+                ]
+              },
+              "node_id": "bt:/1/0/1"
+            },
+            {
+              "clean": {
+                "attrs": {
+                  "name": "precondition: hold(left_hand, defaultgripper)",
+                  "summary": "a precondition is left_hand is holding defaultgripper"
+                },
+                "n_children": 0,
+                "name": "precondition: hold(left_hand, defaultgripper)",
+                "path": [
+                  1,
+                  0,
+                  1,
+                  0
+                ]
+              },
+              "faulty": {
+                "attrs": {
+                  "name": "precondition: is_empty(outwardgripper)",
+                  "summary": "a precondition is the outwardgripper is empty"
+                },
+                "n_children": 0,
+                "name": "precondition: is_empty(outwardgripper)",
+                "path": [
+                  1,
+                  0,
+                  1,
+                  0
+                ]
+              },
+              "node_id": "bt:/1/0/1/0"
+            },
+            {
+              "clean": {
+                "attrs": {
+                  "name": "precondition: is_empty(defaultgripper)",
+                  "summary": "a precondition is defaultgripper is empty"
+                },
+                "n_children": 0,
+                "name": "precondition: is_empty(defaultgripper)",
+                "path": [
+                  1,
+                  0,
+                  1,
+                  1
+                ]
+              },
+              "faulty": {
+                "attrs": {
+                  "name": "precondition: hold(left_hand, outwardgripper)",
+                  "summary": "a precondition is the left_hand is holding outwardgripper"
+                },
+                "n_children": 0,
+                "name": "precondition: hold(left_hand, outwardgripper)",
+                "path": [
+                  1,
+                  0,
+                  1,
+                  1
+                ]
+              },
+              "node_id": "bt:/1/0/1/1"
+            },
+            {
+              "clean": {
+                "attrs": {
+                  "name": "action: change_tool(left_hand, defaultgripper, outwardgripper)",
+                  "summary": "the action to change tool in left_hand from defaultgripper to outwardgripper"
+                },
+                "n_children": 0,
+                "name": "action: change_tool(left_hand, defaultgripper, outwardgripper)",
+                "path": [
+                  1,
+                  0,
+                  1,
+                  2
+                ]
+              },
+              "faulty": {
+                "attrs": {
+                  "name": "action: pick_up(left_hand, outwardgripper, gear2)",
+                  "summary": "the action to pick up the gear2 with the outwardgripper in the left_hand"
+                },
+                "n_children": 0,
+                "name": "action: pick_up(left_hand, outwardgripper, gear2)",
+                "path": [
+                  1,
+                  0,
+                  1,
+                  2
+                ]
+              },
+              "node_id": "bt:/1/0/1/2"
+            },
+            {
+              "clean": {
+                "attrs": {
+                  "name": "selector: pick_up(left_hand, outwardgripper, gear2)",
+                  "summary": "selector to pick up the gear2 with the outwardgripper in the left_hand"
+                },
+                "n_children": 2,
+                "name": "selector: pick_up(left_hand, outwardgripper, gear2)",
+                "path": [
+                  1,
+                  1
+                ]
+              },
+              "faulty": {
+                "attrs": {
+                  "name": "action: insert(left_hand, outwardgripper, gear2, shaft2)",
+                  "summary": "the action to insert the gear2 into the shaft2 with the outwardgripper in the left_hand"
+                },
+                "n_children": 0,
+                "name": "action: insert(left_hand, outwardgripper, gear2, shaft2)",
+                "path": [
+                  1,
+                  1
+                ]
+              },
+              "node_id": "bt:/1/1"
+            }
+          ],
+          "removed": [
+            {
+              "clean": {
+                "attrs": {
+                  "name": "target: hold(outwardgripper, gear2)",
+                  "summary": "the target is to make the outwardgripper hold the gear2"
+                },
+                "n_children": 0,
+                "name": "target: hold(outwardgripper, gear2)",
+                "path": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              "node_id": "bt:/1/1/0"
+            },
+            {
+              "clean": {
+                "attrs": {
+                  "name": "sequence: pick_up(left_hand, outwardgripper, gear2)",
+                  "summary": "sequence to pick up the gear2 with the outwardgripper in the left_hand"
+                },
+                "n_children": 3,
+                "name": "sequence: pick_up(left_hand, outwardgripper, gear2)",
+                "path": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "node_id": "bt:/1/1/1"
+            },
+            {
+              "clean": {
+                "attrs": {
+                  "name": "precondition: is_empty(outwardgripper)",
+                  "summary": "a precondition is the outwardgripper is empty"
+                },
+                "n_children": 0,
+                "name": "precondition: is_empty(outwardgripper)",
+                "path": [
+                  1,
+                  1,
+                  1,
+                  0
+                ]
+              },
+              "node_id": "bt:/1/1/1/0"
+            },
+            {
+              "clean": {
+                "attrs": {
+                  "name": "precondition: hold(left_hand, outwardgripper)",
+                  "summary": "a precondition is the left_hand is holding outwardgripper"
+                },
+                "n_children": 0,
+                "name": "precondition: hold(left_hand, outwardgripper)",
+                "path": [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "node_id": "bt:/1/1/1/1"
+            },
+            {
+              "clean": {
+                "attrs": {
+                  "name": "action: pick_up(left_hand, outwardgripper, gear2)",
+                  "summary": "the action to pick up the gear2 with the outwardgripper in the left_hand"
+                },
+                "n_children": 0,
+                "name": "action: pick_up(left_hand, outwardgripper, gear2)",
+                "path": [
+                  1,
+                  1,
+                  1,
+                  2
+                ]
+              },
+              "node_id": "bt:/1/1/1/2"
+            },
+            {
+              "clean": {
+                "attrs": {
+                  "name": "action: insert(left_hand, outwardgripper, gear2, shaft2)",
+                  "summary": "the action to insert the gear2 into the shaft2 with the outwardgripper in the left_hand"
+                },
+                "n_children": 0,
+                "name": "action: insert(left_hand, outwardgripper, gear2, shaft2)",
+                "path": [
+                  1,
+                  2
+                ]
+              },
+              "node_id": "bt:/1/2"
+            }
+          ]
+        },
+        "clean_node_count": 16,
+        "clean_tree_sha256": "9301840d9febe974db8873ac5d0675b83b038e817989ec5c3b1d9e67034a928b",
+        "faulty_node_count": 10,
+        "faulty_tree_sha256": "ec23e3fdba0fea0b78e1be78489e7b76c9ed11ada40a105ae068568523665ab8",
+        "identical": false,
+        "names_only_in_clean": [
+          "action: change_tool(left_hand, defaultgripper, outwardgripper)",
+          "precondition: hold(left_hand, defaultgripper)",
+          "precondition: is_empty(defaultgripper)",
+          "selector: change_tool(left_hand, defaultgripper, outwardgripper)",
+          "sequence: change_tool(left_hand, defaultgripper, outwardgripper)",
+          "target: hold(left_hand, outwardgripper)"
+        ],
+        "names_only_in_faulty": []
+      },
+      "world": {
+        "identical": true,
+        "properties_added": [],
+        "properties_removed": [],
+        "relations_added": [],
+        "relations_removed": []
+      }
+    },
+    "scenario": "HO-DP10",
+    "selected_cause": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+    "selected_cause_display": "Present(change_tool)=FALSE",
+    "selected_node_address": "change_tool",
+    "selection_trace": [
+      {
+        "cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+        "decision": "root_candidate",
+        "details": {
+          "execution_validation": "CONFIRMED",
+          "position": "UPSTREAM",
+          "replay": "CONFIRMS_SYMBOLIC_CAUSE"
+        },
+        "reason": "eligible actual cause; admissible; no eligible ancestor"
+      },
+      {
+        "cause_id": "semantic:H7:STATE_REQUIREMENT_FAILURE",
+        "decision": "non_root",
+        "details": {
+          "ancestors": [
+            "semantic:H1:MISSING_BEHAVIOR_CANDIDATE"
+          ],
+          "position": "INTERMEDIATE"
+        },
+        "reason": "eligible but has eligible ancestor(s)"
+      },
+      {
+        "cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+        "decision": "root_candidate",
+        "details": {
+          "execution_validation": "CONFIRMED",
+          "position": "UPSTREAM",
+          "replay": "CONFIRMS_SYMBOLIC_CAUSE"
+        },
+        "reason": "eligible actual cause; admissible; no eligible ancestor"
+      },
+      {
+        "cause_id": "semantic:H7:STATE_REQUIREMENT_FAILURE",
+        "decision": "intermediate",
+        "details": {
+          "ancestors": [
+            "semantic:H1:MISSING_BEHAVIOR_CANDIDATE"
+          ]
+        },
+        "reason": "eligible descendant of root candidate / intermediate position"
+      },
+      {
+        "cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+        "decision": "q1_deferred_to_missing_behavior_root",
+        "details": {
+          "mb_root_ids": [
+            "semantic:H1:MISSING_BEHAVIOR_CANDIDATE"
+          ]
+        },
+        "reason": "MISSING_BEHAVIOR(change_tool) already a root; WRONG_INITIAL_STATE kept in package only"
+      },
+      {
+        "cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+        "decision": "primary",
+        "details": {
+          "validation_class": "EXECUTABLE_REPLAY_CONFIRMED"
+        },
+        "reason": "unique root candidate"
+      },
+      {
+        "cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+        "decision": "alternative",
+        "details": {},
+        "reason": "eligible actual cause not on selected primary causal chain"
+      }
+    ],
+    "sources": {
+      "diagnosis": "heldout120/v1_2_18flag/diagnosis/ho18/raw_btrace/HO-DP10",
+      "typed_repair": "heldout120/v1_2_18flag/arms/frozen/scenarios/HO-DP10/D1/attempt_1"
+    },
+    "typed_repair": {
+      "behaves_like_clean": false,
+      "completion": 1.0,
+      "diff": {
+        "added": [
+          {
+            "name": "target: hold(left_hand, outwardgripper)",
+            "node_id": "bt:/1/0/1/1/0"
+          },
+          {
+            "name": "sequence: change_tool(left_hand, defaultgripper, outwardgripper)",
+            "node_id": "bt:/1/0/1/1/1"
+          },
+          {
+            "name": "precondition: hold(left_hand, defaultgripper)",
+            "node_id": "bt:/1/0/1/1/1/0"
+          },
+          {
+            "name": "precondition: is_empty(defaultgripper)",
+            "node_id": "bt:/1/0/1/1/1/1"
+          },
+          {
+            "name": "action: change_tool(left_hand, defaultgripper, outwardgripper)",
+            "node_id": "bt:/1/0/1/1/1/2"
+          },
+          {
+            "name": "action: pick_up(left_hand, outwardgripper, gear2)",
+            "node_id": "bt:/1/0/1/3"
+          }
+        ],
+        "changed": [
+          {
+            "after": {
+              "name": "selector: change_tool(left_hand, defaultgripper, outwardgripper)"
+            },
+            "before": {
+              "name": "precondition: hold(left_hand, outwardgripper)"
+            },
+            "node_id": "bt:/1/0/1/1"
+          },
+          {
+            "after": {
+              "name": "precondition: hold(left_hand, outwardgripper)"
+            },
+            "before": {
+              "name": "action: pick_up(left_hand, outwardgripper, gear2)"
+            },
+            "node_id": "bt:/1/0/1/2"
+          }
+        ],
+        "identical": false,
+        "name_multiset_same": false,
+        "node_count_after": 16,
+        "node_count_before": 10,
+        "removed": [],
+        "structurally_same": false
+      },
+      "edit_kind": "INSERT_BEHAVIOR",
+      "edit_node": null,
+      "fault_removed": true,
+      "probe_states_matching_clean": "17/18",
+      "v3": "ADDRESSED",
+      "v3_rule": "delete_subtree",
+      "verdict": "VALIDATED"
+    },
+    "why_chosen": "qualifying (strict CORRECT, >=1 intermediate, >=1 deferred): ['HO-DP10', 'HO-DP11', 'HO-DP13', 'HO-DP14']; no missing_behavior qualifies; lowest id over all types"
+  },
+  "b_sidestep": {
+    "candidates": [
+      {
+        "AC1": true,
+        "AC2": false,
+        "AC3": false,
+        "actual_cause": false,
+        "causal_status": "INCONCLUSIVE",
+        "causal_variables": [
+          "Present(detach)"
+        ],
+        "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "selection_roles": []
+      },
+      {
+        "AC1": true,
+        "AC2": false,
+        "AC3": false,
+        "actual_cause": false,
+        "causal_status": "NOT_ACTUAL_CAUSE",
+        "causal_variables": [
+          "Present(load_tool)"
+        ],
+        "hypothesis_id": "H2:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "selection_roles": []
+      },
+      {
+        "AC1": true,
+        "AC2": false,
+        "AC3": false,
+        "actual_cause": false,
+        "causal_status": "INCONCLUSIVE",
+        "causal_variables": [
+          "Present(pull)"
+        ],
+        "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "selection_roles": []
+      },
+      {
+        "AC1": true,
+        "AC2": false,
+        "AC3": false,
+        "actual_cause": false,
+        "causal_status": "INCONCLUSIVE",
+        "causal_variables": [
+          "Present(unscrew)"
+        ],
+        "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "selection_roles": []
+      },
+      {
+        "AC1": true,
+        "AC2": true,
+        "AC3": true,
+        "actual_cause": true,
+        "causal_status": "ACTUAL_CAUSE",
+        "causal_variables": [
+          "RelativeOrder(action: pick_up(left_hand, outwardgripper, gear3),action: pick_up(left_hand, outwardgripper, gear3))"
+        ],
+        "hypothesis_id": "H5:ORDERING_CANDIDATE",
+        "hypothesis_type": "ORDERING_CANDIDATE",
+        "selection_roles": [
+          "root_candidate",
+          "alternative"
+        ]
+      },
+      {
+        "AC1": false,
+        "AC2": false,
+        "AC3": false,
+        "actual_cause": false,
+        "causal_status": "INCONCLUSIVE",
+        "causal_variables": [],
+        "hypothesis_id": "H6:PARAMETER_GROUNDING_MISMATCH",
+        "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+        "selection_roles": []
+      },
+      {
+        "AC1": true,
+        "AC2": false,
+        "AC3": false,
+        "actual_cause": false,
+        "causal_status": "INCONCLUSIVE",
+        "causal_variables": [
+          "Executed(pick_up)"
+        ],
+        "hypothesis_id": "H7:REACHABILITY_CANDIDATE",
+        "hypothesis_type": "REACHABILITY_CANDIDATE",
+        "selection_roles": []
+      },
+      {
+        "AC1": true,
+        "AC2": false,
+        "AC3": false,
+        "actual_cause": false,
+        "causal_status": "NOT_ACTUAL_CAUSE",
+        "causal_variables": [
+          "State(hold(outwardgripper, gear3))"
+        ],
+        "hypothesis_id": "H8:STATE_REQUIREMENT_FAILURE",
+        "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+        "selection_roles": []
+      },
+      {
+        "AC1": true,
+        "AC2": true,
+        "AC3": true,
+        "actual_cause": true,
+        "causal_status": "ACTUAL_CAUSE",
+        "causal_variables": [
+          "GuardPolarity(precondition: hold(outwardgripper, gear3))"
+        ],
+        "hypothesis_id": "H9:GUARD_POLARITY_CANDIDATE",
+        "hypothesis_type": "GUARD_POLARITY_CANDIDATE",
+        "selection_roles": [
+          "root_candidate",
+          "a7_validation_strength",
+          "primary"
+        ]
+      },
+      {
+        "AC1": true,
+        "AC2": true,
+        "AC3": true,
+        "actual_cause": true,
+        "causal_status": "ACTUAL_CAUSE",
+        "causal_variables": [
+          "NodePresence(precondition: hold(outwardgripper, gear3))"
+        ],
+        "hypothesis_id": "H10:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "hypothesis_type": "UNEXPECTED_STRUCTURE_CANDIDATE",
+        "selection_roles": [
+          "root_candidate",
+          "alternative"
+        ]
+      }
+    ],
+    "deciding_rule": "a7_validation_strength",
+    "diagnosis_bucket": "CORRECT",
+    "failed_node": {
+      "identifier": null,
+      "name": "precondition: hold(outwardgripper, gear3)",
+      "node_type": "precondition",
+      "provenance": "RUNTIME_EXECUTION",
+      "raw": {
+        "bt_path": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "halt_reason": null,
+        "halted_by": null,
+        "node_id": "bt:/1/1/1/2",
+        "node_name": "precondition: hold(outwardgripper, gear3)",
+        "node_type": "Condition",
+        "prior_status": null,
+        "status": "FAILURE"
+      },
+      "status": "FAILURE",
+      "structural_path": null,
+      "summary": null,
+      "tick": 8
+    },
+    "family": "STRUCTURAL",
+    "fault_type": "inserted_condition",
+    "faulted_tree": {
+      "children": [
+        {
+          "name": "target: is_inserted_to(gear3, shaft3)",
+          "summary": "the target is to make the gear3 be inserted into the shaft3"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "name": "target: hold(left_hand, outwardgripper)",
+                  "summary": "the target is to make left_hand hold outwardgripper"
+                },
+                {
+                  "children": [
+                    {
+                      "name": "precondition: hold(left_hand, clampgripper)",
+                      "summary": "a precondition is left_hand is holding clampgripper"
+                    },
+                    {
+                      "children": [
+                        {
+                          "name": "target: is_empty(clampgripper)",
+                          "summary": "the target is to make the clampgripper empty"
+                        },
+                        {
+                          "children": [
+                            {
+                              "name": "precondition: hold(left_hand, clampgripper)",
+                              "summary": "a precondition is the left_hand is holding clampgripper"
+                            },
+                            {
+                              "name": "precondition: hold(clampgripper, shaft1)",
+                              "summary": "a precondition is the clampgripper is holding shaft1"
+                            },
+                            {
+                              "name": "action: put_down(left_hand, clampgripper, shaft1)",
+                              "summary": "the action to put down the shaft1 held by the clampgripper in the left_hand"
+                            }
+                          ],
+                          "name": "sequence: put_down(left_hand, clampgripper, shaft1)",
+                          "summary": "sequence to put down the shaft1 held by the clampgripper in the left_hand"
+                        }
+                      ],
+                      "name": "selector: put_down(left_hand, clampgripper, shaft1)",
+                      "summary": "selector to put down the shaft1 held by the clampgripper in the left_hand"
+                    },
+                    {
+                      "name": "action: change_tool(left_hand, clampgripper, outwardgripper)",
+                      "summary": "the action to change tool in left_hand from clampgripper to outwardgripper"
+                    }
+                  ],
+                  "name": "sequence: change_tool(left_hand, clampgripper, outwardgripper)",
+                  "summary": "sequence to change tool in left_hand from clampgripper to outwardgripper"
+                }
+              ],
+              "name": "selector: change_tool(left_hand, clampgripper, outwardgripper)",
+              "summary": "selector to change tool in left_hand from clampgripper to outwardgripper"
+            },
+            {
+              "children": [
+                {
+                  "name": "target: hold(outwardgripper, gear3)",
+                  "summary": "the target is to make the outwardgripper hold the gear3"
+                },
+                {
+                  "children": [
+                    {
+                      "name": "precondition: is_empty(outwardgripper)",
+                      "summary": "a precondition is the outwardgripper is empty"
+                    },
+                    {
+                      "name": "precondition: hold(left_hand, outwardgripper)",
+                      "summary": "a precondition is the left_hand is holding outwardgripper"
+                    },
+                    {
+                      "name": "precondition: hold(outwardgripper, gear3)",
+                      "summary": "inserted condition"
+                    },
+                    {
+                      "name": "action: pick_up(left_hand, outwardgripper, gear3)",
+                      "summary": "the action to pick up the gear3 with the outwardgripper in the left_hand"
+                    }
+                  ],
+                  "name": "sequence: pick_up(left_hand, outwardgripper, gear3)",
+                  "summary": "sequence to pick up the gear3 with the outwardgripper in the left_hand"
+                }
+              ],
+              "name": "selector: pick_up(left_hand, outwardgripper, gear3)",
+              "summary": "selector to pick up the gear3 with the outwardgripper in the left_hand"
+            },
+            {
+              "name": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "summary": "the action to insert the gear3 into the shaft3 with the outwardgripper in the left_hand"
+            }
+          ],
+          "name": "sequence: insert(left_hand, outwardgripper, gear3, shaft3)",
+          "summary": "sequence to insert the gear3 into the shaft3 with the outwardgripper in the left_hand"
+        }
+      ],
+      "name": "selector: insert(left_hand, outwardgripper, gear3, shaft3)",
+      "summary": "selector to insert the gear3 into the shaft3 with the outwardgripper in the left_hand"
+    },
+    "line": "GEAR",
+    "loop_runs": [
+      {
+        "fault_removed": false,
+        "loop_iteration": 1,
+        "run": 1,
+        "verdict": "SIDESTEP"
+      },
+      {
+        "fault_removed": false,
+        "loop_iteration": 1,
+        "run": 2,
+        "verdict": "SIDESTEP"
+      },
+      {
+        "fault_removed": false,
+        "loop_iteration": 1,
+        "run": 3,
+        "verdict": "SIDESTEP"
+      }
+    ],
+    "oracle_cause": "precondition: hold(outwardgripper, gear3)",
+    "oracle_variable": "NodePresence(inserted precondition)=true",
+    "planted_change": {
+      "runtime_fault_added": {},
+      "scenario_id": "HO-ST17",
+      "tree": {
+        "by_node_id": {
+          "added": [
+            {
+              "faulty": {
+                "attrs": {
+                  "name": "action: pick_up(left_hand, outwardgripper, gear3)",
+                  "summary": "the action to pick up the gear3 with the outwardgripper in the left_hand"
+                },
+                "n_children": 0,
+                "name": "action: pick_up(left_hand, outwardgripper, gear3)",
+                "path": [
+                  1,
+                  1,
+                  1,
+                  3
+                ]
+              },
+              "node_id": "bt:/1/1/1/3"
+            }
+          ],
+          "changed": [
+            {
+              "clean": {
+                "attrs": {
+                  "name": "sequence: pick_up(left_hand, outwardgripper, gear3)",
+                  "summary": "sequence to pick up the gear3 with the outwardgripper in the left_hand"
+                },
+                "n_children": 3,
+                "name": "sequence: pick_up(left_hand, outwardgripper, gear3)",
+                "path": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "faulty": {
+                "attrs": {
+                  "name": "sequence: pick_up(left_hand, outwardgripper, gear3)",
+                  "summary": "sequence to pick up the gear3 with the outwardgripper in the left_hand"
+                },
+                "n_children": 4,
+                "name": "sequence: pick_up(left_hand, outwardgripper, gear3)",
+                "path": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "node_id": "bt:/1/1/1"
+            },
+            {
+              "clean": {
+                "attrs": {
+                  "name": "action: pick_up(left_hand, outwardgripper, gear3)",
+                  "summary": "the action to pick up the gear3 with the outwardgripper in the left_hand"
+                },
+                "n_children": 0,
+                "name": "action: pick_up(left_hand, outwardgripper, gear3)",
+                "path": [
+                  1,
+                  1,
+                  1,
+                  2
+                ]
+              },
+              "faulty": {
+                "attrs": {
+                  "name": "precondition: hold(outwardgripper, gear3)",
+                  "summary": "inserted condition"
+                },
+                "n_children": 0,
+                "name": "precondition: hold(outwardgripper, gear3)",
+                "path": [
+                  1,
+                  1,
+                  1,
+                  2
+                ]
+              },
+              "node_id": "bt:/1/1/1/2"
+            }
+          ],
+          "removed": []
+        },
+        "clean_node_count": 21,
+        "clean_tree_sha256": "13f7f199c3b4b449b1645cebbf0da9998fae2970ee793b12df3bd742611cee46",
+        "faulty_node_count": 22,
+        "faulty_tree_sha256": "09acdc0988806c85eed9d6bdd9c7786410389ef5da71bae8bc545d402c0e3a42",
+        "identical": false,
+        "names_only_in_clean": [],
+        "names_only_in_faulty": [
+          "precondition: hold(outwardgripper, gear3)"
+        ]
+      },
+      "world": {
+        "identical": true,
+        "properties_added": [],
+        "properties_removed": [],
+        "relations_added": [],
+        "relations_removed": []
+      }
+    },
+    "scenario": "HO-ST17",
+    "selected_cause": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+    "selected_cause_display": "GuardPolarity(precondition: hold(outwardgripper, gear3); action: pick_up(left_hand, outwardgripper, gear3))=BARE",
+    "selected_node_address": "bt:/1/1/1/2",
+    "selection_trace": [
+      {
+        "cause_id": "semantic:H5:ORDERING_CANDIDATE",
+        "decision": "root_candidate",
+        "details": {
+          "execution_validation": "NOT_ATTEMPTED",
+          "position": "UPSTREAM",
+          "replay": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN"
+        },
+        "reason": "eligible actual cause; admissible; no eligible ancestor"
+      },
+      {
+        "cause_id": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+        "decision": "root_candidate",
+        "details": {
+          "execution_validation": "CONFIRMED",
+          "position": "UPSTREAM",
+          "replay": "CONFIRMS_SYMBOLIC_CAUSE"
+        },
+        "reason": "eligible actual cause; admissible; no eligible ancestor"
+      },
+      {
+        "cause_id": "semantic:H10:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "decision": "root_candidate",
+        "details": {
+          "execution_validation": "NOT_ATTEMPTED",
+          "position": "UPSTREAM",
+          "replay": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN"
+        },
+        "reason": "eligible actual cause; admissible; no eligible ancestor"
+      },
+      {
+        "cause_id": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+        "decision": "a7_validation_strength",
+        "details": {
+          "a7_applied": true,
+          "best_classes": [
+            "EXECUTABLE_REPLAY_CONFIRMED"
+          ],
+          "best_strength": 4,
+          "dropped": [
+            {
+              "cause_id": "semantic:H5:ORDERING_CANDIDATE",
+              "validation_class": "UNRESOLVED"
+            },
+            {
+              "cause_id": "semantic:H10:UNEXPECTED_STRUCTURE_CANDIDATE",
+              "validation_class": "UNRESOLVED"
+            }
+          ],
+          "ladder": [
+            "EXECUTABLE_REPLAY_CONFIRMED",
+            "STRUCTURAL_COUNTERFACTUAL_VALIDATED",
+            "SYMBOLIC_CAUSAL_VALIDATED",
+            "MULTI_STEP_SYMBOLIC_VALIDATED",
+            "UNRESOLVED"
+          ],
+          "reason": "prefer_stronger_validation_class",
+          "retained": [
+            "semantic:H9:GUARD_POLARITY_CANDIDATE"
+          ]
+        },
+        "reason": "prefer_stronger_validation_class"
+      },
+      {
+        "cause_id": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+        "decision": "primary",
+        "details": {
+          "a7": {
+            "a7_applied": true,
+            "best_classes": [
+              "EXECUTABLE_REPLAY_CONFIRMED"
+            ],
+            "best_strength": 4,
+            "dropped": [
+              {
+                "cause_id": "semantic:H5:ORDERING_CANDIDATE",
+                "validation_class": "UNRESOLVED"
+              },
+              {
+                "cause_id": "semantic:H10:UNEXPECTED_STRUCTURE_CANDIDATE",
+                "validation_class": "UNRESOLVED"
+              }
+            ],
+            "ladder": [
+              "EXECUTABLE_REPLAY_CONFIRMED",
+              "STRUCTURAL_COUNTERFACTUAL_VALIDATED",
+              "SYMBOLIC_CAUSAL_VALIDATED",
+              "MULTI_STEP_SYMBOLIC_VALIDATED",
+              "UNRESOLVED"
+            ],
+            "reason": "prefer_stronger_validation_class",
+            "retained": [
+              "semantic:H9:GUARD_POLARITY_CANDIDATE"
+            ]
+          },
+          "validation_class": "EXECUTABLE_REPLAY_CONFIRMED"
+        },
+        "reason": "unique root candidate after A7 validation-strength precedence"
+      },
+      {
+        "cause_id": "semantic:H5:ORDERING_CANDIDATE",
+        "decision": "alternative",
+        "details": {},
+        "reason": "eligible actual cause not on selected primary causal chain"
+      },
+      {
+        "cause_id": "semantic:H10:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "decision": "alternative",
+        "details": {},
+        "reason": "eligible actual cause not on selected primary causal chain"
+      }
+    ],
+    "sources": {
+      "diagnosis": "heldout120/v1_2_18flag/diagnosis/ho18/raw_btrace/HO-ST17",
+      "typed_repair": "heldout120/v1_2_18flag/arms/frozen/scenarios/HO-ST17/D1/attempt_1"
+    },
+    "typed_repair": {
+      "behaves_like_clean": true,
+      "completion": 1.0,
+      "diff": {
+        "added": [
+          {
+            "name": "precondition: hold(outwardgripper, gear3)",
+            "node_id": "bt:/1/1/1/2/0"
+          }
+        ],
+        "changed": [
+          {
+            "after": {
+              "name": "inverter: guard_polarity"
+            },
+            "before": {
+              "name": "precondition: hold(outwardgripper, gear3)"
+            },
+            "node_id": "bt:/1/1/1/2"
+          }
+        ],
+        "identical": false,
+        "name_multiset_same": false,
+        "node_count_after": 23,
+        "node_count_before": 22,
+        "removed": [],
+        "structurally_same": false
+      },
+      "edit_kind": "WRAP_INVERTER",
+      "edit_node": "bt:/1/1/1/2",
+      "fault_removed": false,
+      "probe_states_matching_clean": "26/26",
+      "v3": "SIDESTEP",
+      "v3_rule": "inserted_node",
+      "verdict": "SIDESTEP"
+    },
+    "why_chosen": "lowest-id typed-repair sidestep of ['HO-ST17', 'HO-ST18', 'HO-ST19', 'HO-ST20']"
+  }
+}

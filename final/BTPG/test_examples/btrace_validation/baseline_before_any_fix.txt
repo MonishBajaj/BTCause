@@ -1,0 +1,50 @@
+
+  BTRACE_ROOT = /home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline
+
+[1m==========================================================================[0m
+[1m  BTRACE VALIDATION SCORECARD[0m
+[1m==========================================================================[0m
+
+[1mIMPORT STATUS[0m
+--------------------------------------------------------------------------
+  [92m✓[0m  btrace.shared.data_types
+  [92m✓[0m  btrace.step3_causal_graph.failure_collector
+  [92m✓[0m  btrace.step4_causality_testing.halpern_pearl
+  [92m✓[0m  btrace.step5_explanation.explainer
+  [92m✓[0m  btrace.integrations.provenance_runner
+  [91m✗[0m  collect_anonymous_failure_events (Post-Prompt-1)[2m ← not yet implemented[0m
+
+[1mCHECK RESULTS[0m
+--------------------------------------------------------------------------
+  [92mPASS[0m  C1: Structure map confirmed: no null-root node (real system behavior)
+  [92mPASS[0m  C2: collect_failure_events finds Open(microwave) at tick 2[2m [REGRESSION GUARD][0m
+  [92mPASS[0m  C3: ?fails currently dropped by collect_failure_events (bug documented)
+  [91mFAIL[0m  C4: collect_anonymous_failure_events captures ?fails at tick 4[2m → fixed by Prompt P1[0m
+          [2mcollect_anonymous_failure_events not yet implemented (apply Cursor Prompt 1)[0m
+  [92mPASS[0m  C5: _infer_root_name behavior documented (frequency OR depth heuristic)
+  [91mFAIL[0m  C6: recompute_mission_outcome returns SUCCESS for baseline (Gap 3 target)[2m → fixed by Prompt P4[0m
+          [2mbaseline: expected SUCCESS, got FAILURE[0m
+  [91mFAIL[0m  C7: Step 5 and Step 4 outcome logic agree (Gap 3 target)[2m → fixed by Prompt P4[0m
+          [2mDISAGREEMENTS: baseline: Step4=FAILURE, Step5=SUCCESS[0m
+  [92mPASS[0m  C8: Full pipeline: block_open_microwave → Open(microwave) [verified from real run][2m [REGRESSION GUARD][0m
+  [92mPASS[0m  C9: Full pipeline: all 3 early block_action cases correct [regression guard][2m [REGRESSION GUARD][0m
+  [91mFAIL[0m  C10: Full pipeline: late block_action cases correct [Gap 2 target][2m → fixed by Prompt P3[0m
+          [2mExpected Close(microwave), got None (Gap 2 not fixed); Expected SwitchOn(tv), got None (Gap 2 not fixed)[0m
+  [91mFAIL[0m  C11: Full pipeline: ?fails in failure_nodes for remove_predicate [Gap 1 target][2m → fixed by Prompt P1+P2[0m
+          [2m?fails not in failure_nodes (currently: []). Apply Cursor Prompts 1 and 2 to fix.[0m
+
+[1m==========================================================================[0m
+[1mSUMMARY[0m
+--------------------------------------------------------------------------
+  [92mPASS: 6[0m   [91mFAIL: 5[0m   [93mSKIP: 0[0m
+
+[1mPROGRESS TOWARD GOAL[0m
+--------------------------------------------------------------------------
+  [91m✗ OPEN [0m  Gap 1 (?fails anonymous nodes)
+  [91m✗ OPEN [0m  Gap 2 (HP late-trace root cause)
+  [91m✗ OPEN [0m  Gap 3 (Step 5/4 consistency)
+  [92m✓ FIXED[0m  Regression (early cases intact)
+
+[93m⚠  Failures above — apply the relevant Cursor prompt then re-run.[0m
+[1m==========================================================================[0m
+

@@ -1,0 +1,372 @@
+{
+  "diagnosis_id": "k1:unknown",
+  "trace_run_id": "unknown",
+  "final_status": "CONFIRMED",
+  "confirmed_root_cause": {
+    "hypothesis_id": "H9:GUARD_POLARITY_CANDIDATE",
+    "hypothesis_type": "GUARD_POLARITY_CANDIDATE",
+    "cause_type": "UNKNOWN",
+    "subject": "precondition: hold(inwardgripper, chairnut2)",
+    "implicated_node": "precondition: hold(inwardgripper, chairnut2)",
+    "implicated_state": null,
+    "observed_value": "GuardPolarity(precondition: hold(inwardgripper, chairnut2); action: pick_up(left_hand, inwardgripper, chairnut2))=BARE",
+    "counterfactual_value": "GuardPolarity(precondition: hold(inwardgripper, chairnut2); action: pick_up(left_hand, inwardgripper, chairnut2))=INSERT_INVERTER",
+    "binding": {},
+    "producer": null,
+    "consumer": null,
+    "supporting_gap_ids": [],
+    "causal_status": "CONFIRMED",
+    "btrace_causal_status": null,
+    "guidance_reason": null,
+    "validated_intervention_kind": "WRAP_INVERTER",
+    "validated_intervention_payload": {},
+    "repairability": "DIRECTLY_REPAIRABLE",
+    "evidence_summary": "confidence=REPLAY_CONFIRMED; validation_class=EXECUTABLE_REPLAY_CONFIRMED; execution_validation=CONFIRMED",
+    "limitations": [],
+    "provenance": [
+      "BTRACE_DIAGNOSIS",
+      "SEMANTIC_HP",
+      "PHASE11",
+      "EXECUTABLE_REPLAY",
+      "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+    ],
+    "cause_id": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+    "display": "GuardPolarity(precondition: hold(inwardgripper, chairnut2); action: pick_up(left_hand, inwardgripper, chairnut2))=BARE",
+    "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+    "execution_validation": "CONFIRMED",
+    "selection_eligibility": "ELIGIBLE",
+    "actual_proposition": "GuardPolarity(precondition: hold(inwardgripper, chairnut2); action: pick_up(left_hand, inwardgripper, chairnut2))=BARE",
+    "counterfactual_repair": "GuardPolarity(precondition: hold(inwardgripper, chairnut2); action: pick_up(left_hand, inwardgripper, chairnut2))=INSERT_INVERTER"
+  },
+  "possible_root_causes": [
+    {
+      "hypothesis_id": "H6:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+      "cause_type": null,
+      "subject": "change_tool",
+      "implicated_node": null,
+      "implicated_state": null,
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {},
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [
+        "PRODUCER_GROUNDING_MISMATCH:precondition: hold(inwardgripper, chairnut2):change_tool:hold(inwardgripper, chairnut2):4"
+      ],
+      "causal_status": "INCONCLUSIVE",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "REBIND_PARAMETER",
+      "validated_intervention_payload": {},
+      "repairability": "REPAIR_HINT_ONLY",
+      "evidence_summary": "ac_status=INCONCLUSIVE; hyp=UNTESTED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H6:PARAMETER_GROUNDING_MISMATCH",
+      "display": "PARAMETER_GROUNDING_MISMATCH(change_tool)",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    },
+    {
+      "hypothesis_id": "H7:REACHABILITY_CANDIDATE",
+      "hypothesis_type": "REACHABILITY_CANDIDATE",
+      "cause_type": null,
+      "subject": "pick_up",
+      "implicated_node": null,
+      "implicated_state": null,
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {
+        "tool": "inwardgripper",
+        "part": "chairnut2",
+        "hand": "left_hand"
+      },
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(inwardgripper, chairnut2):hold(inwardgripper, chairnut2):4"
+      ],
+      "causal_status": "INCONCLUSIVE",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "REACHABILITY_REPAIR",
+      "validated_intervention_payload": {},
+      "repairability": "REPAIR_HINT_ONLY",
+      "evidence_summary": "ac_status=INCONCLUSIVE; hyp=UNTESTED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H7:REACHABILITY_CANDIDATE",
+      "display": "REACHABILITY_CANDIDATE(pick_up)",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    },
+    {
+      "hypothesis_id": "H5:ORDERING_CANDIDATE",
+      "hypothesis_type": "ORDERING_CANDIDATE",
+      "cause_type": null,
+      "subject": "action: pick_up(left_hand, inwardgripper, chairnut2)",
+      "implicated_node": null,
+      "implicated_state": null,
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {
+        "hand": "left_hand",
+        "tool": "inwardgripper",
+        "part": "chairnut2"
+      },
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(inwardgripper, chairnut2):hold(inwardgripper, chairnut2):4"
+      ],
+      "causal_status": "POSSIBLE",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "ORDER_REPAIR",
+      "validated_intervention_payload": {},
+      "repairability": "DIRECTLY_REPAIRABLE",
+      "evidence_summary": "ac_status=ACTUAL_CAUSE; hyp=UNTESTED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H5:ORDERING_CANDIDATE",
+      "display": "ORDERING_CANDIDATE(action: pick_up(left_hand, inwardgripper, chairnut2))",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    },
+    {
+      "hypothesis_id": "H9:GUARD_POLARITY_CANDIDATE",
+      "hypothesis_type": "GUARD_POLARITY_CANDIDATE",
+      "cause_type": null,
+      "subject": "precondition: hold(inwardgripper, chairnut2)",
+      "implicated_node": null,
+      "implicated_state": null,
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {},
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [],
+      "causal_status": "POSSIBLE",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "WRAP_INVERTER",
+      "validated_intervention_payload": {},
+      "repairability": "DIRECTLY_REPAIRABLE",
+      "evidence_summary": "ac_status=ACTUAL_CAUSE; hyp=UNTESTED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H9:GUARD_POLARITY_CANDIDATE",
+      "display": "GUARD_POLARITY_CANDIDATE(precondition: hold(inwardgripper, chairnut2))",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    },
+    {
+      "hypothesis_id": "H10:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "hypothesis_type": "UNEXPECTED_STRUCTURE_CANDIDATE",
+      "cause_type": null,
+      "subject": "precondition: hold(inwardgripper, chairnut2)",
+      "implicated_node": null,
+      "implicated_state": null,
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {},
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [],
+      "causal_status": "POSSIBLE",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "REMOVE_NODE",
+      "validated_intervention_payload": {},
+      "repairability": "DIRECTLY_REPAIRABLE",
+      "evidence_summary": "ac_status=ACTUAL_CAUSE; hyp=UNTESTED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H10:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "display": "UNEXPECTED_STRUCTURE_CANDIDATE(precondition: hold(inwardgripper, chairnut2))",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    }
+  ],
+  "excluded_root_causes": [],
+  "failed_execution_node": {
+    "name": "precondition: hold(inwardgripper, chairnut2)",
+    "identifier": null,
+    "node_type": "precondition",
+    "status": "FAILURE",
+    "summary": null,
+    "tick": 4,
+    "structural_path": null,
+    "raw": {
+      "node_name": "precondition: hold(inwardgripper, chairnut2)",
+      "node_type": "Condition",
+      "status": "FAILURE",
+      "bt_path": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "node_id": "bt:/1/1/1/2",
+      "halt_reason": null,
+      "halted_by": null,
+      "prior_status": null
+    },
+    "provenance": "RUNTIME_EXECUTION"
+  },
+  "limitations": [],
+  "provenance": [
+    "BTRACE_DIAGNOSIS",
+    "K1_ADAPTER"
+  ],
+  "schema_version": "k1.1.0",
+  "primary_root_cause_v2": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+  "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+  "causal_guidance_available": true,
+  "metadata": {
+    "scenario_id": "unknown",
+    "cause_type": "UNKNOWN",
+    "note": "failed_execution_node is RUNTIME_EXECUTION context only; causal authority is confirmed_root_cause / possible_root_causes."
+  },
+  "structural_interventions": [
+    {
+      "hypothesis_id": "H9:GUARD_POLARITY_CANDIDATE",
+      "intervention_kind": "WRAP_INVERTER",
+      "causal_status": "CONFIRMED",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "validation_source": "escalation_validation",
+        "confidence_class": "CONFIRMED"
+      },
+      "subject": "precondition: hold(inwardgripper, chairnut2)",
+      "structural_target": {
+        "node_id": "bt:/1/1/1/2",
+        "bt_path": [
+          1,
+          1,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "hypothesis_id": "H6:PARAMETER_GROUNDING_MISMATCH",
+      "intervention_kind": "REBIND_PARAMETER",
+      "causal_status": "INCONCLUSIVE",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "validation_source": "hypothesis_evidence",
+        "confidence_class": "UNCONFIRMED"
+      },
+      "subject": "change_tool",
+      "parameter_target": {
+        "localization": "producer_executed_grounding"
+      }
+    },
+    {
+      "hypothesis_id": "H7:REACHABILITY_CANDIDATE",
+      "intervention_kind": "REACHABILITY_REPAIR",
+      "causal_status": "INCONCLUSIVE",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "confidence_class": "UNCONFIRMED"
+      },
+      "subject": "pick_up",
+      "binding": {
+        "tool": "inwardgripper",
+        "part": "chairnut2",
+        "hand": "left_hand"
+      }
+    },
+    {
+      "hypothesis_id": "H5:ORDERING_CANDIDATE",
+      "intervention_kind": "ORDER_REPAIR",
+      "causal_status": "POSSIBLE",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "validation_source": "escalation_validation",
+        "confidence_class": "UNCONFIRMED"
+      },
+      "subject": "action: pick_up(left_hand, inwardgripper, chairnut2)",
+      "binding": {
+        "hand": "left_hand",
+        "tool": "inwardgripper",
+        "part": "chairnut2"
+      },
+      "structural_target": {
+        "node_id": "bt:/1/1/1",
+        "bt_path": [
+          1,
+          1,
+          1
+        ],
+        "parent_name": "sequence: pick_up(left_hand, inwardgripper, chairnut2)",
+        "behavior_a_child_index": 3,
+        "behavior_b_child_index": 2
+      }
+    },
+    {
+      "hypothesis_id": "H10:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "intervention_kind": "REMOVE_NODE",
+      "causal_status": "POSSIBLE",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "validation_source": "escalation_validation",
+        "confidence_class": "UNCONFIRMED"
+      },
+      "subject": "precondition: hold(inwardgripper, chairnut2)",
+      "structural_target": {
+        "node_name": "precondition: hold(inwardgripper, chairnut2)",
+        "node_id": "bt:/1/1/1/2",
+        "bt_path": [
+          1,
+          1,
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  "remedy_pairing": null
+}

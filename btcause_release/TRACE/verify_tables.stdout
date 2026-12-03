@@ -1,0 +1,2 @@
+{"total_cells": 113387, "mismatches": 0, "missing": [], "selftest": null, "passed": true}
+TRACE verify_tables.json exit=0 modules=736 opens=14207 err=None

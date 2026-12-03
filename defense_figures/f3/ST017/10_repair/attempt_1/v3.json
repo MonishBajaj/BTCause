@@ -1,0 +1,43 @@
+{
+  "mode": "benchmark",
+  "verdict": "SIDESTEP",
+  "authority": "benchmark",
+  "sidestep": true,
+  "benchmark": {
+    "verdict": "SIDESTEP",
+    "fault_still_active": true,
+    "fault_class": "tree",
+    "tree_remediable": true,
+    "recovers_despite_fault": null,
+    "tree_immunity": null,
+    "verdict_strict": "SIDESTEP",
+    "fault_present_after_repair": true,
+    "rule": "inserted_node",
+    "reason": "inserted name absent and no inverter wraps it",
+    "correction": null,
+    "detail": {
+      "inserted_name": "precondition: hold(inwardgripper, chairnut2)"
+    },
+    "operator": "insert_condition"
+  },
+  "deployment": {
+    "verdict": "ESCALATE",
+    "targets_diagnosed_node": false,
+    "non_bypass": true,
+    "check": "candidate-conflict",
+    "reason": "another candidate on the same node has a different edit kind",
+    "gate_decision": "ESCALATE",
+    "gate_check": "candidate-conflict",
+    "gate_reason": "another candidate on the same node has a different edit kind",
+    "intervention_kind": "WRAP_INVERTER",
+    "intervention_inferred": "ORDER_REPAIR",
+    "intervention_detail": {
+      "from": "precondition: hold(inwardgripper, chairnut2)",
+      "to": "inverter: guard_polarity"
+    },
+    "diagnosed_node_id": "bt:/1/1/1/2",
+    "tree_immunity": null
+  },
+  "modes_agree": false,
+  "check_that_fired": "inserted_node"
+}

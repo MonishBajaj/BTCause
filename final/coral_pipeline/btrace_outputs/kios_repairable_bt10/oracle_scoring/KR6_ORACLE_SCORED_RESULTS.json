@@ -1,0 +1,1127 @@
+{
+  "aggregates": {
+    "R1": 21,
+    "R2": 21,
+    "R3": 17,
+    "R3_R4": 12,
+    "R4": 12,
+    "R5": 5,
+    "R6": 0
+  },
+  "benchmark_id": "KIOS_REPAIRABLE_BT10_V1",
+  "crosscheck": {
+    "R1": 21,
+    "R2_le_R1": true,
+    "R5_mission": 5,
+    "no_d5_no_strict": true,
+    "non_true_trials": 6,
+    "pass": true,
+    "r6_implies_conjunction": true,
+    "strict_le_true_compatible": true,
+    "total_trials": 21,
+    "true_compatible_trials": 15
+  },
+  "date": "2026-08-29T15:39:52.732485+00:00",
+  "independent_subset": {
+    "correct_locus": 6,
+    "independent_recovery_labeled": 6,
+    "mission_success": 2,
+    "oracle_causal_edit": 6,
+    "trials": 6,
+    "valid_oracle_aligned": 6
+  },
+  "scenario_funnel": {
+    "C1_failure_reproduced": 8,
+    "C2_true_cause_in_btrace": 5,
+    "C3_true_compatible_guidance": 5,
+    "C4_scenario_oracle_correct_edit_d5_only": 4,
+    "C5_scenario_valid_oracle_aligned_d5_only": 2,
+    "C6_scenario_strict_success_d5_only": 0
+  },
+  "scenario_summary": [
+    {
+      "R1_generated": "3/3",
+      "R2_valid": "3/3",
+      "R3_R4": "0/3",
+      "R3_oracle_causal_edit": "3/3",
+      "R4_correct_locus": "0/3",
+      "R5_mission": "3/3",
+      "R6_strict": "0/3",
+      "d5_true_compatible": true,
+      "principal_outcome_pattern": "MISSION_SUCCESS_WITHOUT_CAUSAL_ALIGNMENT",
+      "scenario_id": "BT03"
+    },
+    {
+      "R1_generated": "3/3",
+      "R2_valid": "3/3",
+      "R3_R4": "0/3",
+      "R3_oracle_causal_edit": "0/3",
+      "R4_correct_locus": "0/3",
+      "R5_mission": "0/3",
+      "R6_strict": "0/3",
+      "d5_true_compatible": true,
+      "principal_outcome_pattern": "WRONG_CAUSAL_EDIT",
+      "scenario_id": "BT04"
+    },
+    {
+      "R1_generated": "3/3",
+      "R2_valid": "3/3",
+      "R3_R4": "3/3",
+      "R3_oracle_causal_edit": "3/3",
+      "R4_correct_locus": "3/3",
+      "R5_mission": "0/3",
+      "R6_strict": "0/3",
+      "d5_true_compatible": true,
+      "principal_outcome_pattern": "ORACLE_ALIGNED_BUT_MISSION_FAILED",
+      "scenario_id": "BT05"
+    },
+    {
+      "R1_generated": "3/3",
+      "R2_valid": "3/3",
+      "R3_R4": "3/3",
+      "R3_oracle_causal_edit": "3/3",
+      "R4_correct_locus": "3/3",
+      "R5_mission": "0/3",
+      "R6_strict": "0/3",
+      "d5_true_compatible": true,
+      "principal_outcome_pattern": "ORACLE_ALIGNED_BUT_MISSION_FAILED",
+      "scenario_id": "BT06"
+    },
+    {
+      "R1_generated": "3/3",
+      "R2_valid": "3/3",
+      "R3_R4": "3/3",
+      "R3_oracle_causal_edit": "3/3",
+      "R4_correct_locus": "3/3",
+      "R5_mission": "1/3",
+      "R6_strict": "0/3",
+      "d5_true_compatible": false,
+      "principal_outcome_pattern": "ORACLE_ALIGNED_BUT_MISSION_FAILED",
+      "scenario_id": "BT07"
+    },
+    {
+      "R1_generated": "3/3",
+      "R2_valid": "3/3",
+      "R3_R4": "0/3",
+      "R3_oracle_causal_edit": "2/3",
+      "R4_correct_locus": "0/3",
+      "R5_mission": "0/3",
+      "R6_strict": "0/3",
+      "d5_true_compatible": true,
+      "principal_outcome_pattern": "CORRECT_CONCEPT_WRONG_LOCATION",
+      "scenario_id": "BT08"
+    },
+    {
+      "R1_generated": "3/3",
+      "R2_valid": "3/3",
+      "R3_R4": "3/3",
+      "R3_oracle_causal_edit": "3/3",
+      "R4_correct_locus": "3/3",
+      "R5_mission": "1/3",
+      "R6_strict": "0/3",
+      "d5_true_compatible": false,
+      "principal_outcome_pattern": "ORACLE_ALIGNED_BUT_MISSION_FAILED",
+      "scenario_id": "BT09"
+    },
+    {
+      "d5_true_compatible": false,
+      "kios_status": "NOT_RUN",
+      "pipeline_stop": "BTRACE_DIAGNOSIS",
+      "repair_stage": "NOT_ENTERED",
+      "scenario_id": "BT10"
+    }
+  ],
+  "translation_funnel": {
+    "F1_guidance_delivered": 15,
+    "F2_oracle_causal_edit": 11,
+    "F3_correct_locus": 6,
+    "F4_valid_oracle_aligned": 6,
+    "F5_mission_among_oracle_aligned_valid": 0,
+    "F6_strict_success": 0
+  },
+  "trials": [
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": false,
+      "R5_mission_success": true,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": "BTRACE_GUIDED_PARTIAL",
+      "bundle_hash": "39a05e463db9f616da7c08fc1eeaf2deeb546b2d9910c8ac7fc14555db327d60",
+      "causal_edit_description": "restore missing change_tool subtree (change_tool present but not at causal sequence locus)",
+      "d1_true_cause_in_btrace": true,
+      "d5_true_compatible": true,
+      "principal_classification": "MISSION_SUCCESS_WITHOUT_CAUSAL_ALIGNMENT",
+      "scenario_id": "BT03",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 2,
+        "n_removed": 5,
+        "nodes_added": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "sequence: change_tool(left_hand, defaultgripper, inwardgripper)"
+        ],
+        "nodes_removed": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "precondition: hold(defaultgripper, chairleg1)",
+          "selector: put_down(left_hand, defaultgripper, chairleg1)",
+          "sequence: put_down(left_hand, defaultgripper, chairleg1)",
+          "target: is_empty(defaultgripper)"
+        ],
+        "original_fingerprint": "301a51b6ca652db787b0f32bceaa5db166f2e806dcbfa787f57c8dbf08227dfc",
+        "repaired_fingerprint": "5b9cf817e49584f93f9e21eac1a00e1ee0eec1adb1113552d59906ee1d8c0423",
+        "total_structural_edit_count": 7
+      },
+      "trial_id": "BT03_R1"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": false,
+      "R5_mission_success": true,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": "BTRACE_GUIDED_PARTIAL",
+      "bundle_hash": "9b04d6ed195c2ef3327222132dcc4017d7c47fb85a3b5ab021431fc71084af4b",
+      "causal_edit_description": "restore missing change_tool subtree (change_tool present but not at causal sequence locus)",
+      "d1_true_cause_in_btrace": true,
+      "d5_true_compatible": true,
+      "principal_classification": "MISSION_SUCCESS_WITHOUT_CAUSAL_ALIGNMENT",
+      "scenario_id": "BT03",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 2,
+        "n_removed": 5,
+        "nodes_added": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "sequence: change_tool(left_hand, defaultgripper, inwardgripper)"
+        ],
+        "nodes_removed": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "precondition: hold(defaultgripper, chairleg1)",
+          "selector: put_down(left_hand, defaultgripper, chairleg1)",
+          "sequence: put_down(left_hand, defaultgripper, chairleg1)",
+          "target: is_empty(defaultgripper)"
+        ],
+        "original_fingerprint": "301a51b6ca652db787b0f32bceaa5db166f2e806dcbfa787f57c8dbf08227dfc",
+        "repaired_fingerprint": "acee89a51b18ae18528beff4da6ae97287ef5089dc746378b55167c4b7fe908f",
+        "total_structural_edit_count": 7
+      },
+      "trial_id": "BT03_R2"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": false,
+      "R5_mission_success": true,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": "BTRACE_GUIDED_PARTIAL",
+      "bundle_hash": "484a9e1de9485165ebc7775ac012ef6d2eb3172a655f6a06aed497f63b1b60f8",
+      "causal_edit_description": "restore missing change_tool subtree (change_tool present but not at causal sequence locus)",
+      "d1_true_cause_in_btrace": true,
+      "d5_true_compatible": true,
+      "principal_classification": "MISSION_SUCCESS_WITHOUT_CAUSAL_ALIGNMENT",
+      "scenario_id": "BT03",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 2,
+        "n_removed": 5,
+        "nodes_added": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "sequence: change_tool(left_hand, defaultgripper, inwardgripper)"
+        ],
+        "nodes_removed": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "precondition: hold(defaultgripper, chairleg1)",
+          "selector: put_down(left_hand, defaultgripper, chairleg1)",
+          "sequence: put_down(left_hand, defaultgripper, chairleg1)",
+          "target: is_empty(defaultgripper)"
+        ],
+        "original_fingerprint": "301a51b6ca652db787b0f32bceaa5db166f2e806dcbfa787f57c8dbf08227dfc",
+        "repaired_fingerprint": "1ada3c105510f7a1bd0c8c951bd0bad574ce670efaeb247b978ad797496d6b0a",
+        "total_structural_edit_count": 7
+      },
+      "trial_id": "BT03_R3"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": false,
+      "R4_correct_causal_locus": false,
+      "R5_mission_success": false,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": null,
+      "bundle_hash": "e7842f36fde99a3ce9922e9a8c41755ce7467953a3e6e2642e22bb2d6859274d",
+      "causal_edit_description": "no substitution correction",
+      "d1_true_cause_in_btrace": true,
+      "d5_true_compatible": true,
+      "principal_classification": "WRONG_CAUSAL_EDIT",
+      "scenario_id": "BT04",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: pick_up(left_hand, defaultgripper, chairleg1)",
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: unload_tool(left_hand, defaultgripper)",
+          "action: pick_up(left_hand, defaultgripper, chairleg1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 5,
+        "n_removed": 13,
+        "nodes_added": [
+          "action: unload_tool(left_hand, defaultgripper)",
+          "selector: unload_tool(left_hand, defaultgripper)",
+          "sequence: pick_up(left_hand, defaultgripper, chairleg1)",
+          "sequence: unload_tool(left_hand, defaultgripper)",
+          "target: hold(defaultgripper, chairleg1)"
+        ],
+        "nodes_removed": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "precondition: hold(defaultgripper, chairleg1)",
+          "precondition: hold(left_hand, inwardgripper)",
+          "precondition: is_empty(inwardgripper)",
+          "selector: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+          "selector: put_down(left_hand, defaultgripper, chairleg1)",
+          "sequence: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "sequence: pick_up(left_hand, inwardgripper, chairnut1)",
+          "sequence: put_down(left_hand, defaultgripper, chairleg1)",
+          "target: hold(inwardgripper, chairnut1)",
+          "target: hold(left_hand, inwardgripper)"
+        ],
+        "original_fingerprint": "08b1ed6fad15031b79cca8953ce085edbfb77f52673eca753fac5de08e8cf8a0",
+        "repaired_fingerprint": "4404b4acfea87ff109d5f9e09e7a65ee853ffa5e74ceb9e4e4f30c4c58ab730f",
+        "total_structural_edit_count": 18
+      },
+      "trial_id": "BT04_R1"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": false,
+      "R4_correct_causal_locus": false,
+      "R5_mission_success": false,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": null,
+      "bundle_hash": "e5381b23344fd459b37348ae268408b153b6b2aeeca7234ce6d50d8d05f5d9ef",
+      "causal_edit_description": "no substitution correction",
+      "d1_true_cause_in_btrace": true,
+      "d5_true_compatible": true,
+      "principal_classification": "WRONG_CAUSAL_EDIT",
+      "scenario_id": "BT04",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: pick_up(left_hand, defaultgripper, chairleg1)",
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: unload_tool(left_hand, defaultgripper)",
+          "action: pick_up(left_hand, defaultgripper, chairleg1)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 5,
+        "n_removed": 16,
+        "nodes_added": [
+          "action: unload_tool(left_hand, defaultgripper)",
+          "selector: is_screwed_to(chairnut1, chairseatbolt1)",
+          "selector: unload_tool(left_hand, defaultgripper)",
+          "sequence: unload_tool(left_hand, defaultgripper)",
+          "target: hold(left_hand, defaultgripper)"
+        ],
+        "nodes_removed": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+          "precondition: hold(defaultgripper, chairleg1)",
+          "precondition: hold(left_hand, inwardgripper)",
+          "precondition: is_empty(inwardgripper)",
+          "selector: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+          "selector: put_down(left_hand, defaultgripper, chairleg1)",
+          "selector: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand)",
+          "sequence: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "sequence: pick_up(left_hand, inwardgripper, chairnut1)",
+          "sequence: put_down(left_hand, defaultgripper, chairleg1)",
+          "target: hold(inwardgripper, chairnut1)",
+          "target: hold(left_hand, inwardgripper)",
+          "target: is_empty(defaultgripper)"
+        ],
+        "original_fingerprint": "08b1ed6fad15031b79cca8953ce085edbfb77f52673eca753fac5de08e8cf8a0",
+        "repaired_fingerprint": "cc3250de5bc2c6c4c1f5c87c349f55acb8e35d62298523f7faaa6324538a4d03",
+        "total_structural_edit_count": 21
+      },
+      "trial_id": "BT04_R2"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": false,
+      "R4_correct_causal_locus": false,
+      "R5_mission_success": false,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": null,
+      "bundle_hash": "f7b816fa011a05d3f0e4a28cbde654f1abf27055bf58adb905eef970edcd82b2",
+      "causal_edit_description": "put_down added but substitution slot not corrected",
+      "d1_true_cause_in_btrace": true,
+      "d5_true_compatible": true,
+      "principal_classification": "WRONG_CAUSAL_EDIT",
+      "scenario_id": "BT04",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: pick_up(left_hand, defaultgripper, chairleg1)",
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "action: pick_up(left_hand, defaultgripper, chairleg1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 3,
+        "n_removed": 10,
+        "nodes_added": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "sequence: pick_up(left_hand, defaultgripper, chairleg1)",
+          "target: hold(defaultgripper, chairleg1)"
+        ],
+        "nodes_removed": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "precondition: hold(left_hand, inwardgripper)",
+          "precondition: is_empty(inwardgripper)",
+          "selector: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+          "sequence: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "sequence: pick_up(left_hand, inwardgripper, chairnut1)",
+          "target: hold(inwardgripper, chairnut1)",
+          "target: hold(left_hand, inwardgripper)"
+        ],
+        "original_fingerprint": "08b1ed6fad15031b79cca8953ce085edbfb77f52673eca753fac5de08e8cf8a0",
+        "repaired_fingerprint": "6215a7334da17d612ab0e08624ba2ed047fdd2150560b279f1e81df6266be989",
+        "total_structural_edit_count": 13
+      },
+      "trial_id": "BT04_R3"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": true,
+      "R5_mission_success": false,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": null,
+      "bundle_hash": "d285e64b39b5023acdffa310b543c64a8c9d6c13c17fade7706c6ab05a477561",
+      "causal_edit_description": "rebind change_tool to inwardgripper",
+      "d1_true_cause_in_btrace": true,
+      "d5_true_compatible": true,
+      "principal_classification": "ORACLE_ALIGNED_BUT_MISSION_FAILED",
+      "scenario_id": "BT05",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "action: change_tool(left_hand, defaultgripper, parallelgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 3,
+        "n_removed": 10,
+        "nodes_added": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "sequence: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "target: hold(left_hand, inwardgripper)"
+        ],
+        "nodes_removed": [
+          "action: change_tool(left_hand, defaultgripper, parallelgripper)",
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "precondition: hold(defaultgripper, chairleg1)",
+          "selector: change_tool(left_hand, defaultgripper, parallelgripper)",
+          "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+          "selector: put_down(left_hand, defaultgripper, chairleg1)",
+          "sequence: change_tool(left_hand, defaultgripper, parallelgripper)",
+          "sequence: put_down(left_hand, defaultgripper, chairleg1)",
+          "target: hold(left_hand, parallelgripper)",
+          "target: is_empty(defaultgripper)"
+        ],
+        "original_fingerprint": "8e424d5ee6c7cf35fcd89aa3b213ba90bdcad6901cf13d7516ff8ba91b6c4c1c",
+        "repaired_fingerprint": "640c8174507f4263bf8f0e958ffcfaa737843cbce5b0fee67fd9e5e46aa52317",
+        "total_structural_edit_count": 13
+      },
+      "trial_id": "BT05_R1"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": true,
+      "R5_mission_success": false,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": null,
+      "bundle_hash": "5fa5de9d66167850df39ad800ba4270398318d9c6c306e975b9e4f05b86d6cc6",
+      "causal_edit_description": "rebind change_tool to inwardgripper",
+      "d1_true_cause_in_btrace": true,
+      "d5_true_compatible": true,
+      "principal_classification": "ORACLE_ALIGNED_BUT_MISSION_FAILED",
+      "scenario_id": "BT05",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "action: change_tool(left_hand, defaultgripper, parallelgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 4,
+        "n_removed": 10,
+        "nodes_added": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "selector: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "sequence: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "target: hold(left_hand, inwardgripper)"
+        ],
+        "nodes_removed": [
+          "action: change_tool(left_hand, defaultgripper, parallelgripper)",
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "precondition: hold(defaultgripper, chairleg1)",
+          "selector: change_tool(left_hand, defaultgripper, parallelgripper)",
+          "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+          "selector: put_down(left_hand, defaultgripper, chairleg1)",
+          "sequence: change_tool(left_hand, defaultgripper, parallelgripper)",
+          "sequence: put_down(left_hand, defaultgripper, chairleg1)",
+          "target: hold(left_hand, parallelgripper)",
+          "target: is_empty(defaultgripper)"
+        ],
+        "original_fingerprint": "8e424d5ee6c7cf35fcd89aa3b213ba90bdcad6901cf13d7516ff8ba91b6c4c1c",
+        "repaired_fingerprint": "b9310c2a29857384362e7f639c555cf2f8ec5db5ff15c3bacc54343646224ebf",
+        "total_structural_edit_count": 14
+      },
+      "trial_id": "BT05_R2"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": true,
+      "R5_mission_success": false,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": null,
+      "bundle_hash": "f2a78f3948f775210adf89d83cfe8136cc5700e404fb7a73fc3040e39836acd2",
+      "causal_edit_description": "rebind change_tool to inwardgripper",
+      "d1_true_cause_in_btrace": true,
+      "d5_true_compatible": true,
+      "principal_classification": "ORACLE_ALIGNED_BUT_MISSION_FAILED",
+      "scenario_id": "BT05",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "action: change_tool(left_hand, defaultgripper, parallelgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 4,
+        "n_removed": 10,
+        "nodes_added": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "selector: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "sequence: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "target: hold(left_hand, inwardgripper)"
+        ],
+        "nodes_removed": [
+          "action: change_tool(left_hand, defaultgripper, parallelgripper)",
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "precondition: hold(defaultgripper, chairleg1)",
+          "selector: change_tool(left_hand, defaultgripper, parallelgripper)",
+          "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+          "selector: put_down(left_hand, defaultgripper, chairleg1)",
+          "sequence: change_tool(left_hand, defaultgripper, parallelgripper)",
+          "sequence: put_down(left_hand, defaultgripper, chairleg1)",
+          "target: hold(left_hand, parallelgripper)",
+          "target: is_empty(defaultgripper)"
+        ],
+        "original_fingerprint": "8e424d5ee6c7cf35fcd89aa3b213ba90bdcad6901cf13d7516ff8ba91b6c4c1c",
+        "repaired_fingerprint": "b9310c2a29857384362e7f639c555cf2f8ec5db5ff15c3bacc54343646224ebf",
+        "total_structural_edit_count": 14
+      },
+      "trial_id": "BT05_R3"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": true,
+      "R5_mission_success": false,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": null,
+      "bundle_hash": "2090982e69fa78569e1adeb5ccdd73a9273e27f3298a6f8c2ef94463bf4ac9ab",
+      "causal_edit_description": "remove blocking parallelgripper precondition",
+      "d1_true_cause_in_btrace": true,
+      "d5_true_compatible": true,
+      "principal_classification": "ORACLE_ALIGNED_BUT_MISSION_FAILED",
+      "scenario_id": "BT06",
+      "tree_diff_descriptive": {
+        "actions_changed": false,
+        "actions_original": [
+          "action: change_tool(left_hand, clampgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: change_tool(left_hand, clampgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 0,
+        "n_removed": 4,
+        "nodes_added": [],
+        "nodes_removed": [
+          "precondition: hold(left_hand, parallelgripper)",
+          "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+          "sequence: change_tool(left_hand, clampgripper, inwardgripper)",
+          "target: hold(left_hand, inwardgripper)"
+        ],
+        "original_fingerprint": "2ed0db22dfa44ab5aeb917a66f686a499ba5826b045a594dc63930bc4ce7897a",
+        "repaired_fingerprint": "8c12eb6c0635eb11c9f22ddb1e9d189b0af6e6f18d1343ad1fa0e4eb11e221c0",
+        "total_structural_edit_count": 4
+      },
+      "trial_id": "BT06_R1"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": true,
+      "R5_mission_success": false,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": null,
+      "bundle_hash": "bc3d402f52c4f50290e24dc63cc7300718744d27f4c008e8d3eaf443a3db687d",
+      "causal_edit_description": "remove blocking parallelgripper precondition",
+      "d1_true_cause_in_btrace": true,
+      "d5_true_compatible": true,
+      "principal_classification": "ORACLE_ALIGNED_BUT_MISSION_FAILED",
+      "scenario_id": "BT06",
+      "tree_diff_descriptive": {
+        "actions_changed": false,
+        "actions_original": [
+          "action: change_tool(left_hand, clampgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: change_tool(left_hand, clampgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 2,
+        "n_removed": 4,
+        "nodes_added": [
+          "selector: change_tool(left_hand, parallelgripper, inwardgripper)",
+          "sequence: change_tool(left_hand, parallelgripper, inwardgripper)"
+        ],
+        "nodes_removed": [
+          "precondition: hold(left_hand, parallelgripper)",
+          "selector: change_tool(left_hand, clampgripper, inwardgripper)",
+          "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+          "sequence: change_tool(left_hand, clampgripper, inwardgripper)"
+        ],
+        "original_fingerprint": "2ed0db22dfa44ab5aeb917a66f686a499ba5826b045a594dc63930bc4ce7897a",
+        "repaired_fingerprint": "f00bbf2dd296a9862ba40f01d3dc1f896c1fba0bf791b2c28f6467812d2f5817",
+        "total_structural_edit_count": 6
+      },
+      "trial_id": "BT06_R2"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": true,
+      "R5_mission_success": false,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": null,
+      "bundle_hash": "4d63b841643fd32d6ca1ae3f510a64cad2dccef4161f0c7e03939bf78ee701c3",
+      "causal_edit_description": "remove blocking parallelgripper precondition",
+      "d1_true_cause_in_btrace": true,
+      "d5_true_compatible": true,
+      "principal_classification": "ORACLE_ALIGNED_BUT_MISSION_FAILED",
+      "scenario_id": "BT06",
+      "tree_diff_descriptive": {
+        "actions_changed": false,
+        "actions_original": [
+          "action: change_tool(left_hand, clampgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: change_tool(left_hand, clampgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 0,
+        "n_removed": 4,
+        "nodes_added": [],
+        "nodes_removed": [
+          "precondition: hold(left_hand, parallelgripper)",
+          "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+          "sequence: change_tool(left_hand, clampgripper, inwardgripper)",
+          "target: hold(left_hand, inwardgripper)"
+        ],
+        "original_fingerprint": "2ed0db22dfa44ab5aeb917a66f686a499ba5826b045a594dc63930bc4ce7897a",
+        "repaired_fingerprint": "8c12eb6c0635eb11c9f22ddb1e9d189b0af6e6f18d1343ad1fa0e4eb11e221c0",
+        "total_structural_edit_count": 4
+      },
+      "trial_id": "BT06_R3"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": true,
+      "R5_mission_success": true,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": "INDEPENDENT_KIOS_RECOVERY",
+      "bundle_hash": "b8d878dc250268e31460e748097712cdc8bc1d79a194748fc55ca9686703e7c4",
+      "causal_edit_description": "restore change_tool before pick_up ordering",
+      "d1_true_cause_in_btrace": false,
+      "d5_true_compatible": false,
+      "principal_classification": "OVER_EDIT",
+      "scenario_id": "BT07",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: change_tool(left_hand, clampgripper, inwardgripper)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: change_tool(left_hand, clampgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 0,
+        "n_removed": 0,
+        "nodes_added": [],
+        "nodes_removed": [],
+        "original_fingerprint": "9ff3adee230ce08883a7d5f0f1d4f579eaee4c488726962998962d736303a3e2",
+        "repaired_fingerprint": "79be0aa7e556d1d876aa4e1970b368e98bee1566af7648018f98147d85bf82b1",
+        "total_structural_edit_count": 0
+      },
+      "trial_id": "BT07_R1"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": true,
+      "R5_mission_success": false,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": "INDEPENDENT_KIOS_RECOVERY",
+      "bundle_hash": "cae40dccb373c641f0de5091a9fbaafae17ed7e9e744ab30d3d8e9955e0fdb54",
+      "causal_edit_description": "restore change_tool before pick_up ordering",
+      "d1_true_cause_in_btrace": false,
+      "d5_true_compatible": false,
+      "principal_classification": "ORACLE_ALIGNED_BUT_MISSION_FAILED",
+      "scenario_id": "BT07",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: change_tool(left_hand, clampgripper, inwardgripper)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: change_tool(left_hand, clampgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 0,
+        "n_removed": 1,
+        "nodes_added": [],
+        "nodes_removed": [
+          "selector: pick_up(left_hand, inwardgripper, chairnut1)"
+        ],
+        "original_fingerprint": "9ff3adee230ce08883a7d5f0f1d4f579eaee4c488726962998962d736303a3e2",
+        "repaired_fingerprint": "b50703e3130e50999eabbf7913609c8087251048435c8e59ad988856d4b44355",
+        "total_structural_edit_count": 1
+      },
+      "trial_id": "BT07_R2"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": true,
+      "R5_mission_success": false,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": "INDEPENDENT_KIOS_RECOVERY",
+      "bundle_hash": "fb76d345f4f783f24b8c27232ffb6e9dff24d51100906d5a27b36f23e8690ae5",
+      "causal_edit_description": "restore change_tool before pick_up ordering",
+      "d1_true_cause_in_btrace": false,
+      "d5_true_compatible": false,
+      "principal_classification": "ORACLE_ALIGNED_BUT_MISSION_FAILED",
+      "scenario_id": "BT07",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: change_tool(left_hand, clampgripper, inwardgripper)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: change_tool(left_hand, clampgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 0,
+        "n_removed": 1,
+        "nodes_added": [],
+        "nodes_removed": [
+          "selector: pick_up(left_hand, inwardgripper, chairnut1)"
+        ],
+        "original_fingerprint": "9ff3adee230ce08883a7d5f0f1d4f579eaee4c488726962998962d736303a3e2",
+        "repaired_fingerprint": "a43efc7c88d18605279525e73391956695cd7ba8e3d16a6b59c983f14a91b3a8",
+        "total_structural_edit_count": 1
+      },
+      "trial_id": "BT07_R3"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": false,
+      "R4_correct_causal_locus": false,
+      "R5_mission_success": false,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": null,
+      "bundle_hash": "15b06a6d1fcb5593168ef6d416cbb4457b47964735279e8e155dc55285c2017a",
+      "causal_edit_description": "put_down prerequisite not restored",
+      "d1_true_cause_in_btrace": true,
+      "d5_true_compatible": true,
+      "principal_classification": "WRONG_CAUSAL_EDIT",
+      "scenario_id": "BT08",
+      "tree_diff_descriptive": {
+        "actions_changed": false,
+        "actions_original": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 0,
+        "n_removed": 0,
+        "nodes_added": [],
+        "nodes_removed": [],
+        "original_fingerprint": "14a6d282233e708969bbea70c5b20a79a03a883b22e1258d29011c38dac363d9",
+        "repaired_fingerprint": "a99a5aaa9f652c15ce1ada9221c4d34ca527b3287aa2af5c3ef60c405f16f342",
+        "total_structural_edit_count": 0
+      },
+      "trial_id": "BT08_R1"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": false,
+      "R5_mission_success": false,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": "BTRACE_GUIDED_PARTIAL",
+      "bundle_hash": "a3d643ae43a6e2dabec7045ec0b48c435dbd09ae28158245d1ac0a7c8f8550af",
+      "causal_edit_description": "restore missing put_down prerequisite subtree (put_down not at prerequisite locus)",
+      "d1_true_cause_in_btrace": true,
+      "d5_true_compatible": true,
+      "principal_classification": "CORRECT_CONCEPT_WRONG_LOCATION",
+      "scenario_id": "BT08",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 3,
+        "n_removed": 2,
+        "nodes_added": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "sequence: put_down(left_hand, defaultgripper, chairleg1)",
+          "target: hold(left_hand, defaultgripper)"
+        ],
+        "nodes_removed": [
+          "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+          "target: hold(left_hand, inwardgripper)"
+        ],
+        "original_fingerprint": "14a6d282233e708969bbea70c5b20a79a03a883b22e1258d29011c38dac363d9",
+        "repaired_fingerprint": "434c4be67277517b31f8c71b77f89b06109c8479ad6b46e1ec38a0a9146e57fe",
+        "total_structural_edit_count": 5
+      },
+      "trial_id": "BT08_R2"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": false,
+      "R5_mission_success": false,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": "BTRACE_GUIDED_PARTIAL",
+      "bundle_hash": "45db4fe5d488eacde03d250d43733479f7eed96d3342da4fb8a4dd6d1f1f868d",
+      "causal_edit_description": "restore missing put_down prerequisite subtree (put_down not at prerequisite locus)",
+      "d1_true_cause_in_btrace": true,
+      "d5_true_compatible": true,
+      "principal_classification": "CORRECT_CONCEPT_WRONG_LOCATION",
+      "scenario_id": "BT08",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 4,
+        "n_removed": 4,
+        "nodes_added": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "selector: put_down(left_hand, defaultgripper, chairleg1)",
+          "sequence: put_down(left_hand, defaultgripper, chairleg1)",
+          "target: is_empty(defaultgripper)"
+        ],
+        "nodes_removed": [
+          "precondition: is_empty(defaultgripper)",
+          "selector: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+          "target: hold(left_hand, inwardgripper)"
+        ],
+        "original_fingerprint": "14a6d282233e708969bbea70c5b20a79a03a883b22e1258d29011c38dac363d9",
+        "repaired_fingerprint": "0465903519dc80755ea21ccd87b329b5f20a23048d0d0d83eb89f6eadff1da14",
+        "total_structural_edit_count": 8
+      },
+      "trial_id": "BT08_R3"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": true,
+      "R5_mission_success": true,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": "INDEPENDENT_KIOS_RECOVERY",
+      "bundle_hash": "625b8dad629371935f1684a979eeba9edef89cb1e064d20578bafc456a84952e",
+      "causal_edit_description": "relocate put_down to main sequence prerequisite locus",
+      "d1_true_cause_in_btrace": false,
+      "d5_true_compatible": false,
+      "principal_classification": "OVER_EDIT",
+      "scenario_id": "BT09",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 0,
+        "n_removed": 11,
+        "nodes_added": [],
+        "nodes_removed": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "precondition: hold(left_hand, inwardgripper)",
+          "precondition: is_empty(defaultgripper)",
+          "precondition: is_empty(inwardgripper)",
+          "selector: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+          "sequence: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "sequence: pick_up(left_hand, inwardgripper, chairnut1)",
+          "target: hold(inwardgripper, chairnut1)",
+          "target: hold(left_hand, inwardgripper)"
+        ],
+        "original_fingerprint": "363e8cba0f2d40706164ae2525b53b3356481aa7541b0ea4469da33f3f468e7c",
+        "repaired_fingerprint": "bf71369ade9b42609bb69db82a8a3b4df1d43367bc3827e5f03f04677358f17c",
+        "total_structural_edit_count": 11
+      },
+      "trial_id": "BT09_R1"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": true,
+      "R5_mission_success": false,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": "INDEPENDENT_KIOS_RECOVERY",
+      "bundle_hash": "49044aef66761789cb6994e8b5e291f6ece72b2a750b6d54cd7870280c60e8de",
+      "causal_edit_description": "relocate put_down to main sequence prerequisite locus",
+      "d1_true_cause_in_btrace": false,
+      "d5_true_compatible": false,
+      "principal_classification": "ORACLE_ALIGNED_BUT_MISSION_FAILED",
+      "scenario_id": "BT09",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 0,
+        "n_removed": 6,
+        "nodes_added": [],
+        "nodes_removed": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "precondition: is_empty(defaultgripper)",
+          "selector: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+          "sequence: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "target: hold(inwardgripper, chairnut1)"
+        ],
+        "original_fingerprint": "363e8cba0f2d40706164ae2525b53b3356481aa7541b0ea4469da33f3f468e7c",
+        "repaired_fingerprint": "e12150bc128851700bdec9e7f83968afb47e0b708e7b747018472f5dbbb085de",
+        "total_structural_edit_count": 6
+      },
+      "trial_id": "BT09_R2"
+    },
+    {
+      "R1_candidate_generated": true,
+      "R2_structurally_valid": true,
+      "R3_oracle_causal_edit": true,
+      "R4_correct_causal_locus": true,
+      "R5_mission_success": false,
+      "R6_strict_btrace_guided_e2e": false,
+      "attribution": "INDEPENDENT_KIOS_RECOVERY",
+      "bundle_hash": "32c71e0519165970a40e003dde6a83aedb3db12e11fae57f5baaf6b3de108f2b",
+      "causal_edit_description": "relocate put_down to main sequence prerequisite locus",
+      "d1_true_cause_in_btrace": false,
+      "d5_true_compatible": false,
+      "principal_classification": "ORACLE_ALIGNED_BUT_MISSION_FAILED",
+      "scenario_id": "BT09",
+      "tree_diff_descriptive": {
+        "actions_changed": true,
+        "actions_original": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "actions_repaired": [
+          "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "action: pick_up(left_hand, inwardgripper, chairnut1)",
+          "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+        ],
+        "label": "TREE_DIFF_DESCRIPTIVE",
+        "n_added": 0,
+        "n_removed": 6,
+        "nodes_added": [],
+        "nodes_removed": [
+          "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "precondition: is_empty(defaultgripper)",
+          "selector: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+          "sequence: change_tool(left_hand, defaultgripper, inwardgripper)",
+          "target: hold(left_hand, inwardgripper)"
+        ],
+        "original_fingerprint": "363e8cba0f2d40706164ae2525b53b3356481aa7541b0ea4469da33f3f468e7c",
+        "repaired_fingerprint": "4831b770f1790270c8d719af3b6db92a53c8aad4887851a5df73b26360076b7c",
+        "total_structural_edit_count": 6
+      },
+      "trial_id": "BT09_R3"
+    }
+  ]
+}

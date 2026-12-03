@@ -1,0 +1,851 @@
+{
+  "metadata": {
+    "kios_tree_result": {
+      "result": "failure",
+      "summary": "Behavior tree tick returns failure. The reason could be: A condition failed and an action to satisfy it is not present; An action node failed and no alternative is available; the node is against the definition in domain knowledge; The tree is not well-structured.",
+      "final_node": {
+        "summary": "check the precondition that the left hand is holding the defaultgripper",
+        "identifier": 6,
+        "name": "precondition: hold(left_hand, defaultgripper)",
+        "conditions": [
+          {
+            "object_name": "left_hand",
+            "property_name": "hold",
+            "property_value": "defaultgripper",
+            "status": true
+          }
+        ]
+      },
+      "world_state": {
+        "objects": [
+          {
+            "name": "clampgripper",
+            "properties": [
+              "is_empty"
+            ]
+          },
+          {
+            "name": "parallelgripper",
+            "properties": [
+              "is_empty"
+            ]
+          },
+          {
+            "name": "inwardgripper",
+            "properties": [
+              "is_empty"
+            ]
+          },
+          {
+            "name": "outwardgripper",
+            "properties": [
+              "is_empty"
+            ]
+          },
+          {
+            "name": "defaultgripper",
+            "properties": [
+              "is_empty"
+            ]
+          },
+          {
+            "name": "lampbase",
+            "properties": []
+          },
+          {
+            "name": "lampshade",
+            "properties": []
+          },
+          {
+            "name": "lampbulb",
+            "properties": []
+          },
+          {
+            "name": "left_hand",
+            "properties": []
+          }
+        ],
+        "constraints": [
+          {
+            "source": "clampgripper",
+            "name": "can_manipulate",
+            "target": "lampbulb"
+          },
+          {
+            "source": "outwardgripper",
+            "name": "can_manipulate",
+            "target": "lampshade"
+          },
+          {
+            "source": "lampbulb",
+            "name": "can_screw_to",
+            "target": "lampbase"
+          },
+          {
+            "source": "lampshade",
+            "name": "can_place_to",
+            "target": "lampbulb"
+          }
+        ],
+        "relations": [
+          {
+            "source": "left_hand",
+            "name": "hold",
+            "target": "parallelgripper"
+          }
+        ]
+      }
+    },
+    "goal_predicates": [
+      "is_screwed_to(lampbulb, lampbase)"
+    ],
+    "pipeline": "lamp_auto_pipeline",
+    "scenario": "lamp_auto_pipeline",
+    "domain": "kios_assembly",
+    "tick_records_count": 1,
+    "structure_map_node_count": 13,
+    "llm_enabled": false,
+    "root_node_name": "selector: screw(lampbulb, lampbase, clampgripper, left_hand)",
+    "root_source": "EXPLICIT_ROOT",
+    "hp_dag_passed": true,
+    "find_root_cause_reachable": false,
+    "runtime_outcome": "FAILURE",
+    "btrace_outcome": "FAILURE",
+    "outcome_alignment": true,
+    "outcome_policy": "ROOT_STATUS",
+    "outcome_source": "root_status",
+    "hp_mission_outcome": "FAILURE",
+    "explainer_mission_outcome": "FAILURE",
+    "semantic_capabilities": {
+      "level": "WORLD_MODEL_AWARE",
+      "state_snapshots": true,
+      "behavior_contracts": true,
+      "tree_contracts": true,
+      "domain_catalogue": true,
+      "effect_commit_semantics": true,
+      "effect_commit_events": false,
+      "world_model": true,
+      "counterfactual_executor": false,
+      "consumed_by_hp": false
+    },
+    "candidate_discovery_mode": "CATALOGUE_ONLY",
+    "registry_discovery_enabled": false,
+    "contract_coverage": {
+      "behavior_count": 13,
+      "with_contract": 7,
+      "without_contract": 6,
+      "requires_count": 12,
+      "provides_count": 7,
+      "reads_count": 12,
+      "writes_count": 7,
+      "by_source": {
+        "DECLARED_DOMAIN_MODEL": 7
+      }
+    },
+    "causal_gap_analysis_available": true,
+    "causal_gap_metrics": {
+      "gap_count": 4,
+      "gap_count_by_type": {
+        "UNSATISFIED_REQUIREMENT": 1,
+        "UNESTABLISHED_REQUIRED_STATE": 1,
+        "PRODUCER_NOT_EXECUTED": 2
+      },
+      "requirements_checked": 1,
+      "requirements_satisfied": 0,
+      "requirements_unsatisfied": 1,
+      "requirements_unknown": 0,
+      "effects_checked": 0,
+      "effects_satisfied": 0,
+      "effects_missing": 0,
+      "effects_unknown": 0,
+      "producer_not_executed_count": 2,
+      "unestablished_state_count": 1,
+      "domain_behaviors_known": 11,
+      "tree_behaviors": 13,
+      "executed_behaviors": 1,
+      "off_tree_producer_candidates": 4,
+      "grounded_producer_candidates": 1,
+      "ambiguous_producer_candidates": 0,
+      "effect_commit_known": 3,
+      "effect_commit_unknown": 4,
+      "confirmed_effect_checks": 0,
+      "insufficient_effect_checks": 0
+    },
+    "requirement_graph_available": true,
+    "requirement_graph_metrics": {
+      "graph_count": 1,
+      "node_count": 36,
+      "edge_count": 46,
+      "requirement_nodes": 7,
+      "behavior_nodes": 12,
+      "satisfied_leaf_count": 3,
+      "unknown_leaf_count": 0,
+      "environmental_leaf_count": 0,
+      "dead_end_count": 3,
+      "cycle_count": 0,
+      "truncated_count": 0,
+      "max_depth": 5,
+      "average_branching": 2.2857142857142856,
+      "fully_grounded_behavior_nodes": 3,
+      "partial_grounded_behavior_nodes": 9,
+      "ambiguous_groundings": 0,
+      "unresolved_parameter_nodes": 11,
+      "no_requirement_gap": false
+    },
+    "semantic_hypotheses_available": true,
+    "semantic_hypothesis_metrics": {
+      "hypothesis_count": 7,
+      "hypothesis_count_by_type": {
+        "STATE_REQUIREMENT_FAILURE": 1,
+        "REACHABILITY_CANDIDATE": 2,
+        "MISSING_BEHAVIOR_CANDIDATE": 4
+      },
+      "strong_model_supported": 1,
+      "model_supported": 2,
+      "ambiguous": 4,
+      "insufficient": 0,
+      "direct_feasible_missing_candidates": 0,
+      "multi_step_missing_candidates": 1,
+      "parameter_mismatch_count": 0,
+      "effect_failure_count": 0,
+      "execution_failure_count": 0,
+      "reachability_count": 2,
+      "ordering_count": 0,
+      "environmental_count": 0,
+      "substitution_count": 0,
+      "unexpected_structure_count": 0
+    },
+    "semantic_counterfactuals_available": true,
+    "semantic_counterfactual_metrics": {
+      "hypotheses_evaluated": 7,
+      "hypotheses_supported": 2,
+      "hypotheses_prevent_failure": 0,
+      "hypotheses_do_not_prevent_failure": 0,
+      "hypotheses_inconclusive": 7,
+      "hypotheses_unsupported": 0,
+      "by_hypothesis_type": {
+        "STATE_REQUIREMENT_FAILURE": 1,
+        "REACHABILITY_CANDIDATE": 2,
+        "MISSING_BEHAVIOR_CANDIDATE": 4
+      },
+      "by_validation": {
+        "INCONCLUSIVE": 7
+      },
+      "direct_repairs": 0,
+      "contract_simulations": 1,
+      "multi_step_simulations": 0,
+      "unknown_downstream_count": 2,
+      "state_variables_changed": 3,
+      "behaviors_symbolically_executed": 1
+    },
+    "semantic_actual_causes_available": true,
+    "semantic_actual_cause_metrics": {
+      "semantic_hypotheses_total": 7,
+      "semantic_hypotheses_eligible": 7,
+      "semantic_actual_causes": 1,
+      "semantic_not_causes": 0,
+      "semantic_inconclusive": 6,
+      "ac1_failures": 0,
+      "ac2_failures": 6,
+      "ac3_failures": 0,
+      "singleton_causes": 1,
+      "conjunctive_causes": 0,
+      "multiple_minimal_cause_sets": 0,
+      "average_contingency_size": 0.0,
+      "max_contingency_size_observed": 0,
+      "search_truncations": 0,
+      "causes_by_hypothesis_type": {
+        "STATE_REQUIREMENT_FAILURE": 1
+      },
+      "causes_by_evidence_method": {
+        "MULTI_STEP_SIMULATION": 1
+      },
+      "hp_definition": "BTRACE_SEMANTIC_HP_2015_ADAPTED",
+      "phase16_replay_resolved_actual_causes": 0,
+      "phase16_escalation": {
+        "escalation_candidates": 6,
+        "escalation_eligible": 4,
+        "escalation_attempted": 4,
+        "resolved_success": 0,
+        "resolved_failure": 1,
+        "replay_inconclusive": 3,
+        "not_eligible": 2
+      }
+    },
+    "causal_evidence_ledger_available": true,
+    "causal_evidence_ledger_metrics": {
+      "legacy_actual_causes": 0,
+      "semantic_actual_causes": 1,
+      "admissible_causes": 1,
+      "explanandum_excluded": 0,
+      "unknown_admissibility": 1,
+      "upstream_causes": 1,
+      "intermediate_causes": 0,
+      "proximate_causes": 0,
+      "environmental_causes": 0,
+      "representational_equivalences": 0,
+      "agreements": 0,
+      "conflicts": 0,
+      "legacy_only": 0,
+      "semantic_only": 1,
+      "structural_evidence_causes": 0,
+      "symbolic_evidence_causes": 0,
+      "contract_simulation_causes": 0,
+      "multi_step_simulation_causes": 1,
+      "needs_replay_validation": 1
+    },
+    "executable_replay_available": true,
+    "executable_replay_metrics": {
+      "replay_candidates": 1,
+      "replay_supported": 1,
+      "replay_confirmed": 1,
+      "replay_contradicted": 0,
+      "replay_inconclusive": 0,
+      "replay_unsupported": 0,
+      "replay_execution_errors": 0,
+      "by_cause_type": {
+        "STATE_REQUIREMENT_FAILURE": {
+          "candidates": 1,
+          "confirmed": 1,
+          "contradicted": 0,
+          "inconclusive": 0,
+          "unsupported": 0
+        }
+      },
+      "initial_state_verified": 1,
+      "initial_state_partial": 0,
+      "initial_state_unverified": 0,
+      "symbolic_vs_replay_agreement": 1,
+      "symbolic_vs_replay_conflict": 0,
+      "structural_control_agreement": 0,
+      "structural_control_conflict": 0
+    },
+    "final_causal_diagnosis_available": true,
+    "primary_root_cause_v2": "semantic:H1:STATE_REQUIREMENT_FAILURE",
+    "primary_root_cause_v2_display": "State(hold(left_hand, defaultgripper))=FALSE",
+    "domain_catalogue_available": true,
+    "domain_catalogue_size": 11,
+    "structure_map_event_coverage": {
+      "matched_node_events": 1,
+      "total_node_events": 1,
+      "ratio": 1.0,
+      "unique_missing_names": 0
+    }
+  },
+  "explanation": {
+    "mission_outcome": "FAILURE",
+    "root_cause": null,
+    "causal_chain": [],
+    "node_summaries": [
+      {
+        "node_name": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "precondition: hold(left_hand, clampgripper)",
+        "node_type": "Condition",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "precondition: hold(left_hand, defaultgripper)",
+        "node_type": "Condition",
+        "success_count": 0,
+        "failure_count": 1,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": 0,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "precondition: is_empty(clampgripper)",
+        "node_type": "Condition",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "precondition: is_empty(defaultgripper)",
+        "node_type": "Condition",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+        "node_type": "Selector",
+        "success_count": 0,
+        "failure_count": 1,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": 0,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "selector: pick_up(left_hand, clampgripper, lampbulb)",
+        "node_type": "Selector",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "selector: screw(lampbulb, lampbase, clampgripper, left_hand)",
+        "node_type": "Selector",
+        "success_count": 0,
+        "failure_count": 1,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": 0,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+        "node_type": "Sequence",
+        "success_count": 0,
+        "failure_count": 1,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": 0,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "sequence: pick_up(left_hand, clampgripper, lampbulb)",
+        "node_type": "Sequence",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+        "node_type": "Sequence",
+        "success_count": 0,
+        "failure_count": 1,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": 0,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      }
+    ],
+    "timeline": [
+      {
+        "tick": 0,
+        "failures": [
+          "precondition: hold(left_hand, defaultgripper)"
+        ],
+        "summary": "Tick 0: failed nodes ['precondition: hold(left_hand, defaultgripper)'].",
+        "significance": "first_failure"
+      }
+    ],
+    "temporal_context": {
+      "recurring_patterns": [],
+      "phase_transition": [],
+      "failure_classification": "one_time"
+    },
+    "blackboard_narrative": []
+  },
+  "pipeline_context": {
+    "mission_summary": {
+      "mission_outcome": "FAILURE",
+      "root_cause": null,
+      "causal_chain": [],
+      "node_summaries": [
+        {
+          "node_name": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 0,
+          "first_failure_tick": null,
+          "status_at_end": null,
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "action: pick_up(left_hand, clampgripper, lampbulb)",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 0,
+          "first_failure_tick": null,
+          "status_at_end": null,
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 0,
+          "first_failure_tick": null,
+          "status_at_end": null,
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "precondition: hold(left_hand, clampgripper)",
+          "node_type": "Condition",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 0,
+          "first_failure_tick": null,
+          "status_at_end": null,
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "precondition: hold(left_hand, defaultgripper)",
+          "node_type": "Condition",
+          "success_count": 0,
+          "failure_count": 1,
+          "running_count": 0,
+          "total_ticks_active": 1,
+          "first_failure_tick": 0,
+          "status_at_end": "FAILURE",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "precondition: is_empty(clampgripper)",
+          "node_type": "Condition",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 0,
+          "first_failure_tick": null,
+          "status_at_end": null,
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "precondition: is_empty(defaultgripper)",
+          "node_type": "Condition",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 0,
+          "first_failure_tick": null,
+          "status_at_end": null,
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+          "node_type": "Selector",
+          "success_count": 0,
+          "failure_count": 1,
+          "running_count": 0,
+          "total_ticks_active": 1,
+          "first_failure_tick": 0,
+          "status_at_end": "FAILURE",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "selector: pick_up(left_hand, clampgripper, lampbulb)",
+          "node_type": "Selector",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 0,
+          "first_failure_tick": null,
+          "status_at_end": null,
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "selector: screw(lampbulb, lampbase, clampgripper, left_hand)",
+          "node_type": "Selector",
+          "success_count": 0,
+          "failure_count": 1,
+          "running_count": 0,
+          "total_ticks_active": 1,
+          "first_failure_tick": 0,
+          "status_at_end": "FAILURE",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+          "node_type": "Sequence",
+          "success_count": 0,
+          "failure_count": 1,
+          "running_count": 0,
+          "total_ticks_active": 1,
+          "first_failure_tick": 0,
+          "status_at_end": "FAILURE",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "sequence: pick_up(left_hand, clampgripper, lampbulb)",
+          "node_type": "Sequence",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 0,
+          "first_failure_tick": null,
+          "status_at_end": null,
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+          "node_type": "Sequence",
+          "success_count": 0,
+          "failure_count": 1,
+          "running_count": 0,
+          "total_ticks_active": 1,
+          "first_failure_tick": 0,
+          "status_at_end": "FAILURE",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        }
+      ],
+      "timeline": [
+        {
+          "tick": 0,
+          "failures": [
+            "precondition: hold(left_hand, defaultgripper)"
+          ],
+          "summary": "Tick 0: failed nodes ['precondition: hold(left_hand, defaultgripper)'].",
+          "significance": "first_failure"
+        }
+      ],
+      "temporal_context": {
+        "recurring_patterns": [],
+        "phase_transition": [],
+        "failure_classification": "one_time"
+      },
+      "blackboard_narrative": []
+    },
+    "tick_summary": {
+      "tick_count": 1,
+      "first_failure_tick": 0
+    },
+    "temporal_patterns": [],
+    "changepoints": [],
+    "causal_graph_edges": [
+      {
+        "source": "precondition: hold(left_hand, defaultgripper)",
+        "target": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 1,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "precondition: hold(left_hand, defaultgripper)",
+        "target": "precondition: is_empty(defaultgripper)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 1,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "precondition: is_empty(defaultgripper)",
+        "target": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 0,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      }
+    ],
+    "causality_verdicts": [
+      {
+        "node_name": "precondition: hold(left_hand, defaultgripper)",
+        "tick": 0,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": true,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null,
+        "counterfactual_method": "STRUCTURAL",
+        "counterfactual_root_status": "UNKNOWN",
+        "counterfactual_outcome": "UNKNOWN",
+        "intervention_taxonomy": "COUNTERFACTUAL_UNKNOWN",
+        "observed_status": "FAILURE",
+        "intervened_status": "SUCCESS",
+        "unknown_node_count": 6,
+        "newly_reachable_count": 2
+      },
+      {
+        "node_name": "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+        "tick": 0,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null,
+        "counterfactual_method": "STRUCTURAL",
+        "counterfactual_root_status": null,
+        "counterfactual_outcome": null,
+        "intervention_taxonomy": null,
+        "observed_status": "FAILURE",
+        "intervened_status": null,
+        "unknown_node_count": null,
+        "newly_reachable_count": null
+      },
+      {
+        "node_name": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "tick": 1,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null,
+        "counterfactual_method": "STRUCTURAL",
+        "counterfactual_root_status": null,
+        "counterfactual_outcome": null,
+        "intervention_taxonomy": null,
+        "observed_status": null,
+        "intervened_status": null,
+        "unknown_node_count": null,
+        "newly_reachable_count": null
+      },
+      {
+        "node_name": "precondition: is_empty(defaultgripper)",
+        "tick": 1,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null,
+        "counterfactual_method": "STRUCTURAL",
+        "counterfactual_root_status": null,
+        "counterfactual_outcome": null,
+        "intervention_taxonomy": null,
+        "observed_status": null,
+        "intervened_status": null,
+        "unknown_node_count": null,
+        "newly_reachable_count": null
+      }
+    ],
+    "chain_ordering": {
+      "topological_order": [],
+      "propagation_depth": {},
+      "downstream_chain": {}
+    }
+  },
+  "llm_report": null
+}

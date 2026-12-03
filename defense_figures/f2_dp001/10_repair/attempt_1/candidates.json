@@ -1,0 +1,34 @@
+[
+  {
+    "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+    "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+    "kind": "INSERT_BEHAVIOR",
+    "node_id": null,
+    "repairability": "DIRECTLY_REPAIRABLE",
+    "subject": "change_tool"
+  },
+  {
+    "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+    "hypothesis_type": "REACHABILITY_CANDIDATE",
+    "kind": "REACHABILITY_REPAIR",
+    "node_id": null,
+    "repairability": "REPAIR_HINT_ONLY",
+    "subject": "pick_up"
+  },
+  {
+    "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+    "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+    "kind": "INSERT_BEHAVIOR",
+    "node_id": null,
+    "repairability": "DIRECTLY_REPAIRABLE",
+    "subject": "change_tool"
+  },
+  {
+    "hypothesis_id": "H7:STATE_REQUIREMENT_FAILURE",
+    "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+    "kind": "STATE_INITIALIZATION_REPAIR",
+    "node_id": null,
+    "repairability": "REPAIR_HINT_ONLY",
+    "subject": "hold(left_hand, clampgripper)"
+  }
+]

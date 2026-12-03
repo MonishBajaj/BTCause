@@ -1,0 +1,11 @@
+{
+  "hidden_ground_truth_root": "MapFusion",
+  "step5_reported_root": "MapFusion",
+  "step5_matches_hidden_ground_truth": true,
+  "extended_hp_root_candidates": [
+    "MapFusion"
+  ],
+  "extended_hp_contains_hidden_ground_truth": true,
+  "mission_outcome": "FAILURE",
+  "notes": "Step5 root is top HP candidate. Extended HP roots are read from CausalityResult.root_cause_result when DAG recursion is enabled."
+}

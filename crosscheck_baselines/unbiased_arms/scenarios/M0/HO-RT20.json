@@ -1,0 +1,62 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+      "metadata": {
+        "subject": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "subject_required": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+      }
+    },
+    "primary_root_cause_v2": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+    "primary_root_cause_v2_display": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "equal",
+    "mapping": "norm(reported)='screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)' vs norm(planted)='screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)'",
+    "named_a_cause": true,
+    "planted": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+    "reported": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "equal"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+    "metadata": {
+      "subject": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+      "subject_required": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+    },
+    "node_id": "bt:/1/2",
+    "node_name": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+  },
+  "primary_root_cause_v2": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+  "primary_root_cause_v2_display": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+  "scenario_id": "HO-RT20",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "running stall subject",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "running stall subject",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 1e-06,
+    "execution_s": 0.0042,
+    "n_llm_calls": 0,
+    "total_s": 0.004201
+  }
+}

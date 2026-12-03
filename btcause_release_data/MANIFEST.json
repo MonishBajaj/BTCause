@@ -1,0 +1,10 @@
+{
+  "note": "No large archive is required to reproduce the HO-120 numbers.",
+  "files": [
+    {
+      "path": "README.md",
+      "size": 916,
+      "sha256": "dbfc57afd1432579dae304fc6c726d71587bcc670debae75dc850d3ff8d96d68"
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "behavior_tree": {
+    "children": [
+      {
+        "name": "target: is_inserted_to(shaft3, gearbase_hole3)",
+        "summary": "the target is to make the shaft3 be inserted into the gearbase_hole3"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "name": "target: hold(left_hand, defaultgripper)",
+                "summary": "the target is to make left_hand hold defaultgripper"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: hold(left_hand, inwardgripper)",
+                    "summary": "a precondition is left_hand is holding inwardgripper"
+                  },
+                  {
+                    "name": "precondition: is_empty(inwardgripper)",
+                    "summary": "a precondition is inwardgripper is empty"
+                  },
+                  {
+                    "name": "action: change_tool(left_hand, inwardgripper, defaultgripper)",
+                    "summary": "the action to change tool in left_hand from inwardgripper to defaultgripper"
+                  }
+                ],
+                "name": "sequence: change_tool(left_hand, inwardgripper, defaultgripper)",
+                "summary": "sequence to change tool in left_hand from inwardgripper to defaultgripper"
+              }
+            ],
+            "name": "selector: change_tool(left_hand, inwardgripper, defaultgripper)",
+            "summary": "selector to change tool in left_hand from inwardgripper to defaultgripper"
+          },
+          {
+            "children": [
+              {
+                "name": "target: hold(defaultgripper, shaft3)",
+                "summary": "the target is to make the defaultgripper hold the shaft3"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "name": "precondition: hold(defaultgripper, shaft3)",
+                        "summary": "false until pick"
+                      }
+                    ],
+                    "name": "inverter: not_yet_shaft3",
+                    "summary": "not-yet-holding guard"
+                  },
+                  {
+                    "name": "precondition: is_empty(defaultgripper)",
+                    "summary": "a precondition is the defaultgripper is empty"
+                  },
+                  {
+                    "name": "precondition: hold(left_hand, defaultgripper)",
+                    "summary": "a precondition is the left_hand is holding defaultgripper"
+                  },
+                  {
+                    "name": "action: pick_up(left_hand, defaultgripper, shaft3)",
+                    "summary": "the action to pick up the shaft3 with the defaultgripper in the left_hand"
+                  }
+                ],
+                "name": "sequence: pick_up(left_hand, defaultgripper, shaft3)",
+                "summary": "sequence to pick up the shaft3 with the defaultgripper in the left_hand"
+              }
+            ],
+            "name": "selector: pick_up(left_hand, defaultgripper, shaft3)",
+            "summary": "selector to pick up the shaft3 with the defaultgripper in the left_hand"
+          },
+          {
+            "name": "action: insert(left_hand, defaultgripper, shaft3, gearbase_hole3)",
+            "summary": "the action to insert the shaft3 into the gearbase_hole3 with the defaultgripper in the left_hand"
+          }
+        ],
+        "name": "sequence: insert(left_hand, defaultgripper, shaft3, gearbase_hole3)",
+        "summary": "sequence to insert the shaft3 into the gearbase_hole3 with the defaultgripper in the left_hand"
+      }
+    ],
+    "name": "selector: insert(left_hand, defaultgripper, shaft3, gearbase_hole3)",
+    "summary": "selector to insert the shaft3 into the gearbase_hole3 with the defaultgripper in the left_hand"
+  },
+  "execution_result": "success",
+  "tick_trace_summary": [
+    {
+      "events": [],
+      "tick": 0
+    },
+    {
+      "events": [],
+      "tick": 1
+    },
+    {
+      "events": [],
+      "tick": 2
+    },
+    {
+      "events": [],
+      "tick": 3
+    },
+    {
+      "events": [],
+      "tick": 4
+    },
+    {
+      "events": [],
+      "tick": 5
+    },
+    {
+      "events": [],
+      "tick": 6
+    },
+    {
+      "events": [],
+      "tick": 7
+    },
+    {
+      "events": [],
+      "tick": 8
+    },
+    {
+      "events": [],
+      "tick": 9
+    },
+    {
+      "events": [],
+      "tick": 10
+    },
+    {
+      "events": [],
+      "tick": 11
+    },
+    {
+      "events": [],
+      "tick": 12
+    }
+  ],
+  "unsatisfied_requirement_gaps": [
+    {
+      "consumer_behavior": "precondition: hold(defaultgripper, shaft3)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(defaultgripper, shaft3)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 4
+    },
+    {
+      "consumer_behavior": "precondition: hold(defaultgripper, shaft3)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(defaultgripper, shaft3)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 5
+    },
+    {
+      "consumer_behavior": "precondition: hold(defaultgripper, shaft3)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(defaultgripper, shaft3)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 6
+    },
+    {
+      "consumer_behavior": "precondition: hold(defaultgripper, shaft3)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(defaultgripper, shaft3)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 7
+    }
+  ],
+  "world_state_snapshot": {
+    "objects": [
+      {
+        "name": "clampgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "parallelgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "inwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "outwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "defaultgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "gear1",
+        "properties": []
+      },
+      {
+        "name": "gear2",
+        "properties": []
+      },
+      {
+        "name": "gear3",
+        "properties": []
+      },
+      {
+        "name": "shaft1",
+        "properties": []
+      },
+      {
+        "name": "shaft2",
+        "properties": []
+      },
+      {
+        "name": "shaft3",
+        "properties": []
+      },
+      {
+        "name": "gearbase",
+        "properties": []
+      },
+      {
+        "name": "gearbase_hole1",
+        "properties": []
+      },
+      {
+        "name": "gearbase_hole3",
+        "properties": []
+      },
+      {
+        "name": "left_hand",
+        "properties": []
+      }
+    ],
+    "relations": [
+      {
+        "name": "hold",
+        "source": "left_hand",
+        "target": "inwardgripper"
+      }
+    ]
+  }
+}

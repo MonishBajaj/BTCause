@@ -1,0 +1,1816 @@
+{
+  "phase": "4c_lite",
+  "generated_utc": "2026-06-07T20:31:02.962770+00:00",
+  "baseline_subprocess": {
+    "exit_code": 0,
+    "row": {
+      "scenario_name": "vh_symbolic_default",
+      "fault_type": "none",
+      "mission_outcome": "SUCCESS",
+      "tick_count": 12,
+      "unique_node_count": 11,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 0.9166666666666666,
+      "causal_edge_count": 0,
+      "provenance_edge_count": 11,
+      "changepoint_count": 2,
+      "temporal_signal_detected": true,
+      "merit_score": 1.0,
+      "root_cause": null,
+      "expected_root_cause": null,
+      "root_cause_match": null,
+      "explanation_summary": "outcome=SUCCESS; chain_len=0",
+      "run_metadata": {
+        "generated_at_utc": "2026-06-07T20:30:43.060969+00:00",
+        "scenario": "btpg_virtualhome_symbolic",
+        "goal_str": "IsSwitchedOn_tv & IsSwitchedOn_computer & IsIn_cutlets_microwave & IsClose_microwave ",
+        "btml_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/tree.btml",
+        "tick_records_count": 12,
+        "llm_enabled": false,
+        "headless": true,
+        "structure_map_event_coverage": {
+          "matched_node_events": 11,
+          "total_node_events": 12,
+          "ratio": 0.9166666666666666,
+          "unique_missing_names": 1
+        }
+      }
+    }
+  },
+  "fault_runs": [
+    {
+      "config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_close_microwave.json",
+      "config_name": "vh_block_close_microwave.json",
+      "exit_code": 0,
+      "run_succeeded": true,
+      "fault_row": {
+        "scenario_name": "vh_block_close_microwave",
+        "fault_type": "block_action",
+        "mission_outcome": "FAILURE",
+        "tick_count": 8,
+        "unique_node_count": 6,
+        "structure_map_node_count": 33,
+        "structure_map_coverage": 1.0,
+        "causal_edge_count": 90,
+        "provenance_edge_count": 6,
+        "changepoint_count": 0,
+        "temporal_signal_detected": false,
+        "merit_score": 0.95,
+        "root_cause": {
+          "node_name": "Close(microwave)",
+          "tick": 7,
+          "responsibility": 1.0,
+          "mechanism": "structural_block",
+          "counterfactual": "When Close(microwave) is set to SUCCESS from tick 7, the mission outcome changes to SUCCESS."
+        },
+        "expected_root_cause": "Close(microwave)",
+        "root_cause_match": true,
+        "explanation_summary": "outcome=FAILURE; chain_len=14",
+        "run_metadata": {
+          "fault_config": {
+            "fault_type": "block_action",
+            "action": "Close(microwave)",
+            "scenario_name": "vh_block_close_microwave"
+          },
+          "fault_application": {
+            "fault_applied": true,
+            "fault_application_tick": 6,
+            "fault_effect": "blocked_action_abort",
+            "fault_message": "Blocked action 'Close(microwave)' at transition 6; state reverted and symbolic run aborted as failure."
+          }
+        },
+        "injected_fault": {
+          "fault_type": "block_action",
+          "action": "Close(microwave)",
+          "scenario_name": "vh_block_close_microwave"
+        },
+        "actual_root_cause": "Close(microwave)",
+        "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_close_microwave.json",
+        "fault_applied": true,
+        "fault_application_tick": 6,
+        "fault_effect": "blocked_action_abort",
+        "fault_message": "Blocked action 'Close(microwave)' at transition 6; state reverted and symbolic run aborted as failure.",
+        "fault_effectiveness_warning": null
+      },
+      "observability_comparison": {
+        "graph_shift_detected": true,
+        "temporal_signal_detected": true,
+        "explanation_changed": true,
+        "signature_changed": true,
+        "detectable_causal_signal": true,
+        "baseline_scenario": "vh_symbolic_default",
+        "experiment_scenario": "vh_block_close_microwave",
+        "delta": {
+          "causal_edge_count": 90,
+          "provenance_edge_count": -5,
+          "tick_count": -4,
+          "changepoint_count": -2
+        }
+      }
+    },
+    {
+      "config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_leftgrab_cutlets.json",
+      "config_name": "vh_block_leftgrab_cutlets.json",
+      "exit_code": 0,
+      "run_succeeded": true,
+      "fault_row": {
+        "scenario_name": "vh_block_leftgrab_cutlets",
+        "fault_type": "block_action",
+        "mission_outcome": "FAILURE",
+        "tick_count": 5,
+        "unique_node_count": 4,
+        "structure_map_node_count": 33,
+        "structure_map_coverage": 1.0,
+        "causal_edge_count": 44,
+        "provenance_edge_count": 0,
+        "changepoint_count": 0,
+        "temporal_signal_detected": false,
+        "merit_score": 0.95,
+        "root_cause": {
+          "node_name": "LeftGrab(cutlets)",
+          "tick": 4,
+          "responsibility": 1.0,
+          "mechanism": "structural_block",
+          "counterfactual": "When LeftGrab(cutlets) is set to SUCCESS from tick 4, the mission outcome changes to SUCCESS."
+        },
+        "expected_root_cause": "LeftGrab(cutlets)",
+        "root_cause_match": true,
+        "explanation_summary": "outcome=FAILURE; chain_len=11",
+        "run_metadata": {
+          "fault_config": {
+            "fault_type": "block_action",
+            "action": "LeftGrab(cutlets)",
+            "scenario_name": "vh_block_leftgrab_cutlets"
+          },
+          "fault_application": {
+            "fault_applied": true,
+            "fault_application_tick": 3,
+            "fault_effect": "blocked_action_abort",
+            "fault_message": "Blocked action 'LeftGrab(cutlets)' at transition 3; state reverted and symbolic run aborted as failure."
+          }
+        },
+        "injected_fault": {
+          "fault_type": "block_action",
+          "action": "LeftGrab(cutlets)",
+          "scenario_name": "vh_block_leftgrab_cutlets"
+        },
+        "actual_root_cause": "LeftGrab(cutlets)",
+        "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_leftgrab_cutlets.json",
+        "fault_applied": true,
+        "fault_application_tick": 3,
+        "fault_effect": "blocked_action_abort",
+        "fault_message": "Blocked action 'LeftGrab(cutlets)' at transition 3; state reverted and symbolic run aborted as failure.",
+        "fault_effectiveness_warning": null
+      },
+      "observability_comparison": {
+        "graph_shift_detected": true,
+        "temporal_signal_detected": true,
+        "explanation_changed": true,
+        "signature_changed": true,
+        "detectable_causal_signal": true,
+        "baseline_scenario": "vh_symbolic_default",
+        "experiment_scenario": "vh_block_leftgrab_cutlets",
+        "delta": {
+          "causal_edge_count": 44,
+          "provenance_edge_count": -11,
+          "tick_count": -7,
+          "changepoint_count": -2
+        }
+      }
+    },
+    {
+      "config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_leftputin_microwave.json",
+      "config_name": "vh_block_leftputin_microwave.json",
+      "exit_code": 0,
+      "run_succeeded": true,
+      "fault_row": {
+        "scenario_name": "vh_block_leftputin_microwave",
+        "fault_type": "block_action",
+        "mission_outcome": "FAILURE",
+        "tick_count": 7,
+        "unique_node_count": 5,
+        "structure_map_node_count": 33,
+        "structure_map_coverage": 1.0,
+        "causal_edge_count": 43,
+        "provenance_edge_count": 3,
+        "changepoint_count": 0,
+        "temporal_signal_detected": false,
+        "merit_score": 0.95,
+        "root_cause": {
+          "node_name": "LeftPutIn(cutlets,microwave)",
+          "tick": 6,
+          "responsibility": 1.0,
+          "mechanism": "structural_block",
+          "counterfactual": "When LeftPutIn(cutlets,microwave) is set to SUCCESS from tick 6, the mission outcome changes to SUCCESS."
+        },
+        "expected_root_cause": "LeftPutIn(cutlets,microwave)",
+        "root_cause_match": true,
+        "explanation_summary": "outcome=FAILURE; chain_len=10",
+        "run_metadata": {
+          "fault_config": {
+            "fault_type": "block_action",
+            "action": "LeftPutIn(cutlets,microwave)",
+            "scenario_name": "vh_block_leftputin_microwave"
+          },
+          "fault_application": {
+            "fault_applied": true,
+            "fault_application_tick": 5,
+            "fault_effect": "blocked_action_abort",
+            "fault_message": "Blocked action 'LeftPutIn(cutlets,microwave)' at transition 5; state reverted and symbolic run aborted as failure."
+          }
+        },
+        "injected_fault": {
+          "fault_type": "block_action",
+          "action": "LeftPutIn(cutlets,microwave)",
+          "scenario_name": "vh_block_leftputin_microwave"
+        },
+        "actual_root_cause": "LeftPutIn(cutlets,microwave)",
+        "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_leftputin_microwave.json",
+        "fault_applied": true,
+        "fault_application_tick": 5,
+        "fault_effect": "blocked_action_abort",
+        "fault_message": "Blocked action 'LeftPutIn(cutlets,microwave)' at transition 5; state reverted and symbolic run aborted as failure.",
+        "fault_effectiveness_warning": null
+      },
+      "observability_comparison": {
+        "graph_shift_detected": true,
+        "temporal_signal_detected": true,
+        "explanation_changed": true,
+        "signature_changed": true,
+        "detectable_causal_signal": true,
+        "baseline_scenario": "vh_symbolic_default",
+        "experiment_scenario": "vh_block_leftputin_microwave",
+        "delta": {
+          "causal_edge_count": 43,
+          "provenance_edge_count": -8,
+          "tick_count": -5,
+          "changepoint_count": -2
+        }
+      }
+    },
+    {
+      "config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_open_fridge_noop.json",
+      "config_name": "vh_block_open_fridge_noop.json",
+      "exit_code": 0,
+      "run_succeeded": true,
+      "fault_row": {
+        "scenario_name": "vh_block_open_fridge_noop",
+        "fault_type": "block_action",
+        "mission_outcome": "SUCCESS",
+        "tick_count": 12,
+        "unique_node_count": 11,
+        "structure_map_node_count": 33,
+        "structure_map_coverage": 0.9166666666666666,
+        "causal_edge_count": 0,
+        "provenance_edge_count": 11,
+        "changepoint_count": 2,
+        "temporal_signal_detected": true,
+        "merit_score": 1.0,
+        "root_cause": null,
+        "expected_root_cause": null,
+        "root_cause_match": null,
+        "explanation_summary": "outcome=SUCCESS; chain_len=0",
+        "run_metadata": {
+          "fault_config": {
+            "fault_type": "block_action",
+            "action": "Open(fridge)",
+            "scenario_name": "vh_block_open_fridge_noop"
+          },
+          "fault_application": {
+            "fault_applied": false,
+            "fault_application_tick": null,
+            "fault_effect": "no_op_action_not_seen",
+            "fault_message": "Configured action 'Open(fridge)' never matched a transition object during symbolic execution."
+          }
+        },
+        "injected_fault": {
+          "fault_type": "block_action",
+          "action": "Open(fridge)",
+          "scenario_name": "vh_block_open_fridge_noop"
+        },
+        "actual_root_cause": null,
+        "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_open_fridge_noop.json",
+        "fault_applied": false,
+        "fault_application_tick": null,
+        "fault_effect": "no_op_action_not_seen",
+        "fault_message": "Configured action 'Open(fridge)' never matched a transition object during symbolic execution.",
+        "fault_effectiveness_warning": "Fault was configured but did not affect execution."
+      },
+      "observability_comparison": {
+        "graph_shift_detected": false,
+        "temporal_signal_detected": false,
+        "explanation_changed": false,
+        "signature_changed": false,
+        "detectable_causal_signal": false,
+        "baseline_scenario": "vh_symbolic_default",
+        "experiment_scenario": "vh_block_open_fridge_noop",
+        "delta": {
+          "causal_edge_count": 0,
+          "provenance_edge_count": 0,
+          "tick_count": 0,
+          "changepoint_count": 0
+        },
+        "fault_effectiveness_warning": "Fault was configured but did not affect execution."
+      }
+    },
+    {
+      "config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_open_microwave.json",
+      "config_name": "vh_block_open_microwave.json",
+      "exit_code": 0,
+      "run_succeeded": true,
+      "fault_row": {
+        "scenario_name": "vh_block_open_microwave",
+        "fault_type": "block_action",
+        "mission_outcome": "FAILURE",
+        "tick_count": 3,
+        "unique_node_count": 2,
+        "structure_map_node_count": 33,
+        "structure_map_coverage": 1.0,
+        "causal_edge_count": 66,
+        "provenance_edge_count": 0,
+        "changepoint_count": 0,
+        "temporal_signal_detected": false,
+        "merit_score": 0.95,
+        "root_cause": {
+          "node_name": "Open(microwave)",
+          "tick": 2,
+          "responsibility": 1.0,
+          "mechanism": "structural_block",
+          "counterfactual": "When Open(microwave) is set to SUCCESS from tick 2, the mission outcome changes to SUCCESS."
+        },
+        "expected_root_cause": "Open(microwave)",
+        "root_cause_match": true,
+        "explanation_summary": "outcome=FAILURE; chain_len=13",
+        "run_metadata": {
+          "fault_config": {
+            "fault_type": "block_action",
+            "action": "Open(microwave)",
+            "scenario_name": "vh_block_open_microwave"
+          },
+          "fault_application": {
+            "fault_applied": true,
+            "fault_application_tick": 1,
+            "fault_effect": "blocked_action_abort",
+            "fault_message": "Blocked action 'Open(microwave)' at transition 1; state reverted and symbolic run aborted as failure."
+          }
+        },
+        "injected_fault": {
+          "fault_type": "block_action",
+          "action": "Open(microwave)",
+          "scenario_name": "vh_block_open_microwave"
+        },
+        "actual_root_cause": "Open(microwave)",
+        "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_open_microwave.json",
+        "fault_applied": true,
+        "fault_application_tick": 1,
+        "fault_effect": "blocked_action_abort",
+        "fault_message": "Blocked action 'Open(microwave)' at transition 1; state reverted and symbolic run aborted as failure.",
+        "fault_effectiveness_warning": null
+      },
+      "observability_comparison": {
+        "graph_shift_detected": true,
+        "temporal_signal_detected": true,
+        "explanation_changed": true,
+        "signature_changed": true,
+        "detectable_causal_signal": true,
+        "baseline_scenario": "vh_symbolic_default",
+        "experiment_scenario": "vh_block_open_microwave",
+        "delta": {
+          "causal_edge_count": 66,
+          "provenance_edge_count": -11,
+          "tick_count": -9,
+          "changepoint_count": -2
+        }
+      }
+    },
+    {
+      "config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_switchon_tv.json",
+      "config_name": "vh_block_switchon_tv.json",
+      "exit_code": 0,
+      "run_succeeded": true,
+      "fault_row": {
+        "scenario_name": "vh_block_switchon_tv",
+        "fault_type": "block_action",
+        "mission_outcome": "FAILURE",
+        "tick_count": 10,
+        "unique_node_count": 8,
+        "structure_map_node_count": 33,
+        "structure_map_coverage": 1.0,
+        "causal_edge_count": 54,
+        "provenance_edge_count": 7,
+        "changepoint_count": 0,
+        "temporal_signal_detected": false,
+        "merit_score": 0.95,
+        "root_cause": {
+          "node_name": "SwitchOn(tv)",
+          "tick": 9,
+          "responsibility": 1.0,
+          "mechanism": "structural_block",
+          "counterfactual": "When SwitchOn(tv) is set to SUCCESS from tick 9, the mission outcome changes to SUCCESS."
+        },
+        "expected_root_cause": "SwitchOn(tv)",
+        "root_cause_match": true,
+        "explanation_summary": "outcome=FAILURE; chain_len=12",
+        "run_metadata": {
+          "fault_config": {
+            "fault_type": "block_action",
+            "action": "SwitchOn(tv)",
+            "scenario_name": "vh_block_switchon_tv"
+          },
+          "fault_application": {
+            "fault_applied": true,
+            "fault_application_tick": 8,
+            "fault_effect": "blocked_action_abort",
+            "fault_message": "Blocked action 'SwitchOn(tv)' at transition 8; state reverted and symbolic run aborted as failure."
+          }
+        },
+        "injected_fault": {
+          "fault_type": "block_action",
+          "action": "SwitchOn(tv)",
+          "scenario_name": "vh_block_switchon_tv"
+        },
+        "actual_root_cause": "SwitchOn(tv)",
+        "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_switchon_tv.json",
+        "fault_applied": true,
+        "fault_application_tick": 8,
+        "fault_effect": "blocked_action_abort",
+        "fault_message": "Blocked action 'SwitchOn(tv)' at transition 8; state reverted and symbolic run aborted as failure.",
+        "fault_effectiveness_warning": null
+      },
+      "observability_comparison": {
+        "graph_shift_detected": true,
+        "temporal_signal_detected": true,
+        "explanation_changed": true,
+        "signature_changed": true,
+        "detectable_causal_signal": true,
+        "baseline_scenario": "vh_symbolic_default",
+        "experiment_scenario": "vh_block_switchon_tv",
+        "delta": {
+          "causal_edge_count": 54,
+          "provenance_edge_count": -4,
+          "tick_count": -2,
+          "changepoint_count": -2
+        }
+      }
+    },
+    {
+      "config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_walk_microwave.json",
+      "config_name": "vh_block_walk_microwave.json",
+      "exit_code": 0,
+      "run_succeeded": true,
+      "fault_row": {
+        "scenario_name": "vh_block_walk_microwave",
+        "fault_type": "block_action",
+        "mission_outcome": "FAILURE",
+        "tick_count": 2,
+        "unique_node_count": 1,
+        "structure_map_node_count": 33,
+        "structure_map_coverage": 1.0,
+        "causal_edge_count": 85,
+        "provenance_edge_count": 0,
+        "changepoint_count": 0,
+        "temporal_signal_detected": false,
+        "merit_score": 0.95,
+        "root_cause": {
+          "node_name": "Walk(microwave)",
+          "tick": 1,
+          "responsibility": 1.0,
+          "mechanism": "structural_block",
+          "counterfactual": "When Walk(microwave) is set to SUCCESS from tick 1, the mission outcome changes to SUCCESS."
+        },
+        "expected_root_cause": "Walk(microwave)",
+        "root_cause_match": true,
+        "explanation_summary": "outcome=FAILURE; chain_len=14",
+        "run_metadata": {
+          "fault_config": {
+            "fault_type": "block_action",
+            "action": "Walk(microwave)",
+            "scenario_name": "vh_block_walk_microwave"
+          },
+          "fault_application": {
+            "fault_applied": true,
+            "fault_application_tick": 0,
+            "fault_effect": "blocked_action_abort",
+            "fault_message": "Blocked action 'Walk(microwave)' at transition 0; state reverted and symbolic run aborted as failure."
+          }
+        },
+        "injected_fault": {
+          "fault_type": "block_action",
+          "action": "Walk(microwave)",
+          "scenario_name": "vh_block_walk_microwave"
+        },
+        "actual_root_cause": "Walk(microwave)",
+        "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_walk_microwave.json",
+        "fault_applied": true,
+        "fault_application_tick": 0,
+        "fault_effect": "blocked_action_abort",
+        "fault_message": "Blocked action 'Walk(microwave)' at transition 0; state reverted and symbolic run aborted as failure.",
+        "fault_effectiveness_warning": null
+      },
+      "observability_comparison": {
+        "graph_shift_detected": true,
+        "temporal_signal_detected": true,
+        "explanation_changed": true,
+        "signature_changed": true,
+        "detectable_causal_signal": true,
+        "baseline_scenario": "vh_symbolic_default",
+        "experiment_scenario": "vh_block_walk_microwave",
+        "delta": {
+          "causal_edge_count": 85,
+          "provenance_edge_count": -11,
+          "tick_count": -10,
+          "changepoint_count": -2
+        }
+      }
+    },
+    {
+      "config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isin_cutlets_after_putin.json",
+      "config_name": "vh_remove_isin_cutlets_after_putin.json",
+      "exit_code": 0,
+      "run_succeeded": true,
+      "fault_row": {
+        "scenario_name": "vh_remove_isin_cutlets_after_putin",
+        "fault_type": "block_action",
+        "mission_outcome": "FAILURE",
+        "tick_count": 7,
+        "unique_node_count": 5,
+        "structure_map_node_count": 33,
+        "structure_map_coverage": 1.0,
+        "causal_edge_count": 48,
+        "provenance_edge_count": 3,
+        "changepoint_count": 0,
+        "temporal_signal_detected": false,
+        "merit_score": 0.95,
+        "root_cause": {
+          "node_name": "LeftPutIn(cutlets,microwave)",
+          "tick": 6,
+          "responsibility": 1.0,
+          "mechanism": "structural_block",
+          "counterfactual": "When LeftPutIn(cutlets,microwave) is set to SUCCESS from tick 6, the mission outcome changes to SUCCESS."
+        },
+        "expected_root_cause": "LeftPutIn(cutlets,microwave)",
+        "root_cause_match": true,
+        "explanation_summary": "outcome=FAILURE; chain_len=11",
+        "run_metadata": {
+          "fault_config": {
+            "fault_type": "block_action",
+            "action": "LeftPutIn(cutlets,microwave)",
+            "scenario_name": "vh_remove_isin_cutlets_after_putin"
+          },
+          "fault_application": {
+            "fault_applied": true,
+            "fault_application_tick": 5,
+            "fault_effect": "blocked_action_abort",
+            "fault_message": "Blocked action 'LeftPutIn(cutlets,microwave)' at transition 5; state reverted and symbolic run aborted as failure."
+          }
+        },
+        "injected_fault": {
+          "fault_type": "block_action",
+          "action": "LeftPutIn(cutlets,microwave)",
+          "scenario_name": "vh_remove_isin_cutlets_after_putin"
+        },
+        "actual_root_cause": "LeftPutIn(cutlets,microwave)",
+        "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isin_cutlets_after_putin.json",
+        "fault_applied": true,
+        "fault_application_tick": 5,
+        "fault_effect": "blocked_action_abort",
+        "fault_message": "Blocked action 'LeftPutIn(cutlets,microwave)' at transition 5; state reverted and symbolic run aborted as failure.",
+        "fault_effectiveness_warning": null
+      },
+      "observability_comparison": {
+        "graph_shift_detected": true,
+        "temporal_signal_detected": true,
+        "explanation_changed": true,
+        "signature_changed": true,
+        "detectable_causal_signal": true,
+        "baseline_scenario": "vh_symbolic_default",
+        "experiment_scenario": "vh_remove_isin_cutlets_after_putin",
+        "delta": {
+          "causal_edge_count": 48,
+          "provenance_edge_count": -8,
+          "tick_count": -5,
+          "changepoint_count": -2
+        }
+      }
+    },
+    {
+      "config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isleftholding_t4.json",
+      "config_name": "vh_remove_isleftholding_t4.json",
+      "exit_code": 0,
+      "run_succeeded": true,
+      "fault_row": {
+        "scenario_name": "vh_remove_isleftholding_t4",
+        "fault_type": "remove_predicate",
+        "mission_outcome": "FAILURE",
+        "tick_count": 6,
+        "unique_node_count": 5,
+        "structure_map_node_count": 33,
+        "structure_map_coverage": 1.0,
+        "causal_edge_count": 0,
+        "provenance_edge_count": 0,
+        "changepoint_count": 0,
+        "temporal_signal_detected": false,
+        "merit_score": 1.0,
+        "root_cause": {
+          "node_name": "?fails",
+          "tick": 5,
+          "responsibility": 1.0,
+          "mechanism": "unknown",
+          "counterfactual": "When ?fails is set to SUCCESS from tick 5, the mission outcome changes to SUCCESS."
+        },
+        "expected_root_cause": "LeftGrab(cutlets)",
+        "root_cause_match": false,
+        "explanation_summary": "outcome=FAILURE; chain_len=0",
+        "run_metadata": {
+          "fault_config": {
+            "fault_type": "remove_predicate",
+            "tick": 4,
+            "predicate": "IsLeftHolding(self,cutlets)",
+            "scenario_name": "vh_remove_isleftholding_t4"
+          },
+          "fault_application": {
+            "fault_applied": true,
+            "fault_application_tick": 4,
+            "fault_effect": "remove_predicate_applied",
+            "fault_message": "Removed predicate 'IsLeftHolding(self,cutlets)' at transition 4."
+          }
+        },
+        "injected_fault": {
+          "fault_type": "remove_predicate",
+          "tick": 4,
+          "predicate": "IsLeftHolding(self,cutlets)",
+          "scenario_name": "vh_remove_isleftholding_t4"
+        },
+        "actual_root_cause": "?fails",
+        "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isleftholding_t4.json",
+        "fault_applied": true,
+        "fault_application_tick": 4,
+        "fault_effect": "remove_predicate_applied",
+        "fault_message": "Removed predicate 'IsLeftHolding(self,cutlets)' at transition 4.",
+        "fault_effectiveness_warning": null
+      },
+      "observability_comparison": {
+        "graph_shift_detected": true,
+        "temporal_signal_detected": true,
+        "explanation_changed": true,
+        "signature_changed": true,
+        "detectable_causal_signal": true,
+        "baseline_scenario": "vh_symbolic_default",
+        "experiment_scenario": "vh_remove_isleftholding_t4",
+        "delta": {
+          "causal_edge_count": 0,
+          "provenance_edge_count": -11,
+          "tick_count": -6,
+          "changepoint_count": -2
+        }
+      }
+    },
+    {
+      "config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isnear_cutlets_t2.json",
+      "config_name": "vh_remove_isnear_cutlets_t2.json",
+      "exit_code": 0,
+      "run_succeeded": true,
+      "fault_row": {
+        "scenario_name": "vh_remove_isnear_cutlets_t2",
+        "fault_type": "block_action",
+        "mission_outcome": "FAILURE",
+        "tick_count": 4,
+        "unique_node_count": 3,
+        "structure_map_node_count": 33,
+        "structure_map_coverage": 1.0,
+        "causal_edge_count": 75,
+        "provenance_edge_count": 0,
+        "changepoint_count": 0,
+        "temporal_signal_detected": false,
+        "merit_score": 0.95,
+        "root_cause": {
+          "node_name": "Walk(cutlets)",
+          "tick": 3,
+          "responsibility": 1.0,
+          "mechanism": "structural_block",
+          "counterfactual": "When Walk(cutlets) is set to SUCCESS from tick 3, the mission outcome changes to SUCCESS."
+        },
+        "expected_root_cause": "Walk(cutlets)",
+        "root_cause_match": true,
+        "explanation_summary": "outcome=FAILURE; chain_len=13",
+        "run_metadata": {
+          "fault_config": {
+            "fault_type": "block_action",
+            "action": "Walk(cutlets)",
+            "scenario_name": "vh_remove_isnear_cutlets_t2"
+          },
+          "fault_application": {
+            "fault_applied": true,
+            "fault_application_tick": 2,
+            "fault_effect": "blocked_action_abort",
+            "fault_message": "Blocked action 'Walk(cutlets)' at transition 2; state reverted and symbolic run aborted as failure."
+          }
+        },
+        "injected_fault": {
+          "fault_type": "block_action",
+          "action": "Walk(cutlets)",
+          "scenario_name": "vh_remove_isnear_cutlets_t2"
+        },
+        "actual_root_cause": "Walk(cutlets)",
+        "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isnear_cutlets_t2.json",
+        "fault_applied": true,
+        "fault_application_tick": 2,
+        "fault_effect": "blocked_action_abort",
+        "fault_message": "Blocked action 'Walk(cutlets)' at transition 2; state reverted and symbolic run aborted as failure.",
+        "fault_effectiveness_warning": null
+      },
+      "observability_comparison": {
+        "graph_shift_detected": true,
+        "temporal_signal_detected": true,
+        "explanation_changed": true,
+        "signature_changed": true,
+        "detectable_causal_signal": true,
+        "baseline_scenario": "vh_symbolic_default",
+        "experiment_scenario": "vh_remove_isnear_cutlets_t2",
+        "delta": {
+          "causal_edge_count": 75,
+          "provenance_edge_count": -11,
+          "tick_count": -8,
+          "changepoint_count": -2
+        }
+      }
+    },
+    {
+      "config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isnear_microwave_t0.json",
+      "config_name": "vh_remove_isnear_microwave_t0.json",
+      "exit_code": 0,
+      "run_succeeded": true,
+      "fault_row": {
+        "scenario_name": "vh_remove_isnear_microwave_t0",
+        "fault_type": "block_action",
+        "mission_outcome": "FAILURE",
+        "tick_count": 2,
+        "unique_node_count": 1,
+        "structure_map_node_count": 33,
+        "structure_map_coverage": 1.0,
+        "causal_edge_count": 46,
+        "provenance_edge_count": 0,
+        "changepoint_count": 0,
+        "temporal_signal_detected": false,
+        "merit_score": 0.95,
+        "root_cause": {
+          "node_name": "Walk(microwave)",
+          "tick": 1,
+          "responsibility": 1.0,
+          "mechanism": "structural_block",
+          "counterfactual": "When Walk(microwave) is set to SUCCESS from tick 1, the mission outcome changes to SUCCESS."
+        },
+        "expected_root_cause": "Walk(microwave)",
+        "root_cause_match": true,
+        "explanation_summary": "outcome=FAILURE; chain_len=10",
+        "run_metadata": {
+          "fault_config": {
+            "fault_type": "block_action",
+            "action": "Walk(microwave)",
+            "scenario_name": "vh_remove_isnear_microwave_t0"
+          },
+          "fault_application": {
+            "fault_applied": true,
+            "fault_application_tick": 0,
+            "fault_effect": "blocked_action_abort",
+            "fault_message": "Blocked action 'Walk(microwave)' at transition 0; state reverted and symbolic run aborted as failure."
+          }
+        },
+        "injected_fault": {
+          "fault_type": "block_action",
+          "action": "Walk(microwave)",
+          "scenario_name": "vh_remove_isnear_microwave_t0"
+        },
+        "actual_root_cause": "Walk(microwave)",
+        "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isnear_microwave_t0.json",
+        "fault_applied": true,
+        "fault_application_tick": 0,
+        "fault_effect": "blocked_action_abort",
+        "fault_message": "Blocked action 'Walk(microwave)' at transition 0; state reverted and symbolic run aborted as failure.",
+        "fault_effectiveness_warning": null
+      },
+      "observability_comparison": {
+        "graph_shift_detected": true,
+        "temporal_signal_detected": true,
+        "explanation_changed": true,
+        "signature_changed": true,
+        "detectable_causal_signal": true,
+        "baseline_scenario": "vh_symbolic_default",
+        "experiment_scenario": "vh_remove_isnear_microwave_t0",
+        "delta": {
+          "causal_edge_count": 46,
+          "provenance_edge_count": -11,
+          "tick_count": -10,
+          "changepoint_count": -2
+        }
+      }
+    },
+    {
+      "config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isopen_fridge_noop.json",
+      "config_name": "vh_remove_isopen_fridge_noop.json",
+      "exit_code": 0,
+      "run_succeeded": true,
+      "fault_row": {
+        "scenario_name": "vh_remove_isopen_fridge_noop",
+        "fault_type": "remove_predicate",
+        "mission_outcome": "SUCCESS",
+        "tick_count": 12,
+        "unique_node_count": 11,
+        "structure_map_node_count": 33,
+        "structure_map_coverage": 0.9166666666666666,
+        "causal_edge_count": 0,
+        "provenance_edge_count": 11,
+        "changepoint_count": 2,
+        "temporal_signal_detected": true,
+        "merit_score": 1.0,
+        "root_cause": null,
+        "expected_root_cause": null,
+        "root_cause_match": null,
+        "explanation_summary": "outcome=SUCCESS; chain_len=0",
+        "run_metadata": {
+          "fault_config": {
+            "fault_type": "remove_predicate",
+            "tick": 3,
+            "predicate": "IsOpen(fridge)",
+            "scenario_name": "vh_remove_isopen_fridge_noop"
+          },
+          "fault_application": {
+            "fault_applied": false,
+            "fault_application_tick": 3,
+            "fault_effect": "no_op_missing_predicate",
+            "fault_message": "Predicate 'IsOpen(fridge)' not present in symbolic state after transition 3; remove_predicate had no effect."
+          }
+        },
+        "injected_fault": {
+          "fault_type": "remove_predicate",
+          "tick": 3,
+          "predicate": "IsOpen(fridge)",
+          "scenario_name": "vh_remove_isopen_fridge_noop"
+        },
+        "actual_root_cause": null,
+        "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isopen_fridge_noop.json",
+        "fault_applied": false,
+        "fault_application_tick": 3,
+        "fault_effect": "no_op_missing_predicate",
+        "fault_message": "Predicate 'IsOpen(fridge)' not present in symbolic state after transition 3; remove_predicate had no effect.",
+        "fault_effectiveness_warning": "Fault was configured but did not affect execution."
+      },
+      "observability_comparison": {
+        "graph_shift_detected": false,
+        "temporal_signal_detected": false,
+        "explanation_changed": false,
+        "signature_changed": false,
+        "detectable_causal_signal": false,
+        "baseline_scenario": "vh_symbolic_default",
+        "experiment_scenario": "vh_remove_isopen_fridge_noop",
+        "delta": {
+          "causal_edge_count": 0,
+          "provenance_edge_count": 0,
+          "tick_count": 0,
+          "changepoint_count": 0
+        },
+        "fault_effectiveness_warning": "Fault was configured but did not affect execution."
+      }
+    },
+    {
+      "config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isopen_microwave_late_tick.json",
+      "config_name": "vh_remove_isopen_microwave_late_tick.json",
+      "exit_code": 0,
+      "run_succeeded": true,
+      "fault_row": {
+        "scenario_name": "vh_remove_isopen_microwave_late_tick",
+        "fault_type": "remove_predicate",
+        "mission_outcome": "SUCCESS",
+        "tick_count": 12,
+        "unique_node_count": 11,
+        "structure_map_node_count": 33,
+        "structure_map_coverage": 0.9166666666666666,
+        "causal_edge_count": 0,
+        "provenance_edge_count": 11,
+        "changepoint_count": 2,
+        "temporal_signal_detected": true,
+        "merit_score": 1.0,
+        "root_cause": null,
+        "expected_root_cause": null,
+        "root_cause_match": null,
+        "explanation_summary": "outcome=SUCCESS; chain_len=0",
+        "run_metadata": {
+          "fault_config": {
+            "fault_type": "remove_predicate",
+            "tick": 99,
+            "predicate": "IsOpen(microwave)",
+            "scenario_name": "vh_remove_isopen_microwave_late_tick"
+          },
+          "fault_application": {
+            "fault_applied": false,
+            "fault_application_tick": null,
+            "fault_effect": "no_op_tick_not_reached",
+            "fault_message": "Transition index 99 was never reached (last transition index: 10)."
+          }
+        },
+        "injected_fault": {
+          "fault_type": "remove_predicate",
+          "tick": 99,
+          "predicate": "IsOpen(microwave)",
+          "scenario_name": "vh_remove_isopen_microwave_late_tick"
+        },
+        "actual_root_cause": null,
+        "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isopen_microwave_late_tick.json",
+        "fault_applied": false,
+        "fault_application_tick": null,
+        "fault_effect": "no_op_tick_not_reached",
+        "fault_message": "Transition index 99 was never reached (last transition index: 10).",
+        "fault_effectiveness_warning": "Fault was configured but did not affect execution."
+      },
+      "observability_comparison": {
+        "graph_shift_detected": false,
+        "temporal_signal_detected": false,
+        "explanation_changed": false,
+        "signature_changed": false,
+        "detectable_causal_signal": false,
+        "baseline_scenario": "vh_symbolic_default",
+        "experiment_scenario": "vh_remove_isopen_microwave_late_tick",
+        "delta": {
+          "causal_edge_count": 0,
+          "provenance_edge_count": 0,
+          "tick_count": 0,
+          "changepoint_count": 0
+        },
+        "fault_effectiveness_warning": "Fault was configured but did not affect execution."
+      }
+    },
+    {
+      "config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isopen_microwave_t3.json",
+      "config_name": "vh_remove_isopen_microwave_t3.json",
+      "exit_code": 0,
+      "run_succeeded": true,
+      "fault_row": {
+        "scenario_name": "vh_remove_isopen_microwave_t3",
+        "fault_type": "remove_predicate",
+        "mission_outcome": "FAILURE",
+        "tick_count": 5,
+        "unique_node_count": 5,
+        "structure_map_node_count": 33,
+        "structure_map_coverage": 1.0,
+        "causal_edge_count": 0,
+        "provenance_edge_count": 0,
+        "changepoint_count": 0,
+        "temporal_signal_detected": false,
+        "merit_score": 1.0,
+        "root_cause": {
+          "node_name": "?fails",
+          "tick": 4,
+          "responsibility": 1.0,
+          "mechanism": "unknown",
+          "counterfactual": "When ?fails is set to SUCCESS from tick 4, the mission outcome changes to SUCCESS."
+        },
+        "expected_root_cause": "Open(microwave)",
+        "root_cause_match": false,
+        "explanation_summary": "outcome=FAILURE; chain_len=0",
+        "run_metadata": {
+          "fault_config": {
+            "fault_type": "remove_predicate",
+            "tick": 3,
+            "predicate": "IsOpen(microwave)",
+            "scenario_name": "vh_remove_isopen_microwave_t3"
+          },
+          "fault_application": {
+            "fault_applied": true,
+            "fault_application_tick": 3,
+            "fault_effect": "remove_predicate_applied",
+            "fault_message": "Removed predicate 'IsOpen(microwave)' at transition 3."
+          }
+        },
+        "injected_fault": {
+          "fault_type": "remove_predicate",
+          "tick": 3,
+          "predicate": "IsOpen(microwave)",
+          "scenario_name": "vh_remove_isopen_microwave_t3"
+        },
+        "actual_root_cause": "?fails",
+        "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isopen_microwave_t3.json",
+        "fault_applied": true,
+        "fault_application_tick": 3,
+        "fault_effect": "remove_predicate_applied",
+        "fault_message": "Removed predicate 'IsOpen(microwave)' at transition 3.",
+        "fault_effectiveness_warning": null
+      },
+      "observability_comparison": {
+        "graph_shift_detected": true,
+        "temporal_signal_detected": true,
+        "explanation_changed": true,
+        "signature_changed": true,
+        "detectable_causal_signal": true,
+        "baseline_scenario": "vh_symbolic_default",
+        "experiment_scenario": "vh_remove_isopen_microwave_t3",
+        "delta": {
+          "causal_edge_count": 0,
+          "provenance_edge_count": -11,
+          "tick_count": -7,
+          "changepoint_count": -2
+        }
+      }
+    }
+  ],
+  "suite_matrix_rows": [
+    {
+      "scenario_name": "vh_symbolic_default",
+      "fault_type": "none",
+      "mission_outcome": "SUCCESS",
+      "tick_count": 12,
+      "unique_node_count": 11,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 0.9166666666666666,
+      "causal_edge_count": 0,
+      "provenance_edge_count": 11,
+      "changepoint_count": 2,
+      "temporal_signal_detected": true,
+      "merit_score": 1.0,
+      "root_cause": null,
+      "expected_root_cause": null,
+      "root_cause_match": null,
+      "explanation_summary": "outcome=SUCCESS; chain_len=0",
+      "run_metadata": {
+        "generated_at_utc": "2026-06-07T20:30:43.060969+00:00",
+        "scenario": "btpg_virtualhome_symbolic",
+        "goal_str": "IsSwitchedOn_tv & IsSwitchedOn_computer & IsIn_cutlets_microwave & IsClose_microwave ",
+        "btml_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/tree.btml",
+        "tick_records_count": 12,
+        "llm_enabled": false,
+        "headless": true,
+        "structure_map_event_coverage": {
+          "matched_node_events": 11,
+          "total_node_events": 12,
+          "ratio": 0.9166666666666666,
+          "unique_missing_names": 1
+        }
+      },
+      "suite_entry_type": "baseline",
+      "suite_detectable_causal_signal": null,
+      "suite_comparison_present": false
+    },
+    {
+      "scenario_name": "vh_block_close_microwave",
+      "fault_type": "block_action",
+      "mission_outcome": "FAILURE",
+      "tick_count": 8,
+      "unique_node_count": 6,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 1.0,
+      "causal_edge_count": 90,
+      "provenance_edge_count": 6,
+      "changepoint_count": 0,
+      "temporal_signal_detected": false,
+      "merit_score": 0.95,
+      "root_cause": {
+        "node_name": "Close(microwave)",
+        "tick": 7,
+        "responsibility": 1.0,
+        "mechanism": "structural_block",
+        "counterfactual": "When Close(microwave) is set to SUCCESS from tick 7, the mission outcome changes to SUCCESS."
+      },
+      "expected_root_cause": "Close(microwave)",
+      "root_cause_match": true,
+      "explanation_summary": "outcome=FAILURE; chain_len=14",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "block_action",
+          "action": "Close(microwave)",
+          "scenario_name": "vh_block_close_microwave"
+        },
+        "fault_application": {
+          "fault_applied": true,
+          "fault_application_tick": 6,
+          "fault_effect": "blocked_action_abort",
+          "fault_message": "Blocked action 'Close(microwave)' at transition 6; state reverted and symbolic run aborted as failure."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "block_action",
+        "action": "Close(microwave)",
+        "scenario_name": "vh_block_close_microwave"
+      },
+      "actual_root_cause": "Close(microwave)",
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_close_microwave.json",
+      "fault_applied": true,
+      "fault_application_tick": 6,
+      "fault_effect": "blocked_action_abort",
+      "fault_message": "Blocked action 'Close(microwave)' at transition 6; state reverted and symbolic run aborted as failure.",
+      "fault_effectiveness_warning": null,
+      "suite_entry_type": "fault",
+      "suite_comparison_present": true,
+      "suite_detectable_causal_signal": true,
+      "suite_delta_tick_count": -4,
+      "suite_delta_causal_edge_count": 90,
+      "suite_delta_changepoint_count": -2
+    },
+    {
+      "scenario_name": "vh_block_leftgrab_cutlets",
+      "fault_type": "block_action",
+      "mission_outcome": "FAILURE",
+      "tick_count": 5,
+      "unique_node_count": 4,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 1.0,
+      "causal_edge_count": 44,
+      "provenance_edge_count": 0,
+      "changepoint_count": 0,
+      "temporal_signal_detected": false,
+      "merit_score": 0.95,
+      "root_cause": {
+        "node_name": "LeftGrab(cutlets)",
+        "tick": 4,
+        "responsibility": 1.0,
+        "mechanism": "structural_block",
+        "counterfactual": "When LeftGrab(cutlets) is set to SUCCESS from tick 4, the mission outcome changes to SUCCESS."
+      },
+      "expected_root_cause": "LeftGrab(cutlets)",
+      "root_cause_match": true,
+      "explanation_summary": "outcome=FAILURE; chain_len=11",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "block_action",
+          "action": "LeftGrab(cutlets)",
+          "scenario_name": "vh_block_leftgrab_cutlets"
+        },
+        "fault_application": {
+          "fault_applied": true,
+          "fault_application_tick": 3,
+          "fault_effect": "blocked_action_abort",
+          "fault_message": "Blocked action 'LeftGrab(cutlets)' at transition 3; state reverted and symbolic run aborted as failure."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "block_action",
+        "action": "LeftGrab(cutlets)",
+        "scenario_name": "vh_block_leftgrab_cutlets"
+      },
+      "actual_root_cause": "LeftGrab(cutlets)",
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_leftgrab_cutlets.json",
+      "fault_applied": true,
+      "fault_application_tick": 3,
+      "fault_effect": "blocked_action_abort",
+      "fault_message": "Blocked action 'LeftGrab(cutlets)' at transition 3; state reverted and symbolic run aborted as failure.",
+      "fault_effectiveness_warning": null,
+      "suite_entry_type": "fault",
+      "suite_comparison_present": true,
+      "suite_detectable_causal_signal": true,
+      "suite_delta_tick_count": -7,
+      "suite_delta_causal_edge_count": 44,
+      "suite_delta_changepoint_count": -2
+    },
+    {
+      "scenario_name": "vh_block_leftputin_microwave",
+      "fault_type": "block_action",
+      "mission_outcome": "FAILURE",
+      "tick_count": 7,
+      "unique_node_count": 5,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 1.0,
+      "causal_edge_count": 43,
+      "provenance_edge_count": 3,
+      "changepoint_count": 0,
+      "temporal_signal_detected": false,
+      "merit_score": 0.95,
+      "root_cause": {
+        "node_name": "LeftPutIn(cutlets,microwave)",
+        "tick": 6,
+        "responsibility": 1.0,
+        "mechanism": "structural_block",
+        "counterfactual": "When LeftPutIn(cutlets,microwave) is set to SUCCESS from tick 6, the mission outcome changes to SUCCESS."
+      },
+      "expected_root_cause": "LeftPutIn(cutlets,microwave)",
+      "root_cause_match": true,
+      "explanation_summary": "outcome=FAILURE; chain_len=10",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "block_action",
+          "action": "LeftPutIn(cutlets,microwave)",
+          "scenario_name": "vh_block_leftputin_microwave"
+        },
+        "fault_application": {
+          "fault_applied": true,
+          "fault_application_tick": 5,
+          "fault_effect": "blocked_action_abort",
+          "fault_message": "Blocked action 'LeftPutIn(cutlets,microwave)' at transition 5; state reverted and symbolic run aborted as failure."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "block_action",
+        "action": "LeftPutIn(cutlets,microwave)",
+        "scenario_name": "vh_block_leftputin_microwave"
+      },
+      "actual_root_cause": "LeftPutIn(cutlets,microwave)",
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_leftputin_microwave.json",
+      "fault_applied": true,
+      "fault_application_tick": 5,
+      "fault_effect": "blocked_action_abort",
+      "fault_message": "Blocked action 'LeftPutIn(cutlets,microwave)' at transition 5; state reverted and symbolic run aborted as failure.",
+      "fault_effectiveness_warning": null,
+      "suite_entry_type": "fault",
+      "suite_comparison_present": true,
+      "suite_detectable_causal_signal": true,
+      "suite_delta_tick_count": -5,
+      "suite_delta_causal_edge_count": 43,
+      "suite_delta_changepoint_count": -2
+    },
+    {
+      "scenario_name": "vh_block_open_fridge_noop",
+      "fault_type": "block_action",
+      "mission_outcome": "SUCCESS",
+      "tick_count": 12,
+      "unique_node_count": 11,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 0.9166666666666666,
+      "causal_edge_count": 0,
+      "provenance_edge_count": 11,
+      "changepoint_count": 2,
+      "temporal_signal_detected": true,
+      "merit_score": 1.0,
+      "root_cause": null,
+      "expected_root_cause": null,
+      "root_cause_match": null,
+      "explanation_summary": "outcome=SUCCESS; chain_len=0",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "block_action",
+          "action": "Open(fridge)",
+          "scenario_name": "vh_block_open_fridge_noop"
+        },
+        "fault_application": {
+          "fault_applied": false,
+          "fault_application_tick": null,
+          "fault_effect": "no_op_action_not_seen",
+          "fault_message": "Configured action 'Open(fridge)' never matched a transition object during symbolic execution."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "block_action",
+        "action": "Open(fridge)",
+        "scenario_name": "vh_block_open_fridge_noop"
+      },
+      "actual_root_cause": null,
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_open_fridge_noop.json",
+      "fault_applied": false,
+      "fault_application_tick": null,
+      "fault_effect": "no_op_action_not_seen",
+      "fault_message": "Configured action 'Open(fridge)' never matched a transition object during symbolic execution.",
+      "fault_effectiveness_warning": "Fault was configured but did not affect execution.",
+      "suite_entry_type": "fault",
+      "suite_comparison_present": true,
+      "suite_detectable_causal_signal": false,
+      "suite_delta_tick_count": 0,
+      "suite_delta_causal_edge_count": 0,
+      "suite_delta_changepoint_count": 0,
+      "suite_fault_effectiveness_warning": "Fault was configured but did not affect execution."
+    },
+    {
+      "scenario_name": "vh_block_open_microwave",
+      "fault_type": "block_action",
+      "mission_outcome": "FAILURE",
+      "tick_count": 3,
+      "unique_node_count": 2,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 1.0,
+      "causal_edge_count": 66,
+      "provenance_edge_count": 0,
+      "changepoint_count": 0,
+      "temporal_signal_detected": false,
+      "merit_score": 0.95,
+      "root_cause": {
+        "node_name": "Open(microwave)",
+        "tick": 2,
+        "responsibility": 1.0,
+        "mechanism": "structural_block",
+        "counterfactual": "When Open(microwave) is set to SUCCESS from tick 2, the mission outcome changes to SUCCESS."
+      },
+      "expected_root_cause": "Open(microwave)",
+      "root_cause_match": true,
+      "explanation_summary": "outcome=FAILURE; chain_len=13",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "block_action",
+          "action": "Open(microwave)",
+          "scenario_name": "vh_block_open_microwave"
+        },
+        "fault_application": {
+          "fault_applied": true,
+          "fault_application_tick": 1,
+          "fault_effect": "blocked_action_abort",
+          "fault_message": "Blocked action 'Open(microwave)' at transition 1; state reverted and symbolic run aborted as failure."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "block_action",
+        "action": "Open(microwave)",
+        "scenario_name": "vh_block_open_microwave"
+      },
+      "actual_root_cause": "Open(microwave)",
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_open_microwave.json",
+      "fault_applied": true,
+      "fault_application_tick": 1,
+      "fault_effect": "blocked_action_abort",
+      "fault_message": "Blocked action 'Open(microwave)' at transition 1; state reverted and symbolic run aborted as failure.",
+      "fault_effectiveness_warning": null,
+      "suite_entry_type": "fault",
+      "suite_comparison_present": true,
+      "suite_detectable_causal_signal": true,
+      "suite_delta_tick_count": -9,
+      "suite_delta_causal_edge_count": 66,
+      "suite_delta_changepoint_count": -2
+    },
+    {
+      "scenario_name": "vh_block_switchon_tv",
+      "fault_type": "block_action",
+      "mission_outcome": "FAILURE",
+      "tick_count": 10,
+      "unique_node_count": 8,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 1.0,
+      "causal_edge_count": 54,
+      "provenance_edge_count": 7,
+      "changepoint_count": 0,
+      "temporal_signal_detected": false,
+      "merit_score": 0.95,
+      "root_cause": {
+        "node_name": "SwitchOn(tv)",
+        "tick": 9,
+        "responsibility": 1.0,
+        "mechanism": "structural_block",
+        "counterfactual": "When SwitchOn(tv) is set to SUCCESS from tick 9, the mission outcome changes to SUCCESS."
+      },
+      "expected_root_cause": "SwitchOn(tv)",
+      "root_cause_match": true,
+      "explanation_summary": "outcome=FAILURE; chain_len=12",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "block_action",
+          "action": "SwitchOn(tv)",
+          "scenario_name": "vh_block_switchon_tv"
+        },
+        "fault_application": {
+          "fault_applied": true,
+          "fault_application_tick": 8,
+          "fault_effect": "blocked_action_abort",
+          "fault_message": "Blocked action 'SwitchOn(tv)' at transition 8; state reverted and symbolic run aborted as failure."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "block_action",
+        "action": "SwitchOn(tv)",
+        "scenario_name": "vh_block_switchon_tv"
+      },
+      "actual_root_cause": "SwitchOn(tv)",
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_switchon_tv.json",
+      "fault_applied": true,
+      "fault_application_tick": 8,
+      "fault_effect": "blocked_action_abort",
+      "fault_message": "Blocked action 'SwitchOn(tv)' at transition 8; state reverted and symbolic run aborted as failure.",
+      "fault_effectiveness_warning": null,
+      "suite_entry_type": "fault",
+      "suite_comparison_present": true,
+      "suite_detectable_causal_signal": true,
+      "suite_delta_tick_count": -2,
+      "suite_delta_causal_edge_count": 54,
+      "suite_delta_changepoint_count": -2
+    },
+    {
+      "scenario_name": "vh_block_walk_microwave",
+      "fault_type": "block_action",
+      "mission_outcome": "FAILURE",
+      "tick_count": 2,
+      "unique_node_count": 1,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 1.0,
+      "causal_edge_count": 85,
+      "provenance_edge_count": 0,
+      "changepoint_count": 0,
+      "temporal_signal_detected": false,
+      "merit_score": 0.95,
+      "root_cause": {
+        "node_name": "Walk(microwave)",
+        "tick": 1,
+        "responsibility": 1.0,
+        "mechanism": "structural_block",
+        "counterfactual": "When Walk(microwave) is set to SUCCESS from tick 1, the mission outcome changes to SUCCESS."
+      },
+      "expected_root_cause": "Walk(microwave)",
+      "root_cause_match": true,
+      "explanation_summary": "outcome=FAILURE; chain_len=14",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "block_action",
+          "action": "Walk(microwave)",
+          "scenario_name": "vh_block_walk_microwave"
+        },
+        "fault_application": {
+          "fault_applied": true,
+          "fault_application_tick": 0,
+          "fault_effect": "blocked_action_abort",
+          "fault_message": "Blocked action 'Walk(microwave)' at transition 0; state reverted and symbolic run aborted as failure."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "block_action",
+        "action": "Walk(microwave)",
+        "scenario_name": "vh_block_walk_microwave"
+      },
+      "actual_root_cause": "Walk(microwave)",
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_walk_microwave.json",
+      "fault_applied": true,
+      "fault_application_tick": 0,
+      "fault_effect": "blocked_action_abort",
+      "fault_message": "Blocked action 'Walk(microwave)' at transition 0; state reverted and symbolic run aborted as failure.",
+      "fault_effectiveness_warning": null,
+      "suite_entry_type": "fault",
+      "suite_comparison_present": true,
+      "suite_detectable_causal_signal": true,
+      "suite_delta_tick_count": -10,
+      "suite_delta_causal_edge_count": 85,
+      "suite_delta_changepoint_count": -2
+    },
+    {
+      "scenario_name": "vh_remove_isin_cutlets_after_putin",
+      "fault_type": "block_action",
+      "mission_outcome": "FAILURE",
+      "tick_count": 7,
+      "unique_node_count": 5,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 1.0,
+      "causal_edge_count": 48,
+      "provenance_edge_count": 3,
+      "changepoint_count": 0,
+      "temporal_signal_detected": false,
+      "merit_score": 0.95,
+      "root_cause": {
+        "node_name": "LeftPutIn(cutlets,microwave)",
+        "tick": 6,
+        "responsibility": 1.0,
+        "mechanism": "structural_block",
+        "counterfactual": "When LeftPutIn(cutlets,microwave) is set to SUCCESS from tick 6, the mission outcome changes to SUCCESS."
+      },
+      "expected_root_cause": "LeftPutIn(cutlets,microwave)",
+      "root_cause_match": true,
+      "explanation_summary": "outcome=FAILURE; chain_len=11",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "block_action",
+          "action": "LeftPutIn(cutlets,microwave)",
+          "scenario_name": "vh_remove_isin_cutlets_after_putin"
+        },
+        "fault_application": {
+          "fault_applied": true,
+          "fault_application_tick": 5,
+          "fault_effect": "blocked_action_abort",
+          "fault_message": "Blocked action 'LeftPutIn(cutlets,microwave)' at transition 5; state reverted and symbolic run aborted as failure."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "block_action",
+        "action": "LeftPutIn(cutlets,microwave)",
+        "scenario_name": "vh_remove_isin_cutlets_after_putin"
+      },
+      "actual_root_cause": "LeftPutIn(cutlets,microwave)",
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isin_cutlets_after_putin.json",
+      "fault_applied": true,
+      "fault_application_tick": 5,
+      "fault_effect": "blocked_action_abort",
+      "fault_message": "Blocked action 'LeftPutIn(cutlets,microwave)' at transition 5; state reverted and symbolic run aborted as failure.",
+      "fault_effectiveness_warning": null,
+      "suite_entry_type": "fault",
+      "suite_comparison_present": true,
+      "suite_detectable_causal_signal": true,
+      "suite_delta_tick_count": -5,
+      "suite_delta_causal_edge_count": 48,
+      "suite_delta_changepoint_count": -2
+    },
+    {
+      "scenario_name": "vh_remove_isleftholding_t4",
+      "fault_type": "remove_predicate",
+      "mission_outcome": "FAILURE",
+      "tick_count": 6,
+      "unique_node_count": 5,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 1.0,
+      "causal_edge_count": 0,
+      "provenance_edge_count": 0,
+      "changepoint_count": 0,
+      "temporal_signal_detected": false,
+      "merit_score": 1.0,
+      "root_cause": {
+        "node_name": "?fails",
+        "tick": 5,
+        "responsibility": 1.0,
+        "mechanism": "unknown",
+        "counterfactual": "When ?fails is set to SUCCESS from tick 5, the mission outcome changes to SUCCESS."
+      },
+      "expected_root_cause": "LeftGrab(cutlets)",
+      "root_cause_match": false,
+      "explanation_summary": "outcome=FAILURE; chain_len=0",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "remove_predicate",
+          "tick": 4,
+          "predicate": "IsLeftHolding(self,cutlets)",
+          "scenario_name": "vh_remove_isleftholding_t4"
+        },
+        "fault_application": {
+          "fault_applied": true,
+          "fault_application_tick": 4,
+          "fault_effect": "remove_predicate_applied",
+          "fault_message": "Removed predicate 'IsLeftHolding(self,cutlets)' at transition 4."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "remove_predicate",
+        "tick": 4,
+        "predicate": "IsLeftHolding(self,cutlets)",
+        "scenario_name": "vh_remove_isleftholding_t4"
+      },
+      "actual_root_cause": "?fails",
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isleftholding_t4.json",
+      "fault_applied": true,
+      "fault_application_tick": 4,
+      "fault_effect": "remove_predicate_applied",
+      "fault_message": "Removed predicate 'IsLeftHolding(self,cutlets)' at transition 4.",
+      "fault_effectiveness_warning": null,
+      "suite_entry_type": "fault",
+      "suite_comparison_present": true,
+      "suite_detectable_causal_signal": true,
+      "suite_delta_tick_count": -6,
+      "suite_delta_causal_edge_count": 0,
+      "suite_delta_changepoint_count": -2
+    },
+    {
+      "scenario_name": "vh_remove_isnear_cutlets_t2",
+      "fault_type": "block_action",
+      "mission_outcome": "FAILURE",
+      "tick_count": 4,
+      "unique_node_count": 3,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 1.0,
+      "causal_edge_count": 75,
+      "provenance_edge_count": 0,
+      "changepoint_count": 0,
+      "temporal_signal_detected": false,
+      "merit_score": 0.95,
+      "root_cause": {
+        "node_name": "Walk(cutlets)",
+        "tick": 3,
+        "responsibility": 1.0,
+        "mechanism": "structural_block",
+        "counterfactual": "When Walk(cutlets) is set to SUCCESS from tick 3, the mission outcome changes to SUCCESS."
+      },
+      "expected_root_cause": "Walk(cutlets)",
+      "root_cause_match": true,
+      "explanation_summary": "outcome=FAILURE; chain_len=13",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "block_action",
+          "action": "Walk(cutlets)",
+          "scenario_name": "vh_remove_isnear_cutlets_t2"
+        },
+        "fault_application": {
+          "fault_applied": true,
+          "fault_application_tick": 2,
+          "fault_effect": "blocked_action_abort",
+          "fault_message": "Blocked action 'Walk(cutlets)' at transition 2; state reverted and symbolic run aborted as failure."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "block_action",
+        "action": "Walk(cutlets)",
+        "scenario_name": "vh_remove_isnear_cutlets_t2"
+      },
+      "actual_root_cause": "Walk(cutlets)",
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isnear_cutlets_t2.json",
+      "fault_applied": true,
+      "fault_application_tick": 2,
+      "fault_effect": "blocked_action_abort",
+      "fault_message": "Blocked action 'Walk(cutlets)' at transition 2; state reverted and symbolic run aborted as failure.",
+      "fault_effectiveness_warning": null,
+      "suite_entry_type": "fault",
+      "suite_comparison_present": true,
+      "suite_detectable_causal_signal": true,
+      "suite_delta_tick_count": -8,
+      "suite_delta_causal_edge_count": 75,
+      "suite_delta_changepoint_count": -2
+    },
+    {
+      "scenario_name": "vh_remove_isnear_microwave_t0",
+      "fault_type": "block_action",
+      "mission_outcome": "FAILURE",
+      "tick_count": 2,
+      "unique_node_count": 1,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 1.0,
+      "causal_edge_count": 46,
+      "provenance_edge_count": 0,
+      "changepoint_count": 0,
+      "temporal_signal_detected": false,
+      "merit_score": 0.95,
+      "root_cause": {
+        "node_name": "Walk(microwave)",
+        "tick": 1,
+        "responsibility": 1.0,
+        "mechanism": "structural_block",
+        "counterfactual": "When Walk(microwave) is set to SUCCESS from tick 1, the mission outcome changes to SUCCESS."
+      },
+      "expected_root_cause": "Walk(microwave)",
+      "root_cause_match": true,
+      "explanation_summary": "outcome=FAILURE; chain_len=10",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "block_action",
+          "action": "Walk(microwave)",
+          "scenario_name": "vh_remove_isnear_microwave_t0"
+        },
+        "fault_application": {
+          "fault_applied": true,
+          "fault_application_tick": 0,
+          "fault_effect": "blocked_action_abort",
+          "fault_message": "Blocked action 'Walk(microwave)' at transition 0; state reverted and symbolic run aborted as failure."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "block_action",
+        "action": "Walk(microwave)",
+        "scenario_name": "vh_remove_isnear_microwave_t0"
+      },
+      "actual_root_cause": "Walk(microwave)",
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isnear_microwave_t0.json",
+      "fault_applied": true,
+      "fault_application_tick": 0,
+      "fault_effect": "blocked_action_abort",
+      "fault_message": "Blocked action 'Walk(microwave)' at transition 0; state reverted and symbolic run aborted as failure.",
+      "fault_effectiveness_warning": null,
+      "suite_entry_type": "fault",
+      "suite_comparison_present": true,
+      "suite_detectable_causal_signal": true,
+      "suite_delta_tick_count": -10,
+      "suite_delta_causal_edge_count": 46,
+      "suite_delta_changepoint_count": -2
+    },
+    {
+      "scenario_name": "vh_remove_isopen_fridge_noop",
+      "fault_type": "remove_predicate",
+      "mission_outcome": "SUCCESS",
+      "tick_count": 12,
+      "unique_node_count": 11,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 0.9166666666666666,
+      "causal_edge_count": 0,
+      "provenance_edge_count": 11,
+      "changepoint_count": 2,
+      "temporal_signal_detected": true,
+      "merit_score": 1.0,
+      "root_cause": null,
+      "expected_root_cause": null,
+      "root_cause_match": null,
+      "explanation_summary": "outcome=SUCCESS; chain_len=0",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "remove_predicate",
+          "tick": 3,
+          "predicate": "IsOpen(fridge)",
+          "scenario_name": "vh_remove_isopen_fridge_noop"
+        },
+        "fault_application": {
+          "fault_applied": false,
+          "fault_application_tick": 3,
+          "fault_effect": "no_op_missing_predicate",
+          "fault_message": "Predicate 'IsOpen(fridge)' not present in symbolic state after transition 3; remove_predicate had no effect."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "remove_predicate",
+        "tick": 3,
+        "predicate": "IsOpen(fridge)",
+        "scenario_name": "vh_remove_isopen_fridge_noop"
+      },
+      "actual_root_cause": null,
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isopen_fridge_noop.json",
+      "fault_applied": false,
+      "fault_application_tick": 3,
+      "fault_effect": "no_op_missing_predicate",
+      "fault_message": "Predicate 'IsOpen(fridge)' not present in symbolic state after transition 3; remove_predicate had no effect.",
+      "fault_effectiveness_warning": "Fault was configured but did not affect execution.",
+      "suite_entry_type": "fault",
+      "suite_comparison_present": true,
+      "suite_detectable_causal_signal": false,
+      "suite_delta_tick_count": 0,
+      "suite_delta_causal_edge_count": 0,
+      "suite_delta_changepoint_count": 0,
+      "suite_fault_effectiveness_warning": "Fault was configured but did not affect execution."
+    },
+    {
+      "scenario_name": "vh_remove_isopen_microwave_late_tick",
+      "fault_type": "remove_predicate",
+      "mission_outcome": "SUCCESS",
+      "tick_count": 12,
+      "unique_node_count": 11,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 0.9166666666666666,
+      "causal_edge_count": 0,
+      "provenance_edge_count": 11,
+      "changepoint_count": 2,
+      "temporal_signal_detected": true,
+      "merit_score": 1.0,
+      "root_cause": null,
+      "expected_root_cause": null,
+      "root_cause_match": null,
+      "explanation_summary": "outcome=SUCCESS; chain_len=0",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "remove_predicate",
+          "tick": 99,
+          "predicate": "IsOpen(microwave)",
+          "scenario_name": "vh_remove_isopen_microwave_late_tick"
+        },
+        "fault_application": {
+          "fault_applied": false,
+          "fault_application_tick": null,
+          "fault_effect": "no_op_tick_not_reached",
+          "fault_message": "Transition index 99 was never reached (last transition index: 10)."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "remove_predicate",
+        "tick": 99,
+        "predicate": "IsOpen(microwave)",
+        "scenario_name": "vh_remove_isopen_microwave_late_tick"
+      },
+      "actual_root_cause": null,
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isopen_microwave_late_tick.json",
+      "fault_applied": false,
+      "fault_application_tick": null,
+      "fault_effect": "no_op_tick_not_reached",
+      "fault_message": "Transition index 99 was never reached (last transition index: 10).",
+      "fault_effectiveness_warning": "Fault was configured but did not affect execution.",
+      "suite_entry_type": "fault",
+      "suite_comparison_present": true,
+      "suite_detectable_causal_signal": false,
+      "suite_delta_tick_count": 0,
+      "suite_delta_causal_edge_count": 0,
+      "suite_delta_changepoint_count": 0,
+      "suite_fault_effectiveness_warning": "Fault was configured but did not affect execution."
+    },
+    {
+      "scenario_name": "vh_remove_isopen_microwave_t3",
+      "fault_type": "remove_predicate",
+      "mission_outcome": "FAILURE",
+      "tick_count": 5,
+      "unique_node_count": 5,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 1.0,
+      "causal_edge_count": 0,
+      "provenance_edge_count": 0,
+      "changepoint_count": 0,
+      "temporal_signal_detected": false,
+      "merit_score": 1.0,
+      "root_cause": {
+        "node_name": "?fails",
+        "tick": 4,
+        "responsibility": 1.0,
+        "mechanism": "unknown",
+        "counterfactual": "When ?fails is set to SUCCESS from tick 4, the mission outcome changes to SUCCESS."
+      },
+      "expected_root_cause": "Open(microwave)",
+      "root_cause_match": false,
+      "explanation_summary": "outcome=FAILURE; chain_len=0",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "remove_predicate",
+          "tick": 3,
+          "predicate": "IsOpen(microwave)",
+          "scenario_name": "vh_remove_isopen_microwave_t3"
+        },
+        "fault_application": {
+          "fault_applied": true,
+          "fault_application_tick": 3,
+          "fault_effect": "remove_predicate_applied",
+          "fault_message": "Removed predicate 'IsOpen(microwave)' at transition 3."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "remove_predicate",
+        "tick": 3,
+        "predicate": "IsOpen(microwave)",
+        "scenario_name": "vh_remove_isopen_microwave_t3"
+      },
+      "actual_root_cause": "?fails",
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isopen_microwave_t3.json",
+      "fault_applied": true,
+      "fault_application_tick": 3,
+      "fault_effect": "remove_predicate_applied",
+      "fault_message": "Removed predicate 'IsOpen(microwave)' at transition 3.",
+      "fault_effectiveness_warning": null,
+      "suite_entry_type": "fault",
+      "suite_comparison_present": true,
+      "suite_detectable_causal_signal": true,
+      "suite_delta_tick_count": -7,
+      "suite_delta_causal_edge_count": 0,
+      "suite_delta_changepoint_count": -2
+    }
+  ]
+}

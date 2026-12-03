@@ -1,0 +1,157 @@
+{
+  "abstain": false,
+  "diagnosis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+  "diagnosis_scored": {
+    "cause_type": "BEHAVIOR_EXECUTION",
+    "primary_root_cause": {
+      "actual_proposition": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+      "ancestry": [],
+      "causal_position": "PROXIMATE",
+      "cause_id": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+      "cause_type": "BEHAVIOR_EXECUTION",
+      "confidence": "MULTI_STEP_SYMBOLIC_VALIDATED",
+      "counterfactual_repair": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=SUCCESS",
+      "descendants": [],
+      "display": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+      "execution_validation": "UNSUPPORTED",
+      "member_cause_ids": [
+        "semantic:H2:BEHAVIOR_EXECUTION_FAILURE"
+      ],
+      "metadata": {
+        "bt_path": [
+          1,
+          0,
+          1,
+          2
+        ],
+        "causal_disambiguation": {
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "causal_correspondence": "NONE",
+          "cause_id": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+          "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "intervention_target_correspondence": "DIRECT",
+          "metadata": {},
+          "peer_abnormality_persists": false,
+          "projection_relationship": "INDEPENDENT",
+          "replay_evidence": {
+            "intervention_kind": "REMOVE_EXECUTION_FAULT",
+            "replay_outcome": null,
+            "replay_validation": "UNSUPPORTED"
+          },
+          "root_authority": "NONE",
+          "self_abnormality_removed": null,
+          "stronger_peer_persists": false,
+          "trace_evidence": [
+            "provenance=TRACE",
+            "provenance=OBSERVED_STATE"
+          ]
+        },
+        "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+        "legacy_source": false,
+        "node_id": "bt:/1/0/1/2",
+        "node_name": null,
+        "replay_outcome": null,
+        "semantic_source": true,
+        "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "subject_observed": "action: change_tool(left_hand, defaultgripper, clampgripper)"
+      },
+      "minimality": "singleton",
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "MULTI_STEP_CONTRACT_SIMULATION"
+      ],
+      "replay_status": "UNSUPPORTED",
+      "responsibility": 0.5,
+      "selection_eligibility": "ELIGIBLE",
+      "validation_class": "MULTI_STEP_SYMBOLIC_VALIDATED",
+      "validation_method": "MULTI_STEP_CONTRACT_SIMULATION",
+      "why_it_matters": "Behavior execution failure is a validated mechanism on the path to mission failure."
+    },
+    "primary_root_cause_v2": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+    "primary_root_cause_v2_display": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "planted substring of reported",
+    "mapping": "norm(reported)='behavioroutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=failure' vs norm(planted)='change_tool(left_hand, defaultgripper, clampgripper)'",
+    "named_a_cause": true,
+    "planted": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+    "reported": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "planted substring of reported"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+    "metadata": {
+      "bt_path": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "causal_disambiguation": {
+        "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+        "causal_correspondence": "NONE",
+        "cause_id": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+        "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+        "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+        "intervention_target_correspondence": "DIRECT",
+        "metadata": {},
+        "peer_abnormality_persists": false,
+        "projection_relationship": "INDEPENDENT",
+        "replay_evidence": {
+          "intervention_kind": "REMOVE_EXECUTION_FAULT",
+          "replay_outcome": null,
+          "replay_validation": "UNSUPPORTED"
+        },
+        "root_authority": "NONE",
+        "self_abnormality_removed": null,
+        "stronger_peer_persists": false,
+        "trace_evidence": [
+          "provenance=TRACE",
+          "provenance=OBSERVED_STATE"
+        ]
+      },
+      "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+      "legacy_source": false,
+      "node_id": "bt:/1/0/1/2",
+      "node_name": null,
+      "replay_outcome": null,
+      "semantic_source": true,
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "subject_observed": "action: change_tool(left_hand, defaultgripper, clampgripper)"
+    },
+    "node_id": "bt:/1/0/1/2",
+    "node_name": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE"
+  },
+  "primary_root_cause_v2": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+  "primary_root_cause_v2_display": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+  "scenario_id": "HO-RT06",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no effect match",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no effect match",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 0.315939,
+    "execution_s": 0.019563,
+    "load_s": 0.000294,
+    "n_llm_calls": 0,
+    "total_s": 0.335797
+  }
+}

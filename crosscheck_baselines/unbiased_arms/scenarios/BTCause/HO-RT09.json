@@ -1,0 +1,58 @@
+{
+  "abstain": true,
+  "diagnosis_id": "MULTIPLE",
+  "diagnosis_scored": {
+    "cause_type": "MULTIPLE",
+    "primary_root_cause": {
+      "cause_id": "MULTIPLE",
+      "cause_type": "MULTIPLE",
+      "display": "MULTIPLE"
+    },
+    "primary_root_cause_v2": "MULTIPLE",
+    "primary_root_cause_v2_display": "MULTIPLE"
+  },
+  "identity": {
+    "loose_bucket": "MULTIPLE",
+    "loose_reason": "abstention",
+    "mapping": "abstain token",
+    "named_a_cause": false,
+    "planted": "hold(left_hand, outwardgripper)",
+    "reported": "MULTIPLE",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "MULTIPLE",
+    "strict_reason": "abstention"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "MULTIPLE",
+    "metadata": null,
+    "node_id": null,
+    "node_name": null
+  },
+  "primary_root_cause_v2": "MULTIPLE",
+  "primary_root_cause_v2_display": "MULTIPLE",
+  "scenario_id": "HO-RT09",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "MULTIPLE",
+      "matched": false,
+      "matcher_rule": "abstention",
+      "outcome": "MULTIPLE"
+    },
+    "strict": {
+      "bucket": "MULTIPLE",
+      "matched": false,
+      "matcher_rule": "abstention",
+      "outcome": "MULTIPLE"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 0.223828,
+    "execution_s": 0.005275,
+    "load_s": 0.001569,
+    "n_llm_calls": 0,
+    "total_s": 0.230672
+  }
+}

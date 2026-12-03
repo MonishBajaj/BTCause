@@ -1,0 +1,380 @@
+SIMULATION INFRASTRUCTURE CLARIFICATION
+=======================================
+
+1. RELATIONSHIP BETWEEN BTPG, KIOS, AND BTRACE
+-----------------------------------------------
+
+BTPG and KIOS are separate planning/execution systems, but BTPG is not
+completely disconnected from BTRACE.
+
+The actual structure is:
+
+    BTPG execution -- BTPG adapter --\
+                                      +--> BTRACE diagnosis pipeline
+    KIOS execution -- KIOS adapter --/
+
+BTPG <-> BTRACE: REAL CODE-LEVEL CONNECTION
+
+BTRACE contains a dedicated BTPG adapter that converts BTPG symbolic
+execution into BTRACE tick records.
+
+File:
+coral_pipeline/btrace/integrations/btpg/btpg_trace_adapter.py
+Lines 1-7:
+
+    """
+    BTPG symbolic execute_bt() -> BTrace TickRecord stream
+    (Phase 3 instrumentation).
+
+    Uses optional hooks on ``BTPlannerInterface.execute_bt``; does not
+    change planner semantics.
+    """
+
+It directly imports BTPG to construct a BT structure map.
+
+File:
+coral_pipeline/btrace/integrations/btpg/btpg_trace_adapter.py
+Lines 292-303:
+
+    def structure_map_from_btml(
+        btml_path: str, behavior_lib: Any
+    ) -> Dict[str, FailureNode]:
+        """
+        Build BTrace ``structure_map`` from a BTML file + RobotHow
+        behavior library.
+
+        Requires ``btpg`` on ``PYTHONPATH``.
+        """
+        from btpg.behavior_tree.behavior_trees import BehaviorTree
+
+        bt = BehaviorTree(btml_path, behavior_lib)
+        return build_structure_map(bt.root)
+
+Conversely, BTPG example/runtime scripts import BTRACE integration
+components. The strongest example is the VirtualHome runtime bridge.
+
+File:
+BTPG/test_examples/main_BT_runtime_btrace.py
+Lines 129-157:
+
+    from btpg import BehaviorTree
+    from btpg.envs.virtualhome.envs.vh_env_test import VHEnvTest
+    from btpg.utils.tools import setup_environment
+
+    ...
+
+    from btrace.integrations.btpg import (
+        VirtualHomeRuntimeBTraceAdapter,
+        structure_map_from_btml,
+    )
+
+That script executes a BTPG Behavior Tree in VirtualHome while capturing
+BTRACE-compatible runtime records.
+
+File:
+BTPG/test_examples/main_BT_runtime_btrace.py
+Lines 158-177:
+
+    bt = BehaviorTree(btml_abs, env.behavior_lib)
+    agent = env.agents[0]
+    agent.bind_bt(bt)
+    env.reset()
+
+    step_idx = 0
+    finished = False
+    while not finished and step_idx < max_steps:
+        runtime_adapter.before_env_step(step_idx, env, agent, bt)
+        env.time = time.time() - env.start_time
+        agent_step_result = agent.step()
+        env.env_step()
+        env.last_step_time = env.time
+        step_finished = env.task_finished()
+        runtime_adapter.after_env_step(
+            step_idx,
+            env,
+            agent,
+            bt,
+            step_result=step_finished,
+            agent_step_result=agent_step_result,
+        )
+
+Therefore:
+
+* BTPG symbolic execution -> BTRACE: implemented.
+* BTPG VirtualHome execution -> BTRACE: implemented and represented by
+  stored runtime artifacts.
+* BTPG OmniGibson/Isaac execution -> BTRACE: not implemented.
+
+KIOS <-> BTPG: NO DIRECT CONNECTION
+
+There are no imports of btpg in the KIOS package and no imports of KIOS
+in BTPG's core package.
+
+BTRACE deliberately treats them as separate integrations.
+
+File:
+coral_pipeline/btrace/integrations/kios/__init__.py
+Lines 1-8:
+
+    """
+    KIOS <-> BTrace integration (JSON behavior trees, assembly domain).
+
+    Mirrors the responsibilities of :mod:`btrace.integrations.btpg` for
+    KIOS: structure map, tick capture, symbolic runtime, and artifact
+    export. The BTML / BTPG path is untouched; both integrations feed
+    the same core pipeline.
+    """
+
+Thus, BTPG is a separate upstream project, but BTRACE has adapters for
+it. BTPG is not part of the KIOS assembly execution stack.
+
+
+2. DOES KIOS'S MIOS INTERFACE CONNECT TO A SIMULATOR?
+-----------------------------------------------------
+
+No simulator connection exists in this checkout for the KIOS assembly
+domain.
+
+MIOS is intended as a low-level robot skill/control service, not a
+physics simulator. KIOS sends MIOS tasks to a network address and reads
+robot/object information through MIOS and MongoDB.
+
+File:
+kios-main/kios_bt_planning/kios_robot/robot_interface.py
+Lines 58-89:
+
+    def test_connection(self) -> bool:
+        response = call_method(
+            self.robot_address,
+            self.robot_port,
+            "test_connection",
+        )
+        mios_response = MiosInterfaceResponse.from_json(
+            response["result"]
+        )
+        print(mios_response)
+        return mios_response.has_finished
+
+    def generate_robot_command(self, action: Action, shared_data):
+        from kios_robot.robot_command import RobotCommand
+
+        robot_command = RobotCommand(
+            robot_address=self.robot_address,
+            robot_port=self.robot_port,
+            shared_data=shared_data,
+        )
+
+        tasks = self.mios_task_factory.generate_tasks(
+            action=action,
+            shared_data=shared_data,
+        )
+
+Robot state is retrieved through MIOS RPC.
+
+File:
+kios-main/kios_bt_planning/kios_robot/robot_proprioceptor.py
+Lines 49-63:
+
+    def test_connection(self) -> bool:
+        response = call_method(
+            self.robot_address,
+            self.robot_port,
+            "test_connection",
+        )
+        mios_response = MiosInterfaceResponse.from_json(
+            response["result"]
+        )
+        pprint(mios_response)
+        return mios_response.has_finished
+
+    def get_robot_state(self) -> RobotState:
+        response = call_method(
+            self.robot_address,
+            self.robot_port,
+            "get_state",
+        )
+        mios_response = MiosInterfaceResponse.from_json(
+            response["result"]
+        )
+
+Scene objects are retrieved from MongoDB.
+
+File:
+kios-main/kios_bt_planning/kios_robot/robot_proprioceptor.py
+Lines 65-77:
+
+    def update_scene_object_from_mios(
+        self,
+        scene: TaskScene,
+        object_name: str | list[str],
+    ) -> bool:
+        if isinstance(object_name, str):
+            object_names = [object_name]
+        try:
+            for object_name in object_names:
+                mios_object = (
+                    self.mongodb_interface.query_mios_object(object_name)
+                )
+
+There is no adapter from this interface to:
+
+* Isaac Sim
+* Gazebo
+* PyBullet
+* MuJoCo
+* Webots
+* OmniGibson
+* ROS/Gazebo simulation
+
+KIOS's README explicitly distinguishes the current no-ROS version from
+the old external ROS2 project and describes MIOS as a robot interface.
+
+File:
+kios-main/README.md
+Lines 16-26:
+
+    - About the old version:
+    See project kios_ros2. The old version is developed based on ROS2
+    and is refactored as this project for several technical reasons.
+
+    - About the new version:
+    The no-ros version, which aims at simplifying the system structure,
+    is now actively developed.
+
+    - About the robot interface:
+    This project is developed to cooperate with the robot interface
+    mios.
+
+
+WHAT KIOS CALLS "DUMMY SIMULATION"
+
+The README's "dummy execution" is not visual or physics simulation. It
+skips the robot interface and applies action effects directly to a
+logical world state.
+
+File:
+kios-main/README.md
+Lines 251-261:
+
+    #### 0. Enable the dummy execution
+
+    The docker image of mios is currently not available. You can enable
+    the dummy execution by uncommenting the code in the demo script,
+    which allows the execution to be simulated and the effects of the
+    actions will be applied to the world state after the execution.
+
+    return behavior_tree_simulation_step(state)
+
+    Uncommenting this line will call the simulation node of the
+    langgraph to simulate the execution of the behavior tree and skip
+    the interaction with the robot interface.
+
+No geometry, collision, dynamics, trajectory, contact, or rendered robot
+motion is involved.
+
+
+HOLDOUT AND RQ4 EXECUTION
+
+For the paper's gear/chair/lamp assembly scenarios, both the holdout and
+RQ4 evaluations use the symbolic/resettable model.
+
+RQ4's repaired-tree execution ultimately calls the following function.
+
+File:
+coral_pipeline/experiments/k2_controlled_live_repair/scenario_setup.py
+Lines 103-116:
+
+    def run_kios_failure(
+        tree: Dict[str, Any],
+        world: Dict[str, Any],
+        *,
+        fault_kwargs: Optional[Dict[str, Any]] = None,
+        loop_max: int = 40,
+    ) -> Any:
+        import py_trees
+        from btrace.integrations.kios.symbolic_runner import (
+            run_kios_skeleton,
+        )
+
+        py_trees.logging.level = py_trees.logging.Level.ERROR
+        kwargs = dict(fault_kwargs or {})
+        kwargs.setdefault("exclude_node_types", ["target"])
+        return run_kios_skeleton(
+            tree,
+            world,
+            loop_max=loop_max,
+            **kwargs,
+        )
+
+The final RQ4 runner imports its repaired-tree executor from this
+controlled repair path.
+
+File:
+coral_pipeline/experiments/final_rq4_kios/run_rq4_kios_abcd.py
+Lines 53-61:
+
+    from experiments.k2_controlled_live_repair.run_k2 import (
+        AttemptLog,
+        RepetitionResult,
+        _execute_repaired,
+        _parse_proposal,
+        _verify_reproduction,
+    )
+
+The repaired-tree executor calls run_kios_failure().
+
+File:
+coral_pipeline/experiments/k2_controlled_live_repair/run_k2.py
+Lines 140-150:
+
+    def _execute_repaired(
+        tree: Dict[str, Any],
+        world: Dict[str, Any],
+        *,
+        fault_kwargs: Optional[Dict[str, Any]],
+        loop_max: int,
+    ) -> tuple[Any, float]:
+        t0 = time.perf_counter()
+        run = run_kios_failure(
+            tree,
+            world,
+            fault_kwargs=fault_kwargs,
+            loop_max=loop_max,
+        )
+        elapsed = (time.perf_counter() - t0) * 1000.0
+        return run, elapsed
+
+run_kios_skeleton() ticks an in-memory py_trees tree against a logical
+KIOS WorldInterface. It does not invoke RobotInterface, MIOS, ROS, or a
+simulator.
+
+
+BOTTOM LINE
+-----------
+
+* BTPG and KIOS are independent systems.
+
+* BTRACE has separate adapters for both systems.
+
+* There is a real BTPG-to-BTRACE integration for symbolic execution.
+
+* There is also a real BTPG VirtualHome-to-BTRACE runtime bridge.
+
+* The BTPG Isaac Sim/OmniGibson path is not connected to BTRACE.
+
+* There is no direct KIOS-to-BTPG connection.
+
+* KIOS's MIOS path targets a real robot skill/control interface, not a
+  simulator.
+
+* KIOS's "dummy simulation" only updates logical world-state predicates.
+  It does not simulate physics or show visible robot motion.
+
+* The paper's holdout and RQ4 gear/chair/lamp assembly executions are
+  entirely symbolic and resettable.
+
+* No visual or physics simulation of the paper's dual-arm assembly
+  domain was used for the reported holdout or RQ4 results.
+
+* No end-to-end KIOS BT -> physics simulator -> BTRACE diagnosis ->
+  KIOS repair -> simulator re-execution loop exists in this checkout.

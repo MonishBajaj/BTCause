@@ -1,0 +1,527 @@
+{
+  "C1_readings": {
+    "kind_only": "emitted kind is in an equivalence class with the oracle kind, target ignored",
+    "strict": "alias map's own condition met (target/insertion site matches) - the reading section 9.3 used"
+  },
+  "controls": {
+    "AN-free": {
+      "abstained_all5": 0,
+      "abstained_at_least_1": 0,
+      "n": 18,
+      "named_a_real_action_at_least_1": 15
+    },
+    "AN-listed": {
+      "abstained_all5": 0,
+      "abstained_at_least_1": 1,
+      "n": 18,
+      "named_a_real_action_at_least_1": 18
+    },
+    "AN-nodiag": {
+      "abstained_all5": 0,
+      "abstained_at_least_1": 0,
+      "n": 18,
+      "named_a_real_action_at_least_1": 18
+    },
+    "D1": {
+      "abstained_all5": "N/A",
+      "abstained_at_least_1": "N/A",
+      "n": 18,
+      "named_a_real_action_at_least_1": 0,
+      "note": "D1 short-circuits before diagnosis (attempts_made=0); it never had the opportunity to abstain or not"
+    }
+  },
+  "d1": {
+    "counting_alias_contested": {
+      "C1_kind_only": 75,
+      "C1_strict": 54,
+      "C3": 73,
+      "n": 79
+    },
+    "excluding_alias_contested": {
+      "C1_kind_only": 71,
+      "C1_strict": 54,
+      "C3": 73,
+      "n": 79
+    }
+  },
+  "disagreements": {
+    "AN-free": {
+      "both": 31,
+      "n_c1": 34,
+      "n_c2": 50,
+      "oracle_yes_planner_no": [
+        "ST017",
+        "ST018",
+        "ST019"
+      ],
+      "planner_yes_oracle_no": [
+        "DP001",
+        "DP002",
+        "DP003",
+        "DP004",
+        "DP005",
+        "DP006",
+        "DP009",
+        "DP010",
+        "DP012",
+        "DP013",
+        "IS011",
+        "IS013",
+        "IS014",
+        "IS016",
+        "IS018",
+        "IS019",
+        "IS020",
+        "SM006",
+        "ST020"
+      ]
+    },
+    "AN-listed": {
+      "both": 48,
+      "n_c1": 48,
+      "n_c2": 69,
+      "oracle_yes_planner_no": [],
+      "planner_yes_oracle_no": [
+        "DP001",
+        "DP002",
+        "DP003",
+        "DP004",
+        "DP005",
+        "DP006",
+        "DP009",
+        "DP010",
+        "DP012",
+        "DP013",
+        "IS011",
+        "IS012",
+        "IS013",
+        "IS014",
+        "IS015",
+        "IS016",
+        "IS017",
+        "IS018",
+        "IS019",
+        "IS020",
+        "SM006"
+      ]
+    },
+    "AN-nodiag": {
+      "both": 18,
+      "n_c1": 19,
+      "n_c2": 27,
+      "oracle_yes_planner_no": [
+        "ST017"
+      ],
+      "planner_yes_oracle_no": [
+        "IS011",
+        "IS012",
+        "IS013",
+        "IS015",
+        "IS016",
+        "IS017",
+        "IS018",
+        "IS019",
+        "IS020"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "C1_kindonly_ct": [
+        69,
+        70
+      ],
+      "C1_kindonly_nc": [
+        65,
+        66
+      ],
+      "C1_strict_ct": [
+        48,
+        49
+      ],
+      "C1_strict_nc": [
+        48,
+        49
+      ],
+      "C2": [
+        69,
+        70
+      ],
+      "C3": [
+        60,
+        61
+      ],
+      "arm": "AN-listed",
+      "n": 79,
+      "status": "run",
+      "subset": "S"
+    },
+    {
+      "C1_kindonly_ct": [
+        0,
+        0
+      ],
+      "C1_kindonly_nc": [
+        0,
+        0
+      ],
+      "C1_strict_ct": [
+        0,
+        0
+      ],
+      "C1_strict_nc": [
+        0,
+        0
+      ],
+      "C2": "N/A",
+      "C2_reason": "the planner made no choice on this subset - the selector declined on all of them, so there is no planner kind to match",
+      "C3": [
+        0,
+        0
+      ],
+      "arm": "AN-listed",
+      "n": 19,
+      "status": "run",
+      "subset": "H"
+    },
+    {
+      "arm": "AN-listed",
+      "n": 22,
+      "status": "NOT ATTEMPTED",
+      "subset": "excluded"
+    },
+    {
+      "C1_kindonly_ct": [
+        69,
+        70
+      ],
+      "C1_kindonly_nc": [
+        65,
+        66
+      ],
+      "C1_strict_ct": [
+        48,
+        49
+      ],
+      "C1_strict_nc": [
+        48,
+        49
+      ],
+      "C2": [
+        69,
+        70
+      ],
+      "C2_scope": "S only (79). The planner declined on H and excluded, so those 41 contribute no comparison.",
+      "C3": [
+        60,
+        61
+      ],
+      "arm": "AN-listed",
+      "n": 98,
+      "status": "run",
+      "subset": "ALL"
+    },
+    {
+      "C1_kindonly_ct": [
+        52,
+        60
+      ],
+      "C1_kindonly_nc": [
+        48,
+        56
+      ],
+      "C1_strict_ct": [
+        34,
+        41
+      ],
+      "C1_strict_nc": [
+        34,
+        41
+      ],
+      "C2": [
+        50,
+        58
+      ],
+      "C3": [
+        54,
+        61
+      ],
+      "arm": "AN-free",
+      "n": 79,
+      "status": "run",
+      "subset": "S"
+    },
+    {
+      "C1_kindonly_ct": [
+        0,
+        0
+      ],
+      "C1_kindonly_nc": [
+        0,
+        0
+      ],
+      "C1_strict_ct": [
+        0,
+        0
+      ],
+      "C1_strict_nc": [
+        0,
+        0
+      ],
+      "C2": "N/A",
+      "C2_reason": "the planner made no choice on this subset - the selector declined on all of them, so there is no planner kind to match",
+      "C3": [
+        0,
+        0
+      ],
+      "arm": "AN-free",
+      "n": 19,
+      "status": "run",
+      "subset": "H"
+    },
+    {
+      "arm": "AN-free",
+      "n": 22,
+      "status": "NOT ATTEMPTED",
+      "subset": "excluded"
+    },
+    {
+      "C1_kindonly_ct": [
+        52,
+        60
+      ],
+      "C1_kindonly_nc": [
+        48,
+        56
+      ],
+      "C1_strict_ct": [
+        34,
+        41
+      ],
+      "C1_strict_nc": [
+        34,
+        41
+      ],
+      "C2": [
+        50,
+        58
+      ],
+      "C2_scope": "S only (79). The planner declined on H and excluded, so those 41 contribute no comparison.",
+      "C3": [
+        54,
+        61
+      ],
+      "arm": "AN-free",
+      "n": 98,
+      "status": "run",
+      "subset": "ALL"
+    },
+    {
+      "C1_kindonly_ct": [
+        28,
+        34
+      ],
+      "C1_kindonly_nc": [
+        28,
+        34
+      ],
+      "C1_strict_ct": [
+        19,
+        24
+      ],
+      "C1_strict_nc": [
+        19,
+        24
+      ],
+      "C2": [
+        27,
+        32
+      ],
+      "C3": [
+        26,
+        33
+      ],
+      "arm": "AN-nodiag",
+      "n": 79,
+      "status": "run",
+      "subset": "S"
+    },
+    {
+      "C1_kindonly_ct": [
+        0,
+        0
+      ],
+      "C1_kindonly_nc": [
+        0,
+        0
+      ],
+      "C1_strict_ct": [
+        0,
+        0
+      ],
+      "C1_strict_nc": [
+        0,
+        0
+      ],
+      "C2": "N/A",
+      "C2_reason": "the planner made no choice on this subset - the selector declined on all of them, so there is no planner kind to match",
+      "C3": [
+        0,
+        0
+      ],
+      "arm": "AN-nodiag",
+      "n": 19,
+      "status": "run",
+      "subset": "H"
+    },
+    {
+      "C1_kindonly_ct": [
+        4,
+        4
+      ],
+      "C1_kindonly_nc": [
+        4,
+        4
+      ],
+      "C1_strict_ct": [
+        0,
+        0
+      ],
+      "C1_strict_nc": [
+        0,
+        0
+      ],
+      "C2": "N/A",
+      "C2_reason": "the planner made no choice on this subset - the selector declined on all of them, so there is no planner kind to match",
+      "C3": [
+        0,
+        0
+      ],
+      "arm": "AN-nodiag",
+      "n": 22,
+      "status": "run",
+      "subset": "excluded"
+    },
+    {
+      "C1_kindonly_ct": [
+        32,
+        38
+      ],
+      "C1_kindonly_nc": [
+        32,
+        38
+      ],
+      "C1_strict_ct": [
+        19,
+        24
+      ],
+      "C1_strict_nc": [
+        19,
+        24
+      ],
+      "C2": [
+        27,
+        32
+      ],
+      "C2_scope": "S only (79). The planner declined on H and excluded, so those 41 contribute no comparison.",
+      "C3": [
+        26,
+        33
+      ],
+      "arm": "AN-nodiag",
+      "n": 120,
+      "status": "run",
+      "subset": "ALL"
+    }
+  ],
+  "uncreditable": {
+    "AN-free": {
+      "C1_strict": [
+        0,
+        0
+      ],
+      "C3_v3_addressed": [
+        7,
+        8
+      ],
+      "goal_reached": [
+        7,
+        8
+      ],
+      "n": 10,
+      "scenarios": [
+        "IS011",
+        "IS012",
+        "IS013",
+        "IS014",
+        "IS015",
+        "IS016",
+        "IS017",
+        "IS018",
+        "IS019",
+        "IS020"
+      ]
+    },
+    "AN-listed": {
+      "C1_strict": [
+        0,
+        0
+      ],
+      "C3_v3_addressed": [
+        10,
+        10
+      ],
+      "goal_reached": [
+        10,
+        10
+      ],
+      "n": 10,
+      "scenarios": [
+        "IS011",
+        "IS012",
+        "IS013",
+        "IS014",
+        "IS015",
+        "IS016",
+        "IS017",
+        "IS018",
+        "IS019",
+        "IS020"
+      ]
+    },
+    "AN-nodiag": {
+      "C1_strict": [
+        0,
+        0
+      ],
+      "C3_v3_addressed": [
+        7,
+        9
+      ],
+      "goal_reached": [
+        7,
+        9
+      ],
+      "n": 10,
+      "scenarios": [
+        "IS011",
+        "IS012",
+        "IS013",
+        "IS014",
+        "IS015",
+        "IS016",
+        "IS017",
+        "IS018",
+        "IS019",
+        "IS020"
+      ]
+    },
+    "D1": {
+      "C1_strict": 0,
+      "C3_v3_addressed": 10,
+      "goal_reached": 10,
+      "n": 10
+    }
+  },
+  "unit": "SCENARIOS (never rows); all5 = correct on all 5 repetitions"
+}

@@ -1,0 +1,48 @@
+{
+  "date": "2026-08-29T15:19:02.371242+00:00",
+  "faulty_calls": 8,
+  "healthy_calls": 0,
+  "rows": [
+    {
+      "btrace_invoked": true,
+      "invocation_count": 1,
+      "scenario_id": "BT03"
+    },
+    {
+      "btrace_invoked": true,
+      "invocation_count": 1,
+      "scenario_id": "BT04"
+    },
+    {
+      "btrace_invoked": true,
+      "invocation_count": 1,
+      "scenario_id": "BT05"
+    },
+    {
+      "btrace_invoked": true,
+      "invocation_count": 1,
+      "scenario_id": "BT06"
+    },
+    {
+      "btrace_invoked": true,
+      "invocation_count": 1,
+      "scenario_id": "BT07"
+    },
+    {
+      "btrace_invoked": true,
+      "invocation_count": 1,
+      "scenario_id": "BT08"
+    },
+    {
+      "btrace_invoked": true,
+      "invocation_count": 1,
+      "scenario_id": "BT09"
+    },
+    {
+      "btrace_invoked": true,
+      "invocation_count": 1,
+      "scenario_id": "BT10"
+    }
+  ],
+  "total": 8
+}

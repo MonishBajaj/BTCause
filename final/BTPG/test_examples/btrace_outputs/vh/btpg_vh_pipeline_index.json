@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-07-30T10:38:45.802331+00:00",
+    "scenario": "btpg_virtualhome_symbolic",
+    "goal_str": "IsSwitchedOn_tv & IsSwitchedOn_computer & IsIn_cutlets_microwave & IsClose_microwave ",
+    "btml_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/tree.btml",
+    "tick_records_count": 12,
+    "llm_enabled": false,
+    "headless": true,
+    "structure_map_event_coverage": {
+      "matched_node_events": 12,
+      "total_node_events": 12,
+      "ratio": 1.0,
+      "unique_missing_names": 0
+    },
+    "bt_registry": {
+      "enabled": true,
+      "source": "registry_hit",
+      "bt_id": "e4e64d5bb41589ec"
+    }
+  },
+  "outputs": {
+    "step0_metadata": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/vh/btpg_vh_step0_metadata.json",
+    "step1_tick_capture": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/vh/btpg_vh_step1_tick_capture.json",
+    "step2_temporal_analysis": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/vh/btpg_vh_step2_temporal_analysis.json",
+    "step3_causal_graph": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/vh/btpg_vh_step3_causal_graph.json",
+    "step4_causality_testing": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/vh/btpg_vh_step4_causality_testing.json",
+    "step5_explanation": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/vh/btpg_vh_step5_explanation.json",
+    "step5_llm_report": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/vh/btpg_vh_step5_llm_report.md",
+    "step6_merit": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/vh/btpg_vh_step6_merit.json",
+    "step7_replay_json": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/vh/btpg_vh_step7_replay.json",
+    "step7_replay_html": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/vh/btpg_vh_step7_replay.html",
+    "pipeline_index": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/vh/btpg_vh_pipeline_index.json",
+    "tick_records_json": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/vh/tick_records.json",
+    "structure_map_json": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/vh/structure_map.json"
+  },
+  "summary": {
+    "tick_records_count": 12,
+    "unique_node_names_in_ticks": 11,
+    "patterns_count": 0,
+    "changepoints_count": 2,
+    "failure_nodes_count": 0,
+    "graph_edges_count": 0,
+    "causality_results_count": 0,
+    "confirmed_causes_count": 0,
+    "mission_outcome": "SUCCESS",
+    "step5_root_cause": null,
+    "step5_reported_root": null,
+    "extended_hp_root_candidates": [],
+    "merit_composite": 1.0,
+    "structure_map_event_coverage_ratio": 1.0
+  }
+}

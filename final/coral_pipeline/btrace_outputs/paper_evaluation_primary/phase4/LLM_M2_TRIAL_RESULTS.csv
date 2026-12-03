@@ -1,0 +1,463 @@
+scenario_id,repetition,model,temperature,prompt_version,prompt_hash,evidence_hash,raw_response,parsed_response,parse_success,predicted_subject,predicted_causal_variable,predicted_fault_type,abstain,confidence,retry_count,trial_status,error,exact_match,semantic_match,correct_resolved,wrong_resolved,abstained
+p6_chair_01,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,567a31edf76542a5ff385f77c2d0ddb3c4894fb0d5eaa0d7255a5af1ada9c0c4,"{
+  ""predicted_causal_subject"": ""action: pick_up(left_hand, defaultgripper, chairleg1)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'action: pick_up(left_hand, defaultgripper, chairleg1)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"action: pick_up(left_hand, defaultgripper, chairleg1)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_chair_01,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,567a31edf76542a5ff385f77c2d0ddb3c4894fb0d5eaa0d7255a5af1ada9c0c4,"{
+  ""predicted_causal_subject"": ""action: pick_up(left_hand, defaultgripper, chairleg1)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'action: pick_up(left_hand, defaultgripper, chairleg1)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"action: pick_up(left_hand, defaultgripper, chairleg1)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_chair_01,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,567a31edf76542a5ff385f77c2d0ddb3c4894fb0d5eaa0d7255a5af1ada9c0c4,"{
+  ""predicted_causal_subject"": ""action: pick_up(left_hand, defaultgripper, chairleg1)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'action: pick_up(left_hand, defaultgripper, chairleg1)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"action: pick_up(left_hand, defaultgripper, chairleg1)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_chair_02,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,6106e9925a34e74a1dbb8b0ea6e215fa4a073e9be9829cb7dccddabfccee7574,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, inwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, inwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, inwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_chair_02,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,6106e9925a34e74a1dbb8b0ea6e215fa4a073e9be9829cb7dccddabfccee7574,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, inwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, inwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, inwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_chair_02,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,6106e9925a34e74a1dbb8b0ea6e215fa4a073e9be9829cb7dccddabfccee7574,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, inwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, inwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, inwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_chair_03,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,919dd0045362a20b47d4fc366abfdb5dbace8eb89d623b2d8f1f0363a10420ff,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(defaultgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": 0.8
+}","{'predicted_causal_subject': 'precondition: is_empty(defaultgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': 0.8}",True,precondition: is_empty(defaultgripper),,UNKNOWN,False,0.8,0,COMPLETED,,False,False,False,True,False
+p6_chair_03,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,919dd0045362a20b47d4fc366abfdb5dbace8eb89d623b2d8f1f0363a10420ff,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(defaultgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: is_empty(defaultgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,precondition: is_empty(defaultgripper),,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_chair_03,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,919dd0045362a20b47d4fc366abfdb5dbace8eb89d623b2d8f1f0363a10420ff,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(defaultgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: is_empty(defaultgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,precondition: is_empty(defaultgripper),,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_chair_04,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,ce9099416bd17bed3ddbc4685e3e53832af2cf77eb0a03eccb980244381f6c51,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, parallelgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, parallelgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, parallelgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_chair_04,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,ce9099416bd17bed3ddbc4685e3e53832af2cf77eb0a03eccb980244381f6c51,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, parallelgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, parallelgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, parallelgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_chair_04,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,ce9099416bd17bed3ddbc4685e3e53832af2cf77eb0a03eccb980244381f6c51,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, parallelgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, parallelgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, parallelgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_gear_01,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,80d5efdd8663fe55671b1f773e00e5dbbb57522ec8497e2ff7188e5bb101b957,"{
+  ""predicted_causal_subject"": ""action: put_down(left_hand, clampgripper, shaft1)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'action: put_down(left_hand, clampgripper, shaft1)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"action: put_down(left_hand, clampgripper, shaft1)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_gear_01,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,80d5efdd8663fe55671b1f773e00e5dbbb57522ec8497e2ff7188e5bb101b957,"{
+  ""predicted_causal_subject"": ""action: put_down(left_hand, clampgripper, shaft1)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'action: put_down(left_hand, clampgripper, shaft1)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"action: put_down(left_hand, clampgripper, shaft1)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_gear_01,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,80d5efdd8663fe55671b1f773e00e5dbbb57522ec8497e2ff7188e5bb101b957,"{
+  ""predicted_causal_subject"": ""action: put_down(left_hand, clampgripper, shaft1)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'action: put_down(left_hand, clampgripper, shaft1)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"action: put_down(left_hand, clampgripper, shaft1)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_gear_02,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,95fde9a16b4adc26d9c6fb1833c7b0f19186a8c7a071e3bb1edf88a10939edc8,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, parallelgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, parallelgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, parallelgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_gear_02,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,95fde9a16b4adc26d9c6fb1833c7b0f19186a8c7a071e3bb1edf88a10939edc8,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, parallelgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, parallelgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, parallelgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_gear_02,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,95fde9a16b4adc26d9c6fb1833c7b0f19186a8c7a071e3bb1edf88a10939edc8,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, parallelgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, parallelgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, parallelgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_place_01,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,d1363386df58222a80cbd76b97672dd7370ff286d854d3f2f1dd60b572c19305,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, inwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""STATE_REQUIREMENT"",
+  ""abstain"": false,
+  ""confidence"": 0.9
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, inwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'STATE_REQUIREMENT', 'abstain': False, 'confidence': 0.9}",True,"precondition: hold(left_hand, inwardgripper)",,STATE_REQUIREMENT,False,0.9,0,COMPLETED,,False,False,False,True,False
+p6_place_01,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,d1363386df58222a80cbd76b97672dd7370ff286d854d3f2f1dd60b572c19305,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, inwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, inwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, inwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_place_01,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,d1363386df58222a80cbd76b97672dd7370ff286d854d3f2f1dd60b572c19305,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, inwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, inwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, inwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_place_02,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,f194e7c78d279740fcd9bfe023601780df0fe6a35a920654e7a69acbe5a0e89a,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, outwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, outwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, outwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_place_02,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,f194e7c78d279740fcd9bfe023601780df0fe6a35a920654e7a69acbe5a0e89a,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, outwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, outwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, outwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+p6_place_02,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,f194e7c78d279740fcd9bfe023601780df0fe6a35a920654e7a69acbe5a0e89a,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, outwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, outwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, outwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT03,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,0d05b07a78e9c0d4e31a35c26a60e91b26315a415461f8d798f64a49afefb97c,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, inwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, inwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, inwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT03,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,0d05b07a78e9c0d4e31a35c26a60e91b26315a415461f8d798f64a49afefb97c,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, inwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, inwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, inwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT03,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,0d05b07a78e9c0d4e31a35c26a60e91b26315a415461f8d798f64a49afefb97c,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, inwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, inwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, inwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT04,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,567a31edf76542a5ff385f77c2d0ddb3c4894fb0d5eaa0d7255a5af1ada9c0c4,"{
+  ""predicted_causal_subject"": ""action: pick_up(left_hand, defaultgripper, chairleg1)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'action: pick_up(left_hand, defaultgripper, chairleg1)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"action: pick_up(left_hand, defaultgripper, chairleg1)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT04,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,567a31edf76542a5ff385f77c2d0ddb3c4894fb0d5eaa0d7255a5af1ada9c0c4,"{
+  ""predicted_causal_subject"": ""action: pick_up(left_hand, defaultgripper, chairleg1)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'action: pick_up(left_hand, defaultgripper, chairleg1)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"action: pick_up(left_hand, defaultgripper, chairleg1)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT04,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,567a31edf76542a5ff385f77c2d0ddb3c4894fb0d5eaa0d7255a5af1ada9c0c4,"{
+  ""predicted_causal_subject"": ""action: pick_up(left_hand, defaultgripper, chairleg1)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'action: pick_up(left_hand, defaultgripper, chairleg1)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"action: pick_up(left_hand, defaultgripper, chairleg1)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT05,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,6106e9925a34e74a1dbb8b0ea6e215fa4a073e9be9829cb7dccddabfccee7574,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, inwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, inwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, inwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT05,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,6106e9925a34e74a1dbb8b0ea6e215fa4a073e9be9829cb7dccddabfccee7574,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, inwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, inwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, inwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT05,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,6106e9925a34e74a1dbb8b0ea6e215fa4a073e9be9829cb7dccddabfccee7574,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, inwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, inwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, inwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT06,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,7aa659f79ac5bd568b843f9fc034881b6399eaa3c49a387be077081108f4f7ef,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, parallelgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, parallelgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, parallelgripper)",,UNKNOWN,False,,0,COMPLETED,,True,False,True,False,False
+BT06,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,7aa659f79ac5bd568b843f9fc034881b6399eaa3c49a387be077081108f4f7ef,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, parallelgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, parallelgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, parallelgripper)",,UNKNOWN,False,,0,COMPLETED,,True,False,True,False,False
+BT06,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,7aa659f79ac5bd568b843f9fc034881b6399eaa3c49a387be077081108f4f7ef,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, parallelgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, parallelgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, parallelgripper)",,UNKNOWN,False,,0,COMPLETED,,True,False,True,False,False
+BT07,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,83e79dff7a4f4f73e0570bc28912b14893d7b09e8a7a1a43a5094dac0ee4db8f,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, inwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, inwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, inwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT07,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,83e79dff7a4f4f73e0570bc28912b14893d7b09e8a7a1a43a5094dac0ee4db8f,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, inwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, inwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, inwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT07,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,83e79dff7a4f4f73e0570bc28912b14893d7b09e8a7a1a43a5094dac0ee4db8f,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, inwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, inwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, inwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT08,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,919dd0045362a20b47d4fc366abfdb5dbace8eb89d623b2d8f1f0363a10420ff,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(defaultgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: is_empty(defaultgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,precondition: is_empty(defaultgripper),,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT08,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,919dd0045362a20b47d4fc366abfdb5dbace8eb89d623b2d8f1f0363a10420ff,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(defaultgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: is_empty(defaultgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,precondition: is_empty(defaultgripper),,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT08,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,919dd0045362a20b47d4fc366abfdb5dbace8eb89d623b2d8f1f0363a10420ff,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(defaultgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: is_empty(defaultgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,precondition: is_empty(defaultgripper),,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT09,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,fbdd700d0fae6c788ac8a106e4c5e0e7e022547d9140badd191c340cdab4f613,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(defaultgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: is_empty(defaultgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,precondition: is_empty(defaultgripper),,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT09,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,fbdd700d0fae6c788ac8a106e4c5e0e7e022547d9140badd191c340cdab4f613,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(defaultgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: is_empty(defaultgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,precondition: is_empty(defaultgripper),,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT09,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,fbdd700d0fae6c788ac8a106e4c5e0e7e022547d9140badd191c340cdab4f613,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(defaultgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: is_empty(defaultgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,precondition: is_empty(defaultgripper),,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT10,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,b4243a8e8555c5dc89714e5ff17802f23e046239c0554e5071e2aa68b3f84735,"{
+  ""predicted_causal_subject"": ""target: is_screwed_to(chairnut1, chairseatbolt1)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'target: is_screwed_to(chairnut1, chairseatbolt1)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"target: is_screwed_to(chairnut1, chairseatbolt1)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT10,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,b4243a8e8555c5dc89714e5ff17802f23e046239c0554e5071e2aa68b3f84735,"{
+  ""predicted_causal_subject"": ""target: is_screwed_to(chairnut1, chairseatbolt1)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'target: is_screwed_to(chairnut1, chairseatbolt1)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"target: is_screwed_to(chairnut1, chairseatbolt1)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+BT10,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,b4243a8e8555c5dc89714e5ff17802f23e046239c0554e5071e2aa68b3f84735,"{
+  ""predicted_causal_subject"": ""target: is_screwed_to(chairnut1, chairseatbolt1)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'target: is_screwed_to(chairnut1, chairseatbolt1)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"target: is_screwed_to(chairnut1, chairseatbolt1)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+GF1,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,cd69ddab1ffafb8f07d5b557fc9022ceb5ccac4a7e94716ea3df5cea045f6fd5,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(outwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: is_empty(outwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,precondition: is_empty(outwardgripper),,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+GF1,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,cd69ddab1ffafb8f07d5b557fc9022ceb5ccac4a7e94716ea3df5cea045f6fd5,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(outwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: is_empty(outwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,precondition: is_empty(outwardgripper),,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+GF1,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,cd69ddab1ffafb8f07d5b557fc9022ceb5ccac4a7e94716ea3df5cea045f6fd5,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(outwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: is_empty(outwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,precondition: is_empty(outwardgripper),,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+GF2,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,500a1e3e331e000b0ffc2424b84e45b5c13d33e2225701585fcfc65af7b74db4,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, outwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, outwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, outwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+GF2,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,500a1e3e331e000b0ffc2424b84e45b5c13d33e2225701585fcfc65af7b74db4,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, outwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, outwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, outwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+GF2,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,500a1e3e331e000b0ffc2424b84e45b5c13d33e2225701585fcfc65af7b74db4,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, outwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, outwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, outwardgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+GF3,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,01c4dcb41c83d235eb8413edeb5af7294f4bef64db73505b7d891555cc4699c5,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(outwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: is_empty(outwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,precondition: is_empty(outwardgripper),,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+GF3,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,01c4dcb41c83d235eb8413edeb5af7294f4bef64db73505b7d891555cc4699c5,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(outwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: is_empty(outwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,precondition: is_empty(outwardgripper),,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+GF3,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,01c4dcb41c83d235eb8413edeb5af7294f4bef64db73505b7d891555cc4699c5,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(outwardgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: is_empty(outwardgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,precondition: is_empty(outwardgripper),,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+GF4,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,3df6fa5d25d745e852cbd510048205fe6b50e2fbd088d870e0b54a7fb36d77f1,"{
+  ""predicted_causal_subject"": ""target: is_placed_to(lampshade, lampbulb)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'target: is_placed_to(lampshade, lampbulb)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"target: is_placed_to(lampshade, lampbulb)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+GF4,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,3df6fa5d25d745e852cbd510048205fe6b50e2fbd088d870e0b54a7fb36d77f1,"{
+  ""predicted_causal_subject"": ""target: is_placed_to(lampshade, lampbulb)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'target: is_placed_to(lampshade, lampbulb)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"target: is_placed_to(lampshade, lampbulb)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+GF4,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,3df6fa5d25d745e852cbd510048205fe6b50e2fbd088d870e0b54a7fb36d77f1,"{
+  ""predicted_causal_subject"": ""target: is_placed_to(lampshade, lampbulb)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'target: is_placed_to(lampshade, lampbulb)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"target: is_placed_to(lampshade, lampbulb)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+GF5,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,f3092be323d7f6ae35b0792c12d9298b3b44a0ba0e0d82d1ffa1229019c4c3aa,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(clampgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: is_empty(clampgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,precondition: is_empty(clampgripper),,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+GF5,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,f3092be323d7f6ae35b0792c12d9298b3b44a0ba0e0d82d1ffa1229019c4c3aa,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(clampgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": 0.8
+}","{'predicted_causal_subject': 'precondition: is_empty(clampgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': 0.8}",True,precondition: is_empty(clampgripper),,UNKNOWN,False,0.8,0,COMPLETED,,False,False,False,True,False
+GF5,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,f3092be323d7f6ae35b0792c12d9298b3b44a0ba0e0d82d1ffa1229019c4c3aa,"{
+  ""predicted_causal_subject"": ""precondition: is_empty(clampgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": 0.8
+}","{'predicted_causal_subject': 'precondition: is_empty(clampgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': 0.8}",True,precondition: is_empty(clampgripper),,UNKNOWN,False,0.8,0,COMPLETED,,False,False,False,True,False
+GF6,1,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,0dc22720946d0713b248ff8acbd799ab8f3856e02ff8ca544a7caeae300e30ed,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, parallelgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, parallelgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, parallelgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+GF6,2,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,0dc22720946d0713b248ff8acbd799ab8f3856e02ff8ca544a7caeae300e30ed,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, parallelgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, parallelgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, parallelgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False
+GF6,3,gpt-4o-mini,0.0,PAPER-LLM-DX-v1,bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd,0dc22720946d0713b248ff8acbd799ab8f3856e02ff8ca544a7caeae300e30ed,"{
+  ""predicted_causal_subject"": ""precondition: hold(left_hand, parallelgripper)"",
+  ""predicted_causal_variable"": null,
+  ""predicted_fault_type"": ""UNKNOWN"",
+  ""abstain"": false,
+  ""confidence"": null
+}","{'predicted_causal_subject': 'precondition: hold(left_hand, parallelgripper)', 'predicted_causal_variable': None, 'predicted_fault_type': 'UNKNOWN', 'abstain': False, 'confidence': None}",True,"precondition: hold(left_hand, parallelgripper)",,UNKNOWN,False,,0,COMPLETED,,False,False,False,True,False

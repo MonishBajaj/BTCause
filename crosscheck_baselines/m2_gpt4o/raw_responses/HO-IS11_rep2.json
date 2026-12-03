@@ -1,0 +1,36 @@
+{
+  "parsed_response": {
+    "abstain": false,
+    "confidence": 0.9,
+    "predicted_causal_subject": "precondition: is_empty(clampgripper)",
+    "predicted_causal_variable": "is_empty(clampgripper)",
+    "predicted_fault_type": "PRECONDITION_NOT_MET"
+  },
+  "raw_response": "{\n  \"predicted_causal_subject\": \"precondition: is_empty(clampgripper)\",\n  \"predicted_causal_variable\": \"is_empty(clampgripper)\",\n  \"predicted_fault_type\": \"PRECONDITION_NOT_MET\",\n  \"abstain\": false,\n  \"confidence\": 0.9\n}",
+  "timestamp_utc": "2026-11-08T20:16:10.891026+00:00",
+  "trial": {
+    "abstain": false,
+    "confidence": 0.9,
+    "error": null,
+    "evidence_hash": "a9a5dbfb75d20187a6b1ca3e99ebbef2460dd5c99a9219b82833c17eb7b72df4",
+    "model": "gpt-4o",
+    "parse_success": true,
+    "predicted_causal_variable": "is_empty(clampgripper)",
+    "predicted_fault_type": "PRECONDITION_NOT_MET",
+    "predicted_subject": "precondition: is_empty(clampgripper)",
+    "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+    "prompt_version": "PAPER-LLM-DX-v1",
+    "raw_response": "{\n  \"predicted_causal_subject\": \"precondition: is_empty(clampgripper)\",\n  \"predicted_causal_variable\": \"is_empty(clampgripper)\",\n  \"predicted_fault_type\": \"PRECONDITION_NOT_MET\",\n  \"abstain\": false,\n  \"confidence\": 0.9\n}",
+    "repetition": 2,
+    "response_models": [
+      "gpt-4o-2024-08-06"
+    ],
+    "retry_count": 0,
+    "scenario_id": "HO-IS11",
+    "system_fingerprints": [
+      "fp_936db6157f"
+    ],
+    "temperature": 0.0,
+    "trial_status": "COMPLETED"
+  }
+}

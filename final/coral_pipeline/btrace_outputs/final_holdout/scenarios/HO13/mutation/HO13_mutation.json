@@ -1,0 +1,20 @@
+{
+  "holdout_id": "HO13",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "mutation_operator": "identity",
+  "mutation_args": {},
+  "mutation_meta": {
+    "operator": "identity"
+  },
+  "runtime_faults": {
+    "remove_predicates": [
+      {
+        "key": "hold(outwardgripper, lampshade)",
+        "at_tick": 10
+      }
+    ],
+    "predicate_removal_fidelity": "corrected"
+  },
+  "fault_mutation": "identity:{}",
+  "oracle_reversal": "Omit runtime predicate removal"
+}

@@ -1,0 +1,390 @@
+{
+  "metadata": {
+    "kios_tree_result": {
+      "result": "failure",
+      "summary": "Behavior tree tick returns failure. The reason could be: A condition failed and an action to satisfy it is not present; An action node failed and no alternative is available; the node is against the definition in domain knowledge; The tree is not well-structured.",
+      "final_node": {
+        "summary": "injected false precondition that blocks the screw plan",
+        "identifier": 1,
+        "name": "precondition: hold(left_hand, parallelgripper)",
+        "conditions": [
+          {
+            "object_name": "left_hand",
+            "property_name": "hold",
+            "property_value": "parallelgripper",
+            "status": true
+          }
+        ]
+      },
+      "world_state": {
+        "objects": [
+          {
+            "name": "clampgripper",
+            "properties": [
+              "is_empty"
+            ]
+          },
+          {
+            "name": "parallelgripper",
+            "properties": [
+              "is_empty"
+            ]
+          },
+          {
+            "name": "inwardgripper",
+            "properties": [
+              "is_empty"
+            ]
+          },
+          {
+            "name": "outwardgripper",
+            "properties": [
+              "is_empty"
+            ]
+          },
+          {
+            "name": "defaultgripper",
+            "properties": [
+              "is_empty"
+            ]
+          },
+          {
+            "name": "lampbase",
+            "properties": []
+          },
+          {
+            "name": "lampshade",
+            "properties": []
+          },
+          {
+            "name": "lampbulb",
+            "properties": []
+          },
+          {
+            "name": "left_hand",
+            "properties": []
+          }
+        ],
+        "constraints": [
+          {
+            "source": "lampshade",
+            "name": "can_place_to",
+            "target": "lampbulb"
+          },
+          {
+            "source": "outwardgripper",
+            "name": "can_manipulate",
+            "target": "lampshade"
+          },
+          {
+            "source": "clampgripper",
+            "name": "can_manipulate",
+            "target": "lampbulb"
+          },
+          {
+            "source": "lampbulb",
+            "name": "can_screw_to",
+            "target": "lampbase"
+          }
+        ],
+        "relations": [
+          {
+            "source": "left_hand",
+            "name": "hold",
+            "target": "defaultgripper"
+          }
+        ]
+      }
+    },
+    "goal_predicates": [
+      "is_screwed_to(lampbulb, lampbase)"
+    ],
+    "pipeline": "lamp_auto_pipeline",
+    "scenario": "lamp_auto_pipeline",
+    "domain": "kios_assembly",
+    "tick_records_count": 1,
+    "structure_map_node_count": 14,
+    "llm_enabled": false,
+    "root_node_name": "selector: screw(lampbulb, lampbase, clampgripper, left_hand)",
+    "root_source": "EXPLICIT_ROOT",
+    "hp_dag_passed": true,
+    "find_root_cause_reachable": false,
+    "runtime_outcome": "FAILURE",
+    "btrace_outcome": "FAILURE",
+    "outcome_alignment": true,
+    "outcome_policy": "ROOT_STATUS",
+    "outcome_source": "root_status",
+    "hp_mission_outcome": "FAILURE",
+    "explainer_mission_outcome": "FAILURE",
+    "semantic_capabilities": {
+      "level": "WORLD_MODEL_AWARE",
+      "state_snapshots": true,
+      "behavior_contracts": true,
+      "tree_contracts": true,
+      "domain_catalogue": true,
+      "effect_commit_semantics": true,
+      "effect_commit_events": false,
+      "world_model": true,
+      "counterfactual_executor": false,
+      "consumed_by_hp": false
+    },
+    "candidate_discovery_mode": "CATALOGUE_ONLY",
+    "registry_discovery_enabled": false,
+    "contract_coverage": {
+      "behavior_count": 14,
+      "with_contract": 8,
+      "without_contract": 6,
+      "requires_count": 13,
+      "provides_count": 7,
+      "reads_count": 13,
+      "writes_count": 7,
+      "by_source": {
+        "DECLARED_DOMAIN_MODEL": 8
+      }
+    },
+    "causal_gap_analysis_available": true,
+    "causal_gap_metrics": {
+      "gap_count": 4,
+      "gap_count_by_type": {
+        "UNSATISFIED_REQUIREMENT": 1,
+        "UNESTABLISHED_REQUIRED_STATE": 1,
+        "PRODUCER_NOT_EXECUTED": 2
+      },
+      "requirements_checked": 1,
+      "requirements_satisfied": 0,
+      "requirements_unsatisfied": 1,
+      "requirements_unknown": 0,
+      "effects_checked": 0,
+      "effects_satisfied": 0,
+      "effects_missing": 0,
+      "effects_unknown": 0,
+      "producer_not_executed_count": 2,
+      "unestablished_state_count": 1,
+      "domain_behaviors_known": 11,
+      "tree_behaviors": 14,
+      "executed_behaviors": 1,
+      "off_tree_producer_candidates": 4,
+      "grounded_producer_candidates": 1,
+      "ambiguous_producer_candidates": 0,
+      "effect_commit_known": 3,
+      "effect_commit_unknown": 5,
+      "confirmed_effect_checks": 0,
+      "insufficient_effect_checks": 0
+    },
+    "requirement_graph_available": true,
+    "requirement_graph_metrics": {
+      "graph_count": 1,
+      "node_count": 36,
+      "edge_count": 46,
+      "requirement_nodes": 7,
+      "behavior_nodes": 12,
+      "satisfied_leaf_count": 3,
+      "unknown_leaf_count": 0,
+      "environmental_leaf_count": 0,
+      "dead_end_count": 3,
+      "cycle_count": 0,
+      "truncated_count": 0,
+      "max_depth": 5,
+      "average_branching": 2.2857142857142856,
+      "fully_grounded_behavior_nodes": 3,
+      "partial_grounded_behavior_nodes": 9,
+      "ambiguous_groundings": 0,
+      "unresolved_parameter_nodes": 11,
+      "no_requirement_gap": false
+    },
+    "semantic_hypotheses_available": true,
+    "semantic_hypothesis_metrics": {
+      "hypothesis_count": 8,
+      "hypothesis_count_by_type": {
+        "STATE_REQUIREMENT_FAILURE": 1,
+        "UNEXPECTED_STRUCTURE_CANDIDATE": 1,
+        "REACHABILITY_CANDIDATE": 2,
+        "MISSING_BEHAVIOR_CANDIDATE": 4
+      },
+      "strong_model_supported": 1,
+      "model_supported": 3,
+      "ambiguous": 4,
+      "insufficient": 0,
+      "direct_feasible_missing_candidates": 0,
+      "multi_step_missing_candidates": 1,
+      "parameter_mismatch_count": 0,
+      "effect_failure_count": 0,
+      "execution_failure_count": 0,
+      "reachability_count": 2,
+      "ordering_count": 0,
+      "environmental_count": 0,
+      "substitution_count": 0,
+      "unexpected_structure_count": 1
+    },
+    "semantic_counterfactuals_available": true,
+    "semantic_counterfactual_metrics": {
+      "hypotheses_evaluated": 8,
+      "hypotheses_supported": 3,
+      "hypotheses_prevent_failure": 0,
+      "hypotheses_do_not_prevent_failure": 0,
+      "hypotheses_inconclusive": 8,
+      "hypotheses_unsupported": 0,
+      "by_hypothesis_type": {
+        "STATE_REQUIREMENT_FAILURE": 1,
+        "UNEXPECTED_STRUCTURE_CANDIDATE": 1,
+        "REACHABILITY_CANDIDATE": 2,
+        "MISSING_BEHAVIOR_CANDIDATE": 4
+      },
+      "by_validation": {
+        "INCONCLUSIVE": 8
+      },
+      "direct_repairs": 0,
+      "contract_simulations": 2,
+      "multi_step_simulations": 0,
+      "unknown_downstream_count": 3,
+      "state_variables_changed": 3,
+      "behaviors_symbolically_executed": 1
+    },
+    "semantic_actual_causes_available": true,
+    "semantic_actual_cause_metrics": {
+      "semantic_hypotheses_total": 8,
+      "semantic_hypotheses_eligible": 8,
+      "semantic_actual_causes": 2,
+      "semantic_not_causes": 0,
+      "semantic_inconclusive": 6,
+      "ac1_failures": 0,
+      "ac2_failures": 6,
+      "ac3_failures": 0,
+      "singleton_causes": 2,
+      "conjunctive_causes": 0,
+      "multiple_minimal_cause_sets": 0,
+      "average_contingency_size": 0.0,
+      "max_contingency_size_observed": 0,
+      "search_truncations": 0,
+      "causes_by_hypothesis_type": {
+        "STATE_REQUIREMENT_FAILURE": 1,
+        "UNEXPECTED_STRUCTURE_CANDIDATE": 1
+      },
+      "causes_by_evidence_method": {
+        "MULTI_STEP_SIMULATION": 2
+      },
+      "hp_definition": "BTRACE_SEMANTIC_HP_2015_ADAPTED",
+      "phase16_replay_resolved_actual_causes": 0,
+      "phase16_escalation": {
+        "escalation_candidates": 6,
+        "escalation_eligible": 4,
+        "escalation_attempted": 4,
+        "resolved_success": 0,
+        "resolved_failure": 1,
+        "replay_inconclusive": 3,
+        "not_eligible": 2
+      }
+    },
+    "causal_evidence_ledger_available": true,
+    "causal_evidence_ledger_metrics": {
+      "legacy_actual_causes": 0,
+      "semantic_actual_causes": 2,
+      "admissible_causes": 2,
+      "explanandum_excluded": 0,
+      "unknown_admissibility": 3,
+      "upstream_causes": 2,
+      "intermediate_causes": 0,
+      "proximate_causes": 0,
+      "environmental_causes": 0,
+      "representational_equivalences": 0,
+      "agreements": 0,
+      "conflicts": 1,
+      "legacy_only": 0,
+      "semantic_only": 1,
+      "structural_evidence_causes": 0,
+      "symbolic_evidence_causes": 0,
+      "contract_simulation_causes": 0,
+      "multi_step_simulation_causes": 2,
+      "needs_replay_validation": 2
+    },
+    "executable_replay_available": true,
+    "executable_replay_metrics": {
+      "replay_candidates": 2,
+      "replay_supported": 2,
+      "replay_confirmed": 1,
+      "replay_contradicted": 1,
+      "replay_inconclusive": 0,
+      "replay_unsupported": 0,
+      "replay_execution_errors": 0,
+      "by_cause_type": {
+        "STATE_REQUIREMENT_FAILURE": {
+          "candidates": 1,
+          "confirmed": 0,
+          "contradicted": 1,
+          "inconclusive": 0,
+          "unsupported": 0
+        },
+        "UNEXPECTED_STRUCTURE_CANDIDATE": {
+          "candidates": 1,
+          "confirmed": 1,
+          "contradicted": 0,
+          "inconclusive": 0,
+          "unsupported": 0
+        }
+      },
+      "initial_state_verified": 2,
+      "initial_state_partial": 0,
+      "initial_state_unverified": 0,
+      "symbolic_vs_replay_agreement": 1,
+      "symbolic_vs_replay_conflict": 1,
+      "structural_control_agreement": 0,
+      "structural_control_conflict": 0
+    },
+    "final_causal_diagnosis_available": true,
+    "primary_root_cause_v2": "semantic:H3:UNEXPECTED_STRUCTURE_CANDIDATE",
+    "primary_root_cause_v2_display": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+    "domain_catalogue_available": true,
+    "domain_catalogue_size": 11,
+    "structure_map_event_coverage": {
+      "matched_node_events": 1,
+      "total_node_events": 1,
+      "ratio": 1.0,
+      "unique_missing_names": 0
+    },
+    "counterfactual_escalation_available": true,
+    "counterfactual_escalation_metrics": {
+      "escalation_candidates": 6,
+      "escalation_eligible": 4,
+      "escalation_attempted": 4,
+      "resolved_success": 0,
+      "resolved_failure": 1,
+      "replay_inconclusive": 3,
+      "not_eligible": 2
+    },
+    "step5_llm_report_written": false,
+    "step5_llm_report_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step5_llm_report.md"
+  },
+  "outputs": {
+    "step0_metadata": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step0_metadata.json",
+    "step1_tick_capture": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step1_tick_capture.json",
+    "step2_temporal_analysis": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step2_temporal_analysis.json",
+    "step3_causal_graph": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step3_causal_graph.json",
+    "step4_causality_testing": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step4_causality_testing.json",
+    "step5_explanation": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step5_explanation.json",
+    "step5_llm_report": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step5_llm_report.md",
+    "step6_merit": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step6_merit.json",
+    "step7_replay_json": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step7_replay.json",
+    "step7_replay_html": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step7_replay.html",
+    "step8_semantics": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step8_semantics.json",
+    "step9_causal_gaps": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step9_causal_gaps.json",
+    "step10_requirement_graph": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step10_requirement_graph.json",
+    "step11_semantic_hypotheses": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step11_semantic_hypotheses.json",
+    "step12_semantic_counterfactuals": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step12_semantic_counterfactuals.json",
+    "step13_semantic_actual_causes": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step13_semantic_actual_causes.json",
+    "step14_causal_evidence_ledger": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step14_causal_evidence_ledger.json",
+    "step15_executable_replay": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step15_executable_replay.json",
+    "step15b_counterfactual_escalation": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step15b_counterfactual_escalation.json",
+    "step16_final_causal_diagnosis": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_definitive_2026-09-08/run/btcause/step16_final_causal_diagnosis.json"
+  },
+  "summary": {
+    "scenario": "lamp_auto_pipeline",
+    "mission_outcome": "FAILURE",
+    "root_cause": null,
+    "tick_count": 1,
+    "failure_nodes_count": 5,
+    "causal_edges_count": 6,
+    "provenance_edges_count": 0,
+    "structure_map_coverage": 1.0,
+    "merit_composite": 0.9857142857142858
+  }
+}

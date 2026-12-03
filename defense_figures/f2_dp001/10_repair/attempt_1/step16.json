@@ -1,0 +1,10 @@
+{
+  "primary_root_cause_v2": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+  "primary_root_cause_v2_display": "Present(change_tool)=FALSE",
+  "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+  "diagnosis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+  "diagnosed_node": "change_tool",
+  "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+  "strict_bucket": "CORRECT",
+  "recomputed": false
+}

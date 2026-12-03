@@ -1,0 +1,42 @@
+{
+  "parsed_response": {
+    "abstain": false,
+    "confidence": null,
+    "predicted_causal_subject": "action: pick_up(left_hand, outwardgripper, compoundgear)",
+    "predicted_causal_variable": "is_empty(outwardgripper)",
+    "predicted_fault_type": "UNKNOWN"
+  },
+  "raw_response": "{\n  \"predicted_causal_subject\": \"action: pick_up(left_hand, outwardgripper, compoundgear)\",\n  \"predicted_causal_variable\": \"is_empty(outwardgripper)\",\n  \"predicted_fault_type\": \"UNKNOWN\",\n  \"abstain\": false,\n  \"confidence\": null\n}",
+  "timestamp_utc": "2026-11-08T20:29:55.456157+00:00",
+  "trial": {
+    "abstain": false,
+    "arm": "M2_failed_node",
+    "attempt_elapsed_s": [
+      1.5510166150002078
+    ],
+    "confidence": null,
+    "elapsed_s": 1.5632,
+    "error": null,
+    "evidence_hash": "8d05ca20bddca84c484ffbfe1d3496dcc9e99d72b69f2e50fa8da6df6462f0f5",
+    "model": "gpt-4o-mini",
+    "parse_success": true,
+    "predicted_causal_variable": "is_empty(outwardgripper)",
+    "predicted_fault_type": "UNKNOWN",
+    "predicted_subject": "action: pick_up(left_hand, outwardgripper, compoundgear)",
+    "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+    "prompt_version": "PAPER-LLM-DX-v1",
+    "raw_response": "{\n  \"predicted_causal_subject\": \"action: pick_up(left_hand, outwardgripper, compoundgear)\",\n  \"predicted_causal_variable\": \"is_empty(outwardgripper)\",\n  \"predicted_fault_type\": \"UNKNOWN\",\n  \"abstain\": false,\n  \"confidence\": null\n}",
+    "repetition": 2,
+    "response_models": [
+      "gpt-4o-mini-2024-07-18"
+    ],
+    "resumed": false,
+    "retry_count": 0,
+    "scenario_id": "HO-NC03",
+    "system_fingerprints": [
+      "fp_5632fb73e4"
+    ],
+    "temperature": 0.0,
+    "trial_status": "COMPLETED"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "target: is_inserted_to(compoundgear, cylindershaft)",
+      "metadata": {
+        "subject": "target: is_inserted_to(compoundgear, cylindershaft)",
+        "subject_required": "target: is_inserted_to(compoundgear, cylindershaft)"
+      }
+    },
+    "primary_root_cause_v2": "target: is_inserted_to(compoundgear, cylindershaft)",
+    "primary_root_cause_v2_display": "target: is_inserted_to(compoundgear, cylindershaft)"
+  },
+  "identity": {
+    "loose_bucket": "WRONG",
+    "loose_reason": "no text match",
+    "mapping": "norm(reported)='is_inserted_to(compoundgear, cylindershaft)' vs norm(planted)=''",
+    "named_a_cause": true,
+    "planted": "",
+    "reported": "target: is_inserted_to(compoundgear, cylindershaft)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "WRONG",
+    "strict_reason": "no identity match"
+  },
+  "method": "M2_raw",
+  "primary_root_cause": {
+    "display": "target: is_inserted_to(compoundgear, cylindershaft)",
+    "metadata": {
+      "subject": "target: is_inserted_to(compoundgear, cylindershaft)",
+      "subject_required": "target: is_inserted_to(compoundgear, cylindershaft)"
+    },
+    "node_id": "bt:/0",
+    "node_name": "target: is_inserted_to(compoundgear, cylindershaft)"
+  },
+  "primary_root_cause_v2": "target: is_inserted_to(compoundgear, cylindershaft)",
+  "primary_root_cause_v2_display": "target: is_inserted_to(compoundgear, cylindershaft)",
+  "scenario_id": "HO-NC12",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "unhandled",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "unhandled",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_detail": {
+    "aggregation": {
+      "abstention_count": 0,
+      "aggregated_abstain": false,
+      "aggregated_label": "RESOLVED",
+      "consistency_class": "3/3 SAME",
+      "modal_prediction": "target: is_inserted_to(compoundgear, cylindershaft)",
+      "repetition_predictions": [
+        "target: is_inserted_to(compoundgear, cylindershaft)",
+        "target: is_inserted_to(compoundgear, cylindershaft)",
+        "target: is_inserted_to(compoundgear, cylindershaft)"
+      ],
+      "unique_mode_exists": true,
+      "unique_semantic_predictions": [
+        "is_inserted_to(compoundgear, cylindershaft)"
+      ]
+    },
+    "n_gaps": null,
+    "trials": [
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.107999813999868
+        ],
+        "confidence": null,
+        "elapsed_s": 1.1197,
+        "error": null,
+        "evidence_hash": "5d0b83cc41c3230136c32e5c0c83e19b6d3b759cd18cce7c359c10edc6b2718a",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "target: is_inserted_to(compoundgear, cylindershaft)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "target: is_inserted_to(compoundgear, cylindershaft)",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 1,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-NC12",
+        "system_fingerprints": [
+          "fp_b11ef98e16"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.1839365620003264
+        ],
+        "confidence": null,
+        "elapsed_s": 1.2537,
+        "error": null,
+        "evidence_hash": "5d0b83cc41c3230136c32e5c0c83e19b6d3b759cd18cce7c359c10edc6b2718a",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "target: is_inserted_to(compoundgear, cylindershaft)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "target: is_inserted_to(compoundgear, cylindershaft)",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 2,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-NC12",
+        "system_fingerprints": [
+          "fp_b11ef98e16"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.2308304459997998
+        ],
+        "confidence": null,
+        "elapsed_s": 1.2404,
+        "error": null,
+        "evidence_hash": "5d0b83cc41c3230136c32e5c0c83e19b6d3b759cd18cce7c359c10edc6b2718a",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "target: is_inserted_to(compoundgear, cylindershaft)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "target: is_inserted_to(compoundgear, cylindershaft)",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 3,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-NC12",
+        "system_fingerprints": [
+          "fp_b11ef98e16"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      }
+    ]
+  },
+  "selection_rule": "PAPER-LLM-DX-v1-raw / gpt-4o-mini / temp 0.0 / 3 reps / modal",
+  "timing": {
+    "diagnose_if_3way_parallel_s": 1.2537,
+    "diagnose_s": 3.6138,
+    "execution_s": 0.018785,
+    "n_llm_calls": 3,
+    "per_trial_s": [
+      1.1197,
+      1.2537,
+      1.2404
+    ],
+    "total_s": 3.632585
+  }
+}

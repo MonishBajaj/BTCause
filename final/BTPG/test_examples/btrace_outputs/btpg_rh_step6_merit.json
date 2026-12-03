@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-14T01:36:31.212289+00:00",
+    "scenario": "btpg_robothow_symbolic",
+    "goal_str": "IsIn_apple_fridge",
+    "btml_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/tree.btml",
+    "tick_records_count": 8,
+    "llm_enabled": false
+  },
+  "merit": {
+    "temporal_accuracy": 1.0,
+    "causal_consistency": 1.0,
+    "composite": 1.0,
+    "details": {
+      "temporal_accuracy": {
+        "root_tick_accuracy": 1.0,
+        "node_count_accuracy": 1.0,
+        "changepoint_alignment": 1.0,
+        "depth_accuracy": 1.0,
+        "type_accuracy": 1.0
+      },
+      "causal_consistency": {
+        "edge_f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "responsibility_accuracy": 1.0,
+        "root_cause_validity": 1.0
+      }
+    }
+  }
+}

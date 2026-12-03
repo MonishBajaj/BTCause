@@ -1,0 +1,1801 @@
+{
+  "aggregates": {
+    "D0": 8,
+    "D1": 5,
+    "D2": 3,
+    "D3": 2,
+    "D4": 7,
+    "D5": 5,
+    "D6": 0,
+    "package_confirmed": 3,
+    "package_unknown": 5
+  },
+  "benchmark_id": "KIOS_REPAIRABLE_BT10_V1",
+  "crosscheck": {
+    "D0_match": true,
+    "D1_match": true,
+    "D2_le_D1": true,
+    "D2_match": true,
+    "D3_le_D1": true,
+    "D3_match": true,
+    "D4_match": true,
+    "D5_le_D4": true,
+    "D5_match": true,
+    "D6_match": true,
+    "pass": true
+  },
+  "date": "2026-08-29T15:19:02.373391+00:00",
+  "fault_executions": [
+    {
+      "btrace_invocation_count": 1,
+      "btrace_invoked": true,
+      "failed_node": "precondition: hold(left_hand, inwardgripper)",
+      "failure_symptom": "precondition: hold(left_hand, inwardgripper)",
+      "fault_reproduced": true,
+      "goal_satisfied": false,
+      "mission_outcome": "FAILURE",
+      "package_path": "diagnosis/packages/BT03",
+      "package_sha256": "5ebcde3c20f7c58b5955421f7b880defcaa993b1f019466872f105f93ff1af4a",
+      "package_status": "CONFIRMED",
+      "raw_runtime_outcome": "FAILURE",
+      "resumed_from_sealed_package": true,
+      "scenario_id": "BT03",
+      "seal_timestamp": "2026-08-29T14:47:47.838672+00:00"
+    },
+    {
+      "btrace_invocation_count": 1,
+      "btrace_invoked": true,
+      "failed_node": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+      "failure_symptom": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+      "fault_reproduced": true,
+      "goal_satisfied": false,
+      "mission_outcome": "FAILURE",
+      "package_path": "diagnosis/packages/BT04",
+      "package_sha256": "08a1658270356ce9ac92984a179f4b5a6f18e2051121f1f60fec1ace8979abaa",
+      "package_status": "UNKNOWN",
+      "raw_runtime_outcome": "TIMEOUT",
+      "resumed_from_sealed_package": true,
+      "scenario_id": "BT04",
+      "seal_timestamp": "2026-08-29T14:47:48.245989+00:00"
+    },
+    {
+      "btrace_invocation_count": 1,
+      "btrace_invoked": true,
+      "failed_node": "precondition: hold(left_hand, inwardgripper)",
+      "failure_symptom": "precondition: hold(left_hand, inwardgripper)",
+      "fault_reproduced": true,
+      "goal_satisfied": false,
+      "mission_outcome": "FAILURE",
+      "package_path": "diagnosis/packages/BT05",
+      "package_sha256": "3cf39befd00ebf75b35aa19fb5e609cfe2993d7879e755a6675e21a3c51202b1",
+      "package_status": "UNKNOWN",
+      "raw_runtime_outcome": "FAILURE",
+      "resumed_from_sealed_package": true,
+      "scenario_id": "BT05",
+      "seal_timestamp": "2026-08-29T14:47:48.326065+00:00"
+    },
+    {
+      "btrace_invocation_count": 1,
+      "btrace_invoked": true,
+      "failed_node": "precondition: hold(left_hand, parallelgripper)",
+      "failure_symptom": "precondition: hold(left_hand, parallelgripper)",
+      "fault_reproduced": true,
+      "goal_satisfied": false,
+      "mission_outcome": "FAILURE",
+      "package_path": "diagnosis/packages/BT06",
+      "package_sha256": "ab89e7093f875f63761394b340207b816d53b818089a226295120d0725cfc6af",
+      "package_status": "CONFIRMED",
+      "raw_runtime_outcome": "FAILURE",
+      "resumed_from_sealed_package": true,
+      "scenario_id": "BT06",
+      "seal_timestamp": "2026-08-29T14:47:48.375325+00:00"
+    },
+    {
+      "btrace_invocation_count": 1,
+      "btrace_invoked": true,
+      "failed_node": "precondition: hold(left_hand, inwardgripper)",
+      "failure_symptom": "precondition: hold(left_hand, inwardgripper)",
+      "fault_reproduced": true,
+      "goal_satisfied": false,
+      "mission_outcome": "FAILURE",
+      "package_path": "diagnosis/packages/BT07",
+      "package_sha256": "4330ed19f0ef376531c04495a5ec32a6fd50ade2450c6bc1e5f47c08a0095550",
+      "package_status": "UNKNOWN",
+      "raw_runtime_outcome": "FAILURE",
+      "resumed_from_sealed_package": true,
+      "scenario_id": "BT07",
+      "seal_timestamp": "2026-08-29T14:47:48.420432+00:00"
+    },
+    {
+      "btrace_invocation_count": 1,
+      "btrace_invoked": true,
+      "failed_node": "precondition: is_empty(defaultgripper)",
+      "failure_symptom": "precondition: is_empty(defaultgripper)",
+      "fault_reproduced": true,
+      "goal_satisfied": false,
+      "mission_outcome": "FAILURE",
+      "package_path": "diagnosis/packages/BT08",
+      "package_sha256": "daa01a1862df8d72eda9e2d29580a6a6796f10f9b04c3f0a66769d8038924b0a",
+      "package_status": "CONFIRMED",
+      "raw_runtime_outcome": "FAILURE",
+      "resumed_from_sealed_package": true,
+      "scenario_id": "BT08",
+      "seal_timestamp": "2026-08-29T14:47:48.469114+00:00"
+    },
+    {
+      "btrace_invocation_count": 1,
+      "btrace_invoked": true,
+      "failed_node": "precondition: is_empty(defaultgripper)",
+      "failure_symptom": "precondition: is_empty(defaultgripper)",
+      "fault_reproduced": true,
+      "goal_satisfied": false,
+      "mission_outcome": "FAILURE",
+      "package_path": "diagnosis/packages/BT09",
+      "package_sha256": "d03a20ae0f8714bc2b42bc7c00d084993910a4945eeb2542919532ee7bf345f5",
+      "package_status": "UNKNOWN",
+      "raw_runtime_outcome": "FAILURE",
+      "resumed_from_sealed_package": true,
+      "scenario_id": "BT09",
+      "seal_timestamp": "2026-08-29T14:47:48.507094+00:00"
+    },
+    {
+      "btrace_invocation_count": 1,
+      "btrace_invoked": true,
+      "failed_node": "target: is_screwed_to(chairnut1, chairseatbolt1)",
+      "failure_symptom": "target: is_screwed_to(chairnut1, chairseatbolt1)",
+      "fault_reproduced": true,
+      "goal_satisfied": false,
+      "mission_outcome": "FAILURE",
+      "package_path": "diagnosis/packages/BT10",
+      "package_sha256": "a10dd54b253a370059eba7a15429c0d3420dd9345fdfd1dad9efc0cd95ce1ecd",
+      "package_status": "UNKNOWN",
+      "partial_export_recovered": true,
+      "raw_runtime_outcome": "FAILURE",
+      "scenario_id": "BT10",
+      "seal_timestamp": "2026-08-29T15:19:02.371005+00:00"
+    }
+  ],
+  "healthy_controls": [
+    {
+      "BTRACE_invocation_count": 0,
+      "BTRACE_invoked": false,
+      "goal_satisfied": true,
+      "mission_outcome": "SUCCESS",
+      "raw_runtime_outcome": "SUCCESS",
+      "scenario_id": "BT01"
+    },
+    {
+      "BTRACE_invocation_count": 0,
+      "BTRACE_invoked": false,
+      "goal_satisfied": true,
+      "mission_outcome": "SUCCESS",
+      "raw_runtime_outcome": "SUCCESS",
+      "scenario_id": "BT02"
+    }
+  ],
+  "scored_diagnoses": [
+    {
+      "D0_expected_failure_reproduced": true,
+      "D1_true_cause_in_hypothesis_set": true,
+      "D2_true_cause_confirmed": true,
+      "D3_true_cause_possible_or_unconfirmed": false,
+      "D4_repair_eligible_guidance_exists": true,
+      "D5_true_compatible_guidance_exists": true,
+      "D6_wrong_resolved_cause": false,
+      "candidate_matches": [
+        {
+          "causal_status": "CONFIRMED",
+          "hypothesis_id": "H8:MISSING_BEHAVIOR_CANDIDATE",
+          "match": true,
+          "reason": "missing_behavior+change_tool",
+          "subject": "change_tool"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H3:REACHABILITY_CANDIDATE",
+          "match": false,
+          "reason": "no missing_behavior match",
+          "subject": "pick_up"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no missing_behavior match",
+          "subject": "detach"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no missing_behavior match",
+          "subject": "pull"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no missing_behavior match",
+          "subject": "unscrew"
+        },
+        {
+          "causal_status": "POSSIBLE",
+          "hypothesis_id": "H8:MISSING_BEHAVIOR_CANDIDATE",
+          "match": true,
+          "reason": "missing_behavior+change_tool",
+          "subject": "change_tool"
+        }
+      ],
+      "failure_symptom": "precondition: hold(left_hand, inwardgripper)",
+      "guidance_audit": {
+        "eligible": true,
+        "guidance_status": "CONFIRMED",
+        "primary_candidates": [
+          {
+            "id": "H8:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "CONFIRMED",
+            "subject": "change_tool",
+            "true_match": true
+          }
+        ],
+        "structural_interventions": [
+          {
+            "binding": {
+              "hand": "left_hand",
+              "tool1": "defaultgripper",
+              "tool2": "inwardgripper"
+            },
+            "causal_status": "CONFIRMED",
+            "hypothesis_id": "H8:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "CONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": true,
+              "validation_source": "executable_replay"
+            },
+            "schema_version": "p8.1.0",
+            "structural_target": {
+              "child_index": 1,
+              "insertion_before": "precondition: hold(left_hand, inwardgripper)",
+              "parent_name": "sequence: pick_up(left_hand, inwardgripper, chairnut1)"
+            },
+            "subject": "change_tool"
+          },
+          {
+            "binding": {
+              "part": "inwardgripper",
+              "tool": "left_hand"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H3:REACHABILITY_CANDIDATE",
+            "intervention_kind": "REACHABILITY_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false
+            },
+            "schema_version": "p8.1.0",
+            "subject": "pick_up"
+          },
+          {
+            "binding": {
+              "part1": "inwardgripper",
+              "tool": "left_hand"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "detach"
+          },
+          {
+            "binding": {
+              "part1": "inwardgripper",
+              "tool": "left_hand"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "pull"
+          },
+          {
+            "binding": {
+              "part1": "inwardgripper",
+              "tool": "left_hand"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "unscrew"
+          }
+        ]
+      },
+      "mission_outcome": "FAILURE",
+      "observed_failure_symptom": "precondition: hold(left_hand, inwardgripper)",
+      "oracle_causal_mechanism": "Required change_tool subtree removed; left_hand never acquires inwardgripper, blocking pick_up and screw.",
+      "package_status": "CONFIRMED",
+      "raw_runtime_outcome": "FAILURE",
+      "scenario_id": "BT03",
+      "short_causal_explanation": "Present(change_tool)=FALSE",
+      "structural_localization": "EXACT",
+      "true_cause_candidate_status": "CONFIRMED",
+      "true_fault_family": "MISSING_BEHAVIOR"
+    },
+    {
+      "D0_expected_failure_reproduced": true,
+      "D1_true_cause_in_hypothesis_set": true,
+      "D2_true_cause_confirmed": false,
+      "D3_true_cause_possible_or_unconfirmed": true,
+      "D4_repair_eligible_guidance_exists": true,
+      "D5_true_compatible_guidance_exists": true,
+      "D6_wrong_resolved_cause": false,
+      "candidate_matches": [
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H123:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no substitution match",
+          "subject": "put_down"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H124:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no substitution match",
+          "subject": "place"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H125:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no substitution match",
+          "subject": "insert"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H126:REACHABILITY_CANDIDATE",
+          "match": false,
+          "reason": "no substitution match",
+          "subject": "screw"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H127:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no substitution match",
+          "subject": "unload_tool"
+        },
+        {
+          "causal_status": "POSSIBLE",
+          "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+          "match": false,
+          "reason": "no substitution match",
+          "subject": "is_empty(defaultgripper)"
+        },
+        {
+          "causal_status": "POSSIBLE",
+          "hypothesis_id": "H153:BEHAVIOR_SUBSTITUTION_CANDIDATE",
+          "match": true,
+          "reason": "substitution family",
+          "subject": "action: pick_up(left_hand, defaultgripper, chairleg1)"
+        }
+      ],
+      "failure_symptom": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+      "guidance_audit": {
+        "eligible": true,
+        "guidance_status": "POSSIBLE",
+        "primary_candidates": [
+          {
+            "id": "H123:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "INCONCLUSIVE",
+            "subject": "put_down",
+            "true_match": false
+          },
+          {
+            "id": "H124:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "INCONCLUSIVE",
+            "subject": "place",
+            "true_match": false
+          },
+          {
+            "id": "H125:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "INCONCLUSIVE",
+            "subject": "insert",
+            "true_match": false
+          },
+          {
+            "id": "H126:REACHABILITY_CANDIDATE",
+            "intervention": "REACHABILITY_REPAIR",
+            "status": "INCONCLUSIVE",
+            "subject": "screw",
+            "true_match": false
+          },
+          {
+            "id": "H127:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "INCONCLUSIVE",
+            "subject": "unload_tool",
+            "true_match": false
+          },
+          {
+            "id": "H1:STATE_REQUIREMENT_FAILURE",
+            "intervention": "STATE_INITIALIZATION_REPAIR",
+            "status": "POSSIBLE",
+            "subject": "is_empty(defaultgripper)",
+            "true_match": false
+          },
+          {
+            "id": "H153:BEHAVIOR_SUBSTITUTION_CANDIDATE",
+            "intervention": "REPLACE_BEHAVIOR",
+            "status": "POSSIBLE",
+            "subject": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+            "true_match": true
+          }
+        ],
+        "structural_interventions": [
+          {
+            "binding": {
+              "hand": "left_hand",
+              "part": "chairleg1",
+              "tool": "defaultgripper"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H123:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false
+            },
+            "schema_version": "p8.1.0",
+            "subject": "put_down"
+          },
+          {
+            "binding": {
+              "hand": "left_hand",
+              "part1": "chairleg1",
+              "tool": "defaultgripper"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H124:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false
+            },
+            "schema_version": "p8.1.0",
+            "subject": "place"
+          },
+          {
+            "binding": {
+              "tool": "defaultgripper"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H125:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "insert"
+          },
+          {
+            "binding": {
+              "tool": "defaultgripper"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H126:REACHABILITY_CANDIDATE",
+            "intervention_kind": "REACHABILITY_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false
+            },
+            "schema_version": "p8.1.0",
+            "subject": "screw"
+          },
+          {
+            "binding": {
+              "hand": "defaultgripper"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H127:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "unload_tool"
+          },
+          {
+            "causal_status": "POSSIBLE",
+            "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+            "intervention_kind": "STATE_INITIALIZATION_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "is_empty(defaultgripper)"
+          },
+          {
+            "binding": {
+              "hand": "left_hand",
+              "part": "chairleg1",
+              "tool": "defaultgripper"
+            },
+            "causal_status": "POSSIBLE",
+            "hypothesis_id": "H153:BEHAVIOR_SUBSTITUTION_CANDIDATE",
+            "intervention_kind": "REPLACE_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "replacement": {
+              "old_behavior": "action: pick_up(left_hand, defaultgripper, chairleg1)"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "action: pick_up(left_hand, defaultgripper, chairleg1)"
+          }
+        ]
+      },
+      "mission_outcome": "FAILURE",
+      "observed_failure_symptom": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+      "oracle_causal_mechanism": "put_down action replaced with pick_up at same parameter slot; chairleg1 remains held, defaultgripper never empties, change_tool blocked.",
+      "package_status": "UNKNOWN",
+      "raw_runtime_outcome": "TIMEOUT",
+      "scenario_id": "BT04",
+      "short_causal_explanation": "MISSING_BEHAVIOR_CANDIDATE(put_down)",
+      "structural_localization": "PARTIAL",
+      "true_cause_candidate_status": "POSSIBLE",
+      "true_fault_family": "BEHAVIOR_SUBSTITUTION"
+    },
+    {
+      "D0_expected_failure_reproduced": true,
+      "D1_true_cause_in_hypothesis_set": true,
+      "D2_true_cause_confirmed": false,
+      "D3_true_cause_possible_or_unconfirmed": true,
+      "D4_repair_eligible_guidance_exists": true,
+      "D5_true_compatible_guidance_exists": true,
+      "D6_wrong_resolved_cause": false,
+      "candidate_matches": [
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H2:REACHABILITY_CANDIDATE",
+          "match": false,
+          "reason": "no parameter match",
+          "subject": "pick_up"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no parameter match",
+          "subject": "detach"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no parameter match",
+          "subject": "pull"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no parameter match",
+          "subject": "unscrew"
+        },
+        {
+          "causal_status": "POSSIBLE_UNCONFIRMED",
+          "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+          "match": false,
+          "reason": "no parameter match",
+          "subject": "hold(left_hand, inwardgripper)"
+        },
+        {
+          "causal_status": "POSSIBLE_UNCONFIRMED",
+          "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no parameter match",
+          "subject": "load_tool"
+        },
+        {
+          "causal_status": "POSSIBLE_UNCONFIRMED",
+          "hypothesis_id": "H7:PARAMETER_GROUNDING_MISMATCH",
+          "match": true,
+          "reason": "parameter grounding",
+          "subject": "action: change_tool(left_hand, defaultgripper, parallelgripper)"
+        },
+        {
+          "causal_status": "POSSIBLE_UNCONFIRMED",
+          "hypothesis_id": "H8:PARAMETER_GROUNDING_MISMATCH",
+          "match": true,
+          "reason": "parameter grounding",
+          "subject": "action: pick_up(left_hand, inwardgripper, chairnut1)"
+        }
+      ],
+      "failure_symptom": "precondition: hold(left_hand, inwardgripper)",
+      "guidance_audit": {
+        "eligible": true,
+        "guidance_status": "POSSIBLE",
+        "primary_candidates": [
+          {
+            "id": "H2:REACHABILITY_CANDIDATE",
+            "intervention": "REACHABILITY_REPAIR",
+            "status": "INCONCLUSIVE",
+            "subject": "pick_up",
+            "true_match": false
+          },
+          {
+            "id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "INCONCLUSIVE",
+            "subject": "detach",
+            "true_match": false
+          },
+          {
+            "id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "INCONCLUSIVE",
+            "subject": "pull",
+            "true_match": false
+          },
+          {
+            "id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "INCONCLUSIVE",
+            "subject": "unscrew",
+            "true_match": false
+          },
+          {
+            "id": "H1:STATE_REQUIREMENT_FAILURE",
+            "intervention": "STATE_INITIALIZATION_REPAIR",
+            "status": "POSSIBLE_UNCONFIRMED",
+            "subject": "hold(left_hand, inwardgripper)",
+            "true_match": false
+          },
+          {
+            "id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "POSSIBLE_UNCONFIRMED",
+            "subject": "load_tool",
+            "true_match": false
+          },
+          {
+            "id": "H7:PARAMETER_GROUNDING_MISMATCH",
+            "intervention": "REBIND_PARAMETER",
+            "status": "POSSIBLE_UNCONFIRMED",
+            "subject": "action: change_tool(left_hand, defaultgripper, parallelgripper)",
+            "true_match": true
+          },
+          {
+            "id": "H8:PARAMETER_GROUNDING_MISMATCH",
+            "intervention": "REBIND_PARAMETER",
+            "status": "POSSIBLE_UNCONFIRMED",
+            "subject": "action: pick_up(left_hand, inwardgripper, chairnut1)",
+            "true_match": true
+          }
+        ],
+        "structural_interventions": [
+          {
+            "binding": {
+              "part": "inwardgripper",
+              "tool": "left_hand"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H2:REACHABILITY_CANDIDATE",
+            "intervention_kind": "REACHABILITY_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false
+            },
+            "schema_version": "p8.1.0",
+            "subject": "pick_up"
+          },
+          {
+            "binding": {
+              "part1": "inwardgripper",
+              "tool": "left_hand"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "detach"
+          },
+          {
+            "binding": {
+              "part1": "inwardgripper",
+              "tool": "left_hand"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "pull"
+          },
+          {
+            "binding": {
+              "part1": "inwardgripper",
+              "tool": "left_hand"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "unscrew"
+          },
+          {
+            "causal_status": "POSSIBLE_UNCONFIRMED",
+            "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+            "intervention_kind": "STATE_INITIALIZATION_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "hold(left_hand, inwardgripper)"
+          },
+          {
+            "binding": {
+              "hand": "left_hand",
+              "tool": "inwardgripper"
+            },
+            "causal_status": "POSSIBLE_UNCONFIRMED",
+            "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "load_tool"
+          },
+          {
+            "ambiguity_group_id": "param_ambig:PRODUCER_GROUNDING_MISMATCH:precondition: hold(left_hand, inwardgripper):change_tool:hold(left_hand, inwardgripper):8",
+            "binding": {
+              "hand": "left_hand",
+              "tool1": "parallelgripper",
+              "tool2": "inwardgripper"
+            },
+            "causal_status": "POSSIBLE_UNCONFIRMED",
+            "hypothesis_id": "H7:PARAMETER_GROUNDING_MISMATCH",
+            "intervention_kind": "REBIND_PARAMETER",
+            "parameter_target": {
+              "localization": "producer_executed_grounding",
+              "parameter_name": "tool2"
+            },
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "action: change_tool(left_hand, defaultgripper, parallelgripper)"
+          },
+          {
+            "ambiguity_group_id": "param_ambig:PRODUCER_GROUNDING_MISMATCH:precondition: hold(left_hand, inwardgripper):change_tool:hold(left_hand, inwardgripper):8",
+            "binding": {
+              "hand": "left_hand",
+              "part": "chairnut1",
+              "tool": "parallelgripper"
+            },
+            "causal_status": "POSSIBLE_UNCONFIRMED",
+            "hypothesis_id": "H8:PARAMETER_GROUNDING_MISMATCH",
+            "intervention_kind": "REBIND_PARAMETER",
+            "parameter_target": {
+              "localization": "consumer_induced_requirement",
+              "parameter_name": "tool"
+            },
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "action: pick_up(left_hand, inwardgripper, chairnut1)"
+          }
+        ]
+      },
+      "mission_outcome": "FAILURE",
+      "observed_failure_symptom": "precondition: hold(left_hand, inwardgripper)",
+      "oracle_causal_mechanism": "change_tool targets parallelgripper instead of inwardgripper; parallelgripper cannot manipulate chairnut1, so pick_up never succeeds.",
+      "package_status": "UNKNOWN",
+      "raw_runtime_outcome": "FAILURE",
+      "scenario_id": "BT05",
+      "short_causal_explanation": "REACHABILITY_CANDIDATE(pick_up)",
+      "structural_localization": "AMBIGUOUS",
+      "true_cause_candidate_status": "POSSIBLE_UNCONFIRMED",
+      "true_fault_family": "PARAMETER_GROUNDING"
+    },
+    {
+      "D0_expected_failure_reproduced": true,
+      "D1_true_cause_in_hypothesis_set": true,
+      "D2_true_cause_confirmed": true,
+      "D3_true_cause_possible_or_unconfirmed": false,
+      "D4_repair_eligible_guidance_exists": true,
+      "D5_true_compatible_guidance_exists": true,
+      "D6_wrong_resolved_cause": false,
+      "candidate_matches": [
+        {
+          "causal_status": "CONFIRMED",
+          "hypothesis_id": "H3:UNEXPECTED_STRUCTURE_CANDIDATE",
+          "match": true,
+          "reason": "blocking parallelgripper",
+          "subject": "precondition: hold(left_hand, parallelgripper)"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H4:REACHABILITY_CANDIDATE",
+          "match": false,
+          "reason": "no blocking match",
+          "subject": "pick_up"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no blocking match",
+          "subject": "detach"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no blocking match",
+          "subject": "pull"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no blocking match",
+          "subject": "unscrew"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H9:REACHABILITY_CANDIDATE",
+          "match": false,
+          "reason": "no blocking match",
+          "subject": "change_tool"
+        },
+        {
+          "causal_status": "POSSIBLE",
+          "hypothesis_id": "H3:UNEXPECTED_STRUCTURE_CANDIDATE",
+          "match": true,
+          "reason": "blocking parallelgripper",
+          "subject": "precondition: hold(left_hand, parallelgripper)"
+        },
+        {
+          "causal_status": "CONTRADICTED",
+          "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+          "match": true,
+          "reason": "blocking parallelgripper",
+          "subject": "hold(left_hand, parallelgripper)"
+        }
+      ],
+      "failure_symptom": "precondition: hold(left_hand, parallelgripper)",
+      "guidance_audit": {
+        "eligible": true,
+        "guidance_status": "CONFIRMED",
+        "primary_candidates": [
+          {
+            "id": "H3:UNEXPECTED_STRUCTURE_CANDIDATE",
+            "intervention": "REMOVE_NODE",
+            "status": "CONFIRMED",
+            "subject": "precondition: hold(left_hand, parallelgripper)",
+            "true_match": true
+          }
+        ],
+        "structural_interventions": [
+          {
+            "causal_status": "CONFIRMED",
+            "hypothesis_id": "H3:UNEXPECTED_STRUCTURE_CANDIDATE",
+            "intervention_kind": "REMOVE_NODE",
+            "provenance": {
+              "confidence_class": "CONFIRMED",
+              "no_reference_tree": true,
+              "oracle_accessed": false,
+              "replay_validated": true,
+              "validation_source": "executable_replay"
+            },
+            "schema_version": "p8.1.0",
+            "structural_target": {
+              "child_index": 0,
+              "node_name": "precondition: hold(left_hand, parallelgripper)",
+              "parent_name": "sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand)",
+              "structural_path": [
+                1,
+                0
+              ]
+            },
+            "subject": "precondition: hold(left_hand, parallelgripper)"
+          },
+          {
+            "binding": {
+              "part": "parallelgripper",
+              "tool": "left_hand"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H4:REACHABILITY_CANDIDATE",
+            "intervention_kind": "REACHABILITY_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false
+            },
+            "schema_version": "p8.1.0",
+            "subject": "pick_up"
+          },
+          {
+            "binding": {
+              "part1": "parallelgripper",
+              "tool": "left_hand"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "detach"
+          },
+          {
+            "binding": {
+              "part1": "parallelgripper",
+              "tool": "left_hand"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "pull"
+          },
+          {
+            "binding": {
+              "part1": "parallelgripper",
+              "tool": "left_hand"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "unscrew"
+          },
+          {
+            "binding": {
+              "hand": "left_hand",
+              "tool1": "clampgripper",
+              "tool2": "parallelgripper"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H9:REACHABILITY_CANDIDATE",
+            "intervention_kind": "REACHABILITY_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false
+            },
+            "schema_version": "p8.1.0",
+            "subject": "change_tool"
+          }
+        ]
+      },
+      "mission_outcome": "FAILURE",
+      "observed_failure_symptom": "precondition: hold(left_hand, parallelgripper)",
+      "oracle_causal_mechanism": "Unreachable hold(left_hand, parallelgripper) inserted as first child of main screw sequence; sequence aborts before change_tool.",
+      "package_status": "CONFIRMED",
+      "raw_runtime_outcome": "FAILURE",
+      "scenario_id": "BT06",
+      "short_causal_explanation": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+      "structural_localization": "EXACT",
+      "true_cause_candidate_status": "CONFIRMED",
+      "true_fault_family": "BLOCKING_PRECONDITION"
+    },
+    {
+      "D0_expected_failure_reproduced": true,
+      "D1_true_cause_in_hypothesis_set": false,
+      "D2_true_cause_confirmed": false,
+      "D3_true_cause_possible_or_unconfirmed": false,
+      "D4_repair_eligible_guidance_exists": true,
+      "D5_true_compatible_guidance_exists": false,
+      "D6_wrong_resolved_cause": false,
+      "candidate_matches": [
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H3:REACHABILITY_CANDIDATE",
+          "match": false,
+          "reason": "no ordering match",
+          "subject": "pick_up"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no ordering match",
+          "subject": "detach"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no ordering match",
+          "subject": "pull"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no ordering match",
+          "subject": "unscrew"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H8:REACHABILITY_CANDIDATE",
+          "match": false,
+          "reason": "no ordering match",
+          "subject": "change_tool"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H9:ORDERING_CANDIDATE",
+          "match": false,
+          "reason": "no ordering match",
+          "subject": "action: change_tool(left_hand, clampgripper, inwardgripper)"
+        },
+        {
+          "causal_status": "POSSIBLE_UNCONFIRMED",
+          "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+          "match": false,
+          "reason": "no ordering match",
+          "subject": "hold(left_hand, inwardgripper)"
+        },
+        {
+          "causal_status": "POSSIBLE_UNCONFIRMED",
+          "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no ordering match",
+          "subject": "load_tool"
+        }
+      ],
+      "failure_symptom": "precondition: hold(left_hand, inwardgripper)",
+      "guidance_audit": {
+        "eligible": true,
+        "guidance_status": "POSSIBLE",
+        "primary_candidates": [
+          {
+            "id": "H3:REACHABILITY_CANDIDATE",
+            "intervention": "REACHABILITY_REPAIR",
+            "status": "INCONCLUSIVE",
+            "subject": "pick_up",
+            "true_match": false
+          },
+          {
+            "id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "INCONCLUSIVE",
+            "subject": "detach",
+            "true_match": false
+          },
+          {
+            "id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "INCONCLUSIVE",
+            "subject": "pull",
+            "true_match": false
+          },
+          {
+            "id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "INCONCLUSIVE",
+            "subject": "unscrew",
+            "true_match": false
+          },
+          {
+            "id": "H8:REACHABILITY_CANDIDATE",
+            "intervention": "REACHABILITY_REPAIR",
+            "status": "INCONCLUSIVE",
+            "subject": "change_tool",
+            "true_match": false
+          },
+          {
+            "id": "H9:ORDERING_CANDIDATE",
+            "intervention": "ORDER_REPAIR",
+            "status": "INCONCLUSIVE",
+            "subject": "action: change_tool(left_hand, clampgripper, inwardgripper)",
+            "true_match": false
+          },
+          {
+            "id": "H1:STATE_REQUIREMENT_FAILURE",
+            "intervention": "STATE_INITIALIZATION_REPAIR",
+            "status": "POSSIBLE_UNCONFIRMED",
+            "subject": "hold(left_hand, inwardgripper)",
+            "true_match": false
+          },
+          {
+            "id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "POSSIBLE_UNCONFIRMED",
+            "subject": "load_tool",
+            "true_match": false
+          }
+        ],
+        "structural_interventions": [
+          {
+            "binding": {
+              "part": "inwardgripper",
+              "tool": "left_hand"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H3:REACHABILITY_CANDIDATE",
+            "intervention_kind": "REACHABILITY_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false
+            },
+            "schema_version": "p8.1.0",
+            "subject": "pick_up"
+          },
+          {
+            "binding": {
+              "part1": "inwardgripper",
+              "tool": "left_hand"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "detach"
+          },
+          {
+            "binding": {
+              "part1": "inwardgripper",
+              "tool": "left_hand"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "pull"
+          },
+          {
+            "binding": {
+              "part1": "inwardgripper",
+              "tool": "left_hand"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "unscrew"
+          },
+          {
+            "binding": {
+              "hand": "left_hand",
+              "tool1": "clampgripper",
+              "tool2": "inwardgripper"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H8:REACHABILITY_CANDIDATE",
+            "intervention_kind": "REACHABILITY_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false
+            },
+            "schema_version": "p8.1.0",
+            "subject": "change_tool"
+          },
+          {
+            "binding": {
+              "hand": "left_hand",
+              "tool1": "clampgripper",
+              "tool2": "inwardgripper"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H9:ORDERING_CANDIDATE",
+            "intervention_kind": "ORDER_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false
+            },
+            "schema_version": "p8.1.0",
+            "subject": "action: change_tool(left_hand, clampgripper, inwardgripper)"
+          },
+          {
+            "causal_status": "POSSIBLE_UNCONFIRMED",
+            "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+            "intervention_kind": "STATE_INITIALIZATION_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false
+            },
+            "schema_version": "p8.1.0",
+            "subject": "hold(left_hand, inwardgripper)"
+          },
+          {
+            "binding": {
+              "hand": "left_hand",
+              "tool": "inwardgripper"
+            },
+            "causal_status": "POSSIBLE_UNCONFIRMED",
+            "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "load_tool"
+          }
+        ]
+      },
+      "mission_outcome": "FAILURE",
+      "observed_failure_symptom": "precondition: hold(left_hand, inwardgripper)",
+      "oracle_causal_mechanism": "pick_up runs before change_tool; inwardgripper not yet held by left_hand when pick_up preconditions checked.",
+      "package_status": "UNKNOWN",
+      "raw_runtime_outcome": "FAILURE",
+      "scenario_id": "BT07",
+      "short_causal_explanation": "REACHABILITY_CANDIDATE(pick_up)",
+      "structural_localization": "NONE",
+      "true_cause_candidate_status": "ABSENT",
+      "true_fault_family": "WRONG_ORDERING"
+    },
+    {
+      "D0_expected_failure_reproduced": true,
+      "D1_true_cause_in_hypothesis_set": true,
+      "D2_true_cause_confirmed": true,
+      "D3_true_cause_possible_or_unconfirmed": false,
+      "D4_repair_eligible_guidance_exists": true,
+      "D5_true_compatible_guidance_exists": true,
+      "D6_wrong_resolved_cause": false,
+      "candidate_matches": [
+        {
+          "causal_status": "CONFIRMED",
+          "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+          "match": true,
+          "reason": "missing prerequisite put_down",
+          "subject": "put_down"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+          "match": true,
+          "reason": "put_down prerequisite absent",
+          "subject": "place"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+          "match": true,
+          "reason": "put_down prerequisite absent",
+          "subject": "insert"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+          "match": false,
+          "reason": "no missing_prerequisite match",
+          "subject": "screw"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+          "match": true,
+          "reason": "put_down prerequisite absent",
+          "subject": "unload_tool"
+        },
+        {
+          "causal_status": "POSSIBLE",
+          "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+          "match": false,
+          "reason": "no missing_prerequisite match",
+          "subject": "is_empty(defaultgripper)"
+        },
+        {
+          "causal_status": "POSSIBLE",
+          "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+          "match": true,
+          "reason": "missing prerequisite put_down",
+          "subject": "put_down"
+        }
+      ],
+      "failure_symptom": "precondition: is_empty(defaultgripper)",
+      "guidance_audit": {
+        "eligible": true,
+        "guidance_status": "CONFIRMED",
+        "primary_candidates": [
+          {
+            "id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "CONFIRMED",
+            "subject": "put_down",
+            "true_match": true
+          }
+        ],
+        "structural_interventions": [
+          {
+            "binding": {
+              "hand": "left_hand",
+              "part": "chairleg1",
+              "tool": "defaultgripper"
+            },
+            "causal_status": "CONFIRMED",
+            "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "CONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": true,
+              "validation_source": "executable_replay"
+            },
+            "schema_version": "p8.1.0",
+            "structural_target": {
+              "child_index": 1,
+              "insertion_before": "precondition: is_empty(defaultgripper)",
+              "parent_name": "sequence: change_tool(left_hand, defaultgripper, inwardgripper)"
+            },
+            "subject": "put_down"
+          },
+          {
+            "binding": {
+              "hand": "left_hand",
+              "part1": "chairleg1",
+              "tool": "defaultgripper"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "place"
+          },
+          {
+            "binding": {
+              "tool": "defaultgripper"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "insert"
+          },
+          {
+            "binding": {
+              "tool": "defaultgripper"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+            "intervention_kind": "REACHABILITY_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false
+            },
+            "schema_version": "p8.1.0",
+            "subject": "screw"
+          },
+          {
+            "binding": {
+              "hand": "defaultgripper"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "unload_tool"
+          },
+          {
+            "causal_status": "POSSIBLE",
+            "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+            "intervention_kind": "STATE_INITIALIZATION_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": true,
+              "validation_source": "executable_replay"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "is_empty(defaultgripper)"
+          }
+        ]
+      },
+      "mission_outcome": "FAILURE",
+      "observed_failure_symptom": "precondition: is_empty(defaultgripper)",
+      "oracle_causal_mechanism": "put_down subtree removed; defaultgripper retains chairleg1, is_empty(defaultgripper) fails at change_tool, blocking entire screw sequence.",
+      "package_status": "CONFIRMED",
+      "raw_runtime_outcome": "FAILURE",
+      "scenario_id": "BT08",
+      "short_causal_explanation": "Present(put_down)=FALSE",
+      "structural_localization": "EXACT",
+      "true_cause_candidate_status": "CONFIRMED",
+      "true_fault_family": "MISSING_PREREQUISITE_SUBTREE"
+    },
+    {
+      "D0_expected_failure_reproduced": true,
+      "D1_true_cause_in_hypothesis_set": false,
+      "D2_true_cause_confirmed": false,
+      "D3_true_cause_possible_or_unconfirmed": false,
+      "D4_repair_eligible_guidance_exists": true,
+      "D5_true_compatible_guidance_exists": false,
+      "D6_wrong_resolved_cause": false,
+      "candidate_matches": [
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no structural_misplacement match",
+          "subject": "place"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no structural_misplacement match",
+          "subject": "insert"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+          "match": false,
+          "reason": "no structural_misplacement match",
+          "subject": "screw"
+        },
+        {
+          "causal_status": "INCONCLUSIVE",
+          "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+          "match": false,
+          "reason": "no structural_misplacement match",
+          "subject": "unload_tool"
+        },
+        {
+          "causal_status": "POSSIBLE",
+          "hypothesis_id": "H3:REACHABILITY_CANDIDATE",
+          "match": false,
+          "reason": "no structural_misplacement match",
+          "subject": "put_down"
+        },
+        {
+          "causal_status": "POSSIBLE",
+          "hypothesis_id": "H8:ORDERING_CANDIDATE",
+          "match": false,
+          "reason": "no structural_misplacement match",
+          "subject": "action: put_down(left_hand, defaultgripper, chairleg1)"
+        },
+        {
+          "causal_status": "POSSIBLE_UNCONFIRMED",
+          "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+          "match": false,
+          "reason": "no structural_misplacement match",
+          "subject": "is_empty(defaultgripper)"
+        }
+      ],
+      "failure_symptom": "precondition: is_empty(defaultgripper)",
+      "guidance_audit": {
+        "eligible": true,
+        "guidance_status": "POSSIBLE",
+        "primary_candidates": [
+          {
+            "id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "INCONCLUSIVE",
+            "subject": "place",
+            "true_match": false
+          },
+          {
+            "id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "INCONCLUSIVE",
+            "subject": "insert",
+            "true_match": false
+          },
+          {
+            "id": "H6:REACHABILITY_CANDIDATE",
+            "intervention": "REACHABILITY_REPAIR",
+            "status": "INCONCLUSIVE",
+            "subject": "screw",
+            "true_match": false
+          },
+          {
+            "id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention": "INSERT_BEHAVIOR",
+            "status": "INCONCLUSIVE",
+            "subject": "unload_tool",
+            "true_match": false
+          },
+          {
+            "id": "H3:REACHABILITY_CANDIDATE",
+            "intervention": "REACHABILITY_REPAIR",
+            "status": "POSSIBLE",
+            "subject": "put_down",
+            "true_match": false
+          },
+          {
+            "id": "H8:ORDERING_CANDIDATE",
+            "intervention": "ORDER_REPAIR",
+            "status": "POSSIBLE",
+            "subject": "action: put_down(left_hand, defaultgripper, chairleg1)",
+            "true_match": false
+          },
+          {
+            "id": "H1:STATE_REQUIREMENT_FAILURE",
+            "intervention": "STATE_INITIALIZATION_REPAIR",
+            "status": "POSSIBLE_UNCONFIRMED",
+            "subject": "is_empty(defaultgripper)",
+            "true_match": false
+          }
+        ],
+        "structural_interventions": [
+          {
+            "binding": {
+              "hand": "left_hand",
+              "part1": "chairleg1",
+              "tool": "defaultgripper"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "place"
+          },
+          {
+            "binding": {
+              "tool": "defaultgripper"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "insert"
+          },
+          {
+            "binding": {
+              "tool": "defaultgripper"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+            "intervention_kind": "REACHABILITY_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false
+            },
+            "schema_version": "p8.1.0",
+            "subject": "screw"
+          },
+          {
+            "binding": {
+              "hand": "defaultgripper"
+            },
+            "causal_status": "INCONCLUSIVE",
+            "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false,
+              "validation_source": "escalation_validation"
+            },
+            "schema_version": "p8.1.0",
+            "subject": "unload_tool"
+          },
+          {
+            "binding": {
+              "hand": "left_hand",
+              "part": "chairleg1",
+              "tool": "defaultgripper"
+            },
+            "causal_status": "POSSIBLE",
+            "hypothesis_id": "H3:REACHABILITY_CANDIDATE",
+            "intervention_kind": "REACHABILITY_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false
+            },
+            "schema_version": "p8.1.0",
+            "subject": "put_down"
+          },
+          {
+            "binding": {
+              "hand": "left_hand",
+              "part": "chairleg1",
+              "tool": "defaultgripper"
+            },
+            "causal_status": "POSSIBLE",
+            "hypothesis_id": "H8:ORDERING_CANDIDATE",
+            "intervention_kind": "ORDER_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false
+            },
+            "schema_version": "p8.1.0",
+            "subject": "action: put_down(left_hand, defaultgripper, chairleg1)"
+          },
+          {
+            "causal_status": "POSSIBLE_UNCONFIRMED",
+            "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+            "intervention_kind": "STATE_INITIALIZATION_REPAIR",
+            "provenance": {
+              "confidence_class": "UNCONFIRMED",
+              "oracle_accessed": false,
+              "replay_validated": false
+            },
+            "schema_version": "p8.1.0",
+            "subject": "is_empty(defaultgripper)"
+          }
+        ]
+      },
+      "mission_outcome": "FAILURE",
+      "observed_failure_symptom": "precondition: is_empty(defaultgripper)",
+      "oracle_causal_mechanism": "put_down subtree moved from main sequence head to pick_up selector alternate branch; change_tool fails on is_empty(defaultgripper) before pick_up branch reached, so misplaced put_down never executes.",
+      "package_status": "UNKNOWN",
+      "raw_runtime_outcome": "FAILURE",
+      "scenario_id": "BT09",
+      "short_causal_explanation": "MISSING_BEHAVIOR_CANDIDATE(place)",
+      "structural_localization": "NONE",
+      "true_cause_candidate_status": "ABSENT",
+      "true_fault_family": "STRUCTURAL_MISPLACEMENT"
+    },
+    {
+      "D0_expected_failure_reproduced": true,
+      "D1_true_cause_in_hypothesis_set": false,
+      "D2_true_cause_confirmed": false,
+      "D3_true_cause_possible_or_unconfirmed": false,
+      "D4_repair_eligible_guidance_exists": false,
+      "D5_true_compatible_guidance_exists": false,
+      "D6_wrong_resolved_cause": false,
+      "candidate_matches": [],
+      "failure_symptom": "target: is_screwed_to(chairnut1, chairseatbolt1)",
+      "guidance_audit": {
+        "eligible": false,
+        "guidance_status": "NONE",
+        "primary_candidates": [],
+        "structural_interventions": []
+      },
+      "mission_outcome": "FAILURE",
+      "observed_failure_symptom": "target: is_screwed_to(chairnut1, chairseatbolt1)",
+      "oracle_causal_mechanism": "Root changed from selector to sequence; target node (is_screwed_to) must succeed before execution branch runs, but target is only satisfiable after execution completes \u2014 execution branch never reached.",
+      "package_status": "UNKNOWN",
+      "raw_runtime_outcome": "FAILURE",
+      "scenario_id": "BT10",
+      "short_causal_explanation": "",
+      "structural_localization": "NONE",
+      "true_cause_candidate_status": "ABSENT",
+      "true_fault_family": "WRONG_CONTROL_FLOW_STRUCTURE"
+    }
+  ],
+  "verdict": "KR3_BTRACE_DIAGNOSIS_COMPLETE"
+}

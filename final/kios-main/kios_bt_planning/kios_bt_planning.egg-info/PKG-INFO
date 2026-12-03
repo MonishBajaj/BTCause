@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: kios_bt_planning
+Version: 0.1.1
+Summary: Behavior Tree Planning for KIOS
+Author: blackbird
+Requires-Dist: py-trees
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: summary

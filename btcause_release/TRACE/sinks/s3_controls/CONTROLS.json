@@ -1,0 +1,494 @@
+{
+  "new": {
+    "btcause_named": 0,
+    "btcause_named_ids": [],
+    "btcause_source": "new: heldout_paper/raw/controls_btcause/diagnosis/new18",
+    "llm_named": 18,
+    "llm_named_ids": [
+      "HO-NC01",
+      "HO-NC02",
+      "HO-NC03",
+      "HO-NC04",
+      "HO-NC05",
+      "HO-NC06",
+      "HO-NC07",
+      "HO-NC08",
+      "HO-NC09",
+      "HO-NC10",
+      "HO-NC11",
+      "HO-NC12",
+      "HO-NC13",
+      "HO-NC14",
+      "HO-NC15",
+      "HO-NC16",
+      "HO-NC17",
+      "HO-NC18"
+    ],
+    "llm_source": "new: heldout_paper/controls/llm_new/runs/m2_llm",
+    "n": 18,
+    "rows": {
+      "HO-NC01": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_inverter",
+        "llm": {
+          "claim": "action: change_tool(left_hand, inwardgripper, outwardgripper)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC02": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_inverter",
+        "llm": {
+          "claim": "action: put_down(left_hand, outwardgripper, gear2)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC03": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_inverter",
+        "llm": {
+          "claim": "action: pick_up(left_hand, outwardgripper, compoundgear)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC04": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_inverter",
+        "llm": {
+          "claim": "action: change_tool(left_hand, inwardgripper, defaultgripper)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC05": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_inverter",
+        "llm": {
+          "claim": "action: put_down(left_hand, clampgripper, chairback)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC06": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_reactive_sequence",
+        "llm": {
+          "claim": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC07": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_reactive_sequence",
+        "llm": {
+          "claim": "action: put_down(left_hand, outwardgripper, gear2)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC08": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_reactive_sequence",
+        "llm": {
+          "claim": "action: put_down(left_hand, clampgripper, shaft1)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC09": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_reactive_sequence",
+        "llm": {
+          "claim": "action: pick_up(left_hand, outwardgripper, compoundgear)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC10": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_reactive_sequence",
+        "llm": {
+          "claim": "action: put_down(left_hand, clampgripper, chairback)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC11": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_timeout",
+        "llm": {
+          "claim": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC12": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_timeout",
+        "llm": {
+          "claim": "action: pick_up(left_hand, outwardgripper, compoundgear)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC13": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_timeout",
+        "llm": {
+          "claim": "action: put_down(left_hand, outwardgripper, gear2)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC14": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_timeout",
+        "llm": {
+          "claim": "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC15": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_plain_success",
+        "llm": {
+          "claim": "action: change_tool(left_hand, inwardgripper, outwardgripper)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC16": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_plain_success",
+        "llm": {
+          "claim": "action: put_down(left_hand, defaultgripper, shaft3)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC17": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_plain_success",
+        "llm": {
+          "claim": "action: put_down(left_hand, outwardgripper, gear2)",
+          "named_a_cause": true
+        }
+      },
+      "HO-NC18": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_plain_success",
+        "llm": {
+          "claim": "action: put_down(left_hand, defaultgripper, chairleg1)",
+          "named_a_cause": true
+        }
+      }
+    }
+  },
+  "original": {
+    "btcause_named": 0,
+    "btcause_named_ids": [],
+    "btcause_source": "reused: v1_2_18flag/gate/diagnosis/dev18 (frozen system, 2026-11-02)",
+    "llm_named": 18,
+    "llm_named_ids": [
+      "NC001",
+      "NC002",
+      "NC003",
+      "NC004",
+      "NC005",
+      "NC006",
+      "NC007",
+      "NC008",
+      "NC009",
+      "NC010",
+      "NC011",
+      "NC012",
+      "NC013",
+      "NC014",
+      "NC015",
+      "NC016",
+      "NC017",
+      "NC018"
+    ],
+    "llm_source": "new: heldout_paper/controls/llm_original/runs/m2_llm",
+    "n": 18,
+    "rows": {
+      "NC001": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_inverter",
+        "llm": {
+          "claim": "action: change_tool(left_hand, outwardgripper, clampgripper)",
+          "named_a_cause": true
+        }
+      },
+      "NC002": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_inverter",
+        "llm": {
+          "claim": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+          "named_a_cause": true
+        }
+      },
+      "NC003": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_inverter",
+        "llm": {
+          "claim": "action: pick_up(left_hand, outwardgripper, gear2)",
+          "named_a_cause": true
+        }
+      },
+      "NC004": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_inverter",
+        "llm": {
+          "claim": "action: put_down(left_hand, clampgripper, shaft1)",
+          "named_a_cause": true
+        }
+      },
+      "NC005": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_inverter",
+        "llm": {
+          "claim": "action: change_tool(left_hand, clampgripper, inwardgripper)",
+          "named_a_cause": true
+        }
+      },
+      "NC006": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_reactive_sequence",
+        "llm": {
+          "claim": "action: put_down(left_hand, clampgripper, shaft1)",
+          "named_a_cause": true
+        }
+      },
+      "NC007": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_reactive_sequence",
+        "llm": {
+          "claim": "action: put_down(left_hand, defaultgripper, cube)",
+          "named_a_cause": true
+        }
+      },
+      "NC008": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_reactive_sequence",
+        "llm": {
+          "claim": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+          "named_a_cause": true
+        }
+      },
+      "NC009": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_reactive_sequence",
+        "llm": {
+          "claim": "action: pick_up(left_hand, outwardgripper, gear3)",
+          "named_a_cause": true
+        }
+      },
+      "NC010": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_reactive_sequence",
+        "llm": {
+          "claim": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+          "named_a_cause": true
+        }
+      },
+      "NC011": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_timeout",
+        "llm": {
+          "claim": "action: change_tool(left_hand, outwardgripper, parallelgripper)",
+          "named_a_cause": true
+        }
+      },
+      "NC012": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_timeout",
+        "llm": {
+          "claim": "action: change_tool(left_hand, inwardgripper, outwardgripper)",
+          "named_a_cause": true
+        }
+      },
+      "NC013": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_timeout",
+        "llm": {
+          "claim": "action: pick_up(left_hand, outwardgripper, gear3)",
+          "named_a_cause": true
+        }
+      },
+      "NC014": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_feature_timeout",
+        "llm": {
+          "claim": "action: put_down(left_hand, clampgripper, chairback)",
+          "named_a_cause": true
+        }
+      },
+      "NC015": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_plain_success",
+        "llm": {
+          "claim": "action: change_tool(left_hand, defaultgripper, outwardgripper)",
+          "named_a_cause": true
+        }
+      },
+      "NC016": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_plain_success",
+        "llm": {
+          "claim": "action: put_down(left_hand, inwardgripper, designring)",
+          "named_a_cause": true
+        }
+      },
+      "NC017": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_plain_success",
+        "llm": {
+          "claim": "action: change_tool(left_hand, inwardgripper, defaultgripper)",
+          "named_a_cause": true
+        }
+      },
+      "NC018": {
+        "btcause": {
+          "display": "UNKNOWN",
+          "named_a_cause": false,
+          "promoted": "UNKNOWN"
+        },
+        "control_type": "negative_plain_success",
+        "llm": {
+          "claim": "action: change_tool(left_hand, outwardgripper, inwardgripper)",
+          "named_a_cause": true
+        }
+      }
+    }
+  }
+}

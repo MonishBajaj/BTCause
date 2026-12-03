@@ -1,0 +1,209 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-03T18:50:56.003677+00:00",
+    "scenario": "stress1_latent_map_corruption_delayed_failure",
+    "ticks": 90,
+    "llm_enabled": false
+  },
+  "failure_nodes": [
+    {
+      "node_name": "LidarNoiseCheck",
+      "tick": 0,
+      "node_type": "Condition",
+      "depth": 2,
+      "child_index": 0,
+      "sibling_count": 2,
+      "parent_name": "LidarSelector",
+      "parent_type": "SelectorNode",
+      "blackboard_reads": [
+        "lidar_noise_level"
+      ],
+      "blackboard_writes": []
+    },
+    {
+      "node_name": "MapFusion",
+      "tick": 12,
+      "node_type": "Action",
+      "depth": 2,
+      "child_index": 0,
+      "sibling_count": 4,
+      "parent_name": "NavSequence",
+      "parent_type": "SequenceNode",
+      "blackboard_reads": [
+        "raw_lidar_frame",
+        "imu_ok"
+      ],
+      "blackboard_writes": [
+        "global_map_version",
+        "map_health"
+      ]
+    },
+    {
+      "node_name": "BatteryMonitor",
+      "tick": 22,
+      "node_type": "Condition",
+      "depth": 2,
+      "child_index": 0,
+      "sibling_count": 2,
+      "parent_name": "BatterySelector",
+      "parent_type": "SelectorNode",
+      "blackboard_reads": [
+        "battery_warning"
+      ],
+      "blackboard_writes": []
+    },
+    {
+      "node_name": "FollowPath",
+      "tick": 46,
+      "node_type": "Action",
+      "depth": 2,
+      "child_index": 2,
+      "sibling_count": 4,
+      "parent_name": "NavSequence",
+      "parent_type": "SequenceNode",
+      "blackboard_reads": [
+        "planned_path",
+        "path_risk"
+      ],
+      "blackboard_writes": [
+        "at_goal"
+      ]
+    },
+    {
+      "node_name": "Replan",
+      "tick": 46,
+      "node_type": "Action",
+      "depth": 3,
+      "child_index": 1,
+      "sibling_count": 2,
+      "parent_name": "RecoverySelector",
+      "parent_type": "SelectorNode",
+      "blackboard_reads": [
+        "global_map_version",
+        "path_risk"
+      ],
+      "blackboard_writes": [
+        "planned_path",
+        "path_risk"
+      ]
+    },
+    {
+      "node_name": "PlanPath",
+      "tick": 62,
+      "node_type": "Action",
+      "depth": 2,
+      "child_index": 1,
+      "sibling_count": 4,
+      "parent_name": "NavSequence",
+      "parent_type": "SequenceNode",
+      "blackboard_reads": [
+        "global_map_version",
+        "map_health"
+      ],
+      "blackboard_writes": [
+        "planned_path",
+        "path_risk"
+      ]
+    }
+  ],
+  "graph_nodes": [
+    "LidarNoiseCheck",
+    "MapFusion",
+    "BatteryMonitor",
+    "FollowPath",
+    "Replan",
+    "PlanPath"
+  ],
+  "graph_edges": [
+    [
+      "MapFusion",
+      "FollowPath"
+    ],
+    [
+      "MapFusion",
+      "Replan"
+    ],
+    [
+      "MapFusion",
+      "PlanPath"
+    ],
+    [
+      "Replan",
+      "FollowPath"
+    ]
+  ],
+  "edge_evidence": {
+    "('MapFusion', 'FollowPath')": {
+      "criterion1_temporal": true,
+      "criterion2": {
+        "structural_block": true,
+        "key_overlap": false
+      },
+      "criterion3": {
+        "key_overlap": false,
+        "structural_block": true
+      },
+      "temporal_gap": 34,
+      "path_type": "structural_block",
+      "counterfactual_type": "structural_block",
+      "shared_keys": [],
+      "provenance": false
+    },
+    "('MapFusion', 'Replan')": {
+      "criterion1_temporal": true,
+      "criterion2": {
+        "structural_block": false,
+        "key_overlap": true
+      },
+      "criterion3": {
+        "key_overlap": true,
+        "structural_block": false
+      },
+      "temporal_gap": 34,
+      "path_type": "key_overlap",
+      "counterfactual_type": "key_overlap",
+      "shared_keys": [
+        "global_map_version"
+      ],
+      "provenance": false
+    },
+    "('MapFusion', 'PlanPath')": {
+      "criterion1_temporal": true,
+      "criterion2": {
+        "structural_block": true,
+        "key_overlap": true
+      },
+      "criterion3": {
+        "key_overlap": true,
+        "structural_block": true
+      },
+      "temporal_gap": 50,
+      "path_type": "structural_block",
+      "counterfactual_type": "key_overlap",
+      "shared_keys": [
+        "global_map_version",
+        "map_health"
+      ],
+      "provenance": false
+    },
+    "('Replan', 'FollowPath')": {
+      "criterion1_temporal": true,
+      "criterion2": {
+        "structural_block": false,
+        "key_overlap": true
+      },
+      "criterion3": {
+        "key_overlap": true,
+        "structural_block": false
+      },
+      "temporal_gap": 0,
+      "path_type": "key_overlap",
+      "counterfactual_type": "key_overlap",
+      "shared_keys": [
+        "path_risk",
+        "planned_path"
+      ],
+      "provenance": false
+    }
+  }
+}

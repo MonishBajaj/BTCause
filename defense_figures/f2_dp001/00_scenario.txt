@@ -1,0 +1,12 @@
+DP001
+base tree: LAMP_R00
+planted fault: delete_subtree at bt:/1/0/1/2 action: change_tool(left_hand, defaultgripper, clampgripper)
+removed node: action: change_tool(left_hand, defaultgripper, clampgripper)
+parent: sequence: change_tool(left_hand, defaultgripper, clampgripper) index 2
+answer-key subject: action: change_tool(left_hand, defaultgripper, clampgripper)
+answer-key variable: Present(action: change_tool(left_hand, defaultgripper, clampgripper))=false
+family: DEPENDENCY / missing_behavior
+initial world: objects, constraints, and relations in 00_scenario.json
+configuration: v13+H4+B2_REMEDY+J1+K1+L1+L3+I2+M2+L3S+CE+P2+P2S+Q1+R1+Q1R+A9C+S1+S2+S3+T1+T1H+H2T+U1+L4+U2+W1+X1A+X1C+X2+X2A (H5 off, I1 off, L2 off)
+tag: btcause-frozen-ho 90ebb671fc2d39e602ca1ba0be922e51361df1c8
+stored diagnosis and typed repair; not re-run

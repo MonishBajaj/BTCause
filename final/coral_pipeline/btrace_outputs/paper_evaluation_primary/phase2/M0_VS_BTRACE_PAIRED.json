@@ -1,0 +1,211 @@
+{
+  "aggregate": {
+    "contingency": {
+      "M0_correct_BTRACE_not_confirmed": 0,
+      "M0_wrong_BTRACE_confirmed": 4,
+      "both_correct": 1,
+      "both_not_correct": 17
+    },
+    "failed_node_ne_cause_subset": {
+      "MULTIPLE": 3,
+      "N": 21,
+      "UNKNOWN": 14,
+      "abstention_rate": 0.8095238095238095,
+      "confirmed_correct": 4,
+      "confirmed_coverage": 0.19047619047619047,
+      "hypothesis_recall": 0.7619047619047619,
+      "possible_unconfirmed_correct": 0,
+      "resolved_coverage": 0.19047619047619047,
+      "resolved_precision": 1.0,
+      "true_cause_represented": 16,
+      "wrong_resolution_rate": 0.0,
+      "wrong_resolved": 0
+    },
+    "mcnemar": {
+      "applicable": true,
+      "b_only": 0,
+      "c_only": 4,
+      "exact_p_value": 0.125,
+      "n_discordant": 4,
+      "note": "Abstention (UNKNOWN/MULTIPLE) treated as not confirmed for BTRACE paired correctness"
+    }
+  },
+  "rows": [
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "p6_chair_01"
+    },
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "p6_chair_02"
+    },
+    {
+      "BTRACE_abstained": false,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": true,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "p6_chair_03"
+    },
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "p6_chair_04"
+    },
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "p6_gear_01"
+    },
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "p6_gear_02"
+    },
+    {
+      "BTRACE_abstained": false,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": true,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "p6_place_01"
+    },
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "p6_place_02"
+    },
+    {
+      "BTRACE_abstained": false,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": true,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "BT03"
+    },
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "BT04"
+    },
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "BT05"
+    },
+    {
+      "BTRACE_abstained": false,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": true,
+      "M0_correct": true,
+      "failed_node_equals_cause": "YES",
+      "scenario_id": "BT06"
+    },
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": false,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "BT07"
+    },
+    {
+      "BTRACE_abstained": false,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": true,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "BT08"
+    },
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": false,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "BT09"
+    },
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": false,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "BT10"
+    },
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "GF1"
+    },
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "GF2"
+    },
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "GF3"
+    },
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": false,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "GF4"
+    },
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": false,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "GF5"
+    },
+    {
+      "BTRACE_abstained": true,
+      "BTRACE_cause_represented": true,
+      "BTRACE_confirmed_correct": false,
+      "M0_correct": false,
+      "failed_node_equals_cause": "NO",
+      "scenario_id": "GF6"
+    }
+  ]
+}

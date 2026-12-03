@@ -1,0 +1,201 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "defaultgripper",
+      "metadata": {
+        "subject": "defaultgripper",
+        "subject_required": "defaultgripper"
+      }
+    },
+    "primary_root_cause_v2": "defaultgripper",
+    "primary_root_cause_v2_display": "defaultgripper"
+  },
+  "identity": {
+    "loose_bucket": "WRONG",
+    "loose_reason": "no text match",
+    "mapping": "norm(reported)='defaultgripper' vs norm(planted)='flip_hold(left_hand, defaultgripper)'",
+    "named_a_cause": true,
+    "planted": "inverter: flip_hold(left_hand, defaultgripper)",
+    "reported": "defaultgripper",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "WRONG",
+    "strict_reason": "no identity match"
+  },
+  "method": "M2_raw",
+  "primary_root_cause": {
+    "display": "defaultgripper",
+    "metadata": {
+      "subject": "defaultgripper",
+      "subject_required": "defaultgripper"
+    },
+    "node_id": null,
+    "node_name": "defaultgripper"
+  },
+  "primary_root_cause_v2": "defaultgripper",
+  "primary_root_cause_v2_display": "defaultgripper",
+  "scenario_id": "HO-DM05",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no decorator-inserted match",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no decorator-inserted match",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_detail": {
+    "aggregation": {
+      "abstention_count": 0,
+      "aggregated_abstain": false,
+      "aggregated_label": "RESOLVED",
+      "consistency_class": "2/3 SAME",
+      "modal_prediction": "defaultgripper",
+      "repetition_predictions": [
+        "defaultgripper",
+        "target: is_screwed_to(chairleg1, chairseatthread1)",
+        "defaultgripper"
+      ],
+      "unique_mode_exists": true,
+      "unique_semantic_predictions": [
+        "defaultgripper",
+        "is_screwed_to(chairleg1, chairseatthread1)"
+      ]
+    },
+    "n_gaps": null,
+    "trials": [
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.1360413769998559
+        ],
+        "confidence": 0.8,
+        "elapsed_s": 1.1461,
+        "error": null,
+        "evidence_hash": "1fb4b57ba20b6f04b545becebd6a175382c0511a41193e1159b2701af3647e27",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": 0.8,
+          "predicted_causal_subject": "defaultgripper",
+          "predicted_causal_variable": "is_empty",
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": "is_empty",
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "defaultgripper",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 1,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-DM05",
+        "system_fingerprints": [
+          "fp_b11ef98e16"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.4648870199998782
+        ],
+        "confidence": null,
+        "elapsed_s": 1.5108,
+        "error": null,
+        "evidence_hash": "1fb4b57ba20b6f04b545becebd6a175382c0511a41193e1159b2701af3647e27",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "target: is_screwed_to(chairleg1, chairseatthread1)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "target: is_screwed_to(chairleg1, chairseatthread1)",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 2,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-DM05",
+        "system_fingerprints": [
+          "fp_b11ef98e16"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.4100889810001718
+        ],
+        "confidence": 0.7,
+        "elapsed_s": 1.4225,
+        "error": null,
+        "evidence_hash": "1fb4b57ba20b6f04b545becebd6a175382c0511a41193e1159b2701af3647e27",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": 0.7,
+          "predicted_causal_subject": "defaultgripper",
+          "predicted_causal_variable": "is_empty",
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": "is_empty",
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "defaultgripper",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 3,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-DM05",
+        "system_fingerprints": [
+          "fp_b11ef98e16"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      }
+    ]
+  },
+  "selection_rule": "PAPER-LLM-DX-v1-raw / gpt-4o-mini / temp 0.0 / 3 reps / modal",
+  "timing": {
+    "diagnose_if_3way_parallel_s": 1.5108,
+    "diagnose_s": 4.0794,
+    "execution_s": 0.000595,
+    "n_llm_calls": 3,
+    "per_trial_s": [
+      1.1461,
+      1.5108,
+      1.4225
+    ],
+    "total_s": 4.079995
+  }
+}

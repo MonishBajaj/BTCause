@@ -1,0 +1,84 @@
+{
+  "identical": false,
+  "structurally_same": false,
+  "node_count_before": 12,
+  "node_count_after": 11,
+  "removed": [
+    {
+      "node_id": "bt:/1/2/0",
+      "name": "target: hold(defaultgripper, chairleg1)"
+    },
+    {
+      "node_id": "bt:/1/2/1",
+      "name": "sequence: pick_up(left_hand, defaultgripper, chairleg1)"
+    },
+    {
+      "node_id": "bt:/1/2/1/0",
+      "name": "precondition: is_empty(defaultgripper)"
+    },
+    {
+      "node_id": "bt:/1/2/1/1",
+      "name": "precondition: hold(left_hand, defaultgripper)"
+    },
+    {
+      "node_id": "bt:/1/2/1/2",
+      "name": "action: pick_up(left_hand, defaultgripper, chairleg1)"
+    },
+    {
+      "node_id": "bt:/1/3",
+      "name": "action: screw(left_hand, defaultgripper, chairleg1, chairseatthread1)"
+    }
+  ],
+  "added": [
+    {
+      "node_id": "bt:/1/1/0",
+      "name": "target: hold(defaultgripper, chairleg1)"
+    },
+    {
+      "node_id": "bt:/1/1/1",
+      "name": "sequence: pick_up(left_hand, defaultgripper, chairleg1)"
+    },
+    {
+      "node_id": "bt:/1/1/1/0",
+      "name": "precondition: is_empty(defaultgripper)"
+    },
+    {
+      "node_id": "bt:/1/1/1/1",
+      "name": "precondition: hold(left_hand, defaultgripper)"
+    },
+    {
+      "node_id": "bt:/1/1/1/2",
+      "name": "action: pick_up(left_hand, defaultgripper, chairleg1)"
+    }
+  ],
+  "changed": [
+    {
+      "node_id": "bt:/1/0",
+      "before": {
+        "name": "precondition: hold(left_hand, parallelgripper)"
+      },
+      "after": {
+        "name": "precondition: hold(left_hand, defaultgripper)"
+      }
+    },
+    {
+      "node_id": "bt:/1/1",
+      "before": {
+        "name": "precondition: hold(left_hand, defaultgripper)"
+      },
+      "after": {
+        "name": "selector: pick_up(left_hand, defaultgripper, chairleg1)"
+      }
+    },
+    {
+      "node_id": "bt:/1/2",
+      "before": {
+        "name": "selector: pick_up(left_hand, defaultgripper, chairleg1)"
+      },
+      "after": {
+        "name": "action: screw(left_hand, defaultgripper, chairleg1, chairseatthread1)"
+      }
+    }
+  ],
+  "name_multiset_same": false
+}

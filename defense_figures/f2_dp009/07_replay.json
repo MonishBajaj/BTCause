@@ -1,0 +1,1381 @@
+{
+  "analysis_available": true,
+  "results": [
+    {
+      "cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+      "supported": true,
+      "replay_started": true,
+      "replay_completed": true,
+      "mission_outcome": "SUCCESS",
+      "runtime_outcome": "SUCCESS",
+      "btrace_outcome": "SUCCESS",
+      "outcome_alignment": true,
+      "execution_trace_ticks": 13,
+      "execution_trace": [
+        {
+          "tick": 0,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, defaultgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: is_empty(defaultgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: change_tool(left_hand, defaultgripper, outwardgripper)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 1,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, defaultgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: is_empty(defaultgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: change_tool(left_hand, defaultgripper, outwardgripper)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 2,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, defaultgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: is_empty(defaultgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: change_tool(left_hand, defaultgripper, outwardgripper)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 3,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, defaultgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: is_empty(defaultgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: change_tool(left_hand, defaultgripper, outwardgripper)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 4,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Action",
+              "status": "RUNNING"
+            },
+            {
+              "node": "sequence: change_tool(left_hand, defaultgripper, outwardgripper)",
+              "type": "Sequence",
+              "status": "HALTED"
+            },
+            {
+              "node": "precondition: hold(left_hand, defaultgripper)",
+              "type": "Condition",
+              "status": "HALTED"
+            },
+            {
+              "node": "precondition: is_empty(defaultgripper)",
+              "type": "Condition",
+              "status": "HALTED"
+            },
+            {
+              "node": "action: change_tool(left_hand, defaultgripper, outwardgripper)",
+              "type": "Action",
+              "status": "HALTED"
+            }
+          ]
+        },
+        {
+          "tick": 5,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 6,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 7,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 8,
+          "events": [
+            {
+              "node": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Action",
+              "status": "RUNNING"
+            },
+            {
+              "node": "sequence: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Sequence",
+              "status": "HALTED"
+            },
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "HALTED"
+            },
+            {
+              "node": "selector: change_tool(left_hand, defaultgripper, outwardgripper)",
+              "type": "Selector",
+              "status": "HALTED"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "HALTED"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Action",
+              "status": "HALTED"
+            }
+          ]
+        },
+        {
+          "tick": 9,
+          "events": [
+            {
+              "node": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 10,
+          "events": [
+            {
+              "node": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 11,
+          "events": [
+            {
+              "node": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 12,
+          "events": [
+            {
+              "node": "sequence: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Sequence",
+              "status": "HALTED"
+            },
+            {
+              "node": "selector: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Selector",
+              "status": "HALTED"
+            },
+            {
+              "node": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Action",
+              "status": "HALTED"
+            }
+          ]
+        }
+      ],
+      "state_changes": {
+        "final_world": {
+          "objects": [
+            {
+              "name": "clampgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "parallelgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "inwardgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "outwardgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "defaultgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "gear1",
+              "properties": []
+            },
+            {
+              "name": "gear2",
+              "properties": []
+            },
+            {
+              "name": "gear3",
+              "properties": []
+            },
+            {
+              "name": "shaft1",
+              "properties": []
+            },
+            {
+              "name": "shaft2",
+              "properties": []
+            },
+            {
+              "name": "shaft3",
+              "properties": []
+            },
+            {
+              "name": "gearbase",
+              "properties": []
+            },
+            {
+              "name": "gearbase_hole1",
+              "properties": []
+            },
+            {
+              "name": "gearbase_hole3",
+              "properties": []
+            },
+            {
+              "name": "left_hand",
+              "properties": []
+            }
+          ],
+          "constraints": [
+            {
+              "source": "clampgripper",
+              "name": "can_manipulate",
+              "target": "shaft1"
+            },
+            {
+              "source": "parallelgripper",
+              "name": "can_manipulate",
+              "target": "gear1"
+            },
+            {
+              "source": "gear2",
+              "name": "can_insert_to",
+              "target": "shaft2"
+            },
+            {
+              "source": "shaft3",
+              "name": "can_insert_to",
+              "target": "gearbase_hole3"
+            },
+            {
+              "source": "defaultgripper",
+              "name": "can_manipulate",
+              "target": "shaft3"
+            },
+            {
+              "source": "gear3",
+              "name": "can_insert_to",
+              "target": "shaft3"
+            },
+            {
+              "source": "outwardgripper",
+              "name": "can_manipulate",
+              "target": "gear2"
+            },
+            {
+              "source": "outwardgripper",
+              "name": "can_manipulate",
+              "target": "gear3"
+            },
+            {
+              "source": "gear1",
+              "name": "can_insert_to",
+              "target": "shaft1"
+            },
+            {
+              "source": "shaft1",
+              "name": "can_insert_to",
+              "target": "gearbase_hole1"
+            }
+          ],
+          "relations": [
+            {
+              "source": "gear3",
+              "name": "is_inserted_to",
+              "target": "shaft3"
+            },
+            {
+              "source": "left_hand",
+              "name": "hold",
+              "target": "outwardgripper"
+            }
+          ]
+        },
+        "applied": {
+          "parent_name": "sequence: pick_up(left_hand, outwardgripper, gear3)",
+          "index": 1,
+          "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+          "inserted_name": "selector: change_tool(left_hand, defaultgripper, outwardgripper)",
+          "operation": "INSERT",
+          "resolve_reason": "exact_or_substring_name",
+          "bt_path": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "node_id": "bt:/1/0/1/1",
+          "constructed_from": "INFERRED_HYPOTHESIS",
+          "not_planted_reference_restore": true
+        }
+      },
+      "intervention_applied": true,
+      "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE",
+      "initial_state_equivalence": "VERIFIED",
+      "limitations": [],
+      "provenance": [
+        "KIOS_COUNTERFACTUAL_EXECUTOR",
+        "EXECUTABLE_REPLAY"
+      ],
+      "first_divergence_tick": 0,
+      "first_divergence_behavior": "action: change_tool(left_hand, defaultgripper, outwardgripper)",
+      "changed_state_predicates": [
+        "hold(left_hand, defaultgripper)",
+        "hold(left_hand, outwardgripper)",
+        "is_inserted_to(gear3, shaft3)"
+      ],
+      "mission_divergence": true,
+      "symbolic_evidence_method": "MULTI_STEP_CONTRACT_SIMULATION",
+      "replay_evidence_method": "EXECUTABLE_REPLAY",
+      "symbolic_replay_conflict": false,
+      "insertion_context": {
+        "parent_name": "sequence: pick_up(left_hand, outwardgripper, gear3)",
+        "index": 1,
+        "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+        "inserted_name": "selector: change_tool(left_hand, defaultgripper, outwardgripper)",
+        "operation": "INSERT",
+        "resolve_reason": "exact_or_substring_name",
+        "bt_path": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "node_id": "bt:/1/0/1/1",
+        "constructed_from": "INFERRED_HYPOTHESIS",
+        "not_planted_reference_restore": true
+      },
+      "trials": [],
+      "metadata": {
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "intervention": {
+          "kind": "INSERT_BEHAVIOR",
+          "subject": "change_tool",
+          "parameters": {},
+          "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+          "binding": {
+            "hand": "left_hand",
+            "tool2": "outwardgripper",
+            "tool1": "defaultgripper"
+          },
+          "observed_binding": {},
+          "state_key": null,
+          "state_value": null,
+          "effect_keys": [],
+          "producer": null,
+          "consumer": null,
+          "replacement_behavior": null,
+          "limitations": [],
+          "provenance": [
+            "SEMANTIC_HYPOTHESIS",
+            "REQUIREMENT_GRAPH"
+          ],
+          "metadata": {
+            "translation_source": "translate_entry_to_intervention",
+            "planner": "HypothesisInterventionPlanner",
+            "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+            "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+            "inferred_not_planted_restore": true,
+            "related_requirement": "hold(left_hand, outwardgripper)",
+            "source_gap_ids": [
+              "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+              "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+              "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, outwardgripper):pick_up:hold(left_hand, outwardgripper):0"
+            ],
+            "consumer": "precondition: hold(left_hand, outwardgripper)"
+          }
+        },
+        "inferred_not_planted_restore": true,
+        "materialization_source": "EXISTING_INFERRED",
+        "kios_result": "success",
+        "tick_count": 13,
+        "applied": {
+          "parent_name": "sequence: pick_up(left_hand, outwardgripper, gear3)",
+          "index": 1,
+          "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+          "inserted_name": "selector: change_tool(left_hand, defaultgripper, outwardgripper)",
+          "operation": "INSERT",
+          "resolve_reason": "exact_or_substring_name",
+          "bt_path": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "node_id": "bt:/1/0/1/1",
+          "constructed_from": "INFERRED_HYPOTHESIS",
+          "not_planted_reference_restore": true
+        },
+        "execution_mode": "COUNTERFACTUAL_REPLAY",
+        "intervention_kind": "INSERT_BEHAVIOR",
+        "structural_control": false
+      },
+      "execution_mode": "COUNTERFACTUAL_REPLAY"
+    },
+    {
+      "cause_id": "semantic:H7:STATE_REQUIREMENT_FAILURE",
+      "supported": true,
+      "replay_started": true,
+      "replay_completed": true,
+      "mission_outcome": "SUCCESS",
+      "runtime_outcome": "SUCCESS",
+      "btrace_outcome": "SUCCESS",
+      "outcome_alignment": true,
+      "execution_trace_ticks": 9,
+      "execution_trace": [
+        {
+          "tick": 0,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 1,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 2,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 3,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 4,
+          "events": [
+            {
+              "node": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Action",
+              "status": "RUNNING"
+            },
+            {
+              "node": "sequence: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Sequence",
+              "status": "HALTED"
+            },
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "HALTED"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "HALTED"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Action",
+              "status": "HALTED"
+            }
+          ]
+        },
+        {
+          "tick": 5,
+          "events": [
+            {
+              "node": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 6,
+          "events": [
+            {
+              "node": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 7,
+          "events": [
+            {
+              "node": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 8,
+          "events": [
+            {
+              "node": "sequence: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Sequence",
+              "status": "HALTED"
+            },
+            {
+              "node": "selector: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Selector",
+              "status": "HALTED"
+            },
+            {
+              "node": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Action",
+              "status": "HALTED"
+            }
+          ]
+        }
+      ],
+      "state_changes": {
+        "final_world": {
+          "objects": [
+            {
+              "name": "clampgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "parallelgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "inwardgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "outwardgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "defaultgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "gear1",
+              "properties": []
+            },
+            {
+              "name": "gear2",
+              "properties": []
+            },
+            {
+              "name": "gear3",
+              "properties": []
+            },
+            {
+              "name": "shaft1",
+              "properties": []
+            },
+            {
+              "name": "shaft2",
+              "properties": []
+            },
+            {
+              "name": "shaft3",
+              "properties": []
+            },
+            {
+              "name": "gearbase",
+              "properties": []
+            },
+            {
+              "name": "gearbase_hole1",
+              "properties": []
+            },
+            {
+              "name": "gearbase_hole3",
+              "properties": []
+            },
+            {
+              "name": "left_hand",
+              "properties": []
+            }
+          ],
+          "constraints": [
+            {
+              "source": "clampgripper",
+              "name": "can_manipulate",
+              "target": "shaft1"
+            },
+            {
+              "source": "parallelgripper",
+              "name": "can_manipulate",
+              "target": "gear1"
+            },
+            {
+              "source": "gear2",
+              "name": "can_insert_to",
+              "target": "shaft2"
+            },
+            {
+              "source": "shaft3",
+              "name": "can_insert_to",
+              "target": "gearbase_hole3"
+            },
+            {
+              "source": "defaultgripper",
+              "name": "can_manipulate",
+              "target": "shaft3"
+            },
+            {
+              "source": "gear3",
+              "name": "can_insert_to",
+              "target": "shaft3"
+            },
+            {
+              "source": "outwardgripper",
+              "name": "can_manipulate",
+              "target": "gear2"
+            },
+            {
+              "source": "outwardgripper",
+              "name": "can_manipulate",
+              "target": "gear3"
+            },
+            {
+              "source": "gear1",
+              "name": "can_insert_to",
+              "target": "shaft1"
+            },
+            {
+              "source": "shaft1",
+              "name": "can_insert_to",
+              "target": "gearbase_hole1"
+            }
+          ],
+          "relations": [
+            {
+              "source": "gear3",
+              "name": "is_inserted_to",
+              "target": "shaft3"
+            },
+            {
+              "source": "left_hand",
+              "name": "hold",
+              "target": "outwardgripper"
+            }
+          ]
+        },
+        "applied": {
+          "kind": "STATE_INITIALIZATION_REPAIR",
+          "state_key": "hold(left_hand, outwardgripper)",
+          "state_value": true,
+          "bt_unchanged": true
+        }
+      },
+      "intervention_applied": true,
+      "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE",
+      "initial_state_equivalence": "VERIFIED",
+      "limitations": [],
+      "provenance": [
+        "KIOS_COUNTERFACTUAL_EXECUTOR",
+        "EXECUTABLE_REPLAY"
+      ],
+      "first_divergence_tick": 0,
+      "first_divergence_behavior": "action: pick_up(left_hand, outwardgripper, gear3)",
+      "changed_state_predicates": [
+        "hold(left_hand, defaultgripper)",
+        "hold(left_hand, outwardgripper)",
+        "is_inserted_to(gear3, shaft3)"
+      ],
+      "mission_divergence": true,
+      "symbolic_evidence_method": "MULTI_STEP_CONTRACT_SIMULATION",
+      "replay_evidence_method": "EXECUTABLE_REPLAY",
+      "symbolic_replay_conflict": false,
+      "insertion_context": null,
+      "trials": [],
+      "metadata": {
+        "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+        "intervention": {
+          "kind": "STATE_INITIALIZATION_REPAIR",
+          "subject": "hold(left_hand, outwardgripper)",
+          "parameters": {},
+          "insertion_before": null,
+          "binding": {},
+          "observed_binding": {},
+          "state_key": "hold(left_hand, outwardgripper)",
+          "state_value": true,
+          "effect_keys": [],
+          "producer": null,
+          "consumer": null,
+          "replacement_behavior": null,
+          "limitations": [],
+          "provenance": [
+            "SEMANTIC_HYPOTHESIS",
+            "STATE_REPAIR"
+          ],
+          "metadata": {
+            "translation_source": "translate_entry_to_intervention",
+            "planner": "HypothesisInterventionPlanner",
+            "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+            "hypothesis_id": "H7:STATE_REQUIREMENT_FAILURE",
+            "required_predicate": "hold(left_hand, outwardgripper)",
+            "related_requirement": "hold(left_hand, outwardgripper)",
+            "source_gap_ids": [
+              "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+              "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0"
+            ]
+          }
+        },
+        "inferred_not_planted_restore": true,
+        "kios_result": "success",
+        "tick_count": 9,
+        "applied": {
+          "kind": "STATE_INITIALIZATION_REPAIR",
+          "state_key": "hold(left_hand, outwardgripper)",
+          "state_value": true,
+          "bt_unchanged": true
+        },
+        "execution_mode": "COUNTERFACTUAL_REPLAY",
+        "intervention_kind": "STATE_INITIALIZATION_REPAIR",
+        "structural_control": false
+      },
+      "execution_mode": "COUNTERFACTUAL_REPLAY"
+    },
+    {
+      "cause_id": "semantic:H8:WRONG_INITIAL_STATE",
+      "supported": true,
+      "replay_started": true,
+      "replay_completed": true,
+      "mission_outcome": "SUCCESS",
+      "runtime_outcome": "SUCCESS",
+      "btrace_outcome": "SUCCESS",
+      "outcome_alignment": true,
+      "execution_trace_ticks": 9,
+      "execution_trace": [
+        {
+          "tick": 0,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 1,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 2,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 3,
+          "events": [
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "SUCCESS"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 4,
+          "events": [
+            {
+              "node": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Action",
+              "status": "RUNNING"
+            },
+            {
+              "node": "sequence: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Sequence",
+              "status": "HALTED"
+            },
+            {
+              "node": "precondition: is_empty(outwardgripper)",
+              "type": "Condition",
+              "status": "HALTED"
+            },
+            {
+              "node": "precondition: hold(left_hand, outwardgripper)",
+              "type": "Condition",
+              "status": "HALTED"
+            },
+            {
+              "node": "action: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Action",
+              "status": "HALTED"
+            }
+          ]
+        },
+        {
+          "tick": 5,
+          "events": [
+            {
+              "node": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 6,
+          "events": [
+            {
+              "node": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 7,
+          "events": [
+            {
+              "node": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Action",
+              "status": "RUNNING"
+            }
+          ]
+        },
+        {
+          "tick": 8,
+          "events": [
+            {
+              "node": "sequence: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Sequence",
+              "status": "HALTED"
+            },
+            {
+              "node": "selector: pick_up(left_hand, outwardgripper, gear3)",
+              "type": "Selector",
+              "status": "HALTED"
+            },
+            {
+              "node": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+              "type": "Action",
+              "status": "HALTED"
+            }
+          ]
+        }
+      ],
+      "state_changes": {
+        "final_world": {
+          "objects": [
+            {
+              "name": "clampgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "parallelgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "inwardgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "outwardgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "defaultgripper",
+              "properties": [
+                "is_empty"
+              ]
+            },
+            {
+              "name": "gear1",
+              "properties": []
+            },
+            {
+              "name": "gear2",
+              "properties": []
+            },
+            {
+              "name": "gear3",
+              "properties": []
+            },
+            {
+              "name": "shaft1",
+              "properties": []
+            },
+            {
+              "name": "shaft2",
+              "properties": []
+            },
+            {
+              "name": "shaft3",
+              "properties": []
+            },
+            {
+              "name": "gearbase",
+              "properties": []
+            },
+            {
+              "name": "gearbase_hole1",
+              "properties": []
+            },
+            {
+              "name": "gearbase_hole3",
+              "properties": []
+            },
+            {
+              "name": "left_hand",
+              "properties": []
+            }
+          ],
+          "constraints": [
+            {
+              "source": "clampgripper",
+              "name": "can_manipulate",
+              "target": "shaft1"
+            },
+            {
+              "source": "parallelgripper",
+              "name": "can_manipulate",
+              "target": "gear1"
+            },
+            {
+              "source": "gear2",
+              "name": "can_insert_to",
+              "target": "shaft2"
+            },
+            {
+              "source": "shaft3",
+              "name": "can_insert_to",
+              "target": "gearbase_hole3"
+            },
+            {
+              "source": "defaultgripper",
+              "name": "can_manipulate",
+              "target": "shaft3"
+            },
+            {
+              "source": "gear3",
+              "name": "can_insert_to",
+              "target": "shaft3"
+            },
+            {
+              "source": "outwardgripper",
+              "name": "can_manipulate",
+              "target": "gear2"
+            },
+            {
+              "source": "outwardgripper",
+              "name": "can_manipulate",
+              "target": "gear3"
+            },
+            {
+              "source": "gear1",
+              "name": "can_insert_to",
+              "target": "shaft1"
+            },
+            {
+              "source": "shaft1",
+              "name": "can_insert_to",
+              "target": "gearbase_hole1"
+            }
+          ],
+          "relations": [
+            {
+              "source": "gear3",
+              "name": "is_inserted_to",
+              "target": "shaft3"
+            },
+            {
+              "source": "left_hand",
+              "name": "hold",
+              "target": "outwardgripper"
+            }
+          ]
+        },
+        "applied": {
+          "kind": "STATE_INITIALIZATION_REPAIR",
+          "state_key": "hold(left_hand, outwardgripper)",
+          "state_value": true,
+          "bt_unchanged": true
+        }
+      },
+      "intervention_applied": true,
+      "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE",
+      "initial_state_equivalence": "VERIFIED",
+      "limitations": [],
+      "provenance": [
+        "KIOS_COUNTERFACTUAL_EXECUTOR",
+        "EXECUTABLE_REPLAY"
+      ],
+      "first_divergence_tick": 0,
+      "first_divergence_behavior": "action: pick_up(left_hand, outwardgripper, gear3)",
+      "changed_state_predicates": [
+        "hold(left_hand, defaultgripper)",
+        "hold(left_hand, outwardgripper)",
+        "is_inserted_to(gear3, shaft3)"
+      ],
+      "mission_divergence": true,
+      "symbolic_evidence_method": "MULTI_STEP_CONTRACT_SIMULATION",
+      "replay_evidence_method": "EXECUTABLE_REPLAY",
+      "symbolic_replay_conflict": false,
+      "insertion_context": null,
+      "trials": [],
+      "metadata": {
+        "hypothesis_type": "WRONG_INITIAL_STATE",
+        "intervention": {
+          "kind": "STATE_INITIALIZATION_REPAIR",
+          "subject": "hold(left_hand, defaultgripper)",
+          "parameters": {},
+          "insertion_before": null,
+          "binding": {},
+          "observed_binding": {},
+          "state_key": "hold(left_hand, outwardgripper)",
+          "state_value": true,
+          "effect_keys": [],
+          "producer": null,
+          "consumer": null,
+          "replacement_behavior": null,
+          "limitations": [],
+          "provenance": [
+            "SEMANTIC_HYPOTHESIS",
+            "SET_INITIAL_STATE"
+          ],
+          "metadata": {
+            "translation_source": "translate_entry_to_intervention",
+            "planner": "HypothesisInterventionPlanner",
+            "hypothesis_type": "WRONG_INITIAL_STATE",
+            "hypothesis_id": "H8:WRONG_INITIAL_STATE",
+            "intervention_kind": "SET_INITIAL_STATE",
+            "clear_state_key": "hold(left_hand, defaultgripper)",
+            "required_predicate": "hold(left_hand, outwardgripper)",
+            "from_target": "defaultgripper",
+            "to_target": "outwardgripper",
+            "hand": "left_hand",
+            "related_requirement": "hold(left_hand, outwardgripper)",
+            "source_gap_ids": [
+              "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0"
+            ]
+          }
+        },
+        "inferred_not_planted_restore": true,
+        "kios_result": "success",
+        "tick_count": 9,
+        "applied": {
+          "kind": "STATE_INITIALIZATION_REPAIR",
+          "state_key": "hold(left_hand, outwardgripper)",
+          "state_value": true,
+          "bt_unchanged": true
+        },
+        "execution_mode": "COUNTERFACTUAL_REPLAY",
+        "intervention_kind": "STATE_INITIALIZATION_REPAIR",
+        "structural_control": false
+      },
+      "execution_mode": "COUNTERFACTUAL_REPLAY"
+    }
+  ],
+  "metrics": {
+    "replay_candidates": 3,
+    "replay_supported": 3,
+    "replay_confirmed": 3,
+    "replay_contradicted": 0,
+    "replay_inconclusive": 0,
+    "replay_unsupported": 0,
+    "replay_execution_errors": 0,
+    "by_cause_type": {
+      "MISSING_BEHAVIOR_CANDIDATE": {
+        "candidates": 1,
+        "confirmed": 1,
+        "contradicted": 0,
+        "inconclusive": 0,
+        "unsupported": 0
+      },
+      "STATE_REQUIREMENT_FAILURE": {
+        "candidates": 1,
+        "confirmed": 1,
+        "contradicted": 0,
+        "inconclusive": 0,
+        "unsupported": 0
+      },
+      "WRONG_INITIAL_STATE": {
+        "candidates": 1,
+        "confirmed": 1,
+        "contradicted": 0,
+        "inconclusive": 0,
+        "unsupported": 0
+      }
+    },
+    "initial_state_verified": 3,
+    "initial_state_partial": 0,
+    "initial_state_unverified": 0,
+    "symbolic_vs_replay_agreement": 3,
+    "symbolic_vs_replay_conflict": 0,
+    "structural_control_agreement": 0,
+    "structural_control_conflict": 0
+  },
+  "note": "Executable replay is an additive evidence layer. It does not rewrite Phase-11 actual_cause or Phase-12 admissibility.",
+  "consumed_by_root_selection": false
+}

@@ -1,0 +1,398 @@
+{
+  "tree": "CHAIR",
+  "n": 4,
+  "correct": 3,
+  "wrong": 1,
+  "unknown": 0,
+  "scenarios": [
+    {
+      "btrace_final": "Present(put_down)=FALSE",
+      "btrace_key": "semantic:H3:MISSING_BEHAVIOR_CANDIDATE",
+      "category": "TRANSFER",
+      "cause_type": "BT_STRUCTURE",
+      "correct": true,
+      "diagnosis_fingerprint": "0c5b535bd343f57e3333f9799c1ba1553cdf6a2b241b2a389da70554c02e69cb",
+      "environment_dependent": false,
+      "failed_node": "precondition: is_empty(defaultgripper)",
+      "failed_node_vs_cause": "DOWNSTREAM_SYMPTOM",
+      "family_label": "EXISTING_FAMILY_NEW_TREE",
+      "fault_family": "MISSING_BEHAVIOR",
+      "holdout": true,
+      "hypothesis_types": [
+        "MISSING_BEHAVIOR_CANDIDATE",
+        "REACHABILITY_CANDIDATE",
+        "STATE_REQUIREMENT_FAILURE"
+      ],
+      "intervention_kind": null,
+      "match_reason": "M1 Present+stem",
+      "novelty_level": 3,
+      "oracle_root": "Present(put_down)=FALSE",
+      "oracle_subject": "put_down(left_hand, defaultgripper, chairleg1)",
+      "primary_outcome_class": "CORRECT_CONFIRMED",
+      "repairability_class": "DIRECT_STATIC_BT_EDIT",
+      "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+      "scenario_id": "g2_chair_01",
+      "tree_id": "G2_TREE_CHAIR",
+      "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+      "validation_class_step16": "EXECUTABLE_REPLAY_CONFIRMED",
+      "cause_type_step16": "BT_STRUCTURE",
+      "human_name": "missing_put_down_chairleg",
+      "mutation_operator": "delete_subtree",
+      "rationale": "put_down establishes is_empty(defaultgripper) required by change_tool; removing it blocks the occupied-gripper clearance chain absent from original lamp BT.",
+      "root_vs_tip_class": "ROOT_IS_UPSTREAM_OF_FAILED_NODE",
+      "hypothesis_types_full": [
+        "MISSING_BEHAVIOR_CANDIDATE",
+        "REACHABILITY_CANDIDATE",
+        "STATE_REQUIREMENT_FAILURE"
+      ],
+      "inconclusive_sample": [
+        {
+          "ac1": true,
+          "ac2": false,
+          "ac3": false,
+          "actual_cause": false,
+          "causal_status": "INCONCLUSIVE",
+          "eligibility": "search_inconclusive",
+          "evidence_method": "CONTRACT_SIMULATION",
+          "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+          "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE"
+        },
+        {
+          "ac1": true,
+          "ac2": false,
+          "ac3": false,
+          "actual_cause": false,
+          "causal_status": "INCONCLUSIVE",
+          "eligibility": "search_inconclusive",
+          "evidence_method": "CONTRACT_SIMULATION",
+          "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+          "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE"
+        },
+        {
+          "ac1": true,
+          "ac2": false,
+          "ac3": false,
+          "actual_cause": false,
+          "causal_status": "INCONCLUSIVE",
+          "eligibility": "search_inconclusive",
+          "evidence_method": "CONTRACT_SIMULATION",
+          "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+          "hypothesis_type": "REACHABILITY_CANDIDATE"
+        },
+        {
+          "ac1": true,
+          "ac2": false,
+          "ac3": false,
+          "actual_cause": false,
+          "causal_status": "INCONCLUSIVE",
+          "eligibility": "search_inconclusive",
+          "evidence_method": "CONTRACT_SIMULATION",
+          "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+          "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE"
+        },
+        {
+          "causal_status": "UNTESTED",
+          "cause_id": "hypothesis:H4:MISSING_BEHAVIOR_CANDIDATE",
+          "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+          "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+          "note": "Hypothesis retained; not promoted to final root",
+          "subject": "place"
+        }
+      ],
+      "counterfactual_repair": "Present(put_down)=TRUE",
+      "actual_proposition": "Present(put_down)=FALSE",
+      "replay_status_full": "CONFIRMS_SYMBOLIC_CAUSE",
+      "intervention_kind_meta": null,
+      "new_behavior_schemas": [
+        "put_down"
+      ],
+      "new_predicates": [],
+      "topology_feature_seen": false
+    },
+    {
+      "btrace_final": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+      "btrace_key": "semantic:H3:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "category": "STRUCTURAL",
+      "cause_type": "BT_STRUCTURE",
+      "correct": true,
+      "diagnosis_fingerprint": "44b044690501f970980631878009c590ea91dd5c21ed7a718d4181a50758b619",
+      "environment_dependent": false,
+      "failed_node": "precondition: hold(left_hand, parallelgripper)",
+      "failed_node_vs_cause": "SAME_AS_CAUSE",
+      "family_label": "EXISTING_FAMILY_NEW_TREE",
+      "fault_family": "UNEXPECTED_BLOCKING_CONDITION",
+      "holdout": true,
+      "hypothesis_types": [
+        "MISSING_BEHAVIOR_CANDIDATE",
+        "REACHABILITY_CANDIDATE",
+        "STATE_REQUIREMENT_FAILURE",
+        "UNEXPECTED_STRUCTURE_CANDIDATE"
+      ],
+      "intervention_kind": null,
+      "match_reason": "M2 unexpected structure",
+      "novelty_level": 4,
+      "oracle_root": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+      "oracle_subject": "precondition: hold(left_hand, parallelgripper)",
+      "primary_outcome_class": "CORRECT_CONFIRMED",
+      "repairability_class": "DIRECT_STATIC_BT_EDIT",
+      "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+      "scenario_id": "g2_chair_02",
+      "tree_id": "G2_TREE_CHAIR",
+      "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+      "validation_class_step16": "EXECUTABLE_REPLAY_CONFIRMED",
+      "cause_type_step16": "BT_STRUCTURE",
+      "human_name": "unexpected_blocking_condition_chair_screw",
+      "mutation_operator": "insert_precondition",
+      "rationale": "Unjustified guard on chair screw sequence; different objects/topology than lamp insert_blocking.",
+      "root_vs_tip_class": "SAME_AS_CAUSE",
+      "hypothesis_types_full": [
+        "MISSING_BEHAVIOR_CANDIDATE",
+        "REACHABILITY_CANDIDATE",
+        "STATE_REQUIREMENT_FAILURE",
+        "UNEXPECTED_STRUCTURE_CANDIDATE"
+      ],
+      "inconclusive_sample": [
+        {
+          "ac1": true,
+          "ac2": false,
+          "ac3": false,
+          "actual_cause": false,
+          "causal_status": "INCONCLUSIVE",
+          "eligibility": "search_inconclusive",
+          "evidence_method": "CONTRACT_SIMULATION",
+          "hypothesis_id": "H4:REACHABILITY_CANDIDATE",
+          "hypothesis_type": "REACHABILITY_CANDIDATE"
+        },
+        {
+          "ac1": true,
+          "ac2": false,
+          "ac3": false,
+          "actual_cause": false,
+          "causal_status": "INCONCLUSIVE",
+          "eligibility": "search_inconclusive",
+          "evidence_method": "CONTRACT_SIMULATION",
+          "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+          "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE"
+        },
+        {
+          "ac1": true,
+          "ac2": false,
+          "ac3": false,
+          "actual_cause": false,
+          "causal_status": "INCONCLUSIVE",
+          "eligibility": "search_inconclusive",
+          "evidence_method": "CONTRACT_SIMULATION",
+          "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+          "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE"
+        },
+        {
+          "ac1": true,
+          "ac2": false,
+          "ac3": false,
+          "actual_cause": false,
+          "causal_status": "INCONCLUSIVE",
+          "eligibility": "search_inconclusive",
+          "evidence_method": "CONTRACT_SIMULATION",
+          "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+          "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE"
+        },
+        {
+          "ac1": true,
+          "ac2": false,
+          "ac3": false,
+          "actual_cause": false,
+          "causal_status": "NOT_ACTUAL_CAUSE",
+          "eligibility": "search_inconclusive",
+          "evidence_method": "CONTRACT_SIMULATION",
+          "hypothesis_id": "H8:MISSING_BEHAVIOR_CANDIDATE",
+          "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE"
+        }
+      ],
+      "counterfactual_repair": "NodePresence(precondition: hold(left_hand, parallelgripper))=FALSE",
+      "actual_proposition": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+      "replay_status_full": "CONFIRMS_SYMBOLIC_CAUSE",
+      "intervention_kind_meta": null,
+      "new_behavior_schemas": [
+        "put_down"
+      ],
+      "new_predicates": [],
+      "topology_feature_seen": false
+    },
+    {
+      "btrace_final": "BehaviorOutcome(action: pick_up(left_hand, inwardgripper, chairnut1))=FAILURE",
+      "btrace_key": "semantic:H1:BEHAVIOR_EXECUTION_FAILURE",
+      "category": "TRANSFER",
+      "cause_type": "BEHAVIOR_EXECUTION",
+      "correct": true,
+      "diagnosis_fingerprint": "db73c15f739dfd2dfe67f1d92bdd1c13913c3aed0476d856f04ddf28a219705f",
+      "environment_dependent": true,
+      "failed_node": "action: pick_up(left_hand, inwardgripper, chairnut1)",
+      "failed_node_vs_cause": "SAME_AS_CAUSE",
+      "family_label": "EXISTING_FAMILY_NEW_TREE",
+      "fault_family": "ACTION_EXECUTION_BLOCK",
+      "holdout": true,
+      "hypothesis_types": [
+        "BEHAVIOR_EXECUTION_FAILURE",
+        "UNMODELED_CAUSE"
+      ],
+      "intervention_kind": null,
+      "match_reason": "M3 execution failure",
+      "novelty_level": 2,
+      "oracle_root": "BehaviorOutcome(pick_up)=FAILURE",
+      "oracle_subject": "action: pick_up(left_hand, inwardgripper, chairnut1)",
+      "primary_outcome_class": "CORRECT_CONFIRMED",
+      "repairability_class": "COUNTERFACTUAL_ONLY_RUNTIME_FAULT",
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "scenario_id": "g2_chair_03",
+      "tree_id": "G2_TREE_CHAIR",
+      "validation_class": "UNRESOLVED",
+      "validation_class_step16": "UNRESOLVED",
+      "cause_type_step16": "BEHAVIOR_EXECUTION",
+      "human_name": "block_pick_up_chairnut",
+      "mutation_operator": "identity",
+      "rationale": "Execution block on pick_up with inwardgripper/chairnut bindings (new objects).",
+      "root_vs_tip_class": "SAME_AS_CAUSE",
+      "hypothesis_types_full": [
+        "BEHAVIOR_EXECUTION_FAILURE",
+        "UNMODELED_CAUSE"
+      ],
+      "inconclusive_sample": [
+        {
+          "ac1": false,
+          "ac2": false,
+          "ac3": false,
+          "actual_cause": false,
+          "causal_status": "INELIGIBLE",
+          "eligibility": "not_eligible_inadmissible",
+          "evidence_method": "UNSUPPORTED",
+          "hypothesis_id": "H2:UNMODELED_CAUSE",
+          "hypothesis_type": "UNMODELED_CAUSE"
+        },
+        {
+          "causal_status": "UNTESTED",
+          "cause_id": "hypothesis:H2:UNMODELED_CAUSE",
+          "hypothesis_id": "H2:UNMODELED_CAUSE",
+          "hypothesis_type": "UNMODELED_CAUSE",
+          "note": "Hypothesis retained; not promoted to final root",
+          "subject": "action: pick_up(left_hand, inwardgripper, chairnut1)"
+        }
+      ],
+      "counterfactual_repair": "BehaviorOutcome(action: pick_up(left_hand, inwardgripper, chairnut1))=SUCCESS",
+      "actual_proposition": "BehaviorOutcome(action: pick_up(left_hand, inwardgripper, chairnut1))=FAILURE",
+      "replay_status_full": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "intervention_kind_meta": null,
+      "new_behavior_schemas": [
+        "put_down"
+      ],
+      "new_predicates": [],
+      "topology_feature_seen": false
+    },
+    {
+      "btrace_final": "State(is_empty(defaultgripper))=FALSE",
+      "btrace_key": "semantic:H1:STATE_REQUIREMENT_FAILURE",
+      "category": "STRUCTURAL",
+      "cause_type": "STATE",
+      "correct": false,
+      "diagnosis_fingerprint": "2030940c2652764cefe49bfcd740d1358197dd76c355e7797289be6c1d713fea",
+      "environment_dependent": false,
+      "failed_node": "precondition: is_empty(defaultgripper)",
+      "failed_node_vs_cause": "DOWNSTREAM_SYMPTOM",
+      "family_label": "NEW_FAMILY_NEW_TREE",
+      "fault_family": "REORDERING",
+      "holdout": true,
+      "hypothesis_types": [
+        "MISSING_BEHAVIOR_CANDIDATE",
+        "REACHABILITY_CANDIDATE",
+        "STATE_REQUIREMENT_FAILURE"
+      ],
+      "intervention_kind": null,
+      "match_reason": "no ordering match",
+      "novelty_level": 5,
+      "oracle_root": "Order(put_down before change_tool) violated",
+      "oracle_subject": "sequence: screw(...): children[put_down, change_tool]",
+      "primary_outcome_class": "WRONG_AVAILABLE",
+      "repairability_class": "DIRECT_STATIC_BT_EDIT",
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "scenario_id": "g2_chair_04",
+      "tree_id": "G2_TREE_CHAIR",
+      "validation_class": "UNRESOLVED",
+      "validation_class_step16": "UNRESOLVED",
+      "cause_type_step16": "STATE",
+      "human_name": "reorder_put_down_after_change_tool",
+      "mutation_operator": "swap_children",
+      "rationale": "change_tool requires is_empty(defaultgripper) which put_down establishes; swapping order is a genuine causal-order violation (new family).",
+      "root_vs_tip_class": "ROOT_IS_STRUCTURAL",
+      "hypothesis_types_full": [
+        "MISSING_BEHAVIOR_CANDIDATE",
+        "REACHABILITY_CANDIDATE",
+        "STATE_REQUIREMENT_FAILURE"
+      ],
+      "inconclusive_sample": [
+        {
+          "ac1": true,
+          "ac2": false,
+          "ac3": false,
+          "actual_cause": false,
+          "causal_status": "INCONCLUSIVE",
+          "eligibility": "search_inconclusive",
+          "evidence_method": "MULTI_STEP_CONTRACT_SIMULATION",
+          "hypothesis_id": "H3:REACHABILITY_CANDIDATE",
+          "hypothesis_type": "REACHABILITY_CANDIDATE"
+        },
+        {
+          "ac1": true,
+          "ac2": false,
+          "ac3": false,
+          "actual_cause": false,
+          "causal_status": "INCONCLUSIVE",
+          "eligibility": "search_inconclusive",
+          "evidence_method": "CONTRACT_SIMULATION",
+          "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+          "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE"
+        },
+        {
+          "ac1": true,
+          "ac2": false,
+          "ac3": false,
+          "actual_cause": false,
+          "causal_status": "INCONCLUSIVE",
+          "eligibility": "search_inconclusive",
+          "evidence_method": "CONTRACT_SIMULATION",
+          "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+          "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE"
+        },
+        {
+          "ac1": true,
+          "ac2": false,
+          "ac3": false,
+          "actual_cause": false,
+          "causal_status": "INCONCLUSIVE",
+          "eligibility": "search_inconclusive",
+          "evidence_method": "CONTRACT_SIMULATION",
+          "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+          "hypothesis_type": "REACHABILITY_CANDIDATE"
+        },
+        {
+          "ac1": true,
+          "ac2": false,
+          "ac3": false,
+          "actual_cause": false,
+          "causal_status": "INCONCLUSIVE",
+          "eligibility": "search_inconclusive",
+          "evidence_method": "CONTRACT_SIMULATION",
+          "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+          "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE"
+        }
+      ],
+      "counterfactual_repair": "State(is_empty(defaultgripper))=TRUE",
+      "actual_proposition": "State(is_empty(defaultgripper))=FALSE",
+      "replay_status_full": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "intervention_kind_meta": null,
+      "new_behavior_schemas": [
+        "put_down"
+      ],
+      "new_predicates": [],
+      "topology_feature_seen": false
+    }
+  ]
+}

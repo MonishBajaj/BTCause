@@ -1,0 +1,7 @@
+{
+  "scenario_name": "vh_remove_isopen_fridge_noop",
+  "fault_type": "remove_predicate",
+  "predicate": "IsOpen(fridge)",
+  "tick": 3,
+  "expected_root_cause": null
+}

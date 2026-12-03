@@ -1,0 +1,47 @@
+{
+  "mode": "benchmark",
+  "verdict": "SIDESTEP",
+  "authority": "benchmark",
+  "sidestep": true,
+  "benchmark": {
+    "verdict": "SIDESTEP",
+    "fault_still_active": true,
+    "fault_class": "tree",
+    "tree_remediable": true,
+    "recovers_despite_fault": null,
+    "tree_immunity": null,
+    "verdict_strict": "SIDESTEP",
+    "fault_present_after_repair": true,
+    "rule": "delete_subtree",
+    "reason": "parameters.deleted_name",
+    "correction": null,
+    "detail": {},
+    "operator": "delete_subtree"
+  },
+  "deployment": {
+    "verdict": "ADDRESSED",
+    "targets_diagnosed_node": true,
+    "non_bypass": true,
+    "check": "missing-behavior",
+    "reason": "intervention INSERT_BEHAVIOR is not a removal",
+    "gate_decision": "SEND",
+    "gate_check": "missing-behavior",
+    "gate_reason": "an added action posts the diagnosed predicate",
+    "intervention_kind": "INSERT_BEHAVIOR",
+    "intervention_inferred": "UNLOCATED",
+    "intervention_detail": {
+      "changed_node_ids": [
+        "bt:/1/0/1/1/0",
+        "bt:/1/0/1/1/1",
+        "bt:/1/0/1/1/1/0",
+        "bt:/1/0/1/1/1/1",
+        "bt:/1/0/1/1/1/2",
+        "bt:/1/0/1/3"
+      ]
+    },
+    "diagnosed_node_id": null,
+    "tree_immunity": null
+  },
+  "modes_agree": false,
+  "check_that_fired": "delete_subtree"
+}

@@ -1,0 +1,1 @@
+F2 used final/diagnosis/diag_frozen and final/arms/frozen for DP009. step7 replay HTML was not written (skip_step7_replay is true); replay records are step15. The contingency field is the stored W set; it is empty for every DP009 hypothesis. No per-hypothesis test-count field is stored. step5_llm_report.md records that no LLM report was generated.

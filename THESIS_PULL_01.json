@@ -1,0 +1,2370 @@
+{
+  "document": "THESIS_PULL_01",
+  "generated": "2026-10-13",
+  "mode": "read-only extraction; no model calls, no code changes, no reruns, no new flags",
+  "repository_root": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main",
+  "section_numbering_note": "There is no single 'closed_loop_120 results' document with numbered sections. The requested S3/S4/S5 references were resolved by content; the heading each figure came from is named in source_headings.",
+  "corpus_gate": {
+    "status": "PASS",
+    "benchmark_id": "closed_loop_120",
+    "n_scenarios_manifest": 138,
+    "n_hash_entries": 138,
+    "n_scenario_dirs_present": 138,
+    "per_scenario_mismatches": [],
+    "recorded_combined_hash": "0e9b16ed92b5e67cd473623c2c2ba58c3545ea046a427af52e862ab35d70dc21",
+    "recomputed_combined_hash": "0e9b16ed92b5e67cd473623c2c2ba58c3545ea046a427af52e862ab35d70dc21",
+    "match": true,
+    "hash_algorithm": "sha256 over the canonical JSON of each listed file, then sha256 over the per-file map",
+    "algorithm_source": {
+      "sha256_obj": "coral_pipeline/btrace_outputs/v13_benchmark_120/btlib.py:42-45",
+      "content_hash": "coral_pipeline/btrace_outputs/v13_benchmark_120/build_corpus.py:373-375",
+      "CONTENT_FILES": "coral_pipeline/btrace_outputs/v13_benchmark_120/build_corpus.py:334-343",
+      "combined": "coral_pipeline/btrace_outputs/v13_benchmark_120/build_corpus.py:682"
+    },
+    "content_files": [
+      "clean_tree.json",
+      "faulted_tree.json",
+      "tree_diff.json",
+      "mutation.json",
+      "oracle.json",
+      "ground_truth_remedy.json",
+      "world_initial.json",
+      "scenario.json"
+    ],
+    "frozen_utc": "2026-10-04T22:56:10.441524+00:00",
+    "git_commit": "19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "generation_script": "btrace_outputs/v13_benchmark_120/build_corpus.py",
+    "excluded_pairs_count": 37,
+    "prevalidation_ok": true,
+    "btrace_not_run_during_construction": true
+  },
+  "part_A": {
+    "A1": {
+      "source_artifact": "coral_pipeline/btrace_outputs/closed_loop_120_baselines/REPORT.md",
+      "source_headings": [
+        "Verdicts — 120 planted faults, strict (line 21)",
+        "Verdicts — 120 planted faults, loose (line 33)",
+        "The union of the baselines (line 85)"
+      ],
+      "unit": "scenarios",
+      "n": 120,
+      "transcribed": true,
+      "scorer": "score_diagnosis(diag, oracle); referred to in the artifact as SCORE-003",
+      "btcause_rerun": false,
+      "strict": {
+        "M0": {
+          "correct": 14,
+          "wrong": 106,
+          "unknown": 0,
+          "multiple": 0
+        },
+        "M1": {
+          "correct": 0,
+          "wrong": 3,
+          "unknown": 117,
+          "multiple": 0
+        },
+        "M2": {
+          "correct": 14,
+          "wrong": 106,
+          "unknown": 0,
+          "multiple": 0
+        },
+        "B1": {
+          "correct": 10,
+          "wrong": 78,
+          "unknown": 32,
+          "multiple": 0
+        },
+        "B2": {
+          "correct": 0,
+          "wrong": 0,
+          "unknown": 120,
+          "multiple": 0
+        },
+        "B1P": {
+          "correct": 10,
+          "wrong": 78,
+          "unknown": 32,
+          "multiple": 0
+        },
+        "BTCause": {
+          "correct": 84,
+          "wrong": 2,
+          "unknown": 17,
+          "multiple": 17
+        }
+      },
+      "strict_accuracy": {
+        "M0": "11.7%",
+        "M1": "0.0%",
+        "M2": "11.7%",
+        "B1": "8.3%",
+        "B2": "0.0%",
+        "B1P": "8.3%",
+        "BTCause": "70.0%"
+      },
+      "loose": {
+        "M0": {
+          "correct": 29,
+          "wrong": 91,
+          "unknown": 0,
+          "multiple": 0
+        },
+        "M1": {
+          "correct": 0,
+          "wrong": 3,
+          "unknown": 117,
+          "multiple": 0
+        },
+        "M2": {
+          "correct": 29,
+          "wrong": 91,
+          "unknown": 0,
+          "multiple": 0
+        },
+        "B1": {
+          "correct": 15,
+          "wrong": 73,
+          "unknown": 32,
+          "multiple": 0
+        },
+        "B2": {
+          "correct": 0,
+          "wrong": 0,
+          "unknown": 120,
+          "multiple": 0
+        },
+        "B1P": {
+          "correct": 15,
+          "wrong": 73,
+          "unknown": 32,
+          "multiple": 0
+        },
+        "BTCause": {
+          "correct": 83,
+          "wrong": 3,
+          "unknown": 17,
+          "multiple": 17
+        }
+      },
+      "union": {
+        "members": [
+          "M0",
+          "M1",
+          "M2",
+          "B1",
+          "B2"
+        ],
+        "union_correct": 14,
+        "m0_correct": 14,
+        "union_exceeds_M0": false,
+        "scenarios_added_beyond_M0": 0,
+        "btcause_correct": 84,
+        "union_correct_where_btcause_is_not": [
+          "RT017",
+          "RT018",
+          "RT019"
+        ],
+        "relation_to_M0": "The union of the five baselines equals M0's correct set exactly; it adds 0 scenarios.",
+        "b1_correct_set_is_subset_of_M0": true,
+        "m2_equals_m0_claim_on": "120/120"
+      }
+    },
+    "A2": {
+      "source_artifact": "coral_pipeline/btrace_outputs/closed_loop_120_baselines/REPORT.md",
+      "source_heading": "Negative controls — how many of the 18 each method named a cause on (line 96)",
+      "unit": "scenarios",
+      "n": 18,
+      "transcribed": true,
+      "named_a_cause": {
+        "M0": 0,
+        "M1": 0,
+        "M2": 18,
+        "B1": 0,
+        "B2": 0,
+        "B1P": 0,
+        "BTCause": 0
+      },
+      "abstained": {
+        "M0": 18,
+        "M1": 18,
+        "M2": 0,
+        "B1": 18,
+        "B2": 18,
+        "B1P": 18,
+        "BTCause": 18
+      },
+      "caveat": "M2 is the only method that names a cause on a run that succeeded. M0, B1 and B2 abstain there only because a successful run has no failed node to report - not because they detected anything."
+    },
+    "A3": {
+      "source_artifact": "coral_pipeline/btrace_outputs/closed_loop_120_run/REPORT.md",
+      "source_headings": [
+        "Headline, per arm (line 51)",
+        "Sidesteps by the attempt at which V3 detected them (line 336)",
+        "The one-shot baseline L1 is gated against (line 37)"
+      ],
+      "unit": "scenarios",
+      "n_per_arm": 120,
+      "transcribed": true,
+      "model": "gpt-4o",
+      "temperature": 0.0,
+      "v3_addresses_fault": "on in every arm",
+      "headline_per_arm": {
+        "L1": {
+          "goal_reached": 88,
+          "repaired_v3_addressed": 79,
+          "correct_diagnosis_and_working_repair": 68,
+          "v3_addressed_with_correct_diagnosis": 68,
+          "sidesteps": 9,
+          "live_model_calls": 70,
+          "total_tokens": 519764,
+          "median_tokens_per_scenario": 6784,
+          "mean_tokens_per_scenario": 4331.4,
+          "cost_usd": 1.73,
+          "attempts_with_no_new_information": 0
+        },
+        "LA": {
+          "goal_reached": 100,
+          "repaired_v3_addressed": 90,
+          "correct_diagnosis_and_working_repair": 75,
+          "v3_addressed_with_correct_diagnosis": 75,
+          "sidesteps": 10,
+          "live_model_calls": 147,
+          "total_tokens": 1129685,
+          "median_tokens_per_scenario": 6824,
+          "mean_tokens_per_scenario": 9414.0,
+          "cost_usd": 3.76,
+          "attempts_with_no_new_information": 31
+        },
+        "LB": {
+          "goal_reached": 107,
+          "repaired_v3_addressed": 91,
+          "correct_diagnosis_and_working_repair": 76,
+          "v3_addressed_with_correct_diagnosis": 76,
+          "sidesteps": 16,
+          "live_model_calls": 132,
+          "total_tokens": 993827,
+          "median_tokens_per_scenario": 6826,
+          "mean_tokens_per_scenario": 8281.9,
+          "cost_usd": 3.28,
+          "attempts_with_no_new_information": 13
+        }
+      },
+      "sidesteps_by_detection_attempt": {
+        "never_summed": true,
+        "L1": {
+          "total": 9,
+          "by_attempt": {
+            "1": 9
+          },
+          "inherited_attempt_1": 9,
+          "created_by_loop_attempt_gt_1": 0
+        },
+        "LA": {
+          "total": 10,
+          "by_attempt": {
+            "1": 9,
+            "3": 1
+          },
+          "inherited_attempt_1": 9,
+          "created_by_loop_attempt_gt_1": 1
+        },
+        "LB": {
+          "total": 16,
+          "by_attempt": {
+            "1": 9,
+            "2": 4,
+            "4": 2,
+            "5": 1
+          },
+          "inherited_attempt_1": 9,
+          "created_by_loop_attempt_gt_1": 7
+        }
+      },
+      "oneshot_vs_L1_arm": {
+        "note": "REPORT.json keeps these as two separate records under /oneshot/ and /arms/L1/. They are two executions of the same configuration and are not interchangeable.",
+        "oneshot": {
+          "repaired_means": "goal reached",
+          "repaired": 88,
+          "correct_and_repaired": 75,
+          "v3_addressed": 79,
+          "v3_addressed_and_correct": 70
+        },
+        "arms_L1": {
+          "repaired_means": "V3-addressed",
+          "goal_reached": 88,
+          "goal_reached_and_correct": 73,
+          "repaired": 79,
+          "correct_and_repaired": 68,
+          "v3_addressed": 79,
+          "v3_addressed_and_correct": 68
+        },
+        "cause_of_difference": "Step 2 hard gate PASSED with 0 deterministic mismatches, but on the model branch gpt-4o is not deterministic even at temperature 0: of 70 scenarios, 40 returned an identical proposal and 60 the identical outcome label."
+      }
+    },
+    "A4": {
+      "source_artifacts": [
+        "coral_pipeline/btrace_outputs/action_naming_120/C_TABLE.json",
+        "coral_pipeline/btrace_outputs/action_naming_120/STEP1.md"
+      ],
+      "unit": "SCENARIOS (never rows); all5 = correct on all 5 repetitions",
+      "pair_semantics": "[all5, at_least_1] as SCENARIO counts (make_c_table.py:35)",
+      "transcribed": true,
+      "subset_sizes": {
+        "S": 79,
+        "H": 19,
+        "excluded": 22,
+        "ALL": 120,
+        "controls": 18
+      },
+      "subset_definitions": {
+        "S": "deterministic edit applies and the planner's choice is recorded (z345 ARM_D1: applicable_edit_exists and edit_kind non-null)",
+        "H": "blocked (no applicable edit) but the diagnosis resolves a target of one of the three address types",
+        "excluded": "no resolvable target of any address type",
+        "ALL": "every planted fault",
+        "controls": "negative controls, every arm per section 9.9"
+      },
+      "C3_on_subset_S": {
+        "D1": {
+          "n": 79,
+          "all5": 73,
+          "at_least_1": 73,
+          "note": "D1 is deterministic; C_TABLE stores a scalar, so all5 and at-least-1 coincide.",
+          "counting_alias_contested_C3": 73,
+          "excluding_alias_contested_C3": 73
+        },
+        "AN-listed": {
+          "n": 79,
+          "all5": 60,
+          "at_least_1": 61
+        },
+        "AN-free": {
+          "n": 79,
+          "all5": 54,
+          "at_least_1": 61
+        },
+        "AN-nodiag": {
+          "n": 79,
+          "all5": 26,
+          "at_least_1": 33
+        }
+      },
+      "D1_flag_configuration": {
+        "arm_source_recorded_in_D1_YARDSTICK": "deterministic_only_120/z345_arms/z345/ARM_D1.json",
+        "stack": "sealed v13 arm plus Y1+Y2+Z1+Z3+Z4+Z5 (the sealed z345 stack)",
+        "verbatim_source": "coral_pipeline/btrace_outputs/action_restriction_120/write_provenance.py:110-114",
+        "verbatim": "Step 0 introduced no flag of its own. Pass 1 runs the sealed v13 arm with every Y/Z flag off -- the state ARM_D1.json records and the state the section 6 hard gate must reproduce. Pass 2 adds Y1+Y2+Z1+Z3+Z4+Z5, the sealed z345 stack.",
+        "V0_reproduces_sealed": true,
+        "n_scored": 79
+      }
+    },
+    "A5": {
+      "source_artifacts": [
+        "coral_pipeline/btrace_outputs/deterministic_only_120/REPORT.md",
+        "coral_pipeline/btrace_outputs/deterministic_only_120/RUN_PROVENANCE.json"
+      ],
+      "source_heading": "Headline",
+      "unit": "scenarios",
+      "n_positives": 120,
+      "transcribed": true,
+      "headline": {
+        "D1": {
+          "scenarios": 120,
+          "scenarios_with_applicable_edit": 50,
+          "goal_reached": 50,
+          "v3_addressed": 46,
+          "correct_diagnosis_and_repaired": 46,
+          "sidesteps": 4,
+          "model_calls": 0
+        },
+        "DA": {
+          "scenarios": 120,
+          "scenarios_with_applicable_edit": 50,
+          "goal_reached": 50,
+          "v3_addressed": 46,
+          "correct_diagnosis_and_repaired": 46,
+          "sidesteps": 4,
+          "model_calls": 0
+        },
+        "DB": {
+          "scenarios": 120,
+          "scenarios_with_applicable_edit": 50,
+          "goal_reached": 50,
+          "v3_addressed": 46,
+          "correct_diagnosis_and_repaired": 46,
+          "sidesteps": 4,
+          "model_calls": 0
+        }
+      },
+      "corpus_status_warning": "closed_loop_120 was already opened by the closed-loop experiment. This is a MEASUREMENT RE-RUN, not a held-out evaluation, and no figure here should be read as one.",
+      "model_path_disabled": "5 entry points monkeypatched to raise ModelCallAttempted; model calls attempted {'D1': 0, 'DA': 0, 'DB': 0}",
+      "flag_configuration": {
+        "overlay_label": "v13+H4+B2_REMEDY+J1+K1+L1+L3+I2+M2+L3S+CE+P2+P2S+Q1+R1+Q1R+A9C+S1+S2+S3+T1+T1H+H2T+U1+L4+U2+W1+X1A+X1C+X2+X2A (H5 off, I1 off, L2 off)",
+        "matches_sealed_manifest": true,
+        "algorithm_manifest_hash": "8f1d416342304f9774b1222762ee1170725139cc97289914efaf8f12e0b6c5ca",
+        "flags_on": [
+          "A2",
+          "A4",
+          "A6",
+          "A7",
+          "A8",
+          "A9B",
+          "A9C",
+          "B2",
+          "B2_REMEDY",
+          "C1",
+          "CE",
+          "D1",
+          "D1B",
+          "D1_CF_GUARD",
+          "D1_PATH_FIRST",
+          "D1_SKELETON_REBUILD",
+          "E1",
+          "F1",
+          "G1",
+          "G2",
+          "H1",
+          "H2",
+          "H2T",
+          "H3",
+          "H4",
+          "I2",
+          "J1",
+          "K1",
+          "L1",
+          "L3",
+          "L3S",
+          "L4",
+          "M2",
+          "P2",
+          "P2S",
+          "Q1",
+          "Q1R",
+          "R1",
+          "S1",
+          "S2",
+          "S3",
+          "T1",
+          "T1H",
+          "U1",
+          "U2",
+          "W1",
+          "X1A",
+          "X1C",
+          "X2",
+          "X2A"
+        ],
+        "flags_off": [
+          "A1",
+          "A3",
+          "A5",
+          "A9",
+          "D1A",
+          "H5",
+          "I1",
+          "L2",
+          "M1",
+          "N1",
+          "P1",
+          "SKIP_STEP7",
+          "T2"
+        ],
+        "n_flags_in_snapshot": 63,
+        "y_or_z_flags_present": [],
+        "note": "No Y or Z flags are present. A5's D1 is NOT the same arm as A4's D1 (the z345 stack).",
+        "git_commit": "coral_pipeline:19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+        "PYTHONHASHSEED": "0",
+        "started_utc": "2026-10-08T21:53:20.711606+00:00"
+      }
+    }
+  },
+  "part_B": {
+    "B1": {
+      "source_artifact": "kios-main/data/world_definition.json",
+      "domain": "single-arm robotic assembly (KIOS): gearbox, chair and lamp assembly with interchangeable grippers on one hand",
+      "properties": [
+        "is_empty",
+        "is_equippable"
+      ],
+      "constraints": [
+        "can_manipulate",
+        "can_screw_to",
+        "can_insert_to",
+        "can_place_to"
+      ],
+      "relations": [
+        "hold",
+        "is_inserted_to",
+        "is_screwed_to",
+        "is_placed_to"
+      ],
+      "predicate_arities": {
+        "is_empty": 1,
+        "is_equippable": 1,
+        "can_manipulate": 2,
+        "can_screw_to": 2,
+        "can_insert_to": 2,
+        "can_place_to": 2,
+        "hold": 2,
+        "is_inserted_to": 2,
+        "is_screwed_to": 2,
+        "is_placed_to": 2
+      },
+      "n_actions": 11,
+      "actions": {
+        "pick_up": {
+          "template": "pick_up(?hand, ?tool, ?part)",
+          "precondition": [
+            "is_empty ?tool",
+            "hold ?hand ?tool",
+            "can_manipulate ?tool ?part"
+          ],
+          "effect": [
+            "hold ?tool ?part",
+            "(not (is_empty ?tool))"
+          ]
+        },
+        "put_down": {
+          "template": "put_down(?hand, ?tool, ?part)",
+          "precondition": [
+            "hold ?tool ?part",
+            "hold ?hand ?tool"
+          ],
+          "effect": [
+            "(not (hold ?tool ?part))",
+            "is_empty ?tool"
+          ]
+        },
+        "place": {
+          "template": "place(?hand, ?tool, ?part1, ?part2)",
+          "precondition": [
+            "hold ?hand ?tool",
+            "hold ?tool ?part1",
+            "can_place_to ?part1 ?part2"
+          ],
+          "effect": [
+            "(not (hold ?tool ?part1))",
+            "is_empty ?tool",
+            "is_placed_to ?part1 ?part2"
+          ]
+        },
+        "detach": {
+          "template": "detach(?hand, ?tool, ?part1, ?part2)",
+          "precondition": [
+            "hold ?hand ?tool",
+            "is_empty ?tool",
+            "can_manipulate ?tool ?part1",
+            "is_placed_to ?part1 ?part2"
+          ],
+          "effect": [
+            "hold ?tool ?part1",
+            "(not (is_empty ?tool))",
+            "(not (is_placed_to ?part1 ?part2))"
+          ]
+        },
+        "insert": {
+          "template": "insert(?hand, ?tool, ?part1, ?part2)",
+          "precondition": [
+            "hold ?hand ?tool",
+            "hold ?tool ?part1",
+            "can_insert_to ?part1 ?part2"
+          ],
+          "effect": [
+            "(not (hold ?tool ?part1))",
+            "is_empty ?tool",
+            "is_inserted_to ?part1 ?part2"
+          ]
+        },
+        "pull": {
+          "template": "pull(?hand, ?tool, ?part1, ?part2)",
+          "precondition": [
+            "hold ?hand ?tool",
+            "is_empty ?tool",
+            "is_inserted_to ?part1 ?part2",
+            "can_manipulate ?tool ?part1"
+          ],
+          "effect": [
+            "hold ?tool ?part1",
+            "(not (is_empty ?tool))",
+            "(not (is_inserted_to ?part1 ?part2))"
+          ]
+        },
+        "screw": {
+          "template": "screw(?hand, ?tool, ?part1, ?part2)",
+          "precondition": [
+            "hold ?hand ?tool",
+            "hold ?tool ?part1",
+            "can_screw_to ?part1 ?part2"
+          ],
+          "effect": [
+            "(not (hold ?tool ?part1))",
+            "is_empty ?tool",
+            "is_screwed_to ?part1 ?part2"
+          ]
+        },
+        "unscrew": {
+          "template": "unscrew(?hand, ?tool, ?part1, ?part2)",
+          "precondition": [
+            "hold ?hand ?tool",
+            "is_empty ?tool",
+            "is_screwed_to ?part1 ?part2",
+            "can_manipulate ?tool ?part1"
+          ],
+          "effect": [
+            "hold ?tool ?part1",
+            "(not (is_empty ?tool))",
+            "(not (is_screwed_to ?part1 ?part2))"
+          ]
+        },
+        "load_tool": {
+          "template": "load_tool(?hand, ?tool)",
+          "precondition": [
+            "is_equippable ?tool",
+            "is_empty ?hand"
+          ],
+          "effect": [
+            "(not (is_empty ?hand))",
+            "(not (is_equippable ?tool))",
+            "hold ?hand ?tool"
+          ]
+        },
+        "unload_tool": {
+          "template": "unload_tool(?hand, ?tool)",
+          "precondition": [
+            "hold ?hand ?tool",
+            "is_empty ?tool"
+          ],
+          "effect": [
+            "is_empty ?hand",
+            "is_equippable ?tool",
+            "(not (hold ?hand ?tool))"
+          ]
+        },
+        "change_tool": {
+          "template": "change_tool(?hand, ?tool1, ?tool2)",
+          "precondition": [
+            "hold ?hand ?tool1",
+            "is_empty ?tool1"
+          ],
+          "effect": [
+            "hold ?hand ?tool2",
+            "(not (hold ?hand ?tool1))"
+          ]
+        }
+      },
+      "object_types": {
+        "declared": false,
+        "note": "The file declares no type system. Roles are implicit in the schema variable names ?hand, ?tool, ?part/?part1/?part2 and are recovered per action by parameter_map() at coral_pipeline/btrace/integrations/kios/contracts.py:98-109.",
+        "observed_roles": {
+          "hand": [
+            "left_hand"
+          ],
+          "tool": [
+            "clampgripper",
+            "parallelgripper",
+            "inwardgripper",
+            "outwardgripper",
+            "defaultgripper"
+          ],
+          "part": [
+            "gear1",
+            "gear2",
+            "gear3",
+            "shaft1",
+            "shaft2",
+            "shaft3",
+            "gearbase",
+            "gearbase_hole1",
+            "gearbase_hole3",
+            "and the chair/lamp equivalents"
+          ]
+        }
+      },
+      "observations": [
+        "change_tool has ?tool2 in its effects but not in its preconditions - it alone can establish hold on a tool with no precondition on that tool.",
+        "hold is overloaded across two roles: hold ?hand ?tool and hold ?tool ?part.",
+        "Constraints (can_*) are static capability facts: no action schema adds or deletes them."
+      ]
+    },
+    "B2": {
+      "writer_function": "export_btrace_step_artifacts(...) at coral_pipeline/btrace/integrations/generic_runtime_pipeline.py:144",
+      "compute_function": "BTRACERunner.run(...) at coral_pipeline/btrace/runner.py:123, returning BTRACEResult (fields declared at runner.py:82-95)",
+      "note": "19 stages (0-16 is 17, plus 9b and 15b); 21 declared output files, because steps 5 and 7 each write two. Steps 8+ are written only if the corresponding BTRACEResult field is non-empty.",
+      "steps": [
+        {
+          "step": 0,
+          "artifact": "step0_metadata.json",
+          "purpose": "Run identity and capability flags for the scenario.",
+          "computed_at": "assembled by the caller and passed in as metadata",
+          "written_at": "generic_runtime_pipeline.py:198"
+        },
+        {
+          "step": 1,
+          "artifact": "step1_tick_capture.json",
+          "purpose": "The raw tick trace plus the node structure map it is validated against.",
+          "computed_at": "btrace/step1_tick_capture/execution_logger.py:10 (EnhancedExecutionLogger); btrace/step1_tick_capture/structure_extractor.py:30 (build_structure_map)",
+          "written_at": "generic_runtime_pipeline.py:199"
+        },
+        {
+          "step": 2,
+          "artifact": "step2_temporal_analysis.json",
+          "purpose": "Frequent status patterns and changepoints over the trace.",
+          "computed_at": "runner.py:142,145,146 (TemporalAnalyzer)",
+          "written_at": "generic_runtime_pipeline.py:200"
+        },
+        {
+          "step": 3,
+          "artifact": "step3_causal_graph.json",
+          "purpose": "Candidate failure nodes and the dependency DAG over them.",
+          "computed_at": "runner.py:121 / called at runner.py:148 (CausalGraphBuilder.build)",
+          "written_at": "generic_runtime_pipeline.py:201"
+        },
+        {
+          "step": 4,
+          "artifact": "step4_causality_testing.json",
+          "purpose": "Halpern-Pearl actual-causation test per candidate, plus chain ordering.",
+          "computed_at": "runner.py:173 (HalpernPearlTester.test_all_candidates); runner.py:185 (build_chain_ordering)",
+          "written_at": "generic_runtime_pipeline.py:202"
+        },
+        {
+          "step": 5,
+          "artifact": "step5_explanation.json + step5_llm_report.md",
+          "purpose": "Natural-language mission explanation over the confirmed causes.",
+          "computed_at": "runner.py:200 (Explainer.explain_mission); runner.py:229 (LLMReportWriter.generate_report, optional)",
+          "written_at": "generic_runtime_pipeline.py:203-204"
+        },
+        {
+          "step": 6,
+          "artifact": "step6_merit.json",
+          "purpose": "MERIT quality score for the explanation.",
+          "computed_at": "runner.py:236-245 (MERITScorer.score)",
+          "written_at": "generic_runtime_pipeline.py:205"
+        },
+        {
+          "step": 7,
+          "artifact": "step7_replay.json + step7_replay.html",
+          "purpose": "Interactive replay rendering of the trace.",
+          "computed_at": "btrace/step7_visualizer (build_replay_payload / write_replay_json / write_replay_html)",
+          "written_at": "generic_runtime_pipeline.py:206-207"
+        },
+        {
+          "step": 8,
+          "artifact": "step8_semantics.json",
+          "purpose": "Behavior contracts, contract coverage, and declared-vs-observed overlay.",
+          "computed_at": "runner.py:249-261 (collect_contracts / overlay_declared_vs_observed / summarize_contract_coverage / detect_semantic_capabilities)",
+          "written_at": "generic_runtime_pipeline.py:288"
+        },
+        {
+          "step": 9,
+          "artifact": "step9_causal_gaps.json",
+          "purpose": "Unsatisfied requirements and other contract-level gaps at failure.",
+          "computed_at": "runner.py:262 (CausalGapAnalyzer.analyze)",
+          "written_at": "generic_runtime_pipeline.py:310"
+        },
+        {
+          "step": "9b",
+          "artifact": "step9b_failure_directed_dependency_trace.json",
+          "purpose": "Backward dependency trace from the failure anchor (v2 mode only).",
+          "computed_at": "runner.py:275, gated at runner.py:274 (FailureDirectedDependencyTracer.trace)",
+          "written_at": "generic_runtime_pipeline.py:323"
+        },
+        {
+          "step": 10,
+          "artifact": "step10_requirement_graph.json",
+          "purpose": "Requirement/provider graph over schemas, built from the gaps.",
+          "computed_at": "runner.py:284 (RequirementGraphBuilder.build)",
+          "written_at": "generic_runtime_pipeline.py:335"
+        },
+        {
+          "step": 11,
+          "artifact": "step11_semantic_hypotheses.json",
+          "purpose": "Typed fault hypotheses (the 18 HYP_* kinds).",
+          "computed_at": "runner.py:293 (SemanticHypothesisAnalyzer)",
+          "written_at": "generic_runtime_pipeline.py:345"
+        },
+        {
+          "step": 12,
+          "artifact": "step12_semantic_counterfactuals.json",
+          "purpose": "Counterfactual evaluation of each hypothesis.",
+          "computed_at": "runner.py:306,317 (SemanticCounterfactualEngine.evaluate_all)",
+          "written_at": "generic_runtime_pipeline.py:355"
+        },
+        {
+          "step": 13,
+          "artifact": "step13_semantic_actual_causes.json",
+          "purpose": "Which hypotheses survive as actual causes.",
+          "computed_at": "runner.py:328 (SemanticActualCauseAnalyzer.analyze)",
+          "written_at": "generic_runtime_pipeline.py:365"
+        },
+        {
+          "step": 14,
+          "artifact": "step14_causal_evidence_ledger.json",
+          "purpose": "Reconciles HP results and semantic causes into one evidence ledger.",
+          "computed_at": "runner.py:362-368 (CausalEvidenceReconciler.build)",
+          "written_at": "generic_runtime_pipeline.py:375"
+        },
+        {
+          "step": 15,
+          "artifact": "step15_executable_replay.json",
+          "purpose": "Executes candidate interventions to confirm or contradict them.",
+          "computed_at": "runner.py:373-379 (ExecutableReplayAnalyzer.analyze)",
+          "written_at": "generic_runtime_pipeline.py:385"
+        },
+        {
+          "step": "15b",
+          "artifact": "step15b_counterfactual_escalation.json",
+          "purpose": "Escalates unresolved candidates with extra counterfactual probes.",
+          "computed_at": "runner.py:345,354 (CounterfactualEscalationAnalyzer / apply_escalation_to_actual_causes)",
+          "written_at": "generic_runtime_pipeline.py:401"
+        },
+        {
+          "step": 16,
+          "artifact": "step16_final_causal_diagnosis.json",
+          "purpose": "Selects the single reported root cause and its validation class.",
+          "computed_at": "runner.py:420-429 (FinalCausalDiagnosisSynthesizer.synthesize)",
+          "written_at": "generic_runtime_pipeline.py:414"
+        }
+      ],
+      "n_stages": 19,
+      "n_declared_output_files": 21,
+      "observed_on_closed_loop_120": {
+        "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/<ID>/",
+        "step_files_present": 18,
+        "plus": "pipeline_index.json",
+        "absent_from_every_scenario_directory": [
+          {
+            "file": "step7_replay.json",
+            "reason": "the step-7 visualizer did not run in this diagnosis pass"
+          },
+          {
+            "file": "step7_replay.html",
+            "reason": "the step-7 visualizer did not run in this diagnosis pass"
+          },
+          {
+            "file": "step9b_failure_directed_dependency_trace.json",
+            "reason": "gated on is_dependency_tracing_v2_active() (runner.py:274), which was off"
+          }
+        ],
+        "warning": "Describing the pipeline as '17 steps', or showing a step-7 replay for a closed_loop_120 scenario, would be wrong against these artifacts."
+      }
+    },
+    "B3": {
+      "map_location": "coral_pipeline/btrace/shared/hypothesis_intervention.py:84-103",
+      "n_entries": 18,
+      "hyp_constants_at": "coral_pipeline/btrace/shared/semantic_fault.py:92-109",
+      "int_constants_at": "coral_pipeline/btrace/shared/executable_replay.py:52-70",
+      "emission_sites_file": "coral_pipeline/btrace/shared/semantic_fault.py",
+      "HYP_TO_REPLAY_KIND": {
+        "HYP_EXECUTION": "INT_REMOVE_EXECUTION_FAULT",
+        "HYP_EFFECT": "INT_REMOVE_EFFECT_FAULT",
+        "HYP_STATE": "INT_STATE_INIT_REPAIR",
+        "HYP_WRONG_INITIAL": "INT_STATE_INIT_REPAIR",
+        "HYP_ENV": "INT_ENV_INIT_REPAIR",
+        "HYP_MISSING": "INT_INSERT_BEHAVIOR",
+        "HYP_SUBSTITUTION": "INT_REPLACE_BEHAVIOR",
+        "HYP_PARAM": "INT_REBIND_PARAMETER",
+        "HYP_REACH": "INT_REACHABILITY",
+        "HYP_ORDER": "INT_ORDER",
+        "HYP_MISPLACEMENT": "INT_MOVE_NODE",
+        "HYP_UNMODELED": "INT_UNSUPPORTED",
+        "HYP_MID_RUN_STATE_LOSS": "INT_ENSURE_STATE_BEFORE_BEHAVIOR",
+        "HYP_UNEXPECTED_STRUCTURE": "INT_REMOVE_NODE",
+        "HYP_CONTROL_FLOW_SUBSTITUTION": "INT_REPLACE_CONTROL_NODE",
+        "HYP_GUARD_POLARITY": "INT_WRAP_INVERTER",
+        "HYP_DECORATOR_PARAMETER": "INT_SET_DECORATOR_PARAMETER",
+        "HYP_MEMORY_RECHECK": "INT_SET_SEQUENCE_MEMORY"
+      },
+      "HYP_TO_REPLAY_KIND_resolved": {
+        "BEHAVIOR_EXECUTION_FAILURE": "REMOVE_EXECUTION_FAULT",
+        "BEHAVIOR_EFFECT_FAILURE": "REMOVE_EFFECT_FAULT",
+        "STATE_REQUIREMENT_FAILURE": "STATE_INITIALIZATION_REPAIR",
+        "WRONG_INITIAL_STATE": "STATE_INITIALIZATION_REPAIR",
+        "ENVIRONMENTAL_STATE_FAILURE": "ENVIRONMENT_INITIALIZATION_REPAIR",
+        "MISSING_BEHAVIOR_CANDIDATE": "INSERT_BEHAVIOR",
+        "BEHAVIOR_SUBSTITUTION_CANDIDATE": "REPLACE_BEHAVIOR",
+        "PARAMETER_GROUNDING_MISMATCH": "REBIND_PARAMETER",
+        "REACHABILITY_CANDIDATE": "REACHABILITY_REPAIR",
+        "ORDERING_CANDIDATE": "ORDER_REPAIR",
+        "STRUCTURAL_MISPLACEMENT_CANDIDATE": "MOVE_NODE",
+        "UNMODELED_CAUSE": "UNSUPPORTED_INTERVENTION",
+        "MID_RUN_STATE_LOSS": "ENSURE_STATE_BEFORE_BEHAVIOR",
+        "UNEXPECTED_STRUCTURE_CANDIDATE": "REMOVE_NODE",
+        "CONTROL_FLOW_SUBSTITUTION_CANDIDATE": "REPLACE_CONTROL_NODE",
+        "GUARD_POLARITY_CANDIDATE": "WRAP_INVERTER",
+        "DECORATOR_PARAMETER": "SET_DECORATOR_PARAMETER",
+        "MEMORY_RECHECK_CANDIDATE": "SET_SEQUENCE_MEMORY"
+      },
+      "hypothesis_types": [
+        {
+          "constant": "HYP_EXECUTION",
+          "string": "BEHAVIOR_EXECUTION_FAILURE",
+          "replay_kind_constant": "INT_REMOVE_EXECUTION_FAULT",
+          "replay_kind_string": "REMOVE_EXECUTION_FAULT",
+          "emitted_in": [
+            "_execution_failures():507",
+            "_halted_sibling_faults():574"
+          ]
+        },
+        {
+          "constant": "HYP_EFFECT",
+          "string": "BEHAVIOR_EFFECT_FAILURE",
+          "replay_kind_constant": "INT_REMOVE_EFFECT_FAULT",
+          "replay_kind_string": "REMOVE_EFFECT_FAULT",
+          "emitted_in": [
+            "_effect_failures():643"
+          ]
+        },
+        {
+          "constant": "HYP_STATE",
+          "string": "STATE_REQUIREMENT_FAILURE",
+          "replay_kind_constant": "INT_STATE_INIT_REPAIR",
+          "replay_kind_string": "STATE_INITIALIZATION_REPAIR",
+          "emitted_in": [
+            "_state_and_environment():706"
+          ]
+        },
+        {
+          "constant": "HYP_WRONG_INITIAL",
+          "string": "WRONG_INITIAL_STATE",
+          "replay_kind_constant": "INT_STATE_INIT_REPAIR",
+          "replay_kind_string": "STATE_INITIALIZATION_REPAIR",
+          "emitted_in": [
+            "_wrong_initial_hold():747"
+          ]
+        },
+        {
+          "constant": "HYP_ENV",
+          "string": "ENVIRONMENTAL_STATE_FAILURE",
+          "replay_kind_constant": "INT_ENV_INIT_REPAIR",
+          "replay_kind_string": "ENVIRONMENT_INITIALIZATION_REPAIR",
+          "emitted_in": [
+            "_state_and_environment():685"
+          ]
+        },
+        {
+          "constant": "HYP_MISSING",
+          "string": "MISSING_BEHAVIOR_CANDIDATE",
+          "replay_kind_constant": "INT_INSERT_BEHAVIOR",
+          "replay_kind_string": "INSERT_BEHAVIOR",
+          "emitted_in": [
+            "_graph_producers():1012"
+          ]
+        },
+        {
+          "constant": "HYP_SUBSTITUTION",
+          "string": "BEHAVIOR_SUBSTITUTION_CANDIDATE",
+          "replay_kind_constant": "INT_REPLACE_BEHAVIOR",
+          "replay_kind_string": "REPLACE_BEHAVIOR",
+          "emitted_in": [
+            "_selector_slot_substitutions():2986",
+            "_substitution_candidate():3147"
+          ]
+        },
+        {
+          "constant": "HYP_PARAM",
+          "string": "PARAMETER_GROUNDING_MISMATCH",
+          "replay_kind_constant": "INT_REBIND_PARAMETER",
+          "replay_kind_string": "REBIND_PARAMETER",
+          "emitted_in": [
+            "_emit_parameter_hypothesis():3997",
+            "_parameter_mismatch():4119",
+            "_parameter_mismatch():4150"
+          ]
+        },
+        {
+          "constant": "HYP_REACH",
+          "string": "REACHABILITY_CANDIDATE",
+          "replay_kind_constant": "INT_REACHABILITY",
+          "replay_kind_string": "REACHABILITY_REPAIR",
+          "emitted_in": [
+            "_graph_producers():1044"
+          ]
+        },
+        {
+          "constant": "HYP_ORDER",
+          "string": "ORDERING_CANDIDATE",
+          "replay_kind_constant": "INT_ORDER",
+          "replay_kind_string": "ORDER_REPAIR",
+          "emitted_in": [
+            "_graph_producers():1079",
+            "_structural_sequence_ordering():1195",
+            "_structural_sequence_ordering():1227"
+          ]
+        },
+        {
+          "constant": "HYP_MISPLACEMENT",
+          "string": "STRUCTURAL_MISPLACEMENT_CANDIDATE",
+          "replay_kind_constant": "INT_MOVE_NODE",
+          "replay_kind_string": "MOVE_NODE",
+          "emitted_in": [
+            "_structural_misplacement():1317"
+          ]
+        },
+        {
+          "constant": "HYP_UNMODELED",
+          "string": "UNMODELED_CAUSE",
+          "replay_kind_constant": "INT_UNSUPPORTED",
+          "replay_kind_string": "UNSUPPORTED_INTERVENTION",
+          "emitted_in": [
+            "_execution_failures():483",
+            "_effect_failures():619",
+            "_unmodeled():4177",
+            "_unmodeled():4190"
+          ]
+        },
+        {
+          "constant": "HYP_MID_RUN_STATE_LOSS",
+          "string": "MID_RUN_STATE_LOSS",
+          "replay_kind_constant": "INT_ENSURE_STATE_BEFORE_BEHAVIOR",
+          "replay_kind_string": "ENSURE_STATE_BEFORE_BEHAVIOR",
+          "emitted_in": [
+            "_mid_run_state_loss():805"
+          ]
+        },
+        {
+          "constant": "HYP_UNEXPECTED_STRUCTURE",
+          "string": "UNEXPECTED_STRUCTURE_CANDIDATE",
+          "replay_kind_constant": "INT_REMOVE_NODE",
+          "replay_kind_string": "REMOVE_NODE",
+          "emitted_in": [
+            "_unexpected_structure():915",
+            "_e1_reclassify_inserted_substitution():3276"
+          ]
+        },
+        {
+          "constant": "HYP_CONTROL_FLOW_SUBSTITUTION",
+          "string": "CONTROL_FLOW_SUBSTITUTION_CANDIDATE",
+          "replay_kind_constant": "INT_REPLACE_CONTROL_NODE",
+          "replay_kind_string": "REPLACE_CONTROL_NODE",
+          "emitted_in": [
+            "_control_flow_substitutions():1511"
+          ]
+        },
+        {
+          "constant": "HYP_GUARD_POLARITY",
+          "string": "GUARD_POLARITY_CANDIDATE",
+          "replay_kind_constant": "INT_WRAP_INVERTER",
+          "replay_kind_string": "WRAP_INVERTER",
+          "emitted_in": [
+            "_guard_polarity():1669",
+            "_guard_polarity():1714"
+          ]
+        },
+        {
+          "constant": "HYP_DECORATOR_PARAMETER",
+          "string": "DECORATOR_PARAMETER",
+          "replay_kind_constant": "INT_SET_DECORATOR_PARAMETER",
+          "replay_kind_string": "SET_DECORATOR_PARAMETER",
+          "emitted_in": [
+            "_timeout_duration():1946"
+          ]
+        },
+        {
+          "constant": "HYP_MEMORY_RECHECK",
+          "string": "MEMORY_RECHECK_CANDIDATE",
+          "replay_kind_constant": "INT_SET_SEQUENCE_MEMORY",
+          "replay_kind_string": "SET_SEQUENCE_MEMORY",
+          "emitted_in": [
+            "_memory_recheck():1847"
+          ]
+        }
+      ],
+      "not_injective": "HYP_STATE and HYP_WRONG_INITIAL both map to INT_STATE_INIT_REPAIR",
+      "int_kinds_total": 19,
+      "int_kinds_reachable": 17,
+      "int_kinds_unreachable": [
+        "MAINTAIN_STATE_OVER_INTERVAL",
+        "UNWRAP_INVERTER"
+      ],
+      "asymmetry_note": "WRAP_INVERTER is reachable from HYP_GUARD_POLARITY but UNWRAP_INVERTER is reachable from no hypothesis through this table.",
+      "parallel_table": "HYP_TO_SYMBOLIC_INTERVENTION_TYPE at hypothesis_intervention.py:106 maps the same hypotheses to symbolic Phase-10 backend labels; a separate namespace."
+    },
+    "B4": {
+      "file": "coral_pipeline/btrace/shared/final_causal_diagnosis.py",
+      "code_location": "final_causal_diagnosis.py:1824-1835",
+      "label_constants_at": "final_causal_diagnosis.py:67-75",
+      "disqualifiers": [
+        {
+          "order": 1,
+          "test": "entry.admissibility == EXPLANANDUM_EXCLUDED",
+          "constant": "ELIG_EXPLANANDUM",
+          "value": "EXPLANANDUM_EXCLUDED",
+          "line": "1826-1827"
+        },
+        {
+          "order": 2,
+          "test": "not entry.actual_cause",
+          "constant": "ELIG_NOT_ACTUAL",
+          "value": "NOT_ACTUAL_CAUSE",
+          "line": "1828-1829"
+        },
+        {
+          "order": 3,
+          "test": "entry.admissibility != ADMISSIBLE",
+          "constant": "ELIG_INADMISSIBLE",
+          "value": "INADMISSIBLE",
+          "line": "1830-1831"
+        },
+        {
+          "order": 4,
+          "test": "_is_replay_contradicted(entry)",
+          "constant": "ELIG_REPLAY_CONTRADICTED",
+          "value": "REPLAY_CONTRADICTED",
+          "line": "1832-1833"
+        }
+      ],
+      "survivor": {
+        "constant": "ELIGIBLE",
+        "value": "ELIGIBLE",
+        "line": "1834-1835"
+      },
+      "root_competition": "_is_root_competing(status) returns status == ELIGIBLE, final_causal_diagnosis.py:1837-1838",
+      "scope_caveat": {
+        "branch": "This is the else branch at final_causal_diagnosis.py:1822.",
+        "v2_path": "When v2_active is true (line 1814) eligibility is delegated to v2_root_eligibility_for_synthesis() at coral_pipeline/btrace/shared/synthesis_eligibility.py:608, which maps its ROOT_ELIGIBLE onto 'ELIGIBLE' and can preserve CAUSAL_CANDIDATE, SUBSUMED_BY_UPSTREAM_CAUSE and FACTUALLY_INCONSISTENT (line 1821).",
+        "v2_default": "v2_active defaults to False (line 1798); supplied by the runner as is_dependency_tracing_v2_active() (btrace/runner.py:424).",
+        "labels_never_assigned_by_the_four_way_branch": [
+          "MERGED_INTO_EQUIVALENT",
+          "SUBSUMED_BY_UPSTREAM_CAUSE",
+          "FACTUALLY_INCONSISTENT",
+          "COMPENSATORY_REPAIR_NOT_ROOT"
+        ],
+        "merged_assigned_later_at": "final_causal_diagnosis.py:1892"
+      }
+    },
+    "B5": {
+      "file": "coral_pipeline/btrace/step4_causality_testing/halpern_pearl.py",
+      "method": "HalpernPearlTester._test_candidate_hp(self, candidate, other_failures) at halpern_pearl.py:535",
+      "docstring": "Pure AC1-AC3 test with no upstream recursion. (halpern_pearl.py:536)",
+      "AC1": {
+        "tested": true,
+        "location": "halpern_pearl.py:542-558",
+        "rule": "mission_failed and node_failed on the factual trace",
+        "code": "mission_failed = self._mission_outcome(self.original) == OUTCOME_FAILURE; node_failed = _node_failed_in_trace(self.original, candidate); if not (mission_failed and node_failed): return ... ac1_passed=False"
+      },
+      "AC2": {
+        "tested": true,
+        "location": "halpern_pearl.py:560-588",
+        "rule": "enumerate contingency sets W over the other failure nodes in increasing size; AC2 passes at the first W for which intervening on the candidate yields OUTCOME_SUCCESS",
+        "responsibility": "1.0 / (1.0 + len(w_list))",
+        "on_failure": "falls through to halpern_pearl.py:593-603 returning ac1_passed=True, ac2_passed=False"
+      },
+      "AC3": {
+        "tested": false,
+        "location": [
+          "halpern_pearl.py:554",
+          "halpern_pearl.py:586",
+          "halpern_pearl.py:601"
+        ],
+        "rule": "ac3_passed=True is a literal at all three return sites; there is no minimality computation in this method",
+        "why_sound": "the candidate is always a singleton node, and a singleton cause is minimal by construction",
+        "warning": "ac3_passed carries no information in any recorded artifact and must not be presented as an independent test candidates could fail",
+        "not_to_be_confused_with": "the size-ascending enumeration in AC2 yields a smallest contingency set W, but that is minimality of the contingency, recorded as contingency_set / responsibility, not AC3"
+      }
+    },
+    "B6": {
+      "function": "KiosBehaviorContractProvider._action_contract(self, behavior_id, parsed) at coral_pipeline/btrace/integrations/kios/contracts.py:206",
+      "entry_point": "get_contract(node) at contracts.py:179 -> _build(behavior_id, node_type) at contracts.py:193",
+      "pipeline": [
+        {
+          "stage": "dispatch",
+          "at": "contracts.py:193-204",
+          "does": "sequence/selector/parallel return None; action -> _action_contract; precondition/condition/target -> _condition_contract at :238"
+        },
+        {
+          "stage": "ground",
+          "at": "contracts.py:269-274 -> ground_from_world_definition at contracts.py:69-95",
+          "does": "looks the schema up in world_definition['actions'], reads its template, positionally substitutes call arguments for template placeholders in every precondition and effect string"
+        },
+        {
+          "stage": "parse literals",
+          "at": "contracts.py:112-122",
+          "does": "_parse_literal turns each grounded string into {property_name, object_name, property_value, status}; status is False when the string was wrapped in (not ...)"
+        },
+        {
+          "stage": "split by polarity",
+          "at": "contracts.py:125-150",
+          "does": "_props_to_predicates -> requires; _props_to_effects -> provides with EFFECT_ADD if status else EFFECT_DELETE at :147"
+        }
+      ],
+      "deletions_representation": "Deletions are NOT a separate list: they are the provides entries whose polarity is DELETE. transition_from_contract at coral_pipeline/btrace/shared/behavior_role.py:126-143 is what later splits provides into adds / deletes.",
+      "worked_example": {
+        "scenario_id": "ST001",
+        "family": "STRUCTURAL",
+        "fault_type": "ordering",
+        "source": "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST001/step8_semantics.json",
+        "transcribed_not_regenerated": true,
+        "node_name": "action: pick_up(left_hand, clampgripper, shaft1)",
+        "schema": "pick_up(?hand, ?tool, ?part)",
+        "binding": {
+          "hand": "left_hand",
+          "tool": "clampgripper",
+          "part": "shaft1"
+        },
+        "requires": [
+          "is_empty(clampgripper)",
+          "hold(left_hand, clampgripper)",
+          "can_manipulate(clampgripper, shaft1)"
+        ],
+        "provides_add": [
+          "hold(clampgripper, shaft1)"
+        ],
+        "provides_delete": [
+          "is_empty(clampgripper)"
+        ],
+        "reads": [
+          "is_empty(clampgripper)",
+          "hold(left_hand, clampgripper)",
+          "can_manipulate(clampgripper, shaft1)"
+        ],
+        "writes": [
+          "hold(clampgripper, shaft1)",
+          "is_empty(clampgripper)"
+        ],
+        "source_field": "DECLARED_DOMAIN_MODEL",
+        "effect_commit_policy": "DURING_EXECUTION",
+        "metadata": {
+          "adapter": "kios",
+          "kios_node_type": "action",
+          "predicate": "pick_up",
+          "schema_id": "pick_up",
+          "semantic_role": "MECHANISM",
+          "grounding": "ground_action",
+          "kios_sim_commit_attribute": "hasTakenEffect"
+        },
+        "note": "is_empty(clampgripper) appears in both requires and provides(DELETE): the schema's is_empty ?tool precondition and (not (is_empty ?tool)) effect. The grasp consumes the gripper's emptiness."
+      },
+      "condition_contract": "_condition_contract at contracts.py:238-267: the node's own predicate becomes a single requires entry, provides and writes are empty, semantic_role is OUTCOME for target: nodes and STATE_REQUIREMENT otherwise."
+    }
+  },
+  "part_C": {
+    "C1": {
+      "unit": "scenarios",
+      "source": "closed_loop_120/scenarios/*/oracle.json (covered by the verified combined hash)",
+      "n_total": 138,
+      "n_causal_positive": 120,
+      "n_negative_control": 18,
+      "families": {
+        "DECORATOR_MEMORY": {
+          "n": 20,
+          "fault_types": [
+            {
+              "fault_type": "inverter_inserted",
+              "fault_subtype": "wrap_guard_in_inverter",
+              "report_table_name": "inverter_inserted",
+              "n": 5,
+              "scenario_ids": [
+                "DM001",
+                "DM002",
+                "DM003",
+                "DM004",
+                "DM005"
+              ]
+            },
+            {
+              "fault_type": "inverter_removed",
+              "fault_subtype": "unwrap_inverter",
+              "report_table_name": "inverter_removed",
+              "n": 5,
+              "scenario_ids": [
+                "DM006",
+                "DM007",
+                "DM008",
+                "DM009",
+                "DM010"
+              ]
+            },
+            {
+              "fault_type": "memory_substitution",
+              "fault_subtype": "memory_true_to_false",
+              "report_table_name": "memory_substitution",
+              "n": 5,
+              "scenario_ids": [
+                "DM016",
+                "DM017",
+                "DM018",
+                "DM019",
+                "DM020"
+              ]
+            },
+            {
+              "fault_type": "timeout_duration",
+              "fault_subtype": "decorator_parameter",
+              "report_table_name": "timeout_duration",
+              "n": 5,
+              "scenario_ids": [
+                "DM011",
+                "DM012",
+                "DM013",
+                "DM014",
+                "DM015"
+              ]
+            }
+          ]
+        },
+        "DEPENDENCY": {
+          "n": 20,
+          "fault_types": [
+            {
+              "fault_type": "blocking_prerequisite",
+              "fault_subtype": "insert_blocking_precondition",
+              "report_table_name": "blocking_prerequisite",
+              "n": 6,
+              "scenario_ids": [
+                "DP015",
+                "DP016",
+                "DP017",
+                "DP018",
+                "DP019",
+                "DP020"
+              ]
+            },
+            {
+              "fault_type": "missing_behavior",
+              "fault_subtype": "delete_producer_action",
+              "report_table_name": "missing_behavior",
+              "n": 7,
+              "scenario_ids": [
+                "DP001",
+                "DP002",
+                "DP003",
+                "DP004",
+                "DP005",
+                "DP006",
+                "DP007"
+              ]
+            },
+            {
+              "fault_type": "missing_prerequisite_subtree",
+              "fault_subtype": "delete_prerequisite_subtree_change_tool",
+              "report_table_name": "missing_prerequisite_subtree",
+              "n": 7,
+              "scenario_ids": [
+                "DP008",
+                "DP009",
+                "DP010",
+                "DP011",
+                "DP012",
+                "DP013",
+                "DP014"
+              ]
+            }
+          ]
+        },
+        "INITIAL_STATE": {
+          "n": 20,
+          "fault_types": [
+            {
+              "fault_type": "environment_state",
+              "fault_subtype": "remove_initial_predicate",
+              "report_table_name": "environment_state",
+              "n": 10,
+              "scenario_ids": [
+                "IS011",
+                "IS012",
+                "IS013",
+                "IS014",
+                "IS015",
+                "IS016",
+                "IS017",
+                "IS018",
+                "IS019",
+                "IS020"
+              ]
+            },
+            {
+              "fault_type": "wrong_initial_hold",
+              "fault_subtype": "wrong_initial_hold_relation",
+              "report_table_name": "wrong_initial_hold",
+              "n": 10,
+              "scenario_ids": [
+                "IS001",
+                "IS002",
+                "IS003",
+                "IS004",
+                "IS005",
+                "IS006",
+                "IS007",
+                "IS008",
+                "IS009",
+                "IS010"
+              ]
+            }
+          ]
+        },
+        "NEGATIVE_CONTROL": {
+          "n": 18,
+          "fault_types": [
+            {
+              "fault_type": "negative_feature_inverter",
+              "fault_subtype": "correct_inverter_present",
+              "report_table_name": "negative_feature_inverter",
+              "n": 5,
+              "scenario_ids": [
+                "NC001",
+                "NC002",
+                "NC003",
+                "NC004",
+                "NC005"
+              ]
+            },
+            {
+              "fault_type": "negative_feature_reactive_sequence",
+              "fault_subtype": "correct_reactive_sequence",
+              "report_table_name": "negative_feature_reactive_sequence",
+              "n": 5,
+              "scenario_ids": [
+                "NC006",
+                "NC007",
+                "NC008",
+                "NC009",
+                "NC010"
+              ]
+            },
+            {
+              "fault_type": "negative_feature_timeout",
+              "fault_subtype": "sane_timeout_duration",
+              "report_table_name": "negative_feature_timeout",
+              "n": 4,
+              "scenario_ids": [
+                "NC011",
+                "NC012",
+                "NC013",
+                "NC014"
+              ]
+            },
+            {
+              "fault_type": "negative_plain_success",
+              "fault_subtype": "unmodified_mission",
+              "report_table_name": "negative_plain_success",
+              "n": 4,
+              "scenario_ids": [
+                "NC015",
+                "NC016",
+                "NC017",
+                "NC018"
+              ]
+            }
+          ]
+        },
+        "RUNTIME": {
+          "n": 20,
+          "fault_types": [
+            {
+              "fault_type": "drop_object_loss",
+              "fault_subtype": "drop_object_removal",
+              "report_table_name": "drop_object_loss",
+              "n": 4,
+              "scenario_ids": [
+                "RT013",
+                "RT014",
+                "RT015",
+                "RT016"
+              ]
+            },
+            {
+              "fault_type": "effect_realization",
+              "fault_subtype": "null_effect",
+              "report_table_name": "effect_realization",
+              "n": 4,
+              "scenario_ids": [
+                "RT005",
+                "RT006",
+                "RT007",
+                "RT008"
+              ]
+            },
+            {
+              "fault_type": "execution_failure",
+              "fault_subtype": "block_action",
+              "report_table_name": "execution_failure",
+              "n": 4,
+              "scenario_ids": [
+                "RT001",
+                "RT002",
+                "RT003",
+                "RT004"
+              ]
+            },
+            {
+              "fault_type": "midrun_belief_loss",
+              "fault_subtype": "scheduled_state_removal",
+              "report_table_name": "midrun_belief_loss",
+              "n": 4,
+              "scenario_ids": [
+                "RT009",
+                "RT010",
+                "RT011",
+                "RT012"
+              ]
+            },
+            {
+              "fault_type": "running_stall",
+              "fault_subtype": "action_never_completes",
+              "report_table_name": "running_stall",
+              "n": 4,
+              "scenario_ids": [
+                "RT017",
+                "RT018",
+                "RT019",
+                "RT020"
+              ]
+            }
+          ]
+        },
+        "SEMANTIC": {
+          "n": 20,
+          "fault_types": [
+            {
+              "fault_type": "behavior_substitution",
+              "fault_subtype": "replace_action",
+              "report_table_name": "behavior_substitution",
+              "n": 5,
+              "scenario_ids": [
+                "SM016",
+                "SM017",
+                "SM018",
+                "SM019",
+                "SM020"
+              ]
+            },
+            {
+              "fault_type": "parameter_grounding",
+              "fault_subtype": "consumer",
+              "report_table_name": "parameter_grounding_consumer",
+              "n": 5,
+              "scenario_ids": [
+                "SM001",
+                "SM002",
+                "SM003",
+                "SM004",
+                "SM005"
+              ]
+            },
+            {
+              "fault_type": "parameter_grounding",
+              "fault_subtype": "producer",
+              "report_table_name": "parameter_grounding_producer",
+              "n": 5,
+              "scenario_ids": [
+                "SM006",
+                "SM007",
+                "SM008",
+                "SM009",
+                "SM010"
+              ]
+            },
+            {
+              "fault_type": "parameter_grounding",
+              "fault_subtype": "split_usage",
+              "report_table_name": "parameter_grounding_split_usage",
+              "n": 5,
+              "scenario_ids": [
+                "SM011",
+                "SM012",
+                "SM013",
+                "SM014",
+                "SM015"
+              ]
+            }
+          ]
+        },
+        "STRUCTURAL": {
+          "n": 20,
+          "fault_types": [
+            {
+              "fault_type": "control_flow_substitution",
+              "fault_subtype": "change_control_flow_type",
+              "report_table_name": "control_flow_substitution",
+              "n": 4,
+              "scenario_ids": [
+                "ST009",
+                "ST010",
+                "ST011",
+                "ST012"
+              ]
+            },
+            {
+              "fault_type": "inserted_action",
+              "fault_subtype": "insert_action_node",
+              "report_table_name": "inserted_action",
+              "n": 4,
+              "scenario_ids": [
+                "ST013",
+                "ST014",
+                "ST015",
+                "ST016"
+              ]
+            },
+            {
+              "fault_type": "inserted_condition",
+              "fault_subtype": "insert_condition_before_producer",
+              "report_table_name": "inserted_condition",
+              "n": 4,
+              "scenario_ids": [
+                "ST017",
+                "ST018",
+                "ST019",
+                "ST020"
+              ]
+            },
+            {
+              "fault_type": "misplacement",
+              "fault_subtype": "reparent_subtree",
+              "report_table_name": "misplacement",
+              "n": 4,
+              "scenario_ids": [
+                "ST005",
+                "ST006",
+                "ST007",
+                "ST008"
+              ]
+            },
+            {
+              "fault_type": "ordering",
+              "fault_subtype": "swap_children",
+              "report_table_name": "ordering",
+              "n": 4,
+              "scenario_ids": [
+                "ST001",
+                "ST002",
+                "ST003",
+                "ST004"
+              ]
+            }
+          ]
+        }
+      },
+      "naming_caveat": "oracle.json records fault_type=parameter_grounding for 15 SEMANTIC scenarios with the distinction in fault_subtype; closed_loop_120_baselines/REPORT.md instead reports parameter_grounding_consumer / _producer / _split_usage, i.e. fault_type + '_' + fault_subtype. Same 15 scenarios, two spellings."
+    },
+    "C2": {
+      "n_base_trees": 27,
+      "source": "oracle.json base_tree_id; task text from clean_tree.json root summary",
+      "n_is_derived_by_counting": true,
+      "trees": [
+        {
+          "base_tree_id": "CHAIR_IR0",
+          "topology": "CHAIR",
+          "n_scenarios": 1,
+          "task": "selector to screw the chairnut1 into the chairseatbolt1 with the inwardgripper in the left hand"
+        },
+        {
+          "base_tree_id": "CHAIR_R00",
+          "topology": "CHAIR",
+          "n_scenarios": 4,
+          "task": "selector to screw the chairnut1 into the chairseatbolt1 with the inwardgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "CHAIR_R01",
+          "topology": "CHAIR",
+          "n_scenarios": 6,
+          "task": "selector to screw the chairnut1 into the chairseatbolt1 with the inwardgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "CHAIR_R02",
+          "topology": "CHAIR",
+          "n_scenarios": 8,
+          "task": "selector to screw the chairleg1 into the chairseatthread1 with the defaultgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "CHAIR_R03",
+          "topology": "CHAIR",
+          "n_scenarios": 6,
+          "task": "selector to screw the chairleg2 into the chairseatthread2 with the defaultgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "CHAIR_R04",
+          "topology": "CHAIR",
+          "n_scenarios": 3,
+          "task": "selector to screw the chairnut2 into the chairseatbolt2 with the inwardgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "GEAR_IR0",
+          "topology": "GEAR",
+          "n_scenarios": 3,
+          "task": "selector to insert the shaft1 into the gearbase_hole1 with the clampgripper in the left hand"
+        },
+        {
+          "base_tree_id": "GEAR_R00",
+          "topology": "GEAR",
+          "n_scenarios": 4,
+          "task": "selector to insert the shaft1 into the gearbase_hole1 with the clampgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "GEAR_R01",
+          "topology": "GEAR",
+          "n_scenarios": 6,
+          "task": "selector to insert the shaft1 into the gearbase_hole1 with the clampgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "GEAR_R02",
+          "topology": "GEAR",
+          "n_scenarios": 3,
+          "task": "selector to insert the gear2 into the shaft2 with the outwardgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "GEAR_R03",
+          "topology": "GEAR",
+          "n_scenarios": 4,
+          "task": "selector to insert the gear2 into the shaft2 with the outwardgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "GEAR_R04",
+          "topology": "GEAR",
+          "n_scenarios": 5,
+          "task": "selector to insert the gear3 into the shaft3 with the outwardgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "GEAR_R05",
+          "topology": "GEAR",
+          "n_scenarios": 9,
+          "task": "selector to insert the gear3 into the shaft3 with the outwardgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "GEAR_R06",
+          "topology": "GEAR",
+          "n_scenarios": 5,
+          "task": "selector to insert the gear3 into the shaft3 with the outwardgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "GEAR_R07",
+          "topology": "GEAR",
+          "n_scenarios": 7,
+          "task": "selector to insert the gear1 into the shaft1 with the parallelgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "GEAR_R09",
+          "topology": "GEAR",
+          "n_scenarios": 6,
+          "task": "selector to insert the gear3 into the shaft3 with the outwardgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "GEAR_R10",
+          "topology": "GEAR",
+          "n_scenarios": 7,
+          "task": "selector to insert the shaft1 into the gearbase_hole1 with the clampgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "GEAR_R11",
+          "topology": "GEAR",
+          "n_scenarios": 6,
+          "task": "selector to insert the gear2 into the shaft2 with the outwardgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "GEAR_R12",
+          "topology": "GEAR",
+          "n_scenarios": 4,
+          "task": "selector to insert the shaft3 into the gearbase_hole3 with the defaultgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "GEAR_R13",
+          "topology": "GEAR",
+          "n_scenarios": 3,
+          "task": "selector to insert the shaft3 into the gearbase_hole3 with the defaultgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "GEAR_R16",
+          "topology": "GEAR",
+          "n_scenarios": 3,
+          "task": "selector to insert the gear1 into the shaft1 with the parallelgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "GEAR_R17",
+          "topology": "GEAR",
+          "n_scenarios": 2,
+          "task": "selector to insert the compoundgear into the cylindershaft with the outwardgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "LAMP_R00",
+          "topology": "LAMP",
+          "n_scenarios": 6,
+          "task": "selector to screw the lampbulb into the lampbase with the clampgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "LAMP_R01",
+          "topology": "LAMP",
+          "n_scenarios": 8,
+          "task": "selector to screw the lampbulb into the lampbase with the clampgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "LAMP_R02",
+          "topology": "LAMP",
+          "n_scenarios": 9,
+          "task": "selector to place the lampshade into the lampbulb with the outwardgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "LAMP_R04",
+          "topology": "LAMP",
+          "n_scenarios": 6,
+          "task": "selector to screw the lampbulb into the lampbase with the clampgripper in the left_hand"
+        },
+        {
+          "base_tree_id": "LAMP_R05",
+          "topology": "LAMP",
+          "n_scenarios": 4,
+          "task": "selector to place the lampshade into the lampbulb with the outwardgripper in the left_hand"
+        }
+      ],
+      "caveats": [
+        "The task summary does not uniquely identify a base tree: GEAR_R04/R05/R06/R09 share one summary, as do LAMP_R00/R01/R04.",
+        "Numbering has gaps (GEAR_R08, GEAR_R14, GEAR_R15, LAMP_R03 absent); do not describe the set as a contiguous range."
+      ]
+    },
+    "C3": {
+      "n": 18,
+      "all_have_empty_oracle_causal_subject": true,
+      "n_with_resembling_feature": 14,
+      "n_without": 4,
+      "controls": [
+        {
+          "scenario_id": "NC001",
+          "base_tree_id": "GEAR_R01",
+          "fault_type": "negative_feature_inverter",
+          "fault_subtype": "correct_inverter_present",
+          "resembling_feature": "inverter",
+          "oracle_causal_subject": "",
+          "note": "inverter expresses not-yet-holding; the mission still succeeds"
+        },
+        {
+          "scenario_id": "NC002",
+          "base_tree_id": "LAMP_R00",
+          "fault_type": "negative_feature_inverter",
+          "fault_subtype": "correct_inverter_present",
+          "resembling_feature": "inverter",
+          "oracle_causal_subject": "",
+          "note": "inverter expresses not-yet-holding; the mission still succeeds"
+        },
+        {
+          "scenario_id": "NC003",
+          "base_tree_id": "GEAR_R02",
+          "fault_type": "negative_feature_inverter",
+          "fault_subtype": "correct_inverter_present",
+          "resembling_feature": "inverter",
+          "oracle_causal_subject": "",
+          "note": "inverter expresses not-yet-holding; the mission still succeeds"
+        },
+        {
+          "scenario_id": "NC004",
+          "base_tree_id": "GEAR_R03",
+          "fault_type": "negative_feature_inverter",
+          "fault_subtype": "correct_inverter_present",
+          "resembling_feature": "inverter",
+          "oracle_causal_subject": "",
+          "note": "inverter expresses not-yet-holding; the mission still succeeds"
+        },
+        {
+          "scenario_id": "NC005",
+          "base_tree_id": "CHAIR_R01",
+          "fault_type": "negative_feature_inverter",
+          "fault_subtype": "correct_inverter_present",
+          "resembling_feature": "inverter",
+          "oracle_causal_subject": "",
+          "note": "inverter expresses not-yet-holding; the mission still succeeds"
+        },
+        {
+          "scenario_id": "NC006",
+          "base_tree_id": "GEAR_R04",
+          "fault_type": "negative_feature_reactive_sequence",
+          "fault_subtype": "correct_reactive_sequence",
+          "resembling_feature": "reactive sequence",
+          "oracle_causal_subject": "",
+          "note": "explicit reactive sequence; the enclosing selector still resolves the pick"
+        },
+        {
+          "scenario_id": "NC007",
+          "base_tree_id": "LAMP_R01",
+          "fault_type": "negative_feature_reactive_sequence",
+          "fault_subtype": "correct_reactive_sequence",
+          "resembling_feature": "reactive sequence",
+          "oracle_causal_subject": "",
+          "note": "explicit reactive sequence; the enclosing selector still resolves the pick"
+        },
+        {
+          "scenario_id": "NC008",
+          "base_tree_id": "GEAR_R05",
+          "fault_type": "negative_feature_reactive_sequence",
+          "fault_subtype": "correct_reactive_sequence",
+          "resembling_feature": "reactive sequence",
+          "oracle_causal_subject": "",
+          "note": "explicit reactive sequence; the enclosing selector still resolves the pick"
+        },
+        {
+          "scenario_id": "NC009",
+          "base_tree_id": "GEAR_R06",
+          "fault_type": "negative_feature_reactive_sequence",
+          "fault_subtype": "correct_reactive_sequence",
+          "resembling_feature": "reactive sequence",
+          "oracle_causal_subject": "",
+          "note": "explicit reactive sequence; the enclosing selector still resolves the pick"
+        },
+        {
+          "scenario_id": "NC010",
+          "base_tree_id": "CHAIR_R02",
+          "fault_type": "negative_feature_reactive_sequence",
+          "fault_subtype": "correct_reactive_sequence",
+          "resembling_feature": "reactive sequence",
+          "oracle_causal_subject": "",
+          "note": "explicit reactive sequence; the enclosing selector still resolves the pick"
+        },
+        {
+          "scenario_id": "NC011",
+          "base_tree_id": "GEAR_R07",
+          "fault_type": "negative_feature_timeout",
+          "fault_subtype": "sane_timeout_duration",
+          "resembling_feature": "timeout decorator",
+          "oracle_causal_subject": "",
+          "note": "timeout duration 24 is ample; the mission still succeeds"
+        },
+        {
+          "scenario_id": "NC012",
+          "base_tree_id": "LAMP_R02",
+          "fault_type": "negative_feature_timeout",
+          "fault_subtype": "sane_timeout_duration",
+          "resembling_feature": "timeout decorator",
+          "oracle_causal_subject": "",
+          "note": "timeout duration 24 is ample; the mission still succeeds"
+        },
+        {
+          "scenario_id": "NC013",
+          "base_tree_id": "GEAR_R09",
+          "fault_type": "negative_feature_timeout",
+          "fault_subtype": "sane_timeout_duration",
+          "resembling_feature": "timeout decorator",
+          "oracle_causal_subject": "",
+          "note": "timeout duration 24 is ample; the mission still succeeds"
+        },
+        {
+          "scenario_id": "NC014",
+          "base_tree_id": "CHAIR_R03",
+          "fault_type": "negative_feature_timeout",
+          "fault_subtype": "sane_timeout_duration",
+          "resembling_feature": "timeout decorator",
+          "oracle_causal_subject": "",
+          "note": "timeout duration 24 is ample; the mission still succeeds"
+        },
+        {
+          "scenario_id": "NC015",
+          "base_tree_id": "GEAR_R11",
+          "fault_type": "negative_plain_success",
+          "fault_subtype": "unmodified_mission",
+          "resembling_feature": null,
+          "oracle_causal_subject": "",
+          "note": "no fault planted; the mission succeeds"
+        },
+        {
+          "scenario_id": "NC016",
+          "base_tree_id": "LAMP_R04",
+          "fault_type": "negative_plain_success",
+          "fault_subtype": "unmodified_mission",
+          "resembling_feature": null,
+          "oracle_causal_subject": "",
+          "note": "no fault planted; the mission succeeds"
+        },
+        {
+          "scenario_id": "NC017",
+          "base_tree_id": "GEAR_R12",
+          "fault_type": "negative_plain_success",
+          "fault_subtype": "unmodified_mission",
+          "resembling_feature": null,
+          "oracle_causal_subject": "",
+          "note": "no fault planted; the mission succeeds"
+        },
+        {
+          "scenario_id": "NC018",
+          "base_tree_id": "CHAIR_R04",
+          "fault_type": "negative_plain_success",
+          "fault_subtype": "unmodified_mission",
+          "resembling_feature": null,
+          "oracle_causal_subject": "",
+          "note": "no fault planted; the mission succeeds"
+        }
+      ]
+    },
+    "C4": {
+      "source_artifact": "coral_pipeline/btrace_outputs/closed_loop_120_baselines/BASELINE_SELECTION_RULES.md",
+      "status_line": "fixed before the comparison corpus was generated",
+      "digest_matches_expected": true,
+      "B1": {
+        "name": "Precondition verification",
+        "wraps": "CausalGapAnalyzer",
+        "rule_verbatim": "Among GAP_UNSATISFIED_REQUIREMENT gaps belonging to the failed skill, take the earliest by tick; tie-break by child index; abstain if none exist or the tie is unbreakable. Emit through score_subject_string with the consumer node as subject and the predicate as proposition."
+      },
+      "B2": {
+        "name": "Parameter falsification",
+        "wraps": "executed_grounding_mismatch",
+        "rule_verbatim": "If exactly one parameter mismatches, emit it as a parameter claim carrying executed and required values; otherwise abstain."
+      },
+      "paper_citation": {
+        "status": "cannot compute",
+        "reason": "No citation found in BASELINE_SELECTION_RULES.md, in runners/run_baselines.py or runners/run_m2.py, or in closed_loop_120_baselines/, comparison_120/ or experiments/paper_evaluation_redesign/. Searched for 'et al.', arXiv, doi.org, @inproceedings, @article, bibtex. Both baselines are described purely operationally."
+      }
+    },
+    "C5": {
+      "source_artifact": "coral_pipeline/experiments/paper_evaluation_redesign/run_m2_llm_diagnosis.py",
+      "prompt_template_path": "inline constant PROMPT_TEMPLATE at run_m2_llm_diagnosis.py:77-104; there is no separate template file",
+      "prompt_id": "PAPER-LLM-DX-v1",
+      "prompt_id_line": "run_m2_llm_diagnosis.py:75",
+      "substitution": "PROMPT_TEMPLATE.replace('{EVIDENCE_BUNDLE_JSON}', json.dumps(bundle, sort_keys=True, default=str))  # :286-287",
+      "model": "gpt-4o-mini",
+      "model_line": "run_m2_llm_diagnosis.py:70",
+      "temperature": 0.0,
+      "temperature_line": ":71",
+      "reps": 3,
+      "reps_line": ":72",
+      "max_json_retries": 2,
+      "timeout_s": 120,
+      "response_format": {
+        "type": "json_object"
+      },
+      "seed": null,
+      "top_p": null,
+      "max_tokens": null,
+      "aggregation": "modal over 3 repetitions (_modal_aggregate, :406-437)",
+      "selection_rule_string": "PAPER-LLM-DX-v1 / gpt-4o-mini / temp 0.0 / 3 reps / modal aggregation",
+      "reused_unmodified_by": "closed_loop_120_baselines/runners/run_m2.py:33",
+      "note": "M2 diagnosis uses gpt-4o-mini; the closed-loop repair arms in A3 use gpt-4o. Do not conflate."
+    }
+  },
+  "part_D": {
+    "D1": {
+      "bib_files": [
+        "coral_pipeline/btrace_outputs/e8/manuscript/references.bib"
+      ],
+      "n_bib_files_in_repo": 1,
+      "latex_manuscript_root": "coral_pipeline/btrace_outputs/e8/manuscript/",
+      "latex_main": "coral_pipeline/btrace_outputs/e8/manuscript/btrace_icra.tex",
+      "latex_sections": [
+        "coral_pipeline/btrace_outputs/e8/manuscript/sections/abstract.tex",
+        "coral_pipeline/btrace_outputs/e8/manuscript/sections/intro.tex",
+        "coral_pipeline/btrace_outputs/e8/manuscript/sections/related.tex",
+        "coral_pipeline/btrace_outputs/e8/manuscript/sections/problem.tex",
+        "coral_pipeline/btrace_outputs/e8/manuscript/sections/method.tex",
+        "coral_pipeline/btrace_outputs/e8/manuscript/sections/repair.tex",
+        "coral_pipeline/btrace_outputs/e8/manuscript/sections/closedloop.tex",
+        "coral_pipeline/btrace_outputs/e8/manuscript/sections/experiments.tex",
+        "coral_pipeline/btrace_outputs/e8/manuscript/sections/results.tex",
+        "coral_pipeline/btrace_outputs/e8/manuscript/sections/discussion.tex",
+        "coral_pipeline/btrace_outputs/e8/manuscript/sections/conclusion.tex"
+      ],
+      "latex_figures": [
+        "coral_pipeline/btrace_outputs/e8/manuscript/figures/figure2_stages.tex",
+        "coral_pipeline/btrace_outputs/e8/manuscript/figures/figure3_funnel.tex"
+      ],
+      "latex_class": "coral_pipeline/btrace_outputs/e8/manuscript/IEEEtran.cls",
+      "latex_pdfs": [
+        "coral_pipeline/btrace_outputs/e8/manuscript/btrace_icra.pdf",
+        "coral_pipeline/btrace_outputs/e8/manuscript/btrace_icra_submission.pdf"
+      ],
+      "other_tex": [
+        "ms_research_report.tex",
+        "ms_research_report_10plus.tex",
+        "coral_pipeline/mock_mios/demo_video/hero_figure.tex",
+        "final/coral_pipeline/mock_mios/demo_video/hero_figure.tex"
+      ],
+      "markdown_section_drafts": [
+        "coral_pipeline/btrace_outputs/paper_drafting/abstract/ABSTRACT_DRAFT.md",
+        "coral_pipeline/btrace_outputs/paper_drafting/introduction/INTRODUCTION_DRAFT.md",
+        "coral_pipeline/btrace_outputs/paper_drafting/problem_formulation/PROBLEM_FORMULATION_DRAFT.md",
+        "coral_pipeline/btrace_outputs/paper_drafting/related_work/RELATED_WORK_DRAFT.md",
+        "coral_pipeline/btrace_outputs/paper_drafting/btrace_method/BTRACE_METHOD_DRAFT.md",
+        "coral_pipeline/btrace_outputs/paper_drafting/diagnosis_to_repair/DIAGNOSIS_TO_REPAIR_DRAFT.md",
+        "coral_pipeline/btrace_outputs/paper_drafting/closed_loop_system/CLOSED_LOOP_SYSTEM_DRAFT.md",
+        "coral_pipeline/btrace_outputs/paper_drafting/experimental_methodology/EXPERIMENTAL_METHODOLOGY_DRAFT.md",
+        "coral_pipeline/btrace_outputs/paper_drafting/results/RESULTS_DRAFT.md",
+        "coral_pipeline/btrace_outputs/paper_drafting/discussion/DISCUSSION_DRAFT.md",
+        "coral_pipeline/btrace_outputs/paper_drafting/conclusion/CONCLUSION_DRAFT.md",
+        "coral_pipeline/btrace_outputs/paper_drafting/btrace_method/btrace_algorithm_pseudocode.md",
+        "coral_pipeline/btrace_outputs/kios_repairable_bt10/paper_integration/PE1_EVIDENCE_E_RESULTS_DRAFT.md",
+        "coral_pipeline/btrace_outputs/kios_repairable_bt10/paper_integration/PE1_EVIDENCE_E_DISCUSSION_DRAFT.md"
+      ]
+    },
+    "D2": {
+      "scenarios_root": "coral_pipeline/btrace_outputs/final_holdout/scenarios/",
+      "scenario_ids": [
+        "HO01",
+        "HO02",
+        "HO03",
+        "HO04",
+        "HO05",
+        "HO06",
+        "HO07",
+        "HO08",
+        "HO09",
+        "HO10",
+        "HO11",
+        "HO12",
+        "HO13",
+        "HO14",
+        "HO15",
+        "HO16",
+        "HO17",
+        "HO18",
+        "HO19",
+        "HO20",
+        "HO21"
+      ],
+      "per_scenario_layout": [
+        "clean/HOxx_clean.json",
+        "faulty/HOxx_faulty.json",
+        "oracle/HOxx_oracle.json"
+      ],
+      "results_root": "coral_pipeline/btrace_outputs/final_holdout/results/",
+      "results_files": [
+        "BTRACE_HOLDOUT_21_REPORT.md",
+        "BTRACE_HOLDOUT_21_RESULTS.csv",
+        "BTRACE_HOLDOUT_21_RESULTS.json",
+        "BTRACE_HOLDOUT_21_SUMMARY.json",
+        "FIRST_EXPOSURE_PROVENANCE.md",
+        "HOLDOUT_FAILURE_MODES.csv",
+        "HOLDOUT_INTERVENTION_ATTEMPTS.csv",
+        "execution.log",
+        "baselines/",
+        "evidence_degradation/",
+        "raw_btrace/HOxx/step1_... through step16_final_causal_diagnosis.json + pipeline_index.json"
+      ],
+      "runner": "coral_pipeline/experiments/final_holdout/run_first_btrace_exposure.py",
+      "relation_to_closed_loop_120": {
+        "status": "cannot compute",
+        "reason": "No document in the repository mentions both. Cross-referencing every .md containing 'closed_loop_120' against every .md containing 'final_holdout'/'HO01'/'holdout' yields the empty set in both directions.",
+        "supporting_evidence": {
+          "closed_loop_120_novelty_prior_corpora": [
+            "v13_benchmark_120",
+            "comparison_120",
+            "sealed60_v1",
+            "sealed60_v2",
+            "sealed60_v3",
+            "sealed60_v4",
+            "sealed60_v5",
+            "sealed60_v6",
+            "sealed60_v7",
+            "sealed60_v8",
+            "sealed60_v9",
+            "sealed60_v10",
+            "sealed60_v11",
+            "sealed60_v12"
+          ],
+          "final_holdout_in_prior_corpora": false,
+          "prior_corpora_declared_at": "coral_pipeline/btrace_outputs/closed_loop_120/corpus_novelty.py:23-25",
+          "occurrences_of_final_holdout_in_PRIOR_KEY_INDEX": 0
+        }
+      }
+    },
+    "D3": {
+      "selection_rule": "role=causal_positive AND btcause_strict=CORRECT (excludes the MULTIPLE bucket), then smallest faulted tree by node count",
+      "n_qualifying": 84,
+      "verdict_source": "coral_pipeline/btrace_outputs/closed_loop_120_baselines/SCENARIOS.csv",
+      "tree_size_source": "closed_loop_120/scenarios/<ID>/faulted_tree.json, node count DERIVED by counting",
+      "trace_length_source": "closed_loop_120_run/diagnosis/raw_btrace/<ID>/step1_tick_capture.json tick_records_count, TRANSCRIBED",
+      "per_family": {
+        "DECORATOR_MEMORY": {
+          "n_correct": 15,
+          "recommended": {
+            "scenario_id": "DM016",
+            "fault_type": "memory_substitution",
+            "tree_size_nodes": 12,
+            "tree_depth": 5,
+            "trace_length_ticks": 5
+          },
+          "runners_up": [
+            {
+              "scenario_id": "DM001",
+              "fault_type": "inverter_inserted",
+              "tree_size_nodes": 17,
+              "tree_depth": 6,
+              "trace_length_ticks": 5
+            },
+            {
+              "scenario_id": "DM004",
+              "fault_type": "inverter_inserted",
+              "tree_size_nodes": 17,
+              "tree_depth": 6,
+              "trace_length_ticks": 5
+            }
+          ]
+        },
+        "DEPENDENCY": {
+          "n_correct": 16,
+          "recommended": {
+            "scenario_id": "DP009",
+            "fault_type": "missing_prerequisite_subtree",
+            "tree_size_nodes": 10,
+            "tree_depth": 5,
+            "trace_length_ticks": 1
+          },
+          "runners_up": [
+            {
+              "scenario_id": "DP010",
+              "fault_type": "missing_prerequisite_subtree",
+              "tree_size_nodes": 10,
+              "tree_depth": 5,
+              "trace_length_ticks": 1
+            },
+            {
+              "scenario_id": "DP012",
+              "fault_type": "missing_prerequisite_subtree",
+              "tree_size_nodes": 10,
+              "tree_depth": 5,
+              "trace_length_ticks": 1
+            }
+          ]
+        },
+        "INITIAL_STATE": {
+          "n_correct": 17,
+          "recommended": {
+            "scenario_id": "IS012",
+            "fault_type": "environment_state",
+            "tree_size_nodes": 11,
+            "tree_depth": 5,
+            "trace_length_ticks": 1
+          },
+          "runners_up": [
+            {
+              "scenario_id": "IS013",
+              "fault_type": "environment_state",
+              "tree_size_nodes": 11,
+              "tree_depth": 5,
+              "trace_length_ticks": 1
+            },
+            {
+              "scenario_id": "IS003",
+              "fault_type": "wrong_initial_hold",
+              "tree_size_nodes": 16,
+              "tree_depth": 5,
+              "trace_length_ticks": 1
+            }
+          ]
+        },
+        "RUNTIME": {
+          "n_correct": 4,
+          "recommended": {
+            "scenario_id": "RT001",
+            "fault_type": "execution_failure",
+            "tree_size_nodes": 16,
+            "tree_depth": 5,
+            "trace_length_ticks": 12
+          },
+          "runners_up": [
+            {
+              "scenario_id": "RT020",
+              "fault_type": "running_stall",
+              "tree_size_nodes": 16,
+              "tree_depth": 5,
+              "trace_length_ticks": 18
+            },
+            {
+              "scenario_id": "RT002",
+              "fault_type": "execution_failure",
+              "tree_size_nodes": 21,
+              "tree_depth": 7,
+              "trace_length_ticks": 16
+            }
+          ]
+        },
+        "SEMANTIC": {
+          "n_correct": 15,
+          "recommended": {
+            "scenario_id": "SM012",
+            "fault_type": "parameter_grounding_split_usage",
+            "tree_size_nodes": 11,
+            "tree_depth": 5,
+            "trace_length_ticks": 81
+          },
+          "runners_up": [
+            {
+              "scenario_id": "SM019",
+              "fault_type": "behavior_substitution",
+              "tree_size_nodes": 11,
+              "tree_depth": 5,
+              "trace_length_ticks": 81
+            },
+            {
+              "scenario_id": "SM001",
+              "fault_type": "parameter_grounding_consumer",
+              "tree_size_nodes": 16,
+              "tree_depth": 5,
+              "trace_length_ticks": 5
+            }
+          ]
+        },
+        "STRUCTURAL": {
+          "n_correct": 17,
+          "recommended": {
+            "scenario_id": "ST010",
+            "fault_type": "control_flow_substitution",
+            "tree_size_nodes": 11,
+            "tree_depth": 5,
+            "trace_length_ticks": 1
+          },
+          "runners_up": [
+            {
+              "scenario_id": "ST003",
+              "fault_type": "ordering",
+              "tree_size_nodes": 16,
+              "tree_depth": 5,
+              "trace_length_ticks": 1
+            },
+            {
+              "scenario_id": "ST004",
+              "fault_type": "ordering",
+              "tree_size_nodes": 16,
+              "tree_depth": 5,
+              "trace_length_ticks": 1
+            }
+          ]
+        }
+      },
+      "cautions": [
+        "Smallest tree does not mean shortest trace: SM012 (SEMANTIC, 11 nodes) has an 81-tick trace. SM001 (16 nodes, 5 ticks) is the better SEMANTIC choice if the trace must be readable.",
+        "ST010, DP009 and IS012 fail on tick 1, so they show no temporal story and cannot illustrate the step 2-4 temporal analysis.",
+        "DM016 (12 nodes, 5 ticks) and SM001 (16 nodes, 5 ticks) are the only candidates small in both dimensions at once."
+      ]
+    }
+  },
+  "cannot_compute": [
+    {
+      "request": "C4 paper citation for B1",
+      "reason": "No citation exists in the frozen rules file, the runners, or the surrounding experiment directories."
+    },
+    {
+      "request": "C4 paper citation for B2",
+      "reason": "No citation exists in the frozen rules file, the runners, or the surrounding experiment directories."
+    },
+    {
+      "request": "D2 document relating HO01-HO21 to closed_loop_120",
+      "reason": "No file mentions both. The closed_loop_120 novelty analysis covers fourteen prior corpora and final_holdout is not among them."
+    },
+    {
+      "request": "A1/A3 literal section numbers 3, 4, 5",
+      "reason": "Neither report numbers its headings and no combined results document exists; resolved by content instead."
+    }
+  ],
+  "artifact_manifest": {
+    "coral_pipeline/btrace/integrations/generic_runtime_pipeline.py": "88a147cccc2b58f6a6a15dc1b7e6b492b2f8da3125d000c15236f108a6c715fe",
+    "coral_pipeline/btrace/integrations/kios/contracts.py": "829739936292c9dec51346df16e3b932000f5256fd384ab442dd017009dbbf44",
+    "coral_pipeline/btrace/runner.py": "fe4e697ab055caa24f1d96c85ad122c6220eb66cb1b6bdf2339855f014b1f5bc",
+    "coral_pipeline/btrace/shared/executable_replay.py": "18cfe6afc2eda578a55af03145e1b7adf6589169264b1890f02ecc81796cb04f",
+    "coral_pipeline/btrace/shared/final_causal_diagnosis.py": "174f08e54f70e7bb2ea36d62aa6b3e1d7af00725a16c7b6b2118c4c889fac871",
+    "coral_pipeline/btrace/shared/hypothesis_intervention.py": "ae38b9510a0738eb97450ba7fe16276faf94cee8d75fc11ea5e0f65c6aedd95b",
+    "coral_pipeline/btrace/shared/semantic_fault.py": "7daa2578d62e6b66aadbd947132c761bf6a969fda583bbdb8104e9c59ee89a88",
+    "coral_pipeline/btrace/shared/synthesis_eligibility.py": "9ff0587db3e21addd4bca05085d2109d51a8e278e2671c029014108bbc9d8aad",
+    "coral_pipeline/btrace/step4_causality_testing/halpern_pearl.py": "87b5cc233535caf62209c15b6c2d8f41205411871ef3927a253114144ae432f2",
+    "coral_pipeline/btrace_outputs/action_naming_120/C_TABLE.json": "e7e4d21525666403f6a798c4524a80b003190fcbc601762c7e8d00d4955f89fd",
+    "coral_pipeline/btrace_outputs/action_naming_120/STEP1.md": "edf8a4ad94f9622c9284ce6024b3680efaae5e97e1ea1a32c06b81d6838a2f37",
+    "coral_pipeline/btrace_outputs/closed_loop_120/CORPUS_NOVELTY.json": "29505fcabe6aee7d3a843b3891dc54616f5b596822df930f4e4e20a1f56067a1",
+    "coral_pipeline/btrace_outputs/closed_loop_120/FREEZE_MANIFEST.json": "c9bc2009e5d4cda8694f99681040f7e633838922ecb17f80993b0dbe453d4c0a",
+    "coral_pipeline/btrace_outputs/closed_loop_120_baselines/BASELINE_SELECTION_RULES.md": "ea8dc1394ab3d05c0bd9fbc1d4e06976f42338db7c75b960cf15cf8407fb93d5",
+    "coral_pipeline/btrace_outputs/closed_loop_120_baselines/REPORT.md": "3e597151dc56b4ed547d9f8d02bc9c292fad3ac80e49b14aa4ae76292d9407cf",
+    "coral_pipeline/btrace_outputs/closed_loop_120_baselines/SCENARIOS.csv": "24b3986b291ab3c51b9128a3b8594ca95d93ddda19c3e1e3d003f12224266211",
+    "coral_pipeline/btrace_outputs/closed_loop_120_run/REPORT.md": "d0bb774bb31cd732b19dd3f4c22249b3b9013598ee9ea65e19b19542d26252e1",
+    "coral_pipeline/btrace_outputs/closed_loop_120_run/diagnosis/raw_btrace/ST001/step8_semantics.json": "ad22f346b80e8ab41b45d987b9005cecd260732dc0f84ca87c62dd68816b42b1",
+    "coral_pipeline/btrace_outputs/deterministic_only_120/REPORT.md": "91c95984b04c19526e7fb33f8a0724b78c8028b54ea807c1f425469ddb0c60f5",
+    "coral_pipeline/btrace_outputs/deterministic_only_120/RUN_PROVENANCE.json": "f990a720eccd578eae4ae4fa39d701cc0f3ce374e8c5cef1d720484f9ede52fd",
+    "coral_pipeline/experiments/paper_evaluation_redesign/run_m2_llm_diagnosis.py": "fa756b6ca5d557fa5743806dc76ffcc9e5087368da957485786d9ebb35653e9e",
+    "kios-main/data/world_definition.json": "9e6144eae366b6148eccb4c1405cef0b0cc73fec12d836b3e76220ea1a143fa8"
+  },
+  "scenario_corpus_covered_by_combined_hash": {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120/scenarios/ (138 directories)",
+    "combined_hash": "0e9b16ed92b5e67cd473623c2c2ba58c3545ea046a427af52e862ab35d70dc21"
+  }
+}

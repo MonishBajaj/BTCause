@@ -1,0 +1,12 @@
+{
+  "bt_file": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace/btcpp_final/rschurade_Ingnomia_content_ai_gnome_standard.xml",
+  "bt_stem": "rschurade_Ingnomia_content_ai_gnome_standard",
+  "ticks_simulated": 60,
+  "injected_failures": [],
+  "true_root_causes": [],
+  "discovered_root_cause": null,
+  "discovered_responsibility": 0.0,
+  "match": false,
+  "match_note": "no_injection_baseline",
+  "merit_composite": 1.0
+}

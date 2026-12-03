@@ -1,0 +1,36 @@
+{
+  "parsed_response": {
+    "abstain": false,
+    "confidence": 0.9,
+    "predicted_causal_subject": "precondition: hold(clampgripper, shaft1)",
+    "predicted_causal_variable": "hold(clampgripper, shaft1)",
+    "predicted_fault_type": "PRECONDITION_NOT_MET"
+  },
+  "raw_response": "{\n  \"predicted_causal_subject\": \"precondition: hold(clampgripper, shaft1)\",\n  \"predicted_causal_variable\": \"hold(clampgripper, shaft1)\",\n  \"predicted_fault_type\": \"PRECONDITION_NOT_MET\",\n  \"abstain\": false,\n  \"confidence\": 0.9\n}",
+  "timestamp_utc": "2026-11-08T20:15:50.064718+00:00",
+  "trial": {
+    "abstain": false,
+    "confidence": 0.9,
+    "error": null,
+    "evidence_hash": "8f7735152073b31f89c11d67dc57920a0895991f01ae5facfea7bd22f94f9d1b",
+    "model": "gpt-4o",
+    "parse_success": true,
+    "predicted_causal_variable": "hold(clampgripper, shaft1)",
+    "predicted_fault_type": "PRECONDITION_NOT_MET",
+    "predicted_subject": "precondition: hold(clampgripper, shaft1)",
+    "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+    "prompt_version": "PAPER-LLM-DX-v1",
+    "raw_response": "{\n  \"predicted_causal_subject\": \"precondition: hold(clampgripper, shaft1)\",\n  \"predicted_causal_variable\": \"hold(clampgripper, shaft1)\",\n  \"predicted_fault_type\": \"PRECONDITION_NOT_MET\",\n  \"abstain\": false,\n  \"confidence\": 0.9\n}",
+    "repetition": 3,
+    "response_models": [
+      "gpt-4o-2024-08-06"
+    ],
+    "retry_count": 0,
+    "scenario_id": "HO-DM06",
+    "system_fingerprints": [
+      "fp_936db6157f"
+    ],
+    "temperature": 0.0,
+    "trial_status": "COMPLETED"
+  }
+}

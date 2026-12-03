@@ -1,0 +1,11 @@
+FIGURE_ASSETS/physics_tlb_examples/DP001_hybrid_A_rep1_r0_execution.png	1920x643	RGBA
+FIGURE_ASSETS/physics_tlb_examples/DP001_hybrid_A_rep1_r1_execution.png	2106x643	RGB
+FIGURE_ASSETS/physics_screenshots/patrol_faulty_final.png	720x720	RGB
+FIGURE_ASSETS/physics_screenshots/lc_chair_spawn.png	960x720	RGBA
+FIGURE_ASSETS/physics_screenshots/lc_lamp_goal.png	960x720	RGBA
+FIGURE_ASSETS/physics_screenshots/lc_chair_goal.png	960x720	RGBA
+FIGURE_ASSETS/physics_screenshots/lc_lamp_spawn.png	960x720	RGBA
+FIGURE_ASSETS/hero/hero_crop_3_repair.png	754x350	RGB
+FIGURE_ASSETS/hero/hero_figure_600dpi.png	3769x919	RGB
+FIGURE_ASSETS/hero/hero_crop_1_failure.png	686x340	RGB
+FIGURE_ASSETS/hero/hero_crop_2_diagnosis.png	860x590	RGB

@@ -1,0 +1,42 @@
+{
+  "parsed_response": {
+    "abstain": false,
+    "confidence": null,
+    "predicted_causal_subject": "left_hand",
+    "predicted_causal_variable": "clampgripper",
+    "predicted_fault_type": "UNKNOWN"
+  },
+  "raw_response": "{\n  \"predicted_causal_subject\": \"left_hand\",\n  \"predicted_causal_variable\": \"clampgripper\",\n  \"predicted_fault_type\": \"UNKNOWN\",\n  \"abstain\": false,\n  \"confidence\": null\n}",
+  "timestamp_utc": "2026-11-08T20:30:34.901803+00:00",
+  "trial": {
+    "abstain": false,
+    "arm": "M2_raw",
+    "attempt_elapsed_s": [
+      1.235392653999952
+    ],
+    "confidence": null,
+    "elapsed_s": 1.2486,
+    "error": null,
+    "evidence_hash": "bf918466e28fce395b5d2f3c9c034ea3f9a26ad50802e1044240cd91f5064ef8",
+    "model": "gpt-4o-mini",
+    "parse_success": true,
+    "predicted_causal_variable": "clampgripper",
+    "predicted_fault_type": "UNKNOWN",
+    "predicted_subject": "left_hand",
+    "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+    "prompt_version": "PAPER-LLM-DX-v1-raw",
+    "raw_response": "{\n  \"predicted_causal_subject\": \"left_hand\",\n  \"predicted_causal_variable\": \"clampgripper\",\n  \"predicted_fault_type\": \"UNKNOWN\",\n  \"abstain\": false,\n  \"confidence\": null\n}",
+    "repetition": 2,
+    "response_models": [
+      "gpt-4o-mini-2024-07-18"
+    ],
+    "resumed": false,
+    "retry_count": 0,
+    "scenario_id": "HO-DP18",
+    "system_fingerprints": [
+      "fp_65ae270b29"
+    ],
+    "temperature": 0.0,
+    "trial_status": "COMPLETED"
+  }
+}

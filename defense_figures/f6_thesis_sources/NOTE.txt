@@ -1,0 +1,1 @@
+The three LaTeX figures are not standalone files. They are the tikzpicture environments in ch4.tex labeled fig:arch (pipeline), fig:dp009 (running example), and fig:xai (run report). Colors SEM, STAT, REP, and FAIL are defined in main.tex. No separate export of those three figures was found, and they were not redrawn.

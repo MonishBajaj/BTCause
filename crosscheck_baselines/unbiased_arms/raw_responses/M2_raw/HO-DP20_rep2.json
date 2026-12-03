@@ -1,0 +1,42 @@
+{
+  "parsed_response": {
+    "abstain": false,
+    "confidence": 0.7,
+    "predicted_causal_subject": "left_hand",
+    "predicted_causal_variable": "hold",
+    "predicted_fault_type": "UNKNOWN"
+  },
+  "raw_response": "{\n  \"predicted_causal_subject\": \"left_hand\",\n  \"predicted_causal_variable\": \"hold\",\n  \"predicted_fault_type\": \"UNKNOWN\",\n  \"abstain\": false,\n  \"confidence\": 0.7\n}",
+  "timestamp_utc": "2026-11-08T20:30:36.224186+00:00",
+  "trial": {
+    "abstain": false,
+    "arm": "M2_raw",
+    "attempt_elapsed_s": [
+      1.4634852469998805
+    ],
+    "confidence": 0.7,
+    "elapsed_s": 1.4842,
+    "error": null,
+    "evidence_hash": "092636cf18b772eb025f2b7df67374a8f4f21c789613a68787278f5e89277e8b",
+    "model": "gpt-4o-mini",
+    "parse_success": true,
+    "predicted_causal_variable": "hold",
+    "predicted_fault_type": "UNKNOWN",
+    "predicted_subject": "left_hand",
+    "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+    "prompt_version": "PAPER-LLM-DX-v1-raw",
+    "raw_response": "{\n  \"predicted_causal_subject\": \"left_hand\",\n  \"predicted_causal_variable\": \"hold\",\n  \"predicted_fault_type\": \"UNKNOWN\",\n  \"abstain\": false,\n  \"confidence\": 0.7\n}",
+    "repetition": 2,
+    "response_models": [
+      "gpt-4o-mini-2024-07-18"
+    ],
+    "resumed": false,
+    "retry_count": 0,
+    "scenario_id": "HO-DP20",
+    "system_fingerprints": [
+      "fp_65ae270b29"
+    ],
+    "temperature": 0.0,
+    "trial_status": "COMPLETED"
+  }
+}

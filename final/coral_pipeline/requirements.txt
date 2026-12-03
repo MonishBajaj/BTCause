@@ -1,0 +1,12 @@
+# BTrace / coral_pipeline — core dependencies
+# Python 3.11+ required
+
+py-trees==2.2.3
+prefixspan==0.5.2
+ruptures==1.1.10
+networkx==3.6.1
+dataclasses-json==0.6.7
+openai==2.30.0
+
+# Testing
+pytest==9.0.2

@@ -1,0 +1,2670 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-03T18:50:56.003677+00:00",
+    "scenario": "stress1_latent_map_corruption_delayed_failure",
+    "ticks": 90,
+    "llm_enabled": false
+  },
+  "explanation": {
+    "mission_outcome": "FAILURE",
+    "root_cause": {
+      "node_name": "MapFusion",
+      "tick": 12,
+      "responsibility": 1.0,
+      "mechanism": "structural_block",
+      "counterfactual": "When MapFusion is set to SUCCESS from tick 12, the mission outcome changes to SUCCESS."
+    },
+    "causal_chain": [
+      {
+        "from_node": "MapFusion",
+        "to_node": "FollowPath",
+        "link_type": "structural_block",
+        "temporal_gap": 34,
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 34,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "from_node": "MapFusion",
+        "to_node": "PlanPath",
+        "link_type": "structural_block",
+        "temporal_gap": 50,
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": true
+          },
+          "criterion3": {
+            "key_overlap": true,
+            "structural_block": true
+          },
+          "temporal_gap": 50,
+          "path_type": "structural_block",
+          "counterfactual_type": "key_overlap",
+          "shared_keys": [
+            "global_map_version",
+            "map_health"
+          ],
+          "provenance": false
+        }
+      },
+      {
+        "from_node": "MapFusion",
+        "to_node": "Replan",
+        "link_type": "data_dependency",
+        "temporal_gap": 34,
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": false,
+            "key_overlap": true
+          },
+          "criterion3": {
+            "key_overlap": true,
+            "structural_block": false
+          },
+          "temporal_gap": 34,
+          "path_type": "key_overlap",
+          "counterfactual_type": "key_overlap",
+          "shared_keys": [
+            "global_map_version"
+          ],
+          "provenance": false
+        }
+      }
+    ],
+    "node_summaries": [
+      {
+        "node_name": "BatteryMonitor",
+        "node_type": "Condition",
+        "success_count": 86,
+        "failure_count": 4,
+        "running_count": 0,
+        "total_ticks_active": 90,
+        "first_failure_tick": 22,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "DockAtGoal",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 90,
+        "total_ticks_active": 90,
+        "first_failure_tick": null,
+        "status_at_end": "RUNNING",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "FollowPath",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 44,
+        "running_count": 46,
+        "total_ticks_active": 90,
+        "first_failure_tick": 46,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "LidarFilter",
+        "node_type": "Action",
+        "success_count": 7,
+        "failure_count": 0,
+        "running_count": 83,
+        "total_ticks_active": 90,
+        "first_failure_tick": null,
+        "status_at_end": "RUNNING",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "LidarNoiseCheck",
+        "node_type": "Condition",
+        "success_count": 83,
+        "failure_count": 7,
+        "running_count": 0,
+        "total_ticks_active": 90,
+        "first_failure_tick": 0,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "MapFusion",
+        "node_type": "Action",
+        "success_count": 12,
+        "failure_count": 78,
+        "running_count": 0,
+        "total_ticks_active": 90,
+        "first_failure_tick": 12,
+        "status_at_end": "FAILURE",
+        "is_root_cause": true,
+        "is_in_causal_chain": true
+      },
+      {
+        "node_name": "ObstacleClear",
+        "node_type": "Condition",
+        "success_count": 78,
+        "failure_count": 0,
+        "running_count": 12,
+        "total_ticks_active": 90,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "PlanPath",
+        "node_type": "Action",
+        "success_count": 50,
+        "failure_count": 28,
+        "running_count": 12,
+        "total_ticks_active": 90,
+        "first_failure_tick": 62,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "Replan",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 44,
+        "running_count": 46,
+        "total_ticks_active": 90,
+        "first_failure_tick": 46,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "UseBackupPower",
+        "node_type": "Action",
+        "success_count": 4,
+        "failure_count": 0,
+        "running_count": 86,
+        "total_ticks_active": 90,
+        "first_failure_tick": null,
+        "status_at_end": "RUNNING",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      }
+    ],
+    "timeline": [
+      {
+        "tick": 0,
+        "failures": [
+          "LidarNoiseCheck"
+        ],
+        "summary": "Tick 0: failed nodes ['LidarNoiseCheck'].",
+        "significance": "first_failure"
+      },
+      {
+        "tick_range": [
+          1,
+          11
+        ],
+        "summary": "Ticks 1-11: normal execution.",
+        "significance": "normal"
+      },
+      {
+        "tick": 12,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 12: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 13,
+        "failures": [
+          "LidarNoiseCheck",
+          "MapFusion"
+        ],
+        "summary": "Tick 13: failed nodes ['LidarNoiseCheck', 'MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 14,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 14: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 15,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 15: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 16,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 16: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 17,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 17: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 18,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 18: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 19,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 19: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 20,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 20: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 21,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 21: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 22,
+        "failures": [
+          "BatteryMonitor",
+          "MapFusion"
+        ],
+        "summary": "Tick 22: failed nodes ['BatteryMonitor', 'MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 23,
+        "failures": [
+          "BatteryMonitor",
+          "MapFusion"
+        ],
+        "summary": "Tick 23: failed nodes ['BatteryMonitor', 'MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 24,
+        "failures": [
+          "BatteryMonitor",
+          "MapFusion"
+        ],
+        "summary": "Tick 24: failed nodes ['BatteryMonitor', 'MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 25,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 25: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 26,
+        "failures": [
+          "LidarNoiseCheck",
+          "MapFusion"
+        ],
+        "summary": "Tick 26: failed nodes ['LidarNoiseCheck', 'MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 27,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 27: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 28,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 28: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 29,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 29: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 30,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 30: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 31,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 31: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 32,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 32: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 33,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 33: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 34,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 34: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 35,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 35: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 36,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 36: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 37,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 37: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 38,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 38: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 39,
+        "failures": [
+          "LidarNoiseCheck",
+          "MapFusion"
+        ],
+        "summary": "Tick 39: failed nodes ['LidarNoiseCheck', 'MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 40,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 40: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 41,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 41: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 42,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 42: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 43,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 43: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 44,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 44: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 45,
+        "failures": [
+          "MapFusion"
+        ],
+        "summary": "Tick 45: failed nodes ['MapFusion'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 46,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 46: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 47,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 47: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 48,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 48: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 49,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 49: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 50,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 50: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 51,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 51: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 52,
+        "failures": [
+          "RootSequence",
+          "LidarNoiseCheck",
+          "NavSequence",
+          "MapFusion",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 52: failed nodes ['RootSequence', 'LidarNoiseCheck', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 53,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 53: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 54,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 54: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 55,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 55: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 56,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 56: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 57,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 57: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 58,
+        "failures": [
+          "RootSequence",
+          "BatteryMonitor",
+          "NavSequence",
+          "MapFusion",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 58: failed nodes ['RootSequence', 'BatteryMonitor', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 59,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 59: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 60,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 60: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 61,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 61: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 62,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 62: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 63,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 63: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 64,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 64: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 65,
+        "failures": [
+          "RootSequence",
+          "LidarNoiseCheck",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 65: failed nodes ['RootSequence', 'LidarNoiseCheck', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 66,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 66: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 67,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 67: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 68,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 68: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 69,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 69: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 70,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 70: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 71,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 71: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 72,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 72: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 73,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 73: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 74,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 74: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 75,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 75: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 76,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 76: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 77,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 77: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 78,
+        "failures": [
+          "RootSequence",
+          "LidarNoiseCheck",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 78: failed nodes ['RootSequence', 'LidarNoiseCheck', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 79,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 79: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 80,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 80: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 81,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 81: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 82,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 82: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 83,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 83: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 84,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 84: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 85,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 85: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 86,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 86: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 87,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 87: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 88,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 88: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      },
+      {
+        "tick": 89,
+        "failures": [
+          "RootSequence",
+          "NavSequence",
+          "MapFusion",
+          "PlanPath",
+          "FollowPath",
+          "RecoverySelector",
+          "Replan"
+        ],
+        "summary": "Tick 89: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+        "significance": "blocked"
+      }
+    ],
+    "temporal_context": {
+      "recurring_patterns": [],
+      "phase_transition": [
+        {
+          "tick": 5,
+          "magnitude": 0.0,
+          "before_mean": 0.0,
+          "after_mean": 0.0
+        },
+        {
+          "tick": 10,
+          "magnitude": 1.6666666666666667,
+          "before_mean": 0.0,
+          "after_mean": 1.6666666666666667
+        },
+        {
+          "tick": 15,
+          "magnitude": 2.3333333333333335,
+          "before_mean": 2.3333333333333335,
+          "after_mean": 0.0
+        },
+        {
+          "tick": 20,
+          "magnitude": 0.3333333333333333,
+          "before_mean": 0.0,
+          "after_mean": 0.3333333333333333
+        },
+        {
+          "tick": 25,
+          "magnitude": 0.6666666666666667,
+          "before_mean": 0.3333333333333333,
+          "after_mean": 1.0
+        },
+        {
+          "tick": 30,
+          "magnitude": 0.3333333333333333,
+          "before_mean": 0.3333333333333333,
+          "after_mean": 0.0
+        },
+        {
+          "tick": 35,
+          "magnitude": 0.0,
+          "before_mean": 0.0,
+          "after_mean": 0.0
+        },
+        {
+          "tick": 50,
+          "magnitude": 0.3333333333333333,
+          "before_mean": 0.0,
+          "after_mean": 0.3333333333333333
+        },
+        {
+          "tick": 60,
+          "magnitude": 0.6666666666666666,
+          "before_mean": 0.6666666666666666,
+          "after_mean": 0.0
+        },
+        {
+          "tick": 65,
+          "magnitude": 0.6666666666666666,
+          "before_mean": 0.0,
+          "after_mean": 0.6666666666666666
+        },
+        {
+          "tick": 70,
+          "magnitude": 0.0,
+          "before_mean": 0.0,
+          "after_mean": 0.0
+        },
+        {
+          "tick": 75,
+          "magnitude": 0.0,
+          "before_mean": 0.0,
+          "after_mean": 0.0
+        },
+        {
+          "tick": 80,
+          "magnitude": 0.6666666666666666,
+          "before_mean": 0.6666666666666666,
+          "after_mean": 0.0
+        }
+      ],
+      "failure_classification": "escalating"
+    },
+    "blackboard_narrative": [
+      "MapFusion was expected to write global_map_version and PlanPath was expected to read it, but neither executed successfully. This is a structural data dependency.",
+      "MapFusion was expected to write map_health and PlanPath was expected to read it, but neither executed successfully. This is a structural data dependency.",
+      "MapFusion was expected to write global_map_version and Replan was expected to read it, but neither executed successfully. This is a structural data dependency."
+    ]
+  },
+  "pipeline_context": {
+    "mission_summary": {
+      "mission_outcome": "FAILURE",
+      "root_cause": {
+        "node_name": "MapFusion",
+        "tick": 12,
+        "responsibility": 1.0,
+        "mechanism": "structural_block",
+        "counterfactual": "When MapFusion is set to SUCCESS from tick 12, the mission outcome changes to SUCCESS."
+      },
+      "causal_chain": [
+        {
+          "from_node": "MapFusion",
+          "to_node": "FollowPath",
+          "link_type": "structural_block",
+          "temporal_gap": 34,
+          "evidence": {
+            "criterion1_temporal": true,
+            "criterion2": {
+              "structural_block": true,
+              "key_overlap": false
+            },
+            "criterion3": {
+              "key_overlap": false,
+              "structural_block": true
+            },
+            "temporal_gap": 34,
+            "path_type": "structural_block",
+            "counterfactual_type": "structural_block",
+            "shared_keys": [],
+            "provenance": false
+          }
+        },
+        {
+          "from_node": "MapFusion",
+          "to_node": "PlanPath",
+          "link_type": "structural_block",
+          "temporal_gap": 50,
+          "evidence": {
+            "criterion1_temporal": true,
+            "criterion2": {
+              "structural_block": true,
+              "key_overlap": true
+            },
+            "criterion3": {
+              "key_overlap": true,
+              "structural_block": true
+            },
+            "temporal_gap": 50,
+            "path_type": "structural_block",
+            "counterfactual_type": "key_overlap",
+            "shared_keys": [
+              "global_map_version",
+              "map_health"
+            ],
+            "provenance": false
+          }
+        },
+        {
+          "from_node": "MapFusion",
+          "to_node": "Replan",
+          "link_type": "data_dependency",
+          "temporal_gap": 34,
+          "evidence": {
+            "criterion1_temporal": true,
+            "criterion2": {
+              "structural_block": false,
+              "key_overlap": true
+            },
+            "criterion3": {
+              "key_overlap": true,
+              "structural_block": false
+            },
+            "temporal_gap": 34,
+            "path_type": "key_overlap",
+            "counterfactual_type": "key_overlap",
+            "shared_keys": [
+              "global_map_version"
+            ],
+            "provenance": false
+          }
+        }
+      ],
+      "node_summaries": [
+        {
+          "node_name": "BatteryMonitor",
+          "node_type": "Condition",
+          "success_count": 86,
+          "failure_count": 4,
+          "running_count": 0,
+          "total_ticks_active": 90,
+          "first_failure_tick": 22,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "DockAtGoal",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 90,
+          "total_ticks_active": 90,
+          "first_failure_tick": null,
+          "status_at_end": "RUNNING",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 44,
+          "running_count": 46,
+          "total_ticks_active": 90,
+          "first_failure_tick": 46,
+          "status_at_end": "FAILURE",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "LidarFilter",
+          "node_type": "Action",
+          "success_count": 7,
+          "failure_count": 0,
+          "running_count": 83,
+          "total_ticks_active": 90,
+          "first_failure_tick": null,
+          "status_at_end": "RUNNING",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "LidarNoiseCheck",
+          "node_type": "Condition",
+          "success_count": 83,
+          "failure_count": 7,
+          "running_count": 0,
+          "total_ticks_active": 90,
+          "first_failure_tick": 0,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "MapFusion",
+          "node_type": "Action",
+          "success_count": 12,
+          "failure_count": 78,
+          "running_count": 0,
+          "total_ticks_active": 90,
+          "first_failure_tick": 12,
+          "status_at_end": "FAILURE",
+          "is_root_cause": true,
+          "is_in_causal_chain": true
+        },
+        {
+          "node_name": "ObstacleClear",
+          "node_type": "Condition",
+          "success_count": 78,
+          "failure_count": 0,
+          "running_count": 12,
+          "total_ticks_active": 90,
+          "first_failure_tick": null,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "success_count": 50,
+          "failure_count": 28,
+          "running_count": 12,
+          "total_ticks_active": 90,
+          "first_failure_tick": 62,
+          "status_at_end": "FAILURE",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "Replan",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 44,
+          "running_count": 46,
+          "total_ticks_active": 90,
+          "first_failure_tick": 46,
+          "status_at_end": "FAILURE",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "UseBackupPower",
+          "node_type": "Action",
+          "success_count": 4,
+          "failure_count": 0,
+          "running_count": 86,
+          "total_ticks_active": 90,
+          "first_failure_tick": null,
+          "status_at_end": "RUNNING",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        }
+      ],
+      "timeline": [
+        {
+          "tick": 0,
+          "failures": [
+            "LidarNoiseCheck"
+          ],
+          "summary": "Tick 0: failed nodes ['LidarNoiseCheck'].",
+          "significance": "first_failure"
+        },
+        {
+          "tick_range": [
+            1,
+            11
+          ],
+          "summary": "Ticks 1-11: normal execution.",
+          "significance": "normal"
+        },
+        {
+          "tick": 12,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 12: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 13,
+          "failures": [
+            "LidarNoiseCheck",
+            "MapFusion"
+          ],
+          "summary": "Tick 13: failed nodes ['LidarNoiseCheck', 'MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 14,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 14: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 15,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 15: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 16,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 16: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 17,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 17: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 18,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 18: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 19,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 19: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 20,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 20: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 21,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 21: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 22,
+          "failures": [
+            "BatteryMonitor",
+            "MapFusion"
+          ],
+          "summary": "Tick 22: failed nodes ['BatteryMonitor', 'MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 23,
+          "failures": [
+            "BatteryMonitor",
+            "MapFusion"
+          ],
+          "summary": "Tick 23: failed nodes ['BatteryMonitor', 'MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 24,
+          "failures": [
+            "BatteryMonitor",
+            "MapFusion"
+          ],
+          "summary": "Tick 24: failed nodes ['BatteryMonitor', 'MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 25,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 25: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 26,
+          "failures": [
+            "LidarNoiseCheck",
+            "MapFusion"
+          ],
+          "summary": "Tick 26: failed nodes ['LidarNoiseCheck', 'MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 27,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 27: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 28,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 28: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 29,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 29: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 30,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 30: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 31,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 31: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 32,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 32: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 33,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 33: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 34,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 34: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 35,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 35: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 36,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 36: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 37,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 37: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 38,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 38: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 39,
+          "failures": [
+            "LidarNoiseCheck",
+            "MapFusion"
+          ],
+          "summary": "Tick 39: failed nodes ['LidarNoiseCheck', 'MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 40,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 40: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 41,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 41: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 42,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 42: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 43,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 43: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 44,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 44: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 45,
+          "failures": [
+            "MapFusion"
+          ],
+          "summary": "Tick 45: failed nodes ['MapFusion'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 46,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 46: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 47,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 47: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 48,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 48: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 49,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 49: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 50,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 50: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 51,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 51: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 52,
+          "failures": [
+            "RootSequence",
+            "LidarNoiseCheck",
+            "NavSequence",
+            "MapFusion",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 52: failed nodes ['RootSequence', 'LidarNoiseCheck', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 53,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 53: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 54,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 54: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 55,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 55: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 56,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 56: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 57,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 57: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 58,
+          "failures": [
+            "RootSequence",
+            "BatteryMonitor",
+            "NavSequence",
+            "MapFusion",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 58: failed nodes ['RootSequence', 'BatteryMonitor', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 59,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 59: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 60,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 60: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 61,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 61: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 62,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 62: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 63,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 63: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 64,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 64: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 65,
+          "failures": [
+            "RootSequence",
+            "LidarNoiseCheck",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 65: failed nodes ['RootSequence', 'LidarNoiseCheck', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 66,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 66: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 67,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 67: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 68,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 68: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 69,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 69: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 70,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 70: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 71,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 71: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 72,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 72: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 73,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 73: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 74,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 74: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 75,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 75: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 76,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 76: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 77,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 77: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 78,
+          "failures": [
+            "RootSequence",
+            "LidarNoiseCheck",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 78: failed nodes ['RootSequence', 'LidarNoiseCheck', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 79,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 79: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 80,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 80: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 81,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 81: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 82,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 82: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 83,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 83: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 84,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 84: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 85,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 85: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 86,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 86: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 87,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 87: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 88,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 88: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        },
+        {
+          "tick": 89,
+          "failures": [
+            "RootSequence",
+            "NavSequence",
+            "MapFusion",
+            "PlanPath",
+            "FollowPath",
+            "RecoverySelector",
+            "Replan"
+          ],
+          "summary": "Tick 89: failed nodes ['RootSequence', 'NavSequence', 'MapFusion', 'PlanPath', 'FollowPath', 'RecoverySelector', 'Replan'].",
+          "significance": "blocked"
+        }
+      ],
+      "temporal_context": {
+        "recurring_patterns": [],
+        "phase_transition": [
+          {
+            "tick": 5,
+            "magnitude": 0.0,
+            "before_mean": 0.0,
+            "after_mean": 0.0
+          },
+          {
+            "tick": 10,
+            "magnitude": 1.6666666666666667,
+            "before_mean": 0.0,
+            "after_mean": 1.6666666666666667
+          },
+          {
+            "tick": 15,
+            "magnitude": 2.3333333333333335,
+            "before_mean": 2.3333333333333335,
+            "after_mean": 0.0
+          },
+          {
+            "tick": 20,
+            "magnitude": 0.3333333333333333,
+            "before_mean": 0.0,
+            "after_mean": 0.3333333333333333
+          },
+          {
+            "tick": 25,
+            "magnitude": 0.6666666666666667,
+            "before_mean": 0.3333333333333333,
+            "after_mean": 1.0
+          },
+          {
+            "tick": 30,
+            "magnitude": 0.3333333333333333,
+            "before_mean": 0.3333333333333333,
+            "after_mean": 0.0
+          },
+          {
+            "tick": 35,
+            "magnitude": 0.0,
+            "before_mean": 0.0,
+            "after_mean": 0.0
+          },
+          {
+            "tick": 50,
+            "magnitude": 0.3333333333333333,
+            "before_mean": 0.0,
+            "after_mean": 0.3333333333333333
+          },
+          {
+            "tick": 60,
+            "magnitude": 0.6666666666666666,
+            "before_mean": 0.6666666666666666,
+            "after_mean": 0.0
+          },
+          {
+            "tick": 65,
+            "magnitude": 0.6666666666666666,
+            "before_mean": 0.0,
+            "after_mean": 0.6666666666666666
+          },
+          {
+            "tick": 70,
+            "magnitude": 0.0,
+            "before_mean": 0.0,
+            "after_mean": 0.0
+          },
+          {
+            "tick": 75,
+            "magnitude": 0.0,
+            "before_mean": 0.0,
+            "after_mean": 0.0
+          },
+          {
+            "tick": 80,
+            "magnitude": 0.6666666666666666,
+            "before_mean": 0.6666666666666666,
+            "after_mean": 0.0
+          }
+        ],
+        "failure_classification": "escalating"
+      },
+      "blackboard_narrative": [
+        "MapFusion was expected to write global_map_version and PlanPath was expected to read it, but neither executed successfully. This is a structural data dependency.",
+        "MapFusion was expected to write map_health and PlanPath was expected to read it, but neither executed successfully. This is a structural data dependency.",
+        "MapFusion was expected to write global_map_version and Replan was expected to read it, but neither executed successfully. This is a structural data dependency."
+      ]
+    },
+    "tick_summary": {
+      "tick_count": 90,
+      "first_failure_tick": 0
+    },
+    "temporal_patterns": [],
+    "changepoints": [
+      {
+        "tick": 5,
+        "magnitude": 0.0,
+        "before_mean": 0.0,
+        "after_mean": 0.0
+      },
+      {
+        "tick": 10,
+        "magnitude": 1.6666666666666667,
+        "before_mean": 0.0,
+        "after_mean": 1.6666666666666667
+      },
+      {
+        "tick": 15,
+        "magnitude": 2.3333333333333335,
+        "before_mean": 2.3333333333333335,
+        "after_mean": 0.0
+      },
+      {
+        "tick": 20,
+        "magnitude": 0.3333333333333333,
+        "before_mean": 0.0,
+        "after_mean": 0.3333333333333333
+      },
+      {
+        "tick": 25,
+        "magnitude": 0.6666666666666667,
+        "before_mean": 0.3333333333333333,
+        "after_mean": 1.0
+      },
+      {
+        "tick": 30,
+        "magnitude": 0.3333333333333333,
+        "before_mean": 0.3333333333333333,
+        "after_mean": 0.0
+      },
+      {
+        "tick": 35,
+        "magnitude": 0.0,
+        "before_mean": 0.0,
+        "after_mean": 0.0
+      },
+      {
+        "tick": 50,
+        "magnitude": 0.3333333333333333,
+        "before_mean": 0.0,
+        "after_mean": 0.3333333333333333
+      },
+      {
+        "tick": 60,
+        "magnitude": 0.6666666666666666,
+        "before_mean": 0.6666666666666666,
+        "after_mean": 0.0
+      },
+      {
+        "tick": 65,
+        "magnitude": 0.6666666666666666,
+        "before_mean": 0.0,
+        "after_mean": 0.6666666666666666
+      },
+      {
+        "tick": 70,
+        "magnitude": 0.0,
+        "before_mean": 0.0,
+        "after_mean": 0.0
+      },
+      {
+        "tick": 75,
+        "magnitude": 0.0,
+        "before_mean": 0.0,
+        "after_mean": 0.0
+      },
+      {
+        "tick": 80,
+        "magnitude": 0.6666666666666666,
+        "before_mean": 0.6666666666666666,
+        "after_mean": 0.0
+      }
+    ],
+    "causal_graph_edges": [
+      {
+        "source": "MapFusion",
+        "target": "FollowPath",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": false
+          },
+          "criterion3": {
+            "key_overlap": false,
+            "structural_block": true
+          },
+          "temporal_gap": 34,
+          "path_type": "structural_block",
+          "counterfactual_type": "structural_block",
+          "shared_keys": [],
+          "provenance": false
+        }
+      },
+      {
+        "source": "MapFusion",
+        "target": "Replan",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": false,
+            "key_overlap": true
+          },
+          "criterion3": {
+            "key_overlap": true,
+            "structural_block": false
+          },
+          "temporal_gap": 34,
+          "path_type": "key_overlap",
+          "counterfactual_type": "key_overlap",
+          "shared_keys": [
+            "global_map_version"
+          ],
+          "provenance": false
+        }
+      },
+      {
+        "source": "MapFusion",
+        "target": "PlanPath",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": true
+          },
+          "criterion3": {
+            "key_overlap": true,
+            "structural_block": true
+          },
+          "temporal_gap": 50,
+          "path_type": "structural_block",
+          "counterfactual_type": "key_overlap",
+          "shared_keys": [
+            "global_map_version",
+            "map_health"
+          ],
+          "provenance": false
+        }
+      },
+      {
+        "source": "Replan",
+        "target": "FollowPath",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": false,
+            "key_overlap": true
+          },
+          "criterion3": {
+            "key_overlap": true,
+            "structural_block": false
+          },
+          "temporal_gap": 0,
+          "path_type": "key_overlap",
+          "counterfactual_type": "key_overlap",
+          "shared_keys": [
+            "path_risk",
+            "planned_path"
+          ],
+          "provenance": false
+        }
+      }
+    ],
+    "causality_verdicts": [
+      {
+        "node_name": "LidarNoiseCheck",
+        "tick": 0,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": true,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "MapFusion",
+        "tick": 12,
+        "is_actual_cause": true,
+        "responsibility": 1.0,
+        "contingency_set": [],
+        "ac1_passed": true,
+        "ac2_passed": true,
+        "ac3_passed": true,
+        "intervention_result": "mission_success",
+        "root_cause_result": {
+          "root_cause": "MapFusion",
+          "proximate_cause": "MapFusion",
+          "is_concurrent": false,
+          "concurrent_root_cause": null,
+          "recursion_depth": 0,
+          "unresolvable_predecessors": []
+        }
+      },
+      {
+        "node_name": "BatteryMonitor",
+        "tick": 22,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": true,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "FollowPath",
+        "tick": 46,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": true,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "Replan",
+        "tick": 46,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": true,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "PlanPath",
+        "tick": 62,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": true,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      }
+    ],
+    "chain_ordering": {
+      "topological_order": [
+        "MapFusion"
+      ],
+      "propagation_depth": {
+        "MapFusion": 2
+      },
+      "downstream_chain": {
+        "MapFusion": [
+          "FollowPath",
+          "PlanPath",
+          "Replan"
+        ]
+      }
+    }
+  },
+  "llm_report": null
+}

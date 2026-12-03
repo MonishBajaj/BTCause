@@ -1,0 +1,156 @@
+{
+  "abstain": false,
+  "diagnosis_id": "H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+  "diagnosis_scored": {
+    "cause_type": "BT_CONTROL_FLOW",
+    "primary_root_cause": {
+      "actual_proposition": "Order(selector: pick_up(left_hand, clampgripper, shaft1))",
+      "ancestry": [],
+      "causal_position": "UPSTREAM",
+      "cause_id": "semantic:H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+      "cause_type": "BT_CONTROL_FLOW",
+      "confidence": "INCONCLUSIVE",
+      "counterfactual_repair": "BEHAVIOR_ORDER(selector: pick_up(left_hand, clampgripper, shaft1))=sequence: insert(left_hand, clampgripper, shaft1, gearbase_hole1)",
+      "descendants": [],
+      "display": "Order(selector: pick_up(left_hand, clampgripper, shaft1))",
+      "execution_validation": "NOT_ATTEMPTED",
+      "member_cause_ids": [
+        "semantic:H9:STRUCTURAL_MISPLACEMENT_CANDIDATE"
+      ],
+      "metadata": {
+        "bt_path": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "causal_disambiguation": {
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "causal_correspondence": "NONE",
+          "cause_id": "semantic:H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+          "hypothesis_id": "H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "intervention_target_correspondence": "DIRECT",
+          "metadata": {},
+          "peer_abnormality_persists": false,
+          "projection_relationship": "INDEPENDENT",
+          "replay_evidence": {
+            "intervention_kind": "MOVE_NODE",
+            "replay_outcome": "SUCCESS",
+            "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN"
+          },
+          "root_authority": "NONE",
+          "self_abnormality_removed": null,
+          "stronger_peer_persists": false,
+          "trace_evidence": [
+            "provenance=REQUIREMENT_GRAPH"
+          ]
+        },
+        "hypothesis_id": "H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+        "legacy_source": false,
+        "node_id": "bt:/1/0/1/0",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "semantic_source": true,
+        "subject": "selector: pick_up(left_hand, clampgripper, shaft1)",
+        "subject_observed": "selector: pick_up(left_hand, clampgripper, shaft1)"
+      },
+      "minimality": "singleton",
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "responsibility": 1.0,
+      "selection_eligibility": "ELIGIBLE",
+      "validation_class": "UNRESOLVED",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "why_it_matters": "Control-flow/ordering prevents a necessary producer from enabling a consumer."
+    },
+    "primary_root_cause_v2": "semantic:H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+    "primary_root_cause_v2_display": "Order(selector: pick_up(left_hand, clampgripper, shaft1))"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "planted substring of reported",
+    "mapping": "norm(reported)='order(selector: pick_up(left_hand, clampgripper, shaft1))' vs norm(planted)='pick_up(left_hand, clampgripper, shaft1)'",
+    "named_a_cause": true,
+    "planted": "selector: pick_up(left_hand, clampgripper, shaft1)",
+    "reported": "Order(selector: pick_up(left_hand, clampgripper, shaft1))",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "planted substring of reported"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "Order(selector: pick_up(left_hand, clampgripper, shaft1))",
+    "metadata": {
+      "bt_path": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "causal_disambiguation": {
+        "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+        "causal_correspondence": "NONE",
+        "cause_id": "semantic:H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+        "hypothesis_id": "H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+        "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+        "intervention_target_correspondence": "DIRECT",
+        "metadata": {},
+        "peer_abnormality_persists": false,
+        "projection_relationship": "INDEPENDENT",
+        "replay_evidence": {
+          "intervention_kind": "MOVE_NODE",
+          "replay_outcome": "SUCCESS",
+          "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN"
+        },
+        "root_authority": "NONE",
+        "self_abnormality_removed": null,
+        "stronger_peer_persists": false,
+        "trace_evidence": [
+          "provenance=REQUIREMENT_GRAPH"
+        ]
+      },
+      "hypothesis_id": "H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+      "legacy_source": false,
+      "node_id": "bt:/1/0/1/0",
+      "node_name": null,
+      "replay_outcome": "SUCCESS",
+      "semantic_source": true,
+      "subject": "selector: pick_up(left_hand, clampgripper, shaft1)",
+      "subject_observed": "selector: pick_up(left_hand, clampgripper, shaft1)"
+    },
+    "node_id": "bt:/1/0/1/0",
+    "node_name": "Order(selector: pick_up(left_hand, clampgripper, shaft1))"
+  },
+  "primary_root_cause_v2": "semantic:H9:STRUCTURAL_MISPLACEMENT_CANDIDATE",
+  "primary_root_cause_v2_display": "Order(selector: pick_up(left_hand, clampgripper, shaft1))",
+  "scenario_id": "HO-ST05",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "misplacement subject",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "misplacement subject",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 0.067107,
+    "execution_s": 0.001568,
+    "load_s": 0.00026,
+    "n_llm_calls": 0,
+    "total_s": 0.068935
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "bt_file": "C:\\Users\\LibraryUser\\Desktop\\RE-BT-Espresso-main\\coral_pipeline\\btrace\\btcpp_final\\abhiramg2021_RoboJackets_rj_training_bringup_behavior_trees_navigate.xml",
+  "bt_stem": "abhiramg2021_RoboJackets_rj_training_bringup_behavior_trees_navigate",
+  "ticks_simulated": 1,
+  "injected_failures": [],
+  "true_root_causes": [],
+  "discovered_root_cause": null,
+  "discovered_responsibility": 0.0,
+  "match": false,
+  "match_note": "no_injection_baseline",
+  "merit_composite": 1.0
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "gate": "A",
+    "ok": true,
+    "messages": []
+  },
+  {
+    "gate": "B",
+    "ok": true,
+    "messages": []
+  },
+  {
+    "gate": "C",
+    "ok": true,
+    "messages": []
+  },
+  {
+    "gate": "D",
+    "ok": true,
+    "messages": [
+      "completed with result='success'"
+    ]
+  },
+  {
+    "gate": "E",
+    "ok": true,
+    "messages": []
+  }
+]

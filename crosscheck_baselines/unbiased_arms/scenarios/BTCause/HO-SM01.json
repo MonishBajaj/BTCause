@@ -1,0 +1,170 @@
+{
+  "abstain": false,
+  "diagnosis_id": "H8:PARAMETER_GROUNDING_MISMATCH",
+  "diagnosis_scored": {
+    "cause_type": "PARAMETER",
+    "primary_root_cause": {
+      "actual_proposition": "Parameter(hold,arg1)=parallelgripper",
+      "ancestry": [],
+      "causal_position": "UPSTREAM",
+      "cause_id": "semantic:H8:PARAMETER_GROUNDING_MISMATCH",
+      "cause_type": "PARAMETER",
+      "confidence": "INCONCLUSIVE",
+      "counterfactual_repair": "Parameter(hold,arg1)=clampgripper",
+      "descendants": [],
+      "display": "Parameter(hold,arg1)=parallelgripper",
+      "execution_validation": "NOT_ATTEMPTED",
+      "member_cause_ids": [
+        "semantic:H8:PARAMETER_GROUNDING_MISMATCH"
+      ],
+      "metadata": {
+        "bt_path": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "causal_disambiguation": {
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "causal_correspondence": "DIRECT",
+          "cause_id": "semantic:H8:PARAMETER_GROUNDING_MISMATCH",
+          "hypothesis_id": "H8:PARAMETER_GROUNDING_MISMATCH",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "intervention_target_correspondence": "INDIRECT",
+          "metadata": {},
+          "peer_abnormality_persists": false,
+          "projection_relationship": "INDEPENDENT",
+          "replay_evidence": {
+            "intervention_kind": "REBIND_PARAMETER",
+            "replay_outcome": "SUCCESS",
+            "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN"
+          },
+          "root_authority": "NONE",
+          "self_abnormality_removed": false,
+          "stronger_peer_persists": false,
+          "trace_evidence": [
+            "behavior hold binds arg1=parallelgripper while requirement expects clampgripper",
+            "shared failed predicate hold(left_hand, parallelgripper)",
+            "localization=precondition_binding",
+            "causal_gap=PRODUCER_GROUNDING_MISMATCH:precondition: hold(left_hand, parallelgripper):change_tool:hold(left_hand, parallelgripper):8",
+            "provenance=TRACE",
+            "provenance=REQUIREMENT_GRAPH",
+            "provenance=OBSERVED_STATE"
+          ]
+        },
+        "hypothesis_id": "H8:PARAMETER_GROUNDING_MISMATCH",
+        "legacy_source": false,
+        "node_id": "bt:/1/1/1/1",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "semantic_source": true,
+        "subject": "hold",
+        "subject_observed": "hold",
+        "subject_required": "action: hold(left_hand, clampgripper)"
+      },
+      "minimality": "singleton",
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "responsibility": 1.0,
+      "selection_eligibility": "ELIGIBLE",
+      "validation_class": "UNRESOLVED",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "why_it_matters": "Parameter grounding mismatch changes which world entities the behavior acts on."
+    },
+    "primary_root_cause_v2": "semantic:H8:PARAMETER_GROUNDING_MISMATCH",
+    "primary_root_cause_v2_display": "Parameter(hold,arg1)=parallelgripper"
+  },
+  "identity": {
+    "loose_bucket": "WRONG",
+    "loose_reason": "no text match",
+    "mapping": "norm(reported)='parameter(hold,arg1)=parallelgripper' vs norm(planted)='hold(left_hand, parallelgripper)'",
+    "named_a_cause": true,
+    "planted": "precondition: hold(left_hand, parallelgripper)",
+    "reported": "Parameter(hold,arg1)=parallelgripper",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "WRONG",
+    "strict_reason": "no identity match"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "Parameter(hold,arg1)=parallelgripper",
+    "metadata": {
+      "bt_path": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "causal_disambiguation": {
+        "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+        "causal_correspondence": "DIRECT",
+        "cause_id": "semantic:H8:PARAMETER_GROUNDING_MISMATCH",
+        "hypothesis_id": "H8:PARAMETER_GROUNDING_MISMATCH",
+        "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+        "intervention_target_correspondence": "INDIRECT",
+        "metadata": {},
+        "peer_abnormality_persists": false,
+        "projection_relationship": "INDEPENDENT",
+        "replay_evidence": {
+          "intervention_kind": "REBIND_PARAMETER",
+          "replay_outcome": "SUCCESS",
+          "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN"
+        },
+        "root_authority": "NONE",
+        "self_abnormality_removed": false,
+        "stronger_peer_persists": false,
+        "trace_evidence": [
+          "behavior hold binds arg1=parallelgripper while requirement expects clampgripper",
+          "shared failed predicate hold(left_hand, parallelgripper)",
+          "localization=precondition_binding",
+          "causal_gap=PRODUCER_GROUNDING_MISMATCH:precondition: hold(left_hand, parallelgripper):change_tool:hold(left_hand, parallelgripper):8",
+          "provenance=TRACE",
+          "provenance=REQUIREMENT_GRAPH",
+          "provenance=OBSERVED_STATE"
+        ]
+      },
+      "hypothesis_id": "H8:PARAMETER_GROUNDING_MISMATCH",
+      "legacy_source": false,
+      "node_id": "bt:/1/1/1/1",
+      "node_name": null,
+      "replay_outcome": "SUCCESS",
+      "semantic_source": true,
+      "subject": "hold",
+      "subject_observed": "hold",
+      "subject_required": "action: hold(left_hand, clampgripper)"
+    },
+    "node_id": null,
+    "node_name": "Parameter(hold,arg1)=parallelgripper"
+  },
+  "primary_root_cause_v2": "semantic:H8:PARAMETER_GROUNDING_MISMATCH",
+  "primary_root_cause_v2_display": "Parameter(hold,arg1)=parallelgripper",
+  "scenario_id": "HO-SM01",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "parameter schema",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "parameter_strict",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 0.204518,
+    "execution_s": 0.004398,
+    "load_s": 0.000307,
+    "n_llm_calls": 0,
+    "total_s": 0.209224
+  }
+}

@@ -1,0 +1,139 @@
+scenario_id,audit_removed,audit_rule,unlisted,detail
+DM001,True,inserted_node,False,"name=inverter: flip_hold(left_hand, outwardgripper) present=False wrapped=False"
+DM002,True,inserted_node,False,"name=inverter: flip_hold(left_hand, defaultgripper) present=False wrapped=False"
+DM003,True,inserted_node,False,"name=inverter: flip_hold(left_hand, clampgripper) present=False wrapped=False"
+DM004,True,inserted_node,False,"name=inverter: flip_hold(left_hand, outwardgripper) present=False wrapped=False"
+DM005,True,inserted_node,False,"name=inverter: flip_hold(left_hand, clampgripper) present=False wrapped=False"
+DM006,True,remove_inverter_unlisted,True,"precondition: hold(defaultgripper, shaft3)"
+DM007,True,remove_inverter_unlisted,True,"precondition: hold(inwardgripper, chairnut2)"
+DM008,True,remove_inverter_unlisted,True,"precondition: hold(defaultgripper, shaft3)"
+DM009,True,remove_inverter_unlisted,True,"precondition: hold(parallelgripper, gear1)"
+DM010,True,remove_inverter_unlisted,True,"precondition: hold(outwardgripper, lampshade)"
+DM011,False,no_proposal,False,
+DM012,False,no_proposal,False,
+DM013,False,no_proposal,False,
+DM014,False,no_proposal,False,
+DM015,False,no_proposal,False,
+DM016,True,decorator_or_memory,False,memory
+DM017,True,decorator_or_memory,False,memory
+DM018,True,decorator_or_memory,False,memory
+DM019,True,decorator_or_memory,False,memory
+DM020,True,decorator_or_memory,False,memory
+DP001,True,delete_subtree,False,"action: change_tool(left_hand, defaultgripper, clampgripper)"
+DP002,True,delete_subtree,False,"action: change_tool(left_hand, outwardgripper, clampgripper)"
+DP003,True,delete_subtree,False,"action: change_tool(left_hand, clampgripper, outwardgripper)"
+DP004,True,delete_subtree,False,"action: change_tool(left_hand, clampgripper, outwardgripper)"
+DP005,True,delete_subtree,False,"action: change_tool(left_hand, clampgripper, inwardgripper)"
+DP006,True,delete_subtree,False,"action: change_tool(left_hand, defaultgripper, clampgripper)"
+DP007,False,no_proposal,False,
+DP008,False,no_proposal,False,
+DP009,False,delete_subtree,False,"selector: change_tool(left_hand, clampgripper, outwardgripper)"
+DP010,True,delete_subtree,False,"selector: change_tool(left_hand, outwardgripper, parallelgripper)"
+DP011,False,no_proposal,False,
+DP012,True,delete_subtree,False,"selector: change_tool(left_hand, defaultgripper, outwardgripper)"
+DP013,True,delete_subtree,False,"selector: change_tool(left_hand, inwardgripper, outwardgripper)"
+DP014,False,no_proposal,False,
+DP015,True,inserted_node,False,"name=precondition: hold(left_hand, outwardgripper) present=False wrapped=False"
+DP016,True,inserted_node,False,"name=precondition: hold(left_hand, inwardgripper) present=False wrapped=False"
+DP017,True,inserted_node,False,"name=precondition: hold(left_hand, inwardgripper) present=False wrapped=False"
+DP018,True,inserted_node,False,"name=precondition: hold(left_hand, parallelgripper) present=False wrapped=False"
+DP019,True,inserted_node,False,"name=precondition: hold(left_hand, clampgripper) present=False wrapped=False"
+DP020,True,inserted_node,False,"name=precondition: hold(left_hand, clampgripper) present=False wrapped=False"
+IS001,True,initial_state_reversed,False,wrong_initial_hold
+IS002,True,initial_state_reversed,False,wrong_initial_hold
+IS003,True,initial_state_reversed,False,wrong_initial_hold
+IS004,True,initial_state_reversed,False,wrong_initial_hold
+IS005,True,initial_state_reversed,False,wrong_initial_hold
+IS006,True,initial_state_reversed,False,wrong_initial_hold
+IS007,True,initial_state_reversed,False,wrong_initial_hold
+IS008,True,initial_state_reversed,False,wrong_initial_hold
+IS009,True,initial_state_reversed,False,wrong_initial_hold
+IS010,True,initial_state_reversed,False,wrong_initial_hold
+IS011,True,initial_state_reversed,False,remove_initial_predicate
+IS012,True,initial_state_reversed,False,remove_initial_predicate
+IS013,True,initial_state_reversed,False,remove_initial_predicate
+IS014,True,initial_state_reversed,False,remove_initial_predicate
+IS015,True,initial_state_reversed,False,remove_initial_predicate
+IS016,True,initial_state_reversed,False,remove_initial_predicate
+IS017,True,initial_state_reversed,False,remove_initial_predicate
+IS018,True,initial_state_reversed,False,remove_initial_predicate
+IS019,True,initial_state_reversed,False,remove_initial_predicate
+IS020,True,initial_state_reversed,False,remove_initial_predicate
+NC001,False,no_proposal,False,
+NC002,False,no_proposal,False,
+NC003,False,no_proposal,False,
+NC004,False,no_proposal,False,
+NC005,False,no_proposal,False,
+NC006,False,no_proposal,False,
+NC007,False,no_proposal,False,
+NC008,False,no_proposal,False,
+NC009,False,no_proposal,False,
+NC010,False,no_proposal,False,
+NC011,False,no_proposal,False,
+NC012,False,no_proposal,False,
+NC013,False,no_proposal,False,
+NC014,False,no_proposal,False,
+NC015,False,no_proposal,False,
+NC016,False,no_proposal,False,
+NC017,False,no_proposal,False,
+NC018,False,no_proposal,False,
+RT001,False,no_proposal,False,
+RT002,False,no_proposal,False,
+RT003,False,no_proposal,False,
+RT004,False,no_proposal,False,
+RT005,False,no_proposal,False,
+RT006,False,no_proposal,False,
+RT007,False,no_proposal,False,
+RT008,False,no_proposal,False,
+RT009,False,no_proposal,False,
+RT010,False,no_proposal,False,
+RT011,False,no_proposal,False,
+RT012,False,no_proposal,False,
+RT013,False,no_proposal,False,
+RT014,False,no_proposal,False,
+RT015,False,no_proposal,False,
+RT016,False,no_proposal,False,
+RT017,False,no_proposal,False,
+RT018,False,no_proposal,False,
+RT019,False,no_proposal,False,
+RT020,False,no_proposal,False,
+SM001,True,substituted_parameter,False,fault_value=clampgripper cleared=True
+SM002,True,substituted_parameter,False,fault_value=parallelgripper cleared=True
+SM003,True,substituted_parameter,False,fault_value=inwardgripper cleared=True
+SM004,True,substituted_parameter,False,fault_value=inwardgripper cleared=True
+SM005,True,substituted_parameter,False,fault_value=clampgripper cleared=True
+SM006,False,substituted_parameter,False,fault_value=parallelgripper cleared=False
+SM007,False,no_proposal,False,
+SM008,False,no_proposal,False,
+SM009,False,no_proposal,False,
+SM010,False,no_proposal,False,
+SM011,True,substituted_parameter,False,fault_value=clampgripper cleared=True
+SM012,True,substituted_parameter,False,fault_value=parallelgripper cleared=True
+SM013,True,substituted_parameter,False,fault_value=outwardgripper cleared=True
+SM014,True,substituted_parameter,False,fault_value=defaultgripper cleared=True
+SM015,True,substituted_parameter,False,fault_value=parallelgripper cleared=True
+SM016,True,replace_action,False,"action: put_down(left_hand, inwardgripper, chairnut1)"
+SM017,True,replace_action,False,"action: put_down(left_hand, clampgripper, shaft1)"
+SM018,True,replace_action,False,"action: put_down(left_hand, clampgripper, lampbulb)"
+SM019,True,replace_action,False,"action: put_down(left_hand, outwardgripper, gear2)"
+SM020,True,replace_action,False,"action: put_down(left_hand, outwardgripper, gear2)"
+ST001,True,reorder,False,"selector: change_tool(left_hand, outwardgripper, clampgripper) before selector: pick_up(left_hand, clampgripper, shaft1)"
+ST002,True,reorder,False,"selector: change_tool(left_hand, defaultgripper, inwardgripper) before selector: pick_up(left_hand, inwardgripper, chairnut1)"
+ST003,True,reorder,False,"selector: change_tool(left_hand, defaultgripper, clampgripper) before selector: pick_up(left_hand, clampgripper, lampbulb)"
+ST004,True,reorder,False,"selector: change_tool(left_hand, outwardgripper, clampgripper) before selector: pick_up(left_hand, clampgripper, shaft1)"
+ST005,False,no_proposal,False,
+ST006,True,misplacement,False,"moved=selector: pick_up(left_hand, inwardgripper, chairnut1) parent=sequence: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+ST007,False,no_proposal,False,
+ST008,True,misplacement,False,"moved=selector: pick_up(left_hand, outwardgripper, gear3) parent=sequence: insert(left_hand, outwardgripper, gear3, shaft3)"
+ST009,False,no_proposal,False,
+ST010,True,control_flow_restored,False,selector
+ST011,True,control_flow_restored,False,selector
+ST012,True,control_flow_restored,False,selector
+ST013,True,inserted_node,False,"name=action: put_down(left_hand, defaultgripper, chairleg2) present=False wrapped=False"
+ST014,True,inserted_node,False,"name=action: put_down(left_hand, clampgripper, shaft1) present=False wrapped=False"
+ST015,True,inserted_node,False,"name=action: put_down(left_hand, outwardgripper, gear2) present=False wrapped=False"
+ST016,True,inserted_node,False,"name=action: put_down(left_hand, clampgripper, lampbulb) present=False wrapped=False"
+ST017,False,inserted_node,False,"name=precondition: hold(inwardgripper, chairnut2) present=True wrapped=True"
+ST018,False,inserted_node,False,"name=precondition: hold(defaultgripper, shaft3) present=True wrapped=True"
+ST019,False,inserted_node,False,"name=precondition: hold(parallelgripper, gear1) present=True wrapped=True"
+ST020,False,inserted_node,False,"name=precondition: hold(outwardgripper, lampshade) present=True wrapped=True"

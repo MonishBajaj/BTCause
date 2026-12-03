@@ -1,0 +1,25 @@
+a_correct_with_intermediate_and_deferred HO-DP10 missing_prerequisite_subtree | qualifying (strict CORRECT, >=1 intermediate, >=1 deferred): ['HO-DP10', 'HO-DP11', 'HO-DP13', 'HO-DP14']; no missing_behavior qualifies; lowest id over all types
+   failed node: None
+   H1:MISSING_BEHAVIOR_CANDIDATE                 AC1=True AC2=True AC3=True roles=['root_candidate', 'primary']
+   H2:MISSING_BEHAVIOR_CANDIDATE                 AC1=True AC2=False AC3=False roles=[]
+   H3:MISSING_BEHAVIOR_CANDIDATE                 AC1=True AC2=False AC3=False roles=[]
+   H4:MISSING_BEHAVIOR_CANDIDATE                 AC1=True AC2=False AC3=False roles=[]
+   H5:MISSING_BEHAVIOR_CANDIDATE                 AC1=True AC2=False AC3=False roles=[]
+   H6:REACHABILITY_CANDIDATE                     AC1=True AC2=False AC3=False roles=[]
+   H7:STATE_REQUIREMENT_FAILURE                  AC1=True AC2=True AC3=True roles=['non_root', 'intermediate']
+   H8:WRONG_INITIAL_STATE                        AC1=True AC2=True AC3=True roles=['root_candidate', 'q1_deferred_to_missing_behavior_root', 'alternative']
+   selected: Present(change_tool)=FALSE @ change_tool | repair: INSERT_BEHAVIOR VALIDATED ADDRESSED behaves like clean: False
+b_sidestep HO-ST17 inserted_condition | lowest-id typed-repair sidestep of ['HO-ST17', 'HO-ST18', 'HO-ST19', 'HO-ST20']
+   failed node: None
+   H1:MISSING_BEHAVIOR_CANDIDATE                 AC1=True AC2=False AC3=False roles=[]
+   H2:MISSING_BEHAVIOR_CANDIDATE                 AC1=True AC2=False AC3=False roles=[]
+   H3:MISSING_BEHAVIOR_CANDIDATE                 AC1=True AC2=False AC3=False roles=[]
+   H4:MISSING_BEHAVIOR_CANDIDATE                 AC1=True AC2=False AC3=False roles=[]
+   H5:ORDERING_CANDIDATE                         AC1=True AC2=True AC3=True roles=['root_candidate', 'alternative']
+   H6:PARAMETER_GROUNDING_MISMATCH               AC1=False AC2=False AC3=False roles=[]
+   H7:REACHABILITY_CANDIDATE                     AC1=True AC2=False AC3=False roles=[]
+   H8:STATE_REQUIREMENT_FAILURE                  AC1=True AC2=False AC3=False roles=[]
+   H9:GUARD_POLARITY_CANDIDATE                   AC1=True AC2=True AC3=True roles=['root_candidate', 'a7_validation_strength', 'primary']
+   H10:UNEXPECTED_STRUCTURE_CANDIDATE            AC1=True AC2=True AC3=True roles=['root_candidate', 'alternative']
+   selected: GuardPolarity(precondition: hold(outwardgripper, gear3); action: pick_up(left_hand, outwardgripper, gear3))=BARE @ bt:/1/1/1/2 | repair: WRAP_INVERTER SIDESTEP SIDESTEP behaves like clean: True
+TRACE s7_examples.json exit=0 modules=78 opens=118 err=None

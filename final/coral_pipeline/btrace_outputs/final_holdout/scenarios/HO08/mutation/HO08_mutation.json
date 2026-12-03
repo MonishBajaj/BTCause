@@ -1,0 +1,20 @@
+{
+  "holdout_id": "HO08",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "mutation_operator": "delete_subtree",
+  "mutation_args": {
+    "match_name_contains": "put_down(left_hand, defaultgripper, chairleg1)"
+  },
+  "mutation_meta": {
+    "operator": "delete_subtree",
+    "removed_name": "selector: put_down(left_hand, defaultgripper, chairleg1)",
+    "parent_name": "sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand)",
+    "path": [
+      1,
+      0
+    ]
+  },
+  "runtime_faults": {},
+  "fault_mutation": "delete_subtree:{\"match_name_contains\": \"put_down(left_hand, defaultgripper, chairleg1)\"}",
+  "oracle_reversal": "Restore put_down subtree"
+}

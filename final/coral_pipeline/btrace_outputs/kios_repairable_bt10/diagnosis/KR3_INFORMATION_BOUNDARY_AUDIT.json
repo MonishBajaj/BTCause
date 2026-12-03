@@ -1,0 +1,17 @@
+{
+  "date": "2026-08-29T15:19:02.069995+00:00",
+  "forbidden_key_scan_hits": [
+    "expected_root_cause"
+  ],
+  "oracle_loaded_before_btrace": false,
+  "pass": false,
+  "permitted_fields": [
+    "behavior_tree",
+    "initial_world_state",
+    "goal_predicates",
+    "fault_type",
+    "expected_root_cause",
+    "registry_mode"
+  ],
+  "reference_tree_provided": false
+}

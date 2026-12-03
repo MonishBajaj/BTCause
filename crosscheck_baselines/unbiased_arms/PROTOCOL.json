@@ -1,0 +1,32 @@
+{
+  "aggregation": "modal over 3 reps (frozen _modal_aggregate)",
+  "arms": {
+    "M0": "failed-node reporting from TreeResult.final_node; no LLM",
+    "M2_failed_node": "frozen PAPER-LLM-DX-v1: tree, ticks, observed_failed_node, contracts, world, outcome",
+    "M2_gaps": "M2_raw plus unordered UNSATISFIED_REQUIREMENT gaps, not filtered by failed skill, no winner",
+    "M2_raw": "tree, ticks, world, outcome only — no failed-node field, no contracts, no gaps"
+  },
+  "btcause": "frozen 18-flag rediagnose per scenario; simulate_s + diagnose_s timed separately",
+  "corpus": "HO-120 + 18 HO-NC controls",
+  "hard_call_cap": 1242,
+  "model": "gpt-4o-mini",
+  "n_scenarios": 138,
+  "prompt_hashes": {
+    "M2_failed_node": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+    "M2_gaps": "c0ffc968564ef43a4579278bb8acf445368eaa0d144c8f668806368d3d2024fa",
+    "M2_raw": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1"
+  },
+  "reps": 3,
+  "scorers": [
+    "BTRACE-SCORE-003 score_diagnosis",
+    "independent_identity_v1"
+  ],
+  "temperature": 0.0,
+  "timing_definitions": {
+    "diagnose_s": "M0: extract final_node; M2: sum of 3 API-call walls; BTCause: diagnose() after simulate",
+    "execution_s": "symbolic run used to build the bundle (M0/M2) or BTCause simulate()",
+    "total_s": "execution_s + diagnose_s"
+  },
+  "utc": "2026-11-08T20:28:18.224237+00:00",
+  "writes_only": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/crosscheck_baselines/unbiased_arms"
+}

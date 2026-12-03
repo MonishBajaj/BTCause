@@ -1,0 +1,76 @@
+{
+  "name": "lamp_phase1",
+  "description": "Phase 1 repairable catalogue for the lamp assembly fixture. Each mutation must pass gates A–C and fail with the declared expected_signal. Signals were measured against ActionNodeSim (actions do not check world_definition preconditions; only ConditionNodes block).",
+  "default_fixture": "kios-main/experiments/lamp/iterative_record/0/result.json",
+  "scenarios": [
+    {
+      "id": "delete_change_tool_branch",
+      "class": "tree_mutation",
+      "operator": "delete_subtree",
+      "args": {
+        "match_name_contains": "selector: change_tool(left_hand, defaultgripper, clampgripper)"
+      },
+      "expected_verdict": "repairable",
+      "expected_signal": "failure",
+      "ground_truth_node": "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+      "description": "Remove the branch that puts clampgripper into left_hand. pick_up then fails on hold(left_hand, clampgripper)."
+    },
+    {
+      "id": "insert_blocking_precondition",
+      "class": "tree_mutation",
+      "operator": "insert_precondition",
+      "args": {
+        "parent_name_contains": "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+        "name": "precondition: hold(left_hand, parallelgripper)",
+        "summary": "injected false precondition that blocks the screw plan",
+        "index": 0
+      },
+      "expected_verdict": "repairable",
+      "expected_signal": "failure",
+      "ground_truth_node": "precondition: hold(left_hand, parallelgripper)",
+      "description": "Insert a permanently false precondition at the start of the main sequence."
+    },
+    {
+      "id": "wrong_gripper_param",
+      "class": "tree_mutation",
+      "operator": "substitute_param",
+      "args": {
+        "find": "clampgripper",
+        "replace": "parallelgripper",
+        "subtree_name_contains": "selector: pick_up(left_hand, clampgripper, lampbulb)",
+        "first_only": false
+      },
+      "expected_verdict": "repairable",
+      "expected_signal": "failure",
+      "ground_truth_node": "action: pick_up(left_hand, clampgripper, lampbulb)",
+      "description": "Rewrite the pick_up branch to use parallelgripper so hold(left_hand, parallelgripper) never holds."
+    },
+    {
+      "id": "wrong_action_place_for_screw",
+      "class": "tree_mutation",
+      "operator": "replace_action",
+      "args": {
+        "from_action": "screw",
+        "to_action": "place"
+      },
+      "expected_verdict": "repairable",
+      "expected_signal": "timeout",
+      "ground_truth_node": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+      "description": "Run place instead of screw. Actions keep RUNNING after effects; goal is_screwed_to never becomes true → timeout."
+    },
+    {
+      "id": "wrong_initial_hold",
+      "class": "world_mutation",
+      "operator": "wrong_initial_hold",
+      "args": {
+        "hand": "left_hand",
+        "from_tool": "defaultgripper",
+        "to_tool": "parallelgripper"
+      },
+      "expected_verdict": "repairable",
+      "expected_signal": "failure",
+      "ground_truth_node": "precondition: hold(left_hand, defaultgripper)",
+      "description": "Tree is correct; world starts holding parallelgripper instead of defaultgripper."
+    }
+  ]
+}

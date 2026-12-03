@@ -1,0 +1,88 @@
+{
+  "explanation": {
+    "mission_outcome": "SUCCESS",
+    "root_cause": null,
+    "causal_chain": [],
+    "node_summaries": [
+      {
+        "node_name": "feed",
+        "node_type": "Action",
+        "success_count": 60,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 60,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      }
+    ],
+    "timeline": [
+      {
+        "tick_range": [
+          0,
+          59
+        ],
+        "summary": "Ticks 0-59: normal execution.",
+        "significance": "normal"
+      }
+    ],
+    "temporal_context": {
+      "recurring_patterns": [],
+      "phase_transition": [],
+      "failure_classification": "one_time"
+    },
+    "blackboard_narrative": []
+  },
+  "pipeline_context": {
+    "mission_summary": {
+      "mission_outcome": "SUCCESS",
+      "root_cause": null,
+      "causal_chain": [],
+      "node_summaries": [
+        {
+          "node_name": "feed",
+          "node_type": "Action",
+          "success_count": 60,
+          "failure_count": 0,
+          "running_count": 0,
+          "total_ticks_active": 60,
+          "first_failure_tick": null,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        }
+      ],
+      "timeline": [
+        {
+          "tick_range": [
+            0,
+            59
+          ],
+          "summary": "Ticks 0-59: normal execution.",
+          "significance": "normal"
+        }
+      ],
+      "temporal_context": {
+        "recurring_patterns": [],
+        "phase_transition": [],
+        "failure_classification": "one_time"
+      },
+      "blackboard_narrative": []
+    },
+    "tick_summary": {
+      "tick_count": 60,
+      "first_failure_tick": null
+    },
+    "temporal_patterns": [],
+    "changepoints": [],
+    "causal_graph_edges": [],
+    "causality_verdicts": [],
+    "chain_ordering": {
+      "topological_order": [],
+      "propagation_depth": {},
+      "downstream_chain": {}
+    }
+  },
+  "llm_report": null
+}

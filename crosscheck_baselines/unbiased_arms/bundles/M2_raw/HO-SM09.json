@@ -1,0 +1,171 @@
+{
+  "behavior_tree": {
+    "children": [
+      {
+        "name": "target: is_placed_to(lampshade, lampbulb)",
+        "summary": "the target is to make the lampshade be placed into the lampbulb"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "name": "target: hold(left_hand, parallelgripper)",
+                "summary": "the target is to make left_hand hold outwardgripper"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: hold(left_hand, inwardgripper)",
+                    "summary": "a precondition is left_hand is holding inwardgripper"
+                  },
+                  {
+                    "name": "precondition: is_empty(inwardgripper)",
+                    "summary": "a precondition is inwardgripper is empty"
+                  },
+                  {
+                    "name": "action: change_tool(left_hand, inwardgripper, parallelgripper)",
+                    "summary": "the action to change tool in left_hand from inwardgripper to outwardgripper"
+                  }
+                ],
+                "name": "sequence: change_tool(left_hand, inwardgripper, outwardgripper)",
+                "summary": "sequence to change tool in left_hand from inwardgripper to outwardgripper"
+              }
+            ],
+            "name": "selector: change_tool(left_hand, inwardgripper, outwardgripper)",
+            "summary": "selector to change tool in left_hand from inwardgripper to outwardgripper"
+          },
+          {
+            "children": [
+              {
+                "name": "target: hold(outwardgripper, lampshade)",
+                "summary": "the target is to make the outwardgripper hold the lampshade"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: is_empty(outwardgripper)",
+                    "summary": "a precondition is the outwardgripper is empty"
+                  },
+                  {
+                    "name": "precondition: hold(left_hand, outwardgripper)",
+                    "summary": "a precondition is the left_hand is holding outwardgripper"
+                  },
+                  {
+                    "name": "action: pick_up(left_hand, outwardgripper, lampshade)",
+                    "summary": "the action to pick up the lampshade with the outwardgripper in the left_hand"
+                  }
+                ],
+                "name": "sequence: pick_up(left_hand, outwardgripper, lampshade)",
+                "summary": "sequence to pick up the lampshade with the outwardgripper in the left_hand"
+              }
+            ],
+            "name": "selector: pick_up(left_hand, outwardgripper, lampshade)",
+            "summary": "selector to pick up the lampshade with the outwardgripper in the left_hand"
+          },
+          {
+            "name": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+            "summary": "the action to place the lampshade into the lampbulb with the outwardgripper in the left_hand"
+          }
+        ],
+        "name": "sequence: place(left_hand, outwardgripper, lampshade, lampbulb)",
+        "summary": "sequence to place the lampshade into the lampbulb with the outwardgripper in the left_hand"
+      }
+    ],
+    "name": "selector: place(left_hand, outwardgripper, lampshade, lampbulb)",
+    "summary": "selector to place the lampshade into the lampbulb with the outwardgripper in the left_hand"
+  },
+  "execution_result": "failure",
+  "tick_trace_summary": [
+    {
+      "events": [],
+      "tick": 0
+    },
+    {
+      "events": [],
+      "tick": 1
+    },
+    {
+      "events": [],
+      "tick": 2
+    },
+    {
+      "events": [],
+      "tick": 3
+    },
+    {
+      "events": [],
+      "tick": 4
+    }
+  ],
+  "world_state_snapshot": {
+    "objects": [
+      {
+        "name": "clampgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "parallelgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "inwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "outwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "defaultgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "lampbase",
+        "properties": []
+      },
+      {
+        "name": "lampshade",
+        "properties": []
+      },
+      {
+        "name": "lampbulb",
+        "properties": []
+      },
+      {
+        "name": "cube",
+        "properties": []
+      },
+      {
+        "name": "designring",
+        "properties": []
+      },
+      {
+        "name": "left_hand",
+        "properties": []
+      }
+    ],
+    "relations": [
+      {
+        "name": "hold",
+        "source": "left_hand",
+        "target": "inwardgripper"
+      },
+      {
+        "name": "is_screwed_to",
+        "source": "lampbulb",
+        "target": "lampbase"
+      }
+    ]
+  }
+}

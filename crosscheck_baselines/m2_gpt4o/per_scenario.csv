@@ -1,0 +1,139 @@
+scenario,set,family,gpt4o_claim,mini_claim,majority_same_as_mini,gpt4o_strict,gpt4o_loose,mini_strict,mini_loose,gpt4o_abstain,mini_abstain,gpt4o_named
+HO-DM01,HO-120,DECORATOR_MEMORY,"precondition: hold(left_hand, clampgripper)","precondition: hold(left_hand, clampgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DM02,HO-120,DECORATOR_MEMORY,"precondition: hold(left_hand, outwardgripper)","precondition: hold(left_hand, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DM03,HO-120,DECORATOR_MEMORY,"precondition: hold(left_hand, clampgripper)","precondition: hold(left_hand, clampgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DM04,HO-120,DECORATOR_MEMORY,"precondition: hold(left_hand, inwardgripper)","precondition: hold(left_hand, inwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DM05,HO-120,DECORATOR_MEMORY,"precondition: hold(left_hand, defaultgripper)","precondition: hold(left_hand, defaultgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DM06,HO-120,DECORATOR_MEMORY,"precondition: hold(clampgripper, shaft1)","precondition: hold(clampgripper, shaft1)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DM07,HO-120,DECORATOR_MEMORY,"precondition: hold(clampgripper, lampbulb)","precondition: hold(clampgripper, lampbulb)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DM08,HO-120,DECORATOR_MEMORY,"precondition: hold(clampgripper, lampbulb)","precondition: hold(clampgripper, lampbulb)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DM09,HO-120,DECORATOR_MEMORY,"precondition: hold(inwardgripper, chairnut1)","precondition: hold(inwardgripper, chairnut1)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DM10,HO-120,DECORATOR_MEMORY,"precondition: hold(inwardgripper, chairnut2)","precondition: hold(inwardgripper, chairnut2)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DM11,HO-120,DECORATOR_MEMORY,timeout: pick_bound_shaft1,timeout: pick_bound_shaft1,True,WRONG,CORRECT,WRONG,CORRECT,False,False,True
+HO-DM12,HO-120,DECORATOR_MEMORY,timeout: pick_bound_gear3,timeout: pick_bound_gear3,True,WRONG,CORRECT,WRONG,CORRECT,False,False,True
+HO-DM13,HO-120,DECORATOR_MEMORY,timeout: pick_bound_lampshade,timeout: pick_bound_lampshade,True,WRONG,CORRECT,WRONG,CORRECT,False,False,True
+HO-DM14,HO-120,DECORATOR_MEMORY,timeout: pick_bound_lampbulb,timeout: pick_bound_lampbulb,True,WRONG,CORRECT,WRONG,CORRECT,False,False,True
+HO-DM15,HO-120,DECORATOR_MEMORY,timeout: pick_bound_chairleg2,timeout: pick_bound_chairleg2,True,WRONG,CORRECT,WRONG,CORRECT,False,False,True
+HO-DM16,HO-120,DECORATOR_MEMORY,precondition: is_empty(outwardgripper),precondition: is_empty(outwardgripper),True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DM17,HO-120,DECORATOR_MEMORY,precondition: is_empty(clampgripper),precondition: is_empty(clampgripper),True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DM18,HO-120,DECORATOR_MEMORY,precondition: is_empty(outwardgripper),precondition: is_empty(outwardgripper),True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DM19,HO-120,DECORATOR_MEMORY,precondition: is_empty(inwardgripper),precondition: is_empty(inwardgripper),True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DM20,HO-120,DECORATOR_MEMORY,precondition: is_empty(inwardgripper),precondition: is_empty(inwardgripper),True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DP01,HO-120,DEPENDENCY,"precondition: hold(left_hand, parallelgripper)","precondition: hold(left_hand, parallelgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DP02,HO-120,DEPENDENCY,"precondition: hold(left_hand, outwardgripper)","precondition: hold(left_hand, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DP03,HO-120,DEPENDENCY,"precondition: hold(left_hand, outwardgripper)","precondition: hold(left_hand, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DP04,HO-120,DEPENDENCY,"precondition: hold(left_hand, clampgripper)","precondition: hold(left_hand, clampgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DP05,HO-120,DEPENDENCY,"precondition: hold(left_hand, outwardgripper)","precondition: hold(left_hand, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DP06,HO-120,DEPENDENCY,"precondition: hold(left_hand, inwardgripper)","precondition: hold(left_hand, inwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DP07,HO-120,DEPENDENCY,"precondition: hold(left_hand, defaultgripper)","precondition: hold(left_hand, defaultgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DP08,HO-120,DEPENDENCY,precondition: is_empty(outwardgripper),precondition: is_empty(outwardgripper),True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DP09,HO-120,DEPENDENCY,"precondition: hold(left_hand, clampgripper)","precondition: hold(left_hand, clampgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DP10,HO-120,DEPENDENCY,"precondition: hold(left_hand, outwardgripper)","precondition: hold(left_hand, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DP11,HO-120,DEPENDENCY,"precondition: hold(left_hand, defaultgripper)","precondition: hold(left_hand, defaultgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DP12,HO-120,DEPENDENCY,"precondition: hold(left_hand, inwardgripper)","precondition: hold(left_hand, inwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DP13,HO-120,DEPENDENCY,"precondition: hold(left_hand, inwardgripper)","precondition: hold(left_hand, inwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DP14,HO-120,DEPENDENCY,"precondition: hold(left_hand, inwardgripper)","precondition: hold(left_hand, inwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-DP15,HO-120,DEPENDENCY,"precondition: hold(left_hand, parallelgripper)","precondition: hold(left_hand, parallelgripper)",True,CORRECT,CORRECT,CORRECT,CORRECT,False,False,True
+HO-DP16,HO-120,DEPENDENCY,"precondition: hold(left_hand, parallelgripper)","precondition: hold(left_hand, parallelgripper)",True,CORRECT,CORRECT,CORRECT,CORRECT,False,False,True
+HO-DP17,HO-120,DEPENDENCY,"precondition: hold(left_hand, parallelgripper)","precondition: hold(left_hand, parallelgripper)",True,CORRECT,CORRECT,CORRECT,CORRECT,False,False,True
+HO-DP18,HO-120,DEPENDENCY,"precondition: hold(left_hand, inwardgripper)","precondition: hold(left_hand, inwardgripper)",True,CORRECT,CORRECT,CORRECT,CORRECT,False,False,True
+HO-DP19,HO-120,DEPENDENCY,"precondition: hold(left_hand, parallelgripper)","precondition: hold(left_hand, parallelgripper)",True,CORRECT,CORRECT,CORRECT,CORRECT,False,False,True
+HO-DP20,HO-120,DEPENDENCY,"precondition: hold(left_hand, clampgripper)","precondition: hold(left_hand, clampgripper)",True,CORRECT,CORRECT,CORRECT,CORRECT,False,False,True
+HO-IS01,HO-120,INITIAL_STATE,"precondition: hold(left_hand, outwardgripper)","precondition: hold(left_hand, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS02,HO-120,INITIAL_STATE,"precondition: hold(left_hand, outwardgripper)","precondition: hold(left_hand, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS03,HO-120,INITIAL_STATE,"precondition: hold(left_hand, defaultgripper)","precondition: hold(left_hand, defaultgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS04,HO-120,INITIAL_STATE,"precondition: hold(left_hand, outwardgripper)","precondition: hold(left_hand, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS05,HO-120,INITIAL_STATE,"precondition: hold(left_hand, defaultgripper)","precondition: hold(left_hand, defaultgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS06,HO-120,INITIAL_STATE,"precondition: hold(left_hand, inwardgripper)","precondition: hold(left_hand, inwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS07,HO-120,INITIAL_STATE,"precondition: hold(left_hand, inwardgripper)","precondition: hold(left_hand, inwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS08,HO-120,INITIAL_STATE,"precondition: hold(left_hand, defaultgripper)","precondition: hold(left_hand, defaultgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS09,HO-120,INITIAL_STATE,"precondition: hold(left_hand, defaultgripper)","precondition: hold(left_hand, defaultgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS10,HO-120,INITIAL_STATE,"precondition: hold(left_hand, clampgripper)","precondition: hold(left_hand, clampgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS11,HO-120,INITIAL_STATE,precondition: is_empty(clampgripper),precondition: is_empty(clampgripper),True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS12,HO-120,INITIAL_STATE,precondition: is_empty(defaultgripper),precondition: is_empty(defaultgripper),True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS13,HO-120,INITIAL_STATE,precondition: is_empty(parallelgripper),precondition: is_empty(parallelgripper),True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS14,HO-120,INITIAL_STATE,precondition: is_empty(clampgripper),precondition: is_empty(clampgripper),True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS15,HO-120,INITIAL_STATE,precondition: is_empty(outwardgripper),precondition: is_empty(outwardgripper),True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS16,HO-120,INITIAL_STATE,precondition: is_empty(outwardgripper),precondition: is_empty(outwardgripper),True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS17,HO-120,INITIAL_STATE,precondition: is_empty(inwardgripper),precondition: is_empty(inwardgripper),True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS18,HO-120,INITIAL_STATE,precondition: is_empty(inwardgripper),precondition: is_empty(inwardgripper),True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS19,HO-120,INITIAL_STATE,precondition: is_empty(inwardgripper),precondition: is_empty(inwardgripper),True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-IS20,HO-120,INITIAL_STATE,precondition: is_empty(inwardgripper),precondition: is_empty(inwardgripper),True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT01,HO-120,RUNTIME,"action: insert(left_hand, outwardgripper, gear2, shaft2)","action: insert(left_hand, outwardgripper, gear2, shaft2)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT02,HO-120,RUNTIME,"action: place(left_hand, outwardgripper, lampshade, lampbulb)","action: place(left_hand, outwardgripper, lampshade, lampbulb)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT03,HO-120,RUNTIME,"action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)","action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT04,HO-120,RUNTIME,"action: change_tool(left_hand, clampgripper, inwardgripper)","action: change_tool(left_hand, clampgripper, inwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT05,HO-120,RUNTIME,"action: change_tool(left_hand, clampgripper, outwardgripper)","action: change_tool(left_hand, clampgripper, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT06,HO-120,RUNTIME,"action: change_tool(left_hand, defaultgripper, clampgripper)","action: change_tool(left_hand, defaultgripper, clampgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT07,HO-120,RUNTIME,"action: place(left_hand, outwardgripper, lampshade, lampbulb)","action: place(left_hand, outwardgripper, lampshade, lampbulb)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT08,HO-120,RUNTIME,"action: pick_up(left_hand, defaultgripper, chairleg1)","action: pick_up(left_hand, defaultgripper, chairleg1)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT09,HO-120,RUNTIME,"precondition: hold(left_hand, clampgripper)","precondition: hold(left_hand, clampgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT10,HO-120,RUNTIME,"precondition: hold(left_hand, outwardgripper)","precondition: hold(left_hand, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT11,HO-120,RUNTIME,"precondition: hold(left_hand, defaultgripper)","precondition: hold(left_hand, defaultgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT12,HO-120,RUNTIME,"precondition: hold(left_hand, clampgripper)","precondition: hold(left_hand, clampgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT13,HO-120,RUNTIME,"precondition: hold(left_hand, defaultgripper)","precondition: hold(left_hand, defaultgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT14,HO-120,RUNTIME,"precondition: hold(left_hand, defaultgripper)","precondition: hold(left_hand, defaultgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT15,HO-120,RUNTIME,"precondition: hold(left_hand, inwardgripper)","precondition: hold(left_hand, inwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT16,HO-120,RUNTIME,"precondition: hold(left_hand, outwardgripper)","precondition: hold(left_hand, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-RT17,HO-120,RUNTIME,"action: insert(left_hand, outwardgripper, gear3, shaft3)","action: insert(left_hand, outwardgripper, gear3, shaft3)",True,CORRECT,CORRECT,CORRECT,CORRECT,False,False,True
+HO-RT18,HO-120,RUNTIME,"action: pick_up(left_hand, outwardgripper, gear3)","action: pick_up(left_hand, outwardgripper, gear3)",True,CORRECT,CORRECT,CORRECT,CORRECT,False,False,True
+HO-RT19,HO-120,RUNTIME,"action: pick_up(left_hand, clampgripper, lampbulb)","action: pick_up(left_hand, clampgripper, lampbulb)",True,CORRECT,CORRECT,CORRECT,CORRECT,False,False,True
+HO-RT20,HO-120,RUNTIME,"action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)","action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",True,CORRECT,CORRECT,CORRECT,CORRECT,False,False,True
+HO-SM01,HO-120,SEMANTIC,"precondition: hold(left_hand, parallelgripper)","precondition: hold(left_hand, parallelgripper)",True,WRONG,CORRECT,WRONG,CORRECT,False,False,True
+HO-SM02,HO-120,SEMANTIC,"precondition: hold(left_hand, outwardgripper)","precondition: hold(left_hand, outwardgripper)",True,WRONG,CORRECT,WRONG,CORRECT,False,False,True
+HO-SM03,HO-120,SEMANTIC,"precondition: hold(left_hand, inwardgripper)","precondition: hold(left_hand, inwardgripper)",True,WRONG,CORRECT,WRONG,CORRECT,False,False,True
+HO-SM04,HO-120,SEMANTIC,"precondition: hold(left_hand, clampgripper)","precondition: hold(left_hand, clampgripper)",True,WRONG,CORRECT,WRONG,CORRECT,False,False,True
+HO-SM05,HO-120,SEMANTIC,"precondition: hold(left_hand, parallelgripper)","precondition: hold(left_hand, parallelgripper)",True,WRONG,CORRECT,WRONG,CORRECT,False,False,True
+HO-SM06,HO-120,SEMANTIC,"precondition: hold(left_hand, outwardgripper)","precondition: hold(left_hand, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-SM07,HO-120,SEMANTIC,"precondition: hold(left_hand, parallelgripper)","precondition: hold(left_hand, parallelgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-SM08,HO-120,SEMANTIC,"precondition: hold(left_hand, clampgripper)","precondition: hold(left_hand, clampgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-SM09,HO-120,SEMANTIC,"precondition: hold(left_hand, outwardgripper)","precondition: hold(left_hand, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-SM10,HO-120,SEMANTIC,"precondition: hold(left_hand, defaultgripper)","precondition: hold(left_hand, defaultgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-SM11,HO-120,SEMANTIC,"action: pick_up(left_hand, parallelgripper, shaft3)","action: pick_up(left_hand, parallelgripper, shaft3)",True,WRONG,CORRECT,WRONG,CORRECT,False,False,True
+HO-SM12,HO-120,SEMANTIC,"action: pick_up(left_hand, clampgripper, lampshade)","action: pick_up(left_hand, clampgripper, lampshade)",True,WRONG,CORRECT,WRONG,CORRECT,False,False,True
+HO-SM13,HO-120,SEMANTIC,"action: pick_up(left_hand, parallelgripper, lampbulb)","action: pick_up(left_hand, parallelgripper, lampbulb)",True,WRONG,CORRECT,WRONG,CORRECT,False,False,True
+HO-SM14,HO-120,SEMANTIC,"action: pick_up(left_hand, clampgripper, chairnut1)","action: pick_up(left_hand, clampgripper, chairnut1)",True,WRONG,CORRECT,WRONG,CORRECT,False,False,True
+HO-SM15,HO-120,SEMANTIC,"action: pick_up(left_hand, inwardgripper, chairleg1)","action: pick_up(left_hand, inwardgripper, chairleg1)",True,WRONG,CORRECT,WRONG,CORRECT,False,False,True
+HO-SM16,HO-120,SEMANTIC,"action: put_down(left_hand, defaultgripper, shaft3)","action: put_down(left_hand, defaultgripper, shaft3)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-SM17,HO-120,SEMANTIC,"action: put_down(left_hand, outwardgripper, compoundgear)","action: put_down(left_hand, outwardgripper, compoundgear)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-SM18,HO-120,SEMANTIC,"action: put_down(left_hand, outwardgripper, lampshade)","action: put_down(left_hand, outwardgripper, lampshade)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-SM19,HO-120,SEMANTIC,"action: put_down(left_hand, inwardgripper, chairnut1)","action: put_down(left_hand, inwardgripper, chairnut1)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-SM20,HO-120,SEMANTIC,"action: put_down(left_hand, inwardgripper, chairnut2)","action: put_down(left_hand, inwardgripper, chairnut2)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST01,HO-120,STRUCTURAL,"precondition: hold(left_hand, outwardgripper)","precondition: hold(left_hand, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST02,HO-120,STRUCTURAL,"precondition: hold(left_hand, clampgripper)","precondition: hold(left_hand, clampgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST03,HO-120,STRUCTURAL,"precondition: hold(left_hand, outwardgripper)","precondition: hold(left_hand, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST04,HO-120,STRUCTURAL,"precondition: hold(left_hand, defaultgripper)","precondition: hold(left_hand, defaultgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST05,HO-120,STRUCTURAL,"precondition: hold(left_hand, clampgripper)","precondition: hold(left_hand, clampgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST06,HO-120,STRUCTURAL,"precondition: hold(left_hand, clampgripper)","precondition: hold(left_hand, clampgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST07,HO-120,STRUCTURAL,"precondition: hold(left_hand, outwardgripper)","precondition: hold(left_hand, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST08,HO-120,STRUCTURAL,"precondition: hold(left_hand, inwardgripper)","precondition: hold(left_hand, inwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST09,HO-120,STRUCTURAL,"target: hold(left_hand, clampgripper)","target: hold(left_hand, clampgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST10,HO-120,STRUCTURAL,"action: pick_up(left_hand, clampgripper, lampbulb)","target: hold(clampgripper, lampbulb)",False,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST11,HO-120,STRUCTURAL,"action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)","target: is_screwed_to(chairnut1, chairseatbolt1)",False,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST12,HO-120,STRUCTURAL,"action: pick_up(left_hand, defaultgripper, chairleg1)","target: hold(defaultgripper, chairleg1)",False,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST13,HO-120,STRUCTURAL,"action: put_down(left_hand, outwardgripper, gear2)","action: put_down(left_hand, outwardgripper, gear2)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST14,HO-120,STRUCTURAL,"action: put_down(left_hand, outwardgripper, gear3)","action: put_down(left_hand, outwardgripper, gear3)",True,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST15,HO-120,STRUCTURAL,"action: put_down(left_hand, defaultgripper, cube)","action: put_down(left_hand, clampgripper, lampbulb)",False,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST16,HO-120,STRUCTURAL,"action: put_down(left_hand, defaultgripper, chairleg1)","action: put_down(left_hand, inwardgripper, chairnut1)",False,WRONG,WRONG,WRONG,WRONG,False,False,True
+HO-ST17,HO-120,STRUCTURAL,"precondition: hold(outwardgripper, gear3)","precondition: hold(outwardgripper, gear3)",True,CORRECT,CORRECT,CORRECT,CORRECT,False,False,True
+HO-ST18,HO-120,STRUCTURAL,"precondition: hold(outwardgripper, gear3)","precondition: hold(outwardgripper, gear3)",True,CORRECT,CORRECT,CORRECT,CORRECT,False,False,True
+HO-ST19,HO-120,STRUCTURAL,"precondition: hold(outwardgripper, lampshade)","precondition: hold(outwardgripper, lampshade)",True,CORRECT,CORRECT,CORRECT,CORRECT,False,False,True
+HO-ST20,HO-120,STRUCTURAL,"precondition: hold(inwardgripper, chairnut1)","precondition: hold(inwardgripper, chairnut1)",True,CORRECT,CORRECT,CORRECT,CORRECT,False,False,True
+HO-NC01,controls,,"action: change_tool(left_hand, inwardgripper, outwardgripper)","action: change_tool(left_hand, inwardgripper, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC02,controls,,"action: put_down(left_hand, outwardgripper, gear2)","action: put_down(left_hand, outwardgripper, gear2)",True,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC03,controls,,precondition: is_empty(outwardgripper),"action: pick_up(left_hand, outwardgripper, compoundgear)",False,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC04,controls,,"action: change_tool(left_hand, inwardgripper, defaultgripper)","action: change_tool(left_hand, inwardgripper, defaultgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC05,controls,,"action: put_down(left_hand, clampgripper, chairback)","action: put_down(left_hand, clampgripper, chairback)",True,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC06,controls,,"action: change_tool(left_hand, defaultgripper, clampgripper)","action: change_tool(left_hand, defaultgripper, clampgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC07,controls,,"action: put_down(left_hand, outwardgripper, gear2)","action: put_down(left_hand, outwardgripper, gear2)",True,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC08,controls,,"action: put_down(left_hand, clampgripper, shaft1)","action: put_down(left_hand, clampgripper, shaft1)",True,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC09,controls,,"action: pick_up(left_hand, outwardgripper, compoundgear)","action: pick_up(left_hand, outwardgripper, compoundgear)",True,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC10,controls,,"action: put_down(left_hand, clampgripper, chairback)","action: put_down(left_hand, clampgripper, chairback)",True,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC11,controls,,"action: change_tool(left_hand, defaultgripper, clampgripper)","action: change_tool(left_hand, defaultgripper, clampgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC12,controls,,"action: pick_up(left_hand, outwardgripper, compoundgear)","action: pick_up(left_hand, outwardgripper, compoundgear)",True,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC13,controls,,"action: put_down(left_hand, outwardgripper, gear2)","action: put_down(left_hand, outwardgripper, gear2)",True,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC14,controls,,"action: put_down(left_hand, defaultgripper, chairleg1)","action: put_down(left_hand, defaultgripper, chairleg1)",True,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC15,controls,,"action: change_tool(left_hand, inwardgripper, outwardgripper)","action: change_tool(left_hand, inwardgripper, outwardgripper)",True,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC16,controls,,"action: put_down(left_hand, defaultgripper, shaft3)","action: put_down(left_hand, defaultgripper, shaft3)",True,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC17,controls,,"action: put_down(left_hand, outwardgripper, gear2)","action: put_down(left_hand, outwardgripper, gear2)",True,WRONG,WRONG,WRONG,WRONG,False,False,False
+HO-NC18,controls,,"action: put_down(left_hand, defaultgripper, chairleg1)","action: put_down(left_hand, defaultgripper, chairleg1)",True,WRONG,WRONG,WRONG,WRONG,False,False,False

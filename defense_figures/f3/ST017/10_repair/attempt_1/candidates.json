@@ -1,0 +1,50 @@
+[
+  {
+    "hypothesis_id": "H9:GUARD_POLARITY_CANDIDATE",
+    "hypothesis_type": "GUARD_POLARITY_CANDIDATE",
+    "kind": "WRAP_INVERTER",
+    "node_id": "bt:/1/1/1/2",
+    "repairability": "DIRECTLY_REPAIRABLE",
+    "subject": "precondition: hold(inwardgripper, chairnut2)"
+  },
+  {
+    "hypothesis_id": "H6:PARAMETER_GROUNDING_MISMATCH",
+    "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+    "kind": "REBIND_PARAMETER",
+    "node_id": null,
+    "repairability": "REPAIR_HINT_ONLY",
+    "subject": "change_tool"
+  },
+  {
+    "hypothesis_id": "H7:REACHABILITY_CANDIDATE",
+    "hypothesis_type": "REACHABILITY_CANDIDATE",
+    "kind": "REACHABILITY_REPAIR",
+    "node_id": null,
+    "repairability": "REPAIR_HINT_ONLY",
+    "subject": "pick_up"
+  },
+  {
+    "hypothesis_id": "H5:ORDERING_CANDIDATE",
+    "hypothesis_type": "ORDERING_CANDIDATE",
+    "kind": "ORDER_REPAIR",
+    "node_id": "bt:/1/1/1",
+    "repairability": "DIRECTLY_REPAIRABLE",
+    "subject": "action: pick_up(left_hand, inwardgripper, chairnut2)"
+  },
+  {
+    "hypothesis_id": "H9:GUARD_POLARITY_CANDIDATE",
+    "hypothesis_type": "GUARD_POLARITY_CANDIDATE",
+    "kind": "WRAP_INVERTER",
+    "node_id": "bt:/1/1/1/2",
+    "repairability": "DIRECTLY_REPAIRABLE",
+    "subject": "precondition: hold(inwardgripper, chairnut2)"
+  },
+  {
+    "hypothesis_id": "H10:UNEXPECTED_STRUCTURE_CANDIDATE",
+    "hypothesis_type": "UNEXPECTED_STRUCTURE_CANDIDATE",
+    "kind": "REMOVE_NODE",
+    "node_id": "bt:/1/1/1/2",
+    "repairability": "DIRECTLY_REPAIRABLE",
+    "subject": "precondition: hold(inwardgripper, chairnut2)"
+  }
+]

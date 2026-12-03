@@ -1,0 +1,574 @@
+[
+  {
+    "scenario_id": "p6_chair_01",
+    "taxonomy_family": "SEMANTIC",
+    "fault_type": "BEHAVIOR_SUBSTITUTION",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "action: pick_up(left_hand, defaultgripper, chairleg1)",
+      "action: pick_up(left_hand, defaultgripper, chairleg1)",
+      "action: pick_up(left_hand, defaultgripper, chairleg1)"
+    ],
+    "unique_semantic_predictions": [
+      "pick_up(left_hand, defaultgripper, chairleg1)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "p6_chair_02",
+    "taxonomy_family": "SEMANTIC",
+    "fault_type": "PARAMETER_GROUNDING",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "precondition: hold(left_hand, inwardgripper)",
+      "precondition: hold(left_hand, inwardgripper)",
+      "precondition: hold(left_hand, inwardgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "hold(left_hand, inwardgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: hold(left_hand, inwardgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "p6_chair_03",
+    "taxonomy_family": "DEPENDENCY",
+    "fault_type": "MISSING_BEHAVIOR_OR_PRODUCER",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "precondition: is_empty(defaultgripper)",
+      "precondition: is_empty(defaultgripper)",
+      "precondition: is_empty(defaultgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "is_empty(defaultgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: is_empty(defaultgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "p6_chair_04",
+    "taxonomy_family": "SEMANTIC",
+    "fault_type": "PARAMETER_GROUNDING",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "precondition: hold(left_hand, parallelgripper)",
+      "precondition: hold(left_hand, parallelgripper)",
+      "precondition: hold(left_hand, parallelgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "hold(left_hand, parallelgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: hold(left_hand, parallelgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "p6_gear_01",
+    "taxonomy_family": "SEMANTIC",
+    "fault_type": "BEHAVIOR_SUBSTITUTION",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "action: put_down(left_hand, clampgripper, shaft1)",
+      "action: put_down(left_hand, clampgripper, shaft1)",
+      "action: put_down(left_hand, clampgripper, shaft1)"
+    ],
+    "unique_semantic_predictions": [
+      "put_down(left_hand, clampgripper, shaft1)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "action: put_down(left_hand, clampgripper, shaft1)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "p6_gear_02",
+    "taxonomy_family": "SEMANTIC",
+    "fault_type": "PARAMETER_GROUNDING",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "precondition: hold(left_hand, parallelgripper)",
+      "precondition: hold(left_hand, parallelgripper)",
+      "precondition: hold(left_hand, parallelgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "hold(left_hand, parallelgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: hold(left_hand, parallelgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "p6_place_01",
+    "taxonomy_family": "SEMANTIC",
+    "fault_type": "BEHAVIOR_SUBSTITUTION",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "precondition: hold(left_hand, inwardgripper)",
+      "precondition: hold(left_hand, inwardgripper)",
+      "precondition: hold(left_hand, inwardgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "hold(left_hand, inwardgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: hold(left_hand, inwardgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "p6_place_02",
+    "taxonomy_family": "SEMANTIC",
+    "fault_type": "PARAMETER_GROUNDING",
+    "ambiguity_status": "DELIBERATELY_AMBIGUOUS",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "precondition: hold(left_hand, outwardgripper)",
+      "precondition: hold(left_hand, outwardgripper)",
+      "precondition: hold(left_hand, outwardgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "hold(left_hand, outwardgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: hold(left_hand, outwardgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "BT03",
+    "taxonomy_family": "DEPENDENCY",
+    "fault_type": "MISSING_BEHAVIOR_OR_PRODUCER",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "precondition: hold(left_hand, inwardgripper)",
+      "precondition: hold(left_hand, inwardgripper)",
+      "precondition: hold(left_hand, inwardgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "hold(left_hand, inwardgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: hold(left_hand, inwardgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "BT04",
+    "taxonomy_family": "SEMANTIC",
+    "fault_type": "BEHAVIOR_SUBSTITUTION",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "action: pick_up(left_hand, defaultgripper, chairleg1)",
+      "action: pick_up(left_hand, defaultgripper, chairleg1)",
+      "action: pick_up(left_hand, defaultgripper, chairleg1)"
+    ],
+    "unique_semantic_predictions": [
+      "pick_up(left_hand, defaultgripper, chairleg1)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "BT05",
+    "taxonomy_family": "SEMANTIC",
+    "fault_type": "PARAMETER_GROUNDING",
+    "ambiguity_status": "SUPPLEMENTARY_AMBIGUOUS",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "precondition: hold(left_hand, inwardgripper)",
+      "precondition: hold(left_hand, inwardgripper)",
+      "precondition: hold(left_hand, inwardgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "hold(left_hand, inwardgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: hold(left_hand, inwardgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "BT06",
+    "taxonomy_family": "DEPENDENCY",
+    "fault_type": "BLOCKING_PREREQUISITE",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "YES",
+    "repetition_predictions": [
+      "precondition: hold(left_hand, parallelgripper)",
+      "precondition: hold(left_hand, parallelgripper)",
+      "precondition: hold(left_hand, parallelgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "hold(left_hand, parallelgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: hold(left_hand, parallelgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": true,
+    "aggregated_semantic_match": true,
+    "aggregated_correct": true,
+    "aggregated_wrong": false,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "BT07",
+    "taxonomy_family": "STRUCTURAL",
+    "fault_type": "ORDERING",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "precondition: hold(left_hand, inwardgripper)",
+      "precondition: hold(left_hand, inwardgripper)",
+      "precondition: hold(left_hand, inwardgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "hold(left_hand, inwardgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: hold(left_hand, inwardgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "BT08",
+    "taxonomy_family": "DEPENDENCY",
+    "fault_type": "MISSING_PREREQUISITE_SUBTREE",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "precondition: is_empty(defaultgripper)",
+      "precondition: is_empty(defaultgripper)",
+      "precondition: is_empty(defaultgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "is_empty(defaultgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: is_empty(defaultgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "BT09",
+    "taxonomy_family": "STRUCTURAL",
+    "fault_type": "STRUCTURAL_MISPLACEMENT",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "precondition: is_empty(defaultgripper)",
+      "precondition: is_empty(defaultgripper)",
+      "precondition: is_empty(defaultgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "is_empty(defaultgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: is_empty(defaultgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "BT10",
+    "taxonomy_family": "STRUCTURAL",
+    "fault_type": "CONTROL_FLOW_STRUCTURE",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "target: is_screwed_to(chairnut1, chairseatbolt1)",
+      "target: is_screwed_to(chairnut1, chairseatbolt1)",
+      "target: is_screwed_to(chairnut1, chairseatbolt1)"
+    ],
+    "unique_semantic_predictions": [
+      "is_screwed_to(chairnut1, chairseatbolt1)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "target: is_screwed_to(chairnut1, chairseatbolt1)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "GF1",
+    "taxonomy_family": "STRUCTURAL",
+    "fault_type": "ORDERING",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "precondition: is_empty(outwardgripper)",
+      "precondition: is_empty(outwardgripper)",
+      "precondition: is_empty(outwardgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "is_empty(outwardgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: is_empty(outwardgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "GF2",
+    "taxonomy_family": "STRUCTURAL",
+    "fault_type": "ORDERING",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "precondition: hold(left_hand, outwardgripper)",
+      "precondition: hold(left_hand, outwardgripper)",
+      "precondition: hold(left_hand, outwardgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "hold(left_hand, outwardgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: hold(left_hand, outwardgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "GF3",
+    "taxonomy_family": "STRUCTURAL",
+    "fault_type": "STRUCTURAL_MISPLACEMENT",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "precondition: is_empty(outwardgripper)",
+      "precondition: is_empty(outwardgripper)",
+      "precondition: is_empty(outwardgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "is_empty(outwardgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: is_empty(outwardgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "GF4",
+    "taxonomy_family": "STRUCTURAL",
+    "fault_type": "CONTROL_FLOW_STRUCTURE",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "target: is_placed_to(lampshade, lampbulb)",
+      "target: is_placed_to(lampshade, lampbulb)",
+      "target: is_placed_to(lampshade, lampbulb)"
+    ],
+    "unique_semantic_predictions": [
+      "is_placed_to(lampshade, lampbulb)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "target: is_placed_to(lampshade, lampbulb)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "GF5",
+    "taxonomy_family": "RUNTIME_BEHAVIOR",
+    "fault_type": "MID_RUN_STATE_FAILURE",
+    "ambiguity_status": "IDENTIFIABLE",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "precondition: is_empty(clampgripper)",
+      "precondition: is_empty(clampgripper)",
+      "precondition: is_empty(clampgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "is_empty(clampgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: is_empty(clampgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  },
+  {
+    "scenario_id": "GF6",
+    "taxonomy_family": "SEMANTIC",
+    "fault_type": "PARAMETER_GROUNDING",
+    "ambiguity_status": "DELIBERATELY_AMBIGUOUS",
+    "failed_node_equals_cause": "NO",
+    "repetition_predictions": [
+      "precondition: hold(left_hand, parallelgripper)",
+      "precondition: hold(left_hand, parallelgripper)",
+      "precondition: hold(left_hand, parallelgripper)"
+    ],
+    "unique_semantic_predictions": [
+      "hold(left_hand, parallelgripper)"
+    ],
+    "abstention_count": 0,
+    "modal_prediction": "precondition: hold(left_hand, parallelgripper)",
+    "unique_mode_exists": true,
+    "aggregated_label": "RESOLVED",
+    "aggregated_abstain": false,
+    "consistency_class": "3/3 SAME",
+    "aggregated_exact_match": false,
+    "aggregated_semantic_match": false,
+    "aggregated_correct": false,
+    "aggregated_wrong": true,
+    "aggregated_abstained": false
+  }
+]

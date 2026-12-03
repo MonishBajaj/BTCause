@@ -1,0 +1,26 @@
+[
+  {
+    "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+    "hypothesis_type": "BEHAVIOR_EXECUTION_FAILURE",
+    "kind": "REMOVE_EXECUTION_FAULT",
+    "node_id": "bt:/1/0/1/2",
+    "repairability": "COUNTERFACTUAL_ONLY",
+    "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)"
+  },
+  {
+    "hypothesis_id": "H1:BEHAVIOR_EFFECT_FAILURE",
+    "hypothesis_type": "BEHAVIOR_EFFECT_FAILURE",
+    "kind": "REMOVE_EFFECT_FAULT",
+    "node_id": "bt:/1/0/1/2",
+    "repairability": "COUNTERFACTUAL_ONLY",
+    "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)"
+  },
+  {
+    "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+    "hypothesis_type": "BEHAVIOR_EXECUTION_FAILURE",
+    "kind": "REMOVE_EXECUTION_FAULT",
+    "node_id": "bt:/1/0/1/2",
+    "repairability": "COUNTERFACTUAL_ONLY",
+    "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)"
+  }
+]

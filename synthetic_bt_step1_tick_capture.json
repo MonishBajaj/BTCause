@@ -1,0 +1,1349 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-03T16:36:19.958649+00:00",
+    "scenario": "synthetic_sequence_with_blocked_sibling",
+    "ticks": 30,
+    "llm_enabled": false
+  },
+  "tick_records_count": 30,
+  "tick_records": [
+    {
+      "tick": 0,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "RUNNING",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 1,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "RUNNING",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 2,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "RUNNING",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 3,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "RUNNING",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 4,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "RUNNING",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 5,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "RUNNING",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [
+        {
+          "tick": 5,
+          "key": "agent_at_goal",
+          "new_value": true,
+          "old_value": null,
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 6,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "RUNNING",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 7,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "RUNNING",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 8,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "RUNNING",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 9,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "RUNNING",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 10,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 11,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 12,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 13,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 14,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 15,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 16,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 17,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 18,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 19,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 20,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 21,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 22,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 23,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 24,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 25,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 26,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 27,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 28,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 29,
+      "node_events": [
+        {
+          "node_name": "root_sequence",
+          "node_type": "Sequence",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "status": "FAILURE"
+        },
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "status": "RUNNING"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "root_sequence",
+          "composite_type": "SequenceNode",
+          "children": [
+            "Navigate",
+            "PlanPath",
+            "FollowPath"
+          ],
+          "final_status": "FAILURE",
+          "failed_child": "PlanPath"
+        }
+      ],
+      "blackboard_state": {
+        "agent_at_goal": true
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    }
+  ],
+  "structure_map": {
+    "Navigate": {
+      "node_name": "Navigate",
+      "tick": -1,
+      "node_type": "Action",
+      "depth": 1,
+      "child_index": 0,
+      "sibling_count": 3,
+      "parent_name": "root_sequence",
+      "parent_type": "SequenceNode",
+      "blackboard_reads": [
+        "goal"
+      ],
+      "blackboard_writes": [
+        "agent_at_goal"
+      ]
+    },
+    "PlanPath": {
+      "node_name": "PlanPath",
+      "tick": -1,
+      "node_type": "Action",
+      "depth": 1,
+      "child_index": 1,
+      "sibling_count": 3,
+      "parent_name": "root_sequence",
+      "parent_type": "SequenceNode",
+      "blackboard_reads": [
+        "agent_at_goal"
+      ],
+      "blackboard_writes": [
+        "waypoints"
+      ]
+    },
+    "FollowPath": {
+      "node_name": "FollowPath",
+      "tick": -1,
+      "node_type": "Action",
+      "depth": 1,
+      "child_index": 2,
+      "sibling_count": 3,
+      "parent_name": "root_sequence",
+      "parent_type": "SequenceNode",
+      "blackboard_reads": [
+        "waypoints"
+      ],
+      "blackboard_writes": [
+        "arrived"
+      ]
+    }
+  }
+}

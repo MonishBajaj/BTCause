@@ -1,0 +1,65 @@
+{
+  "scenario_id": "DP009",
+  "intervention": {
+    "kind": "INSERT_SUBTREE",
+    "target_node_id": "bt:/1",
+    "parameters": {
+      "index": 0,
+      "subtree": {
+        "summary": "selector to change tool in left_hand from clampgripper to outwardgripper",
+        "name": "selector: change_tool(left_hand, clampgripper, outwardgripper)",
+        "children": [
+          {
+            "summary": "the target is to make left_hand hold outwardgripper",
+            "name": "target: hold(left_hand, outwardgripper)"
+          },
+          {
+            "summary": "sequence to change tool in left_hand from clampgripper to outwardgripper",
+            "name": "sequence: change_tool(left_hand, clampgripper, outwardgripper)",
+            "children": [
+              {
+                "summary": "selector to change tool in left_hand from defaultgripper to clampgripper",
+                "name": "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+                "children": [
+                  {
+                    "summary": "the target is to make left_hand hold clampgripper",
+                    "name": "target: hold(left_hand, clampgripper)"
+                  },
+                  {
+                    "summary": "sequence to change tool in left_hand from defaultgripper to clampgripper",
+                    "name": "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+                    "children": [
+                      {
+                        "summary": "a precondition is left_hand is holding defaultgripper",
+                        "name": "precondition: hold(left_hand, defaultgripper)"
+                      },
+                      {
+                        "summary": "a precondition is defaultgripper is empty",
+                        "name": "precondition: is_empty(defaultgripper)"
+                      },
+                      {
+                        "summary": "the action to change tool in left_hand from defaultgripper to clampgripper",
+                        "name": "action: change_tool(left_hand, defaultgripper, clampgripper)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "summary": "a precondition is clampgripper is empty",
+                "name": "precondition: is_empty(clampgripper)"
+              },
+              {
+                "summary": "the action to change tool in left_hand from clampgripper to outwardgripper",
+                "name": "action: change_tool(left_hand, clampgripper, outwardgripper)"
+              }
+            ]
+          }
+        ]
+      },
+      "node_name": "selector: change_tool(left_hand, clampgripper, outwardgripper)"
+    }
+  },
+  "restores": "clean_tree.json + world_initial.json",
+  "note": "Applying this intervention to the faulted tree reproduces the clean tree."
+}

@@ -1,0 +1,10 @@
+{
+  "primary_root_cause_v2": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+  "primary_root_cause_v2_display": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+  "validation_class": "UNRESOLVED",
+  "diagnosis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+  "diagnosed_node": "bt:/1/0",
+  "hypothesis_type": "UNEXPECTED_STRUCTURE_CANDIDATE",
+  "strict_bucket": "CORRECT",
+  "recomputed": false
+}

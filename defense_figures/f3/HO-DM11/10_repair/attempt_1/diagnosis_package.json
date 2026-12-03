@@ -1,0 +1,83 @@
+{
+  "diagnosis_id": "k1:unknown",
+  "trace_run_id": "unknown",
+  "final_status": "UNKNOWN",
+  "confirmed_root_cause": null,
+  "possible_root_causes": [
+    {
+      "hypothesis_id": "H2:DECORATOR_PARAMETER",
+      "hypothesis_type": "DECORATOR_PARAMETER",
+      "cause_type": null,
+      "subject": "timeout: pick_bound_shaft1",
+      "implicated_node": null,
+      "implicated_state": null,
+      "observed_value": null,
+      "counterfactual_value": null,
+      "binding": {},
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [],
+      "causal_status": "INCONCLUSIVE",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "SET_DECORATOR_PARAMETER",
+      "validated_intervention_payload": {},
+      "repairability": "DIRECTLY_REPAIRABLE",
+      "evidence_summary": "ac_status=INCONCLUSIVE; hyp=UNTESTED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HYPOTHESIS"
+      ],
+      "cause_id": "hypothesis:H2:DECORATOR_PARAMETER",
+      "display": "DECORATOR_PARAMETER(timeout: pick_bound_shaft1)",
+      "replay_status": null,
+      "execution_validation": null,
+      "selection_eligibility": null,
+      "actual_proposition": null,
+      "counterfactual_repair": null
+    }
+  ],
+  "excluded_root_causes": [],
+  "failed_execution_node": null,
+  "limitations": [
+    "BTRACE final diagnosis abstained (UNKNOWN / NO_REPLAY_CONFIRMED_ROOT / MULTIPLE)."
+  ],
+  "provenance": [
+    "BTRACE_DIAGNOSIS",
+    "K1_ADAPTER"
+  ],
+  "schema_version": "k1.1.0",
+  "primary_root_cause_v2": "UNKNOWN",
+  "validation_class": "UNRESOLVED",
+  "causal_guidance_available": true,
+  "metadata": {
+    "scenario_id": "unknown",
+    "cause_type": "UNKNOWN",
+    "note": "failed_execution_node is RUNTIME_EXECUTION context only; causal authority is confirmed_root_cause / possible_root_causes."
+  },
+  "structural_interventions": [
+    {
+      "hypothesis_id": "H2:DECORATOR_PARAMETER",
+      "intervention_kind": "SET_DECORATOR_PARAMETER",
+      "causal_status": "INCONCLUSIVE",
+      "schema_version": "p8.1.0",
+      "provenance": {
+        "replay_validated": false,
+        "oracle_accessed": false,
+        "validation_source": "escalation_validation",
+        "confidence_class": "UNCONFIRMED"
+      },
+      "subject": "timeout: pick_bound_shaft1",
+      "structural_target": {
+        "node_id": "bt:/1/1/1",
+        "bt_path": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "remedy_pairing": null
+}

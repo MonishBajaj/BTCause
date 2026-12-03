@@ -1,0 +1,10 @@
+[
+  {
+    "tick": 0,
+    "failures": [
+      "precondition: hold(left_hand, outwardgripper)"
+    ],
+    "summary": "Tick 0: failed nodes ['precondition: hold(left_hand, outwardgripper)'].",
+    "significance": "first_failure"
+  }
+]

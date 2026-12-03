@@ -1,0 +1,724 @@
+{
+  "metadata": {
+    "bt_file": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace/btcpp_final/rschurade_Ingnomia_content_ai_gnome_standard.xml",
+    "ticks": 60,
+    "generated_at_utc": "2026-05-11T02:55:55.688801+00:00"
+  },
+  "tree_structure": [
+    {
+      "name": "Fallback",
+      "parent": null,
+      "type": "Selector",
+      "depth": 0,
+      "child_index": 0
+    },
+    {
+      "name": "AlarmTree",
+      "parent": "Fallback",
+      "type": "Action",
+      "depth": 1,
+      "child_index": 0
+    },
+    {
+      "name": "Combat",
+      "parent": "Fallback",
+      "type": "Action",
+      "depth": 1,
+      "child_index": 1
+    },
+    {
+      "name": "Mission",
+      "parent": "Fallback",
+      "type": "Action",
+      "depth": 1,
+      "child_index": 2
+    },
+    {
+      "name": "Needs",
+      "parent": "Fallback",
+      "type": "Action",
+      "depth": 1,
+      "child_index": 3
+    },
+    {
+      "name": "GnomeStandard",
+      "parent": "Fallback",
+      "type": "Action",
+      "depth": 1,
+      "child_index": 4
+    }
+  ],
+  "frames": [
+    {
+      "tick": 0,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 1,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 2,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 3,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 4,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 5,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 6,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 7,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 8,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 9,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 10,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 11,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 12,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 13,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 14,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 15,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 16,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 17,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 18,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 19,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 20,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 21,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 22,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 23,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 24,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 25,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 26,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 27,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 28,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 29,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 30,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 31,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 32,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 33,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 34,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 35,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 36,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 37,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 38,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 39,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 40,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 41,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 42,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 43,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 44,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 45,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 46,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 47,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 48,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 49,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 50,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 51,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 52,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 53,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 54,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 55,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 56,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 57,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 58,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 59,
+      "nodes": {
+        "Fallback": "SUCCESS",
+        "AlarmTree": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    }
+  ],
+  "root_cause": null,
+  "causal_chain": [],
+  "responsibility": {},
+  "merit_composite": 1.0,
+  "chain_ordering": {
+    "topological_order": [],
+    "propagation_depth": {},
+    "downstream_chain": {}
+  },
+  "frame_count": 60,
+  "max_tick": 59
+}

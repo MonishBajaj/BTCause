@@ -1,0 +1,23 @@
+{
+  "merit": {
+    "temporal_accuracy": 1.0,
+    "causal_consistency": 1.0,
+    "composite": 1.0,
+    "details": {
+      "temporal_accuracy": {
+        "root_tick_accuracy": 1.0,
+        "node_count_accuracy": 1.0,
+        "changepoint_alignment": 1.0,
+        "depth_accuracy": 1.0,
+        "type_accuracy": 1.0
+      },
+      "causal_consistency": {
+        "edge_f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "responsibility_accuracy": 1.0,
+        "root_cause_validity": 1.0
+      }
+    }
+  }
+}

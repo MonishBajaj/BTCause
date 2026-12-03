@@ -1,0 +1,24 @@
+{
+  "scenario_id": "DP009",
+  "operator": "delete_subtree",
+  "parameters": {
+    "deleted_name": "selector: change_tool(left_hand, clampgripper, outwardgripper)",
+    "parent_name": "sequence: insert(left_hand, outwardgripper, gear3, shaft3)",
+    "index": 0,
+    "branch_kind": "change_tool",
+    "site_index": 0,
+    "site_node_id": "bt:/1/0"
+  },
+  "target_node_name": "selector: change_tool(left_hand, clampgripper, outwardgripper)",
+  "target_node_id": "bt:/1/0",
+  "target_bt_path": [
+    1,
+    0
+  ],
+  "fidelity_mode": "corrected",
+  "runtime_faults": {},
+  "manifestation_rule": "deletion_site_parent_ticked",
+  "manifest_node_id": "bt:/1",
+  "manifest_node_name": "sequence: insert(left_hand, outwardgripper, gear3, shaft3)",
+  "loop_max": 80
+}

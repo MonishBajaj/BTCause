@@ -1,0 +1,200 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+      "metadata": {
+        "subject": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "subject_required": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)"
+      }
+    },
+    "primary_root_cause_v2": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+    "primary_root_cause_v2_display": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)"
+  },
+  "identity": {
+    "loose_bucket": "WRONG",
+    "loose_reason": "no text match",
+    "mapping": "norm(reported)='screw(left_hand, clampgripper, lampbulb, lampbase)' vs norm(planted)='pick_up(left_hand, clampgripper, lampbulb)'",
+    "named_a_cause": true,
+    "planted": "selector: pick_up(left_hand, clampgripper, lampbulb)",
+    "reported": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "WRONG",
+    "strict_reason": "no identity match"
+  },
+  "method": "M2_raw",
+  "primary_root_cause": {
+    "display": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+    "metadata": {
+      "subject": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+      "subject_required": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)"
+    },
+    "node_id": "bt:/1",
+    "node_name": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)"
+  },
+  "primary_root_cause_v2": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+  "primary_root_cause_v2_display": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+  "scenario_id": "HO-ST06",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no misplacement match",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no misplacement match",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_detail": {
+    "aggregation": {
+      "abstention_count": 0,
+      "aggregated_abstain": false,
+      "aggregated_label": "RESOLVED",
+      "consistency_class": "3/3 SAME",
+      "modal_prediction": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+      "repetition_predictions": [
+        "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)"
+      ],
+      "unique_mode_exists": true,
+      "unique_semantic_predictions": [
+        "screw(left_hand, clampgripper, lampbulb, lampbase)"
+      ]
+    },
+    "n_gaps": null,
+    "trials": [
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.1383264669998425
+        ],
+        "confidence": null,
+        "elapsed_s": 1.1579,
+        "error": null,
+        "evidence_hash": "e579ad7fdcdecbd7fe2e0ec86d3798e5e5c5684d9520947ccb7d6b0755d8ca80",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 1,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-ST06",
+        "system_fingerprints": [
+          "fp_b11ef98e16"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.4412271470000633
+        ],
+        "confidence": null,
+        "elapsed_s": 1.5,
+        "error": null,
+        "evidence_hash": "e579ad7fdcdecbd7fe2e0ec86d3798e5e5c5684d9520947ccb7d6b0755d8ca80",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 2,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-ST06",
+        "system_fingerprints": [
+          "fp_b11ef98e16"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.3103091230000246
+        ],
+        "confidence": null,
+        "elapsed_s": 1.3214,
+        "error": null,
+        "evidence_hash": "e579ad7fdcdecbd7fe2e0ec86d3798e5e5c5684d9520947ccb7d6b0755d8ca80",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 3,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-ST06",
+        "system_fingerprints": [
+          "fp_b11ef98e16"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      }
+    ]
+  },
+  "selection_rule": "PAPER-LLM-DX-v1-raw / gpt-4o-mini / temp 0.0 / 3 reps / modal",
+  "timing": {
+    "diagnose_if_3way_parallel_s": 1.5,
+    "diagnose_s": 3.9793,
+    "execution_s": 0.000893,
+    "n_llm_calls": 3,
+    "per_trial_s": [
+      1.1579,
+      1.5,
+      1.3214
+    ],
+    "total_s": 3.980193
+  }
+}

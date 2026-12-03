@@ -1,0 +1,473 @@
+{
+  "analysis_available": true,
+  "hypotheses": [
+    {
+      "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+      "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+      "subject": "hold(left_hand, defaultgripper)",
+      "related_requirement": "hold(left_hand, defaultgripper)",
+      "related_behavior": null,
+      "proposed_binding": {},
+      "evidence": {
+        "predicate": {
+          "key": "hold(left_hand, defaultgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          }
+        },
+        "observed": false,
+        "consumer": "precondition: hold(left_hand, defaultgripper)",
+        "state_role": "UNKNOWN",
+        "note": "does_not_blame_consumer"
+      },
+      "confidence_class": "MODEL_SUPPORTED",
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false,
+      "source_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):0"
+      ],
+      "source_requirement_graph_nodes": [],
+      "alternatives": [
+        "H3:REACHABILITY_CANDIDATE",
+        "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "H6:MISSING_BEHAVIOR_CANDIDATE",
+        "H7:MISSING_BEHAVIOR_CANDIDATE",
+        "H8:REACHABILITY_CANDIDATE"
+      ],
+      "evidence_class": null,
+      "provenance": [
+        "OBSERVED_STATE"
+      ],
+      "objective": "hold(left_hand, defaultgripper)"
+    },
+    {
+      "hypothesis_id": "H3:REACHABILITY_CANDIDATE",
+      "hypothesis_type": "REACHABILITY_CANDIDATE",
+      "subject": "pick_up",
+      "related_requirement": "hold(left_hand, defaultgripper)",
+      "related_behavior": "pick_up",
+      "proposed_binding": {
+        "tool": "left_hand",
+        "part": "defaultgripper"
+      },
+      "evidence": {
+        "in_current_tree": true,
+        "executed": false,
+        "evidence_class": "PARTIALLY_GROUNDED",
+        "note": "not_deciding_unreachability_mechanism"
+      },
+      "confidence_class": "AMBIGUOUS",
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false,
+      "source_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, defaultgripper):pick_up:hold(left_hand, defaultgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, defaultgripper):change_tool:hold(left_hand, defaultgripper):0"
+      ],
+      "source_requirement_graph_nodes": [
+        "b2"
+      ],
+      "alternatives": [
+        "H1:STATE_REQUIREMENT_FAILURE",
+        "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "H6:MISSING_BEHAVIOR_CANDIDATE",
+        "H7:MISSING_BEHAVIOR_CANDIDATE",
+        "H8:REACHABILITY_CANDIDATE"
+      ],
+      "evidence_class": "PARTIALLY_GROUNDED",
+      "provenance": [
+        "REQUIREMENT_GRAPH",
+        "TRACE"
+      ],
+      "objective": "hold(left_hand, defaultgripper)"
+    },
+    {
+      "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "detach",
+      "related_requirement": "hold(left_hand, defaultgripper)",
+      "related_behavior": "detach",
+      "proposed_binding": {
+        "tool": "left_hand",
+        "part1": "defaultgripper"
+      },
+      "evidence": {
+        "evidence_class": "PARTIALLY_GROUNDED",
+        "branch": {
+          "root_requirement": "r1",
+          "behavior_schema": "detach",
+          "behavior_node": "b21",
+          "binding": {
+            "tool": "left_hand",
+            "part1": "defaultgripper"
+          },
+          "binding_status": "PARTIAL",
+          "membership": "DOMAIN_ONLY",
+          "qualification": "PARTIAL_GROUNDING",
+          "requirements_total": 4,
+          "requirements_observed_satisfied": 2,
+          "requirements_unsatisfied": 2,
+          "requirements_unknown": 0,
+          "additional_behavior_depth": 4,
+          "off_tree_behavior_count": 5,
+          "in_tree_unexecuted_count": 1,
+          "executed_behavior_count": 0,
+          "unbound_parameter_count": 11,
+          "ambiguous_binding_count": 0,
+          "cycle_count": 0,
+          "dead_end_count": 3
+        },
+        "in_domain_catalogue": true,
+        "in_current_tree": false,
+        "executed_in_trace": false,
+        "requirements_observed_satisfied": 2,
+        "requirements_total": 4,
+        "additional_behavior_depth": 4,
+        "additional_behavior_count": 5,
+        "tree_membership": "DOMAIN_ONLY",
+        "note": "candidate_not_actual_cause"
+      },
+      "confidence_class": "AMBIGUOUS",
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false,
+      "source_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, defaultgripper):pick_up:hold(left_hand, defaultgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, defaultgripper):change_tool:hold(left_hand, defaultgripper):0"
+      ],
+      "source_requirement_graph_nodes": [
+        "b21"
+      ],
+      "alternatives": [
+        "H1:STATE_REQUIREMENT_FAILURE",
+        "H3:REACHABILITY_CANDIDATE",
+        "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "H6:MISSING_BEHAVIOR_CANDIDATE",
+        "H7:MISSING_BEHAVIOR_CANDIDATE",
+        "H8:REACHABILITY_CANDIDATE"
+      ],
+      "evidence_class": "PARTIALLY_GROUNDED",
+      "provenance": [
+        "REQUIREMENT_GRAPH",
+        "DECLARED_DOMAIN_MODEL",
+        "SEMANTIC_UNIFICATION"
+      ],
+      "objective": "hold(left_hand, defaultgripper)"
+    },
+    {
+      "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "pull",
+      "related_requirement": "hold(left_hand, defaultgripper)",
+      "related_behavior": "pull",
+      "proposed_binding": {
+        "tool": "left_hand",
+        "part1": "defaultgripper"
+      },
+      "evidence": {
+        "evidence_class": "PARTIALLY_GROUNDED",
+        "branch": {
+          "root_requirement": "r1",
+          "behavior_schema": "pull",
+          "behavior_node": "b24",
+          "binding": {
+            "tool": "left_hand",
+            "part1": "defaultgripper"
+          },
+          "binding_status": "PARTIAL",
+          "membership": "DOMAIN_ONLY",
+          "qualification": "PARTIAL_GROUNDING",
+          "requirements_total": 4,
+          "requirements_observed_satisfied": 2,
+          "requirements_unsatisfied": 2,
+          "requirements_unknown": 0,
+          "additional_behavior_depth": 4,
+          "off_tree_behavior_count": 5,
+          "in_tree_unexecuted_count": 1,
+          "executed_behavior_count": 0,
+          "unbound_parameter_count": 11,
+          "ambiguous_binding_count": 0,
+          "cycle_count": 0,
+          "dead_end_count": 3
+        },
+        "in_domain_catalogue": true,
+        "in_current_tree": false,
+        "executed_in_trace": false,
+        "requirements_observed_satisfied": 2,
+        "requirements_total": 4,
+        "additional_behavior_depth": 4,
+        "additional_behavior_count": 5,
+        "tree_membership": "DOMAIN_ONLY",
+        "note": "candidate_not_actual_cause"
+      },
+      "confidence_class": "AMBIGUOUS",
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false,
+      "source_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, defaultgripper):pick_up:hold(left_hand, defaultgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, defaultgripper):change_tool:hold(left_hand, defaultgripper):0"
+      ],
+      "source_requirement_graph_nodes": [
+        "b24"
+      ],
+      "alternatives": [
+        "H1:STATE_REQUIREMENT_FAILURE",
+        "H3:REACHABILITY_CANDIDATE",
+        "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "H6:MISSING_BEHAVIOR_CANDIDATE",
+        "H7:MISSING_BEHAVIOR_CANDIDATE",
+        "H8:REACHABILITY_CANDIDATE"
+      ],
+      "evidence_class": "PARTIALLY_GROUNDED",
+      "provenance": [
+        "REQUIREMENT_GRAPH",
+        "DECLARED_DOMAIN_MODEL",
+        "SEMANTIC_UNIFICATION"
+      ],
+      "objective": "hold(left_hand, defaultgripper)"
+    },
+    {
+      "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "unscrew",
+      "related_requirement": "hold(left_hand, defaultgripper)",
+      "related_behavior": "unscrew",
+      "proposed_binding": {
+        "tool": "left_hand",
+        "part1": "defaultgripper"
+      },
+      "evidence": {
+        "evidence_class": "PARTIALLY_GROUNDED",
+        "branch": {
+          "root_requirement": "r1",
+          "behavior_schema": "unscrew",
+          "behavior_node": "b27",
+          "binding": {
+            "tool": "left_hand",
+            "part1": "defaultgripper"
+          },
+          "binding_status": "PARTIAL",
+          "membership": "DOMAIN_ONLY",
+          "qualification": "PARTIAL_GROUNDING",
+          "requirements_total": 4,
+          "requirements_observed_satisfied": 2,
+          "requirements_unsatisfied": 2,
+          "requirements_unknown": 0,
+          "additional_behavior_depth": 4,
+          "off_tree_behavior_count": 5,
+          "in_tree_unexecuted_count": 1,
+          "executed_behavior_count": 0,
+          "unbound_parameter_count": 11,
+          "ambiguous_binding_count": 0,
+          "cycle_count": 0,
+          "dead_end_count": 3
+        },
+        "in_domain_catalogue": true,
+        "in_current_tree": false,
+        "executed_in_trace": false,
+        "requirements_observed_satisfied": 2,
+        "requirements_total": 4,
+        "additional_behavior_depth": 4,
+        "additional_behavior_count": 5,
+        "tree_membership": "DOMAIN_ONLY",
+        "note": "candidate_not_actual_cause"
+      },
+      "confidence_class": "AMBIGUOUS",
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false,
+      "source_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, defaultgripper):pick_up:hold(left_hand, defaultgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, defaultgripper):change_tool:hold(left_hand, defaultgripper):0"
+      ],
+      "source_requirement_graph_nodes": [
+        "b27"
+      ],
+      "alternatives": [
+        "H1:STATE_REQUIREMENT_FAILURE",
+        "H3:REACHABILITY_CANDIDATE",
+        "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "H7:MISSING_BEHAVIOR_CANDIDATE",
+        "H8:REACHABILITY_CANDIDATE"
+      ],
+      "evidence_class": "PARTIALLY_GROUNDED",
+      "provenance": [
+        "REQUIREMENT_GRAPH",
+        "DECLARED_DOMAIN_MODEL",
+        "SEMANTIC_UNIFICATION"
+      ],
+      "objective": "hold(left_hand, defaultgripper)"
+    },
+    {
+      "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "load_tool",
+      "related_requirement": "hold(left_hand, defaultgripper)",
+      "related_behavior": "load_tool",
+      "proposed_binding": {
+        "hand": "left_hand",
+        "tool": "defaultgripper"
+      },
+      "evidence": {
+        "evidence_class": "REQUIRES_ADDITIONAL_BEHAVIOR",
+        "branch": {
+          "root_requirement": "r1",
+          "behavior_schema": "load_tool",
+          "behavior_node": "b30",
+          "binding": {
+            "hand": "left_hand",
+            "tool": "defaultgripper"
+          },
+          "binding_status": "GROUNDED",
+          "membership": "DOMAIN_ONLY",
+          "qualification": "REQUIRES_ADDITIONAL_STATE",
+          "requirements_total": 5,
+          "requirements_observed_satisfied": 3,
+          "requirements_unsatisfied": 2,
+          "requirements_unknown": 0,
+          "additional_behavior_depth": 4,
+          "off_tree_behavior_count": 6,
+          "in_tree_unexecuted_count": 1,
+          "executed_behavior_count": 0,
+          "unbound_parameter_count": 10,
+          "ambiguous_binding_count": 0,
+          "cycle_count": 0,
+          "dead_end_count": 2
+        },
+        "in_domain_catalogue": true,
+        "in_current_tree": false,
+        "executed_in_trace": false,
+        "requirements_observed_satisfied": 3,
+        "requirements_total": 5,
+        "additional_behavior_depth": 4,
+        "additional_behavior_count": 6,
+        "tree_membership": "DOMAIN_ONLY",
+        "note": "candidate_not_actual_cause"
+      },
+      "confidence_class": "MODEL_SUPPORTED",
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false,
+      "source_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, defaultgripper):pick_up:hold(left_hand, defaultgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, defaultgripper):change_tool:hold(left_hand, defaultgripper):0"
+      ],
+      "source_requirement_graph_nodes": [
+        "b30"
+      ],
+      "alternatives": [
+        "H1:STATE_REQUIREMENT_FAILURE",
+        "H3:REACHABILITY_CANDIDATE",
+        "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "H6:MISSING_BEHAVIOR_CANDIDATE",
+        "H8:REACHABILITY_CANDIDATE"
+      ],
+      "evidence_class": "REQUIRES_ADDITIONAL_BEHAVIOR",
+      "provenance": [
+        "REQUIREMENT_GRAPH",
+        "DECLARED_DOMAIN_MODEL",
+        "SEMANTIC_UNIFICATION"
+      ],
+      "objective": "hold(left_hand, defaultgripper)"
+    },
+    {
+      "hypothesis_id": "H8:REACHABILITY_CANDIDATE",
+      "hypothesis_type": "REACHABILITY_CANDIDATE",
+      "subject": "change_tool",
+      "related_requirement": "hold(left_hand, defaultgripper)",
+      "related_behavior": "change_tool",
+      "proposed_binding": {
+        "hand": "left_hand",
+        "tool2": "defaultgripper",
+        "tool1": "parallelgripper"
+      },
+      "evidence": {
+        "in_current_tree": true,
+        "executed": false,
+        "evidence_class": "DIRECT_FEASIBLE",
+        "note": "not_deciding_unreachability_mechanism"
+      },
+      "confidence_class": "STRONG_MODEL_SUPPORTED",
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false,
+      "source_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, defaultgripper):pick_up:hold(left_hand, defaultgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, defaultgripper):change_tool:hold(left_hand, defaultgripper):0"
+      ],
+      "source_requirement_graph_nodes": [
+        "b36"
+      ],
+      "alternatives": [
+        "H1:STATE_REQUIREMENT_FAILURE",
+        "H3:REACHABILITY_CANDIDATE",
+        "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "H6:MISSING_BEHAVIOR_CANDIDATE",
+        "H7:MISSING_BEHAVIOR_CANDIDATE"
+      ],
+      "evidence_class": "DIRECT_FEASIBLE",
+      "provenance": [
+        "REQUIREMENT_GRAPH",
+        "TRACE"
+      ],
+      "objective": "hold(left_hand, defaultgripper)"
+    }
+  ],
+  "alternatives": [
+    {
+      "objective": "hold(left_hand, defaultgripper)",
+      "alternatives": [
+        "H1:STATE_REQUIREMENT_FAILURE",
+        "H3:REACHABILITY_CANDIDATE",
+        "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "H6:MISSING_BEHAVIOR_CANDIDATE",
+        "H7:MISSING_BEHAVIOR_CANDIDATE",
+        "H8:REACHABILITY_CANDIDATE"
+      ],
+      "diagnostic_only": false,
+      "winner": null
+    }
+  ],
+  "diagnostic_objectives": [],
+  "metrics": {
+    "hypothesis_count": 7,
+    "hypothesis_count_by_type": {
+      "STATE_REQUIREMENT_FAILURE": 1,
+      "REACHABILITY_CANDIDATE": 2,
+      "MISSING_BEHAVIOR_CANDIDATE": 4
+    },
+    "strong_model_supported": 1,
+    "model_supported": 2,
+    "ambiguous": 4,
+    "insufficient": 0,
+    "direct_feasible_missing_candidates": 0,
+    "multi_step_missing_candidates": 1,
+    "parameter_mismatch_count": 0,
+    "effect_failure_count": 0,
+    "execution_failure_count": 0,
+    "reachability_count": 2,
+    "ordering_count": 0,
+    "environmental_count": 0,
+    "substitution_count": 0,
+    "unexpected_structure_count": 0
+  },
+  "consumed_by_hp": false,
+  "causal_status": "UNTESTED",
+  "note": "Semantic hypotheses are not actual causes. Not consumed by HP."
+}

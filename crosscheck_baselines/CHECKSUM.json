@@ -1,0 +1,53 @@
+{
+  "controls": {
+    "combined_match": true,
+    "frozen_utc": "2026-11-02T16:20:08+00:00",
+    "hashed_files": [
+      "clean_tree.json",
+      "faulted_tree.json",
+      "tree_diff.json",
+      "mutation.json",
+      "oracle.json",
+      "ground_truth_remedy.json",
+      "world_initial.json",
+      "scenario.json"
+    ],
+    "label": "heldout_paper_controls",
+    "manifest_combined_hash": "c074790f51857f75dc794d249ad0d060e0e223591ebbce681806554e3b0c0705",
+    "manifest_git_commit": "0388504494e256750dafab2ba916ce2b3ec029f4",
+    "manifest_n_scenarios": 18,
+    "manifest_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/heldout_paper/controls/FREEZE_MANIFEST.json",
+    "mismatch_ids": [],
+    "missing_files_sample": [],
+    "n_missing_files": 0,
+    "n_per_scenario_mismatches": 0,
+    "n_scenarios_hashed": 18,
+    "recomputed_combined_hash": "c074790f51857f75dc794d249ad0d060e0e223591ebbce681806554e3b0c0705"
+  },
+  "heldout120": {
+    "combined_match": true,
+    "frozen_utc": "2026-11-01T22:25:15+00:00",
+    "hashed_files": [
+      "clean_tree.json",
+      "faulted_tree.json",
+      "tree_diff.json",
+      "mutation.json",
+      "oracle.json",
+      "ground_truth_remedy.json",
+      "world_initial.json",
+      "scenario.json"
+    ],
+    "label": "heldout120",
+    "manifest_combined_hash": "5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601",
+    "manifest_git_commit": "90ebb671fc2d39e602ca1ba0be922e51361df1c8",
+    "manifest_n_scenarios": 120,
+    "manifest_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace_outputs/heldout120/FREEZE_MANIFEST.json",
+    "mismatch_ids": [],
+    "missing_files_sample": [],
+    "n_missing_files": 0,
+    "n_per_scenario_mismatches": 0,
+    "n_scenarios_hashed": 120,
+    "recomputed_combined_hash": "5cf1c7fd7deca61b5b5e943f0d5ef4683f187b0dd496af4e72a564d036fdf601"
+  },
+  "utc": "2026-11-08T19:59:16.896804+00:00"
+}

@@ -1,0 +1,7 @@
+{
+  "verdict": "exact",
+  "applied_kind": "REMOVE_NODE",
+  "applied_node_id": "bt:/1/0",
+  "ground_truth_kind": "REMOVE_NODE",
+  "ground_truth_node_id": "bt:/1/0"
+}

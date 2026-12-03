@@ -1,0 +1,3977 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-03T18:50:56.003677+00:00",
+    "scenario": "stress1_latent_map_corruption_delayed_failure",
+    "ticks": 90,
+    "llm_enabled": false
+  },
+  "tree_structure": [
+    {
+      "name": "RootSequence",
+      "parent": null,
+      "type": "Sequence",
+      "depth": 0,
+      "child_index": 0
+    },
+    {
+      "name": "BatterySelector",
+      "parent": "RootSequence",
+      "type": "Selector",
+      "depth": 1,
+      "child_index": 0
+    },
+    {
+      "name": "LidarSelector",
+      "parent": "RootSequence",
+      "type": "Selector",
+      "depth": 1,
+      "child_index": 1
+    },
+    {
+      "name": "NavSequence",
+      "parent": "RootSequence",
+      "type": "Sequence",
+      "depth": 1,
+      "child_index": 2
+    },
+    {
+      "name": "DockAtGoal",
+      "parent": "RootSequence",
+      "type": "Action",
+      "depth": 1,
+      "child_index": 3
+    },
+    {
+      "name": "BatteryMonitor",
+      "parent": "BatterySelector",
+      "type": "Condition",
+      "depth": 2,
+      "child_index": 0
+    },
+    {
+      "name": "UseBackupPower",
+      "parent": "BatterySelector",
+      "type": "Action",
+      "depth": 2,
+      "child_index": 1
+    },
+    {
+      "name": "LidarNoiseCheck",
+      "parent": "LidarSelector",
+      "type": "Condition",
+      "depth": 2,
+      "child_index": 0
+    },
+    {
+      "name": "LidarFilter",
+      "parent": "LidarSelector",
+      "type": "Action",
+      "depth": 2,
+      "child_index": 1
+    },
+    {
+      "name": "MapFusion",
+      "parent": "NavSequence",
+      "type": "Action",
+      "depth": 2,
+      "child_index": 0
+    },
+    {
+      "name": "PlanPath",
+      "parent": "NavSequence",
+      "type": "Action",
+      "depth": 2,
+      "child_index": 1
+    },
+    {
+      "name": "FollowPath",
+      "parent": "NavSequence",
+      "type": "Action",
+      "depth": 2,
+      "child_index": 2
+    },
+    {
+      "name": "RecoverySelector",
+      "parent": "NavSequence",
+      "type": "Selector",
+      "depth": 2,
+      "child_index": 3
+    },
+    {
+      "name": "ObstacleClear",
+      "parent": "RecoverySelector",
+      "type": "Condition",
+      "depth": 3,
+      "child_index": 0
+    },
+    {
+      "name": "Replan",
+      "parent": "RecoverySelector",
+      "type": "Action",
+      "depth": 3,
+      "child_index": 1
+    }
+  ],
+  "frames": [
+    {
+      "tick": 0,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "FAILURE",
+        "LidarFilter": "SUCCESS",
+        "NavSequence": "RUNNING",
+        "MapFusion": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "RUNNING",
+        "ObstacleClear": "RUNNING",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 0,
+          "key": "raw_lidar_frame",
+          "new_value": "ok",
+          "old_value": null,
+          "writer_node": null
+        },
+        {
+          "tick": 0,
+          "key": "imu_ok",
+          "new_value": true,
+          "old_value": null,
+          "writer_node": null
+        },
+        {
+          "tick": 0,
+          "key": "obstacle_state",
+          "new_value": "clear",
+          "old_value": null,
+          "writer_node": null
+        },
+        {
+          "tick": 0,
+          "key": "battery_warning",
+          "new_value": false,
+          "old_value": null,
+          "writer_node": null
+        },
+        {
+          "tick": 0,
+          "key": "lidar_noise_level",
+          "new_value": "high",
+          "old_value": null,
+          "writer_node": null
+        },
+        {
+          "tick": 0,
+          "key": "global_map_version",
+          "new_value": "v_clean",
+          "old_value": null,
+          "writer_node": null
+        },
+        {
+          "tick": 0,
+          "key": "map_health",
+          "new_value": "good",
+          "old_value": null,
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "high",
+        "global_map_version": "v_clean",
+        "map_health": "good"
+      }
+    },
+    {
+      "tick": 1,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "RUNNING",
+        "ObstacleClear": "RUNNING",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 1,
+          "key": "lidar_noise_level",
+          "new_value": "nominal",
+          "old_value": "high",
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_clean",
+        "map_health": "good"
+      }
+    },
+    {
+      "tick": 2,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "RUNNING",
+        "ObstacleClear": "RUNNING",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_clean",
+        "map_health": "good"
+      }
+    },
+    {
+      "tick": 3,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "RUNNING",
+        "ObstacleClear": "RUNNING",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_clean",
+        "map_health": "good"
+      }
+    },
+    {
+      "tick": 4,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "RUNNING",
+        "ObstacleClear": "RUNNING",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_clean",
+        "map_health": "good"
+      }
+    },
+    {
+      "tick": 5,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "RUNNING",
+        "ObstacleClear": "RUNNING",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_clean",
+        "map_health": "good"
+      }
+    },
+    {
+      "tick": 6,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "RUNNING",
+        "ObstacleClear": "RUNNING",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_clean",
+        "map_health": "good"
+      }
+    },
+    {
+      "tick": 7,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "RUNNING",
+        "ObstacleClear": "RUNNING",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_clean",
+        "map_health": "good"
+      }
+    },
+    {
+      "tick": 8,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "RUNNING",
+        "ObstacleClear": "RUNNING",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_clean",
+        "map_health": "good"
+      }
+    },
+    {
+      "tick": 9,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "RUNNING",
+        "ObstacleClear": "RUNNING",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_clean",
+        "map_health": "good"
+      }
+    },
+    {
+      "tick": 10,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "RUNNING",
+        "ObstacleClear": "RUNNING",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_clean",
+        "map_health": "good"
+      }
+    },
+    {
+      "tick": 11,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "RUNNING",
+        "ObstacleClear": "RUNNING",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_clean",
+        "map_health": "good"
+      }
+    },
+    {
+      "tick": 12,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 12,
+          "key": "global_map_version",
+          "new_value": "v_corrupt",
+          "old_value": "v_clean",
+          "writer_node": null
+        },
+        {
+          "tick": 12,
+          "key": "map_health",
+          "new_value": "degraded",
+          "old_value": "good",
+          "writer_node": null
+        },
+        {
+          "tick": 12,
+          "key": "planned_path",
+          "new_value": [
+            "seg_a",
+            "seg_b",
+            "seg_c"
+          ],
+          "old_value": null,
+          "writer_node": null
+        },
+        {
+          "tick": 12,
+          "key": "path_risk",
+          "new_value": "elevated",
+          "old_value": null,
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 13,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "FAILURE",
+        "LidarFilter": "SUCCESS",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 13,
+          "key": "lidar_noise_level",
+          "new_value": "high",
+          "old_value": "nominal",
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "high",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 14,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 14,
+          "key": "lidar_noise_level",
+          "new_value": "nominal",
+          "old_value": "high",
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 15,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 16,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 17,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 18,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 19,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 20,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 21,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 22,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "FAILURE",
+        "UseBackupPower": "SUCCESS",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 22,
+          "key": "battery_warning",
+          "new_value": true,
+          "old_value": false,
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": true,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 23,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "FAILURE",
+        "UseBackupPower": "SUCCESS",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": true,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 24,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "FAILURE",
+        "UseBackupPower": "SUCCESS",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": true,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 25,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 25,
+          "key": "battery_warning",
+          "new_value": false,
+          "old_value": true,
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 26,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "FAILURE",
+        "LidarFilter": "SUCCESS",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 26,
+          "key": "lidar_noise_level",
+          "new_value": "high",
+          "old_value": "nominal",
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "high",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 27,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 27,
+          "key": "lidar_noise_level",
+          "new_value": "nominal",
+          "old_value": "high",
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 28,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 29,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 30,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 31,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 32,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 33,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 34,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 35,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 36,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 37,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 38,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 39,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "FAILURE",
+        "LidarFilter": "SUCCESS",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 39,
+          "key": "lidar_noise_level",
+          "new_value": "high",
+          "old_value": "nominal",
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "high",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 40,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 40,
+          "key": "lidar_noise_level",
+          "new_value": "nominal",
+          "old_value": "high",
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 41,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 42,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 43,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 44,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 45,
+      "nodes": {
+        "RootSequence": "RUNNING",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "RUNNING",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "RUNNING",
+        "RecoverySelector": "SUCCESS",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "RUNNING",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 46,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "FollowPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 47,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "FollowPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 48,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "FollowPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 49,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "FollowPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 50,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "FollowPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 51,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "FollowPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 52,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "FAILURE",
+        "LidarFilter": "SUCCESS",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "FollowPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [
+        {
+          "tick": 52,
+          "key": "lidar_noise_level",
+          "new_value": "high",
+          "old_value": "nominal",
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "high",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 53,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "FollowPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [
+        {
+          "tick": 53,
+          "key": "lidar_noise_level",
+          "new_value": "nominal",
+          "old_value": "high",
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 54,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "FollowPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 55,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "FollowPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 56,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "FollowPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 57,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "FollowPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 58,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "FAILURE",
+        "UseBackupPower": "SUCCESS",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "FollowPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [
+        {
+          "tick": 58,
+          "key": "battery_warning",
+          "new_value": true,
+          "old_value": false,
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": true,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 59,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "FollowPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [
+        {
+          "tick": 59,
+          "key": "battery_warning",
+          "new_value": false,
+          "old_value": true,
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 60,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "FollowPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 61,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "SUCCESS",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "FollowPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 62,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 63,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 64,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 65,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "FAILURE",
+        "LidarFilter": "SUCCESS",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [
+        {
+          "tick": 65,
+          "key": "lidar_noise_level",
+          "new_value": "high",
+          "old_value": "nominal",
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "high",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 66,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [
+        {
+          "tick": 66,
+          "key": "lidar_noise_level",
+          "new_value": "nominal",
+          "old_value": "high",
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 67,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 68,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 69,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 70,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 71,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 72,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 73,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 74,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 75,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 76,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 77,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 78,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "FAILURE",
+        "LidarFilter": "SUCCESS",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [
+        {
+          "tick": 78,
+          "key": "lidar_noise_level",
+          "new_value": "high",
+          "old_value": "nominal",
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "high",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 79,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [
+        {
+          "tick": 79,
+          "key": "lidar_noise_level",
+          "new_value": "nominal",
+          "old_value": "high",
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 80,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 81,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 82,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 83,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 84,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 85,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 86,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 87,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 88,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    },
+    {
+      "tick": 89,
+      "nodes": {
+        "RootSequence": "FAILURE",
+        "BatterySelector": "SUCCESS",
+        "BatteryMonitor": "SUCCESS",
+        "UseBackupPower": "RUNNING",
+        "LidarSelector": "SUCCESS",
+        "LidarNoiseCheck": "SUCCESS",
+        "LidarFilter": "RUNNING",
+        "NavSequence": "FAILURE",
+        "MapFusion": "FAILURE",
+        "PlanPath": "FAILURE",
+        "FollowPath": "FAILURE",
+        "RecoverySelector": "FAILURE",
+        "ObstacleClear": "SUCCESS",
+        "Replan": "FAILURE",
+        "DockAtGoal": "RUNNING"
+      },
+      "failed_children": {
+        "RootSequence": "NavSequence",
+        "NavSequence": "PlanPath",
+        "RecoverySelector": "Replan"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "raw_lidar_frame": "ok",
+        "imu_ok": true,
+        "obstacle_state": "clear",
+        "battery_warning": false,
+        "lidar_noise_level": "nominal",
+        "global_map_version": "v_corrupt",
+        "map_health": "degraded",
+        "planned_path": [
+          "seg_a",
+          "seg_b",
+          "seg_c"
+        ],
+        "path_risk": "elevated"
+      }
+    }
+  ],
+  "root_cause": "MapFusion",
+  "causal_chain": [
+    [
+      "MapFusion",
+      "FollowPath"
+    ],
+    [
+      "MapFusion",
+      "PlanPath"
+    ],
+    [
+      "MapFusion",
+      "Replan"
+    ]
+  ],
+  "responsibility": {
+    "MapFusion": 1.0
+  },
+  "merit_composite": 0.9833333333333334,
+  "chain_ordering": {
+    "topological_order": [
+      "MapFusion"
+    ],
+    "propagation_depth": {
+      "MapFusion": 2
+    },
+    "downstream_chain": {
+      "MapFusion": [
+        "FollowPath",
+        "PlanPath",
+        "Replan"
+      ]
+    }
+  },
+  "frame_count": 90,
+  "max_tick": 89,
+  "mission_outcome": "FAILURE",
+  "changepoints": [
+    {
+      "tick": 5,
+      "magnitude": 0.0,
+      "before_mean": 0.0,
+      "after_mean": 0.0
+    },
+    {
+      "tick": 10,
+      "magnitude": 1.6666666666666667,
+      "before_mean": 0.0,
+      "after_mean": 1.6666666666666667
+    },
+    {
+      "tick": 15,
+      "magnitude": 2.3333333333333335,
+      "before_mean": 2.3333333333333335,
+      "after_mean": 0.0
+    },
+    {
+      "tick": 20,
+      "magnitude": 0.3333333333333333,
+      "before_mean": 0.0,
+      "after_mean": 0.3333333333333333
+    },
+    {
+      "tick": 25,
+      "magnitude": 0.6666666666666667,
+      "before_mean": 0.3333333333333333,
+      "after_mean": 1.0
+    },
+    {
+      "tick": 30,
+      "magnitude": 0.3333333333333333,
+      "before_mean": 0.3333333333333333,
+      "after_mean": 0.0
+    },
+    {
+      "tick": 35,
+      "magnitude": 0.0,
+      "before_mean": 0.0,
+      "after_mean": 0.0
+    },
+    {
+      "tick": 50,
+      "magnitude": 0.3333333333333333,
+      "before_mean": 0.0,
+      "after_mean": 0.3333333333333333
+    },
+    {
+      "tick": 60,
+      "magnitude": 0.6666666666666666,
+      "before_mean": 0.6666666666666666,
+      "after_mean": 0.0
+    },
+    {
+      "tick": 65,
+      "magnitude": 0.6666666666666666,
+      "before_mean": 0.0,
+      "after_mean": 0.6666666666666666
+    },
+    {
+      "tick": 70,
+      "magnitude": 0.0,
+      "before_mean": 0.0,
+      "after_mean": 0.0
+    },
+    {
+      "tick": 75,
+      "magnitude": 0.0,
+      "before_mean": 0.0,
+      "after_mean": 0.0
+    },
+    {
+      "tick": 80,
+      "magnitude": 0.6666666666666666,
+      "before_mean": 0.6666666666666666,
+      "after_mean": 0.0
+    }
+  ]
+}

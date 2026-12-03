@@ -1,0 +1,7 @@
+{
+  "scenario_name": "vh_remove_isopen_microwave_late_tick",
+  "fault_type": "remove_predicate",
+  "predicate": "IsOpen(microwave)",
+  "tick": 99,
+  "expected_root_cause": null
+}

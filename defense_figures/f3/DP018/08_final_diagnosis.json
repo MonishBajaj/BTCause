@@ -1,0 +1,141 @@
+{
+  "primary_root_cause": {
+    "cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+    "display": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+    "cause_type": "BT_STRUCTURE",
+    "actual_proposition": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+    "counterfactual_repair": "NodePresence(precondition: hold(left_hand, parallelgripper))=FALSE",
+    "why_it_matters": "Upstream structural omission/presence change alters availability of required behavior.",
+    "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+    "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+    "execution_validation": "NOT_ATTEMPTED",
+    "validation_class": "UNRESOLVED",
+    "confidence": "INCONCLUSIVE",
+    "minimality": "singleton",
+    "responsibility": 1.0,
+    "causal_position": "UPSTREAM",
+    "selection_eligibility": "ELIGIBLE",
+    "member_cause_ids": [
+      "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE"
+    ],
+    "provenance": [
+      "SEMANTIC_HP",
+      "PHASE11",
+      "EXECUTABLE_REPLAY",
+      "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+    ],
+    "ancestry": [],
+    "descendants": [],
+    "metadata": {
+      "legacy_source": false,
+      "semantic_source": true,
+      "subject": "precondition: hold(left_hand, parallelgripper)",
+      "hypothesis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "node_name": null,
+      "replay_outcome": "SUCCESS",
+      "subject_observed": "precondition: hold(left_hand, parallelgripper)",
+      "node_id": "bt:/1/0",
+      "bt_path": [
+        1,
+        0
+      ],
+      "causal_disambiguation": {
+        "hypothesis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+        "causal_correspondence": "INDIRECT",
+        "intervention_target_correspondence": "DIRECT",
+        "self_abnormality_removed": null,
+        "peer_abnormality_persists": false,
+        "stronger_peer_persists": false,
+        "root_authority": "NONE",
+        "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+        "trace_evidence": [
+          "causal_gap=PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):pick_up:hold(left_hand, parallelgripper):0",
+          "provenance=TRACE",
+          "provenance=REQUIREMENT_GRAPH"
+        ],
+        "replay_evidence": {
+          "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+          "replay_outcome": "SUCCESS",
+          "intervention_kind": "REMOVE_NODE"
+        },
+        "projection_relationship": "INDEPENDENT",
+        "metadata": {}
+      }
+    }
+  },
+  "primary_root_cause_v2": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+  "primary_root_cause_v2_display": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+  "alternative_actual_causes": [],
+  "intermediate_causes": [],
+  "co_root_causes": [],
+  "upstream_causes": [
+    {
+      "cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "display": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+      "cause_type": "BT_STRUCTURE",
+      "actual_proposition": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+      "counterfactual_repair": "NodePresence(precondition: hold(left_hand, parallelgripper))=FALSE",
+      "why_it_matters": "Upstream structural omission/presence change alters availability of required behavior.",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "execution_validation": "NOT_ATTEMPTED",
+      "validation_class": "UNRESOLVED",
+      "confidence": "INCONCLUSIVE",
+      "minimality": "singleton",
+      "responsibility": 1.0,
+      "causal_position": "UPSTREAM",
+      "selection_eligibility": "ELIGIBLE",
+      "member_cause_ids": [
+        "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE"
+      ],
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "ancestry": [],
+      "descendants": [],
+      "metadata": {
+        "legacy_source": false,
+        "semantic_source": true,
+        "subject": "precondition: hold(left_hand, parallelgripper)",
+        "hypothesis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "subject_observed": "precondition: hold(left_hand, parallelgripper)",
+        "node_id": "bt:/1/0",
+        "bt_path": [
+          1,
+          0
+        ],
+        "causal_disambiguation": {
+          "hypothesis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+          "cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "causal_correspondence": "INDIRECT",
+          "intervention_target_correspondence": "DIRECT",
+          "self_abnormality_removed": null,
+          "peer_abnormality_persists": false,
+          "stronger_peer_persists": false,
+          "root_authority": "NONE",
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "trace_evidence": [
+            "causal_gap=PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):pick_up:hold(left_hand, parallelgripper):0",
+            "provenance=TRACE",
+            "provenance=REQUIREMENT_GRAPH"
+          ],
+          "replay_evidence": {
+            "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+            "replay_outcome": "SUCCESS",
+            "intervention_kind": "REMOVE_NODE"
+          },
+          "projection_relationship": "INDEPENDENT",
+          "metadata": {}
+        }
+      }
+    }
+  ]
+}

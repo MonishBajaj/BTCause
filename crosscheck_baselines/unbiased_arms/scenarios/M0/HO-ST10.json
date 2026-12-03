@@ -1,0 +1,62 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "target: hold(clampgripper, lampbulb)",
+      "metadata": {
+        "subject": "target: hold(clampgripper, lampbulb)",
+        "subject_required": "target: hold(clampgripper, lampbulb)"
+      }
+    },
+    "primary_root_cause_v2": "target: hold(clampgripper, lampbulb)",
+    "primary_root_cause_v2_display": "target: hold(clampgripper, lampbulb)"
+  },
+  "identity": {
+    "loose_bucket": "WRONG",
+    "loose_reason": "no text match",
+    "mapping": "norm(reported)='hold(clampgripper, lampbulb)' vs norm(planted)='pick_up(left_hand, clampgripper, lampbulb)'",
+    "named_a_cause": true,
+    "planted": "selector: pick_up(left_hand, clampgripper, lampbulb)",
+    "reported": "target: hold(clampgripper, lampbulb)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "WRONG",
+    "strict_reason": "no identity match"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "target: hold(clampgripper, lampbulb)",
+    "metadata": {
+      "subject": "target: hold(clampgripper, lampbulb)",
+      "subject_required": "target: hold(clampgripper, lampbulb)"
+    },
+    "node_id": "bt:/1/1/0",
+    "node_name": "target: hold(clampgripper, lampbulb)"
+  },
+  "primary_root_cause_v2": "target: hold(clampgripper, lampbulb)",
+  "primary_root_cause_v2_display": "target: hold(clampgripper, lampbulb)",
+  "scenario_id": "HO-ST10",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no control-flow match",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no control-flow match",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 3e-06,
+    "execution_s": 0.010068,
+    "n_llm_calls": 0,
+    "total_s": 0.010071
+  }
+}

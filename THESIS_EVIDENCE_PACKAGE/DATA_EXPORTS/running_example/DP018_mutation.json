@@ -1,0 +1,22 @@
+{
+  "scenario_id": "DP018",
+  "operator": "insert_precondition",
+  "parameters": {
+    "parent_name": "sequence: screw(left_hand, defaultgripper, chairleg1, chairseatthread1)",
+    "index": 0,
+    "inserted_name": "precondition: hold(left_hand, parallelgripper)",
+    "blocking_object": "parallelgripper"
+  },
+  "target_node_name": "precondition: hold(left_hand, parallelgripper)",
+  "target_node_id": "bt:/1/0",
+  "target_bt_path": [
+    1,
+    0
+  ],
+  "fidelity_mode": "corrected",
+  "runtime_faults": {},
+  "manifestation_rule": "inserted_node_ticked",
+  "manifest_node_id": "bt:/1/0",
+  "manifest_node_name": "precondition: hold(left_hand, parallelgripper)",
+  "loop_max": 80
+}

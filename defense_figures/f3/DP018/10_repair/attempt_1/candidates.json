@@ -1,0 +1,26 @@
+[
+  {
+    "hypothesis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+    "hypothesis_type": "UNEXPECTED_STRUCTURE_CANDIDATE",
+    "kind": "REMOVE_NODE",
+    "node_id": "bt:/1/0",
+    "repairability": "DIRECTLY_REPAIRABLE",
+    "subject": "precondition: hold(left_hand, parallelgripper)"
+  },
+  {
+    "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+    "hypothesis_type": "REACHABILITY_CANDIDATE",
+    "kind": "REACHABILITY_REPAIR",
+    "node_id": null,
+    "repairability": "REPAIR_HINT_ONLY",
+    "subject": "pick_up"
+  },
+  {
+    "hypothesis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+    "hypothesis_type": "UNEXPECTED_STRUCTURE_CANDIDATE",
+    "kind": "REMOVE_NODE",
+    "node_id": "bt:/1/0",
+    "repairability": "DIRECTLY_REPAIRABLE",
+    "subject": "precondition: hold(left_hand, parallelgripper)"
+  }
+]

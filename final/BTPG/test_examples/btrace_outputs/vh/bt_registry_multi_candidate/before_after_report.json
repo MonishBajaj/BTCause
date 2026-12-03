@@ -1,0 +1,186 @@
+{
+  "before": {
+    "phase": "1_baseline_pre_fix",
+    "query_predicates": [
+      "IsClose(kitchencabinet)",
+      "IsIn(condimentshaker,kitchencabinet)",
+      "IsOn(book,desk)"
+    ],
+    "score_table": [
+      {
+        "bt_id": "tree_x_high",
+        "goal_predicates": [
+          "IsClose(kitchencabinet)",
+          "IsIn(condimentshaker,kitchencabinet)",
+          "IsOn(book,desk)"
+        ],
+        "jaccard": 1.0,
+        "success_rate": 0.8,
+        "history_len": 5,
+        "key_objects": [
+          "condimentshaker",
+          "kitchencabinet",
+          "book",
+          "desk"
+        ]
+      },
+      {
+        "bt_id": "tree_y_low",
+        "goal_predicates": [
+          "IsClose(kitchencabinet)",
+          "IsIn(condimentshaker,kitchencabinet)",
+          "IsSwitchedOn(tv)"
+        ],
+        "jaccard": 0.5,
+        "success_rate": 0.2,
+        "history_len": 5,
+        "key_objects": [
+          "condimentshaker",
+          "kitchencabinet",
+          "book",
+          "desk",
+          "tv"
+        ]
+      },
+      {
+        "bt_id": "tree_z_mid",
+        "goal_predicates": [
+          "IsClose(kitchencabinet)",
+          "IsIn(condimentshaker,kitchencabinet)",
+          "IsOn(book,desk)"
+        ],
+        "jaccard": 1.0,
+        "success_rate": 0.4,
+        "history_len": 5,
+        "key_objects": [
+          "condimentshaker",
+          "kitchencabinet",
+          "book",
+          "desk"
+        ]
+      }
+    ],
+    "n_trials": 24,
+    "winners_by_trial": [
+      "tree_x_high",
+      "tree_z_mid",
+      "tree_x_high",
+      "tree_z_mid",
+      "tree_x_high",
+      "tree_z_mid",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_z_mid",
+      "tree_z_mid",
+      "tree_x_high",
+      "tree_z_mid",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_z_mid",
+      "tree_x_high",
+      "tree_z_mid",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_z_mid",
+      "tree_z_mid"
+    ],
+    "unique_winners": [
+      "tree_x_high",
+      "tree_z_mid"
+    ],
+    "order_dependent": true,
+    "history_blind": true,
+    "observation": "X and Z both have Jaccard=1.0; baseline uses strict '>' so the first of {X,Z} in list order wins. Y (Jaccard=0.5) is below threshold or loses. Success rates (X=0.8, Z=0.4) are ignored."
+  },
+  "after_main": {
+    "phase": "5_fixed_main_case",
+    "query_predicates": [
+      "IsClose(kitchencabinet)",
+      "IsIn(condimentshaker,kitchencabinet)",
+      "IsOn(book,desk)"
+    ],
+    "request_key_objects": [
+      "condimentshaker",
+      "kitchencabinet",
+      "book",
+      "desk",
+      "tv"
+    ],
+    "score_detail": [
+      {
+        "bt_id": "tree_x_high",
+        "jaccard": 1.0,
+        "historical": 0.8,
+        "combined": 0.94,
+        "success_rate": 0.8,
+        "history_len": 5
+      },
+      {
+        "bt_id": "tree_y_low",
+        "jaccard": 0.5,
+        "historical": 0.2,
+        "combined": 0.41,
+        "success_rate": 0.2,
+        "history_len": 5
+      },
+      {
+        "bt_id": "tree_z_mid",
+        "jaccard": 1.0,
+        "historical": 0.4,
+        "combined": 0.82,
+        "success_rate": 0.4,
+        "history_len": 5
+      }
+    ],
+    "chosen_bt_id": "tree_x_high",
+    "shuffle_winners": [
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high",
+      "tree_x_high"
+    ],
+    "unique_winners_across_shuffles": [
+      "tree_x_high"
+    ],
+    "deterministic": true,
+    "prefers_x_over_z": true
+  },
+  "after_incompatible_x": {
+    "phase": "5_incompatible_x_excluded",
+    "request_key_objects": [
+      "condimentshaker",
+      "kitchencabinet",
+      "book",
+      "desk"
+    ],
+    "x_key_objects": [
+      "fridge",
+      "bananas",
+      "wine"
+    ],
+    "chosen_bt_id": "tree_z_mid",
+    "x_excluded": true,
+    "expects_z": true,
+    "note": "X would win on combined score if eligible, but key_objects are not a subset of the scene \u2192 hard exclude; Z (same predicates, compatible) wins."
+  },
+  "fixes_applied": true
+}

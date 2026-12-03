@@ -1,0 +1,984 @@
+{
+ "document": "THESIS_PULL_04",
+ "generated": "2026-10-13",
+ "mode": "read-only extraction",
+ "rules_observed": {
+  "model_calls": 0,
+  "code_changes": 0,
+  "reruns": 0,
+  "new_flags": 0,
+  "files_written": [
+   "THESIS_PULL_04.md",
+   "THESIS_PULL_04.json"
+  ]
+ },
+ "repository_root": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main",
+ "gate": {
+  "status": "PASS",
+  "manifest": "coral_pipeline/btrace_outputs/closed_loop_120/FREEZE_MANIFEST.json",
+  "manifest_sha256": "c9bc2009e5d4cda8694f99681040f7e633838922ecb17f80993b0dbe453d4c0a",
+  "n_scenarios": 138,
+  "scenario_dirs_present": 138,
+  "per_scenario_mismatches": 0,
+  "recorded_combined_hash": "0e9b16ed92b5e67cd473623c2c2ba58c3545ea046a427af52e862ab35d70dc21",
+  "recomputed_combined_hash": "0e9b16ed92b5e67cd473623c2c2ba58c3545ea046a427af52e862ab35d70dc21",
+  "match": true,
+  "algorithm": "sha256 over the canonical JSON of each listed file, then sha256 over the per-file map",
+  "canonical_form": "json.dumps(obj, sort_keys=True)",
+  "hashed_files": [
+   "clean_tree.json",
+   "faulted_tree.json",
+   "tree_diff.json",
+   "mutation.json",
+   "oracle.json",
+   "ground_truth_remedy.json",
+   "world_initial.json",
+   "scenario.json"
+  ]
+ },
+ "part_A": {
+  "source": "coral_pipeline/btrace_outputs/deterministic_only_120/SCENARIOS.csv",
+  "source_sha256": "6c4d989de600105c46ebec0df57033010bb7c01a392bd673a4fed740891f6b17",
+  "unit": "scenarios",
+  "denominator": 120,
+  "controls_excluded": true,
+  "controls_note": "SCENARIOS.csv contains only the 120 positives; role==causal_positive on every row",
+  "config": {
+   "label": "flags off",
+   "arm": "D1 (MAX=1)",
+   "deterministic_only": true,
+   "llm": "disabled (monkeypatched to raise ModelCallAttempted)",
+   "y_or_z_flags": "none",
+   "n_env_flags": 55,
+   "repair_gate_arm": {
+    "R3_NO_FALLBACK": true,
+    "INVERTER_EDIT": true,
+    "V3_GATE": true,
+    "V3_CONFLICT_ESCALATE": true
+   },
+   "provenance": "coral_pipeline/btrace_outputs/deterministic_only_120/RUN_PROVENANCE.json",
+   "provenance_sha256": "f990a720eccd578eae4ae4fa39d701cc0f3ce374e8c5cef1d720484f9ede52fd"
+  },
+  "A1": {
+   "label": "computed",
+   "rows": "SCENARIOS.csv rows where applicable_edit_exists==True",
+   "columns": [
+    "applicable_edit_exists",
+    "strict_bucket"
+   ],
+   "n": 50,
+   "cross_tab": {
+    "CORRECT": 50,
+    "WRONG": 0,
+    "UNKNOWN": 0,
+    "MULTIPLE": 0
+   },
+   "finding": "degenerate: every scenario receiving an applicable edit is diagnosed CORRECT"
+  },
+  "A2": {
+   "label": "computed",
+   "n_not_correct": 0,
+   "scenario_ids": []
+  },
+  "A3": {
+   "label": "computed",
+   "correct_among_50": 50,
+   "correct_among_70": 34,
+   "sum": 84,
+   "claim_84_confirmed": true,
+   "correct_by_blocking_reason_in_70": {
+    "kind_has_no_applier": 22,
+    "selection_declined_possible_role": 12
+   },
+   "blocking_reason_x_bucket_70": {
+    "value_underdetermined": {
+     "CORRECT": 0,
+     "WRONG": 0,
+     "UNKNOWN": 5,
+     "MULTIPLE": 0
+    },
+    "kind_has_no_applier": {
+     "CORRECT": 22,
+     "WRONG": 2,
+     "UNKNOWN": 11,
+     "MULTIPLE": 8
+    },
+    "selection_declined_possible_role": {
+     "CORRECT": 12,
+     "WRONG": 0,
+     "UNKNOWN": 0,
+     "MULTIPLE": 5
+    },
+    "payload_incomplete": {
+     "CORRECT": 0,
+     "WRONG": 0,
+     "UNKNOWN": 0,
+     "MULTIPLE": 4
+    },
+    "no_candidate_carries_intervention": {
+     "CORRECT": 0,
+     "WRONG": 0,
+     "UNKNOWN": 1,
+     "MULTIPLE": 0
+    }
+   }
+  }
+ },
+ "part_B": {
+  "source": "coral_pipeline/btrace_outputs/deterministic_only_120/z345_arms/z345/ARM_D1.json",
+  "source_sha256": "dfc3f86b5f3286b9be3962c9cf0577eead91170c20dc3d3d50a80faa83c6ee18",
+  "unit": "scenarios",
+  "denominator": 120,
+  "row_level_sheet": "embedded: ARM_D1.json key 'rows', 138 objects, filtered to role=='causal_positive' -> 120",
+  "separate_csv_exists": false,
+  "config": {
+   "label": "z345",
+   "stack": "sealed Y1+Y2+Z1 base, plus Z3, Z4, Z5 \u2014 all six default off, all six on",
+   "arm": "D1 (MAX=1)",
+   "deterministic_only": true,
+   "model_calls_attempted": 0,
+   "flags": {
+    "BTRACE_Y1_REBIND_APPLIER": {
+     "seal": "coral_pipeline/btrace_outputs/deterministic_only_120/Y1_SEAL.json",
+     "seal_sha256": "97b009d78e35e5eb041cb53b271aa9999d4b3c5c51be90cd42743d9246abaae4",
+     "default": "off"
+    },
+    "BTRACE_Y2_PRECONDITION_REBIND_TARGET": {
+     "seal": "coral_pipeline/btrace_outputs/deterministic_only_120/Y2_SEAL.json",
+     "seal_sha256": "772046b41524deacb3c69e7ffbaec374ffc8df8b18b06ec058d1769e58b51c37",
+     "default": "off"
+    },
+    "BTRACE_Z1_INSERT_LOCATOR": {
+     "seal": "coral_pipeline/btrace_outputs/deterministic_only_120/z1_seal/Z1_SEAL.json",
+     "seal_sha256": "3b4fa5e50fd04941fa763f6a26d0d4790e5d5ddc8980e784442378123e266830",
+     "default": "off"
+    },
+    "BTRACE_Z3_INITIAL_STATE_SWAP": {
+     "seal": "coral_pipeline/btrace_outputs/deterministic_only_120/z345_seal/Z3_SEAL.json",
+     "seal_sha256": "aacce5efe02c7274bcd4f0ebc84a8830128a575bcdcff1eb9900ad4c4672b963",
+     "default": "off"
+    },
+    "BTRACE_Z4_WORLD_STATE_ROLE_FALLBACK": {
+     "seal": "coral_pipeline/btrace_outputs/deterministic_only_120/z345_seal/Z4_SEAL.json",
+     "seal_sha256": "23aabad7a5a7934210342a0d8610d84e9d19f372c046b7c40862f190221634ae",
+     "default": "off"
+    },
+    "BTRACE_Z5_SET_MEMORY_APPLIER": {
+     "seal": "coral_pipeline/btrace_outputs/deterministic_only_120/z345_seal/Z5_SEAL.json",
+     "seal_sha256": "da9eddfc0d0832bee4a0d1082a30b472d1ffc1d570ac11a69613e01547acc1ad",
+     "default": "off"
+    }
+   }
+  },
+  "B1": {
+   "label": "computed (summary field transcribed and agrees)",
+   "n": 79,
+   "summary_field_applicable_edit": 79,
+   "expected": 79,
+   "met": true,
+   "cross_tab": {
+    "CORRECT": 75,
+    "WRONG": 1,
+    "UNKNOWN": 0,
+    "MULTIPLE": 3
+   },
+   "not_correct_ids": [
+    "IS001",
+    "IS007",
+    "IS008",
+    "SM006"
+   ],
+   "finding": "unlike flags off, 4 of the 79 edited scenarios are not CORRECT (1 WRONG, 3 MULTIPLE); the 3 MULTIPLE are exactly Z4_SEAL.scope_evidence.fires_on"
+  },
+  "B2": {
+   "label": "computed",
+   "n": 41,
+   "blocking_reason_x_bucket": {
+    "value_underdetermined": {
+     "CORRECT": 0,
+     "WRONG": 0,
+     "UNKNOWN": 5,
+     "MULTIPLE": 0
+    },
+    "multiple_applicable_none_selected": {
+     "CORRECT": 1,
+     "WRONG": 0,
+     "UNKNOWN": 4,
+     "MULTIPLE": 8
+    },
+    "kind_has_no_applier": {
+     "CORRECT": 7,
+     "WRONG": 1,
+     "UNKNOWN": 7,
+     "MULTIPLE": 3
+    },
+    "payload_incomplete": {
+     "CORRECT": 0,
+     "WRONG": 0,
+     "UNKNOWN": 0,
+     "MULTIPLE": 1
+    },
+    "selection_declined_possible_role": {
+     "CORRECT": 1,
+     "WRONG": 0,
+     "UNKNOWN": 0,
+     "MULTIPLE": 2
+    },
+    "no_candidate_carries_intervention": {
+     "CORRECT": 0,
+     "WRONG": 0,
+     "UNKNOWN": 1,
+     "MULTIPLE": 0
+    }
+   },
+   "totals": {
+    "CORRECT": 9,
+    "WRONG": 1,
+    "UNKNOWN": 17,
+    "MULTIPLE": 14
+   },
+   "note": "'multiple_applicable_none_selected' (13) appears under z345 and not at all under flags off"
+  },
+  "B3": {
+   "label": "computed",
+   "z345_correct_no_edit": 9,
+   "flags_off_correct_no_edit": 34,
+   "merged": false,
+   "total_correct_both_configs": 84,
+   "note": "diagnosis is identical under both; the Y/Z flags change only repair appliers. 25 of the 34 become applicable edits; 9 remain unserved."
+  }
+ },
+ "part_C": {
+  "C1": {
+   "label": "computed",
+   "config": "flags off",
+   "source": "coral_pipeline/btrace_outputs/deterministic_only_120/SCENARIOS.csv",
+   "source_sha256": "6c4d989de600105c46ebec0df57033010bb7c01a392bd673a4fed740891f6b17",
+   "columns": [
+    "strict_bucket",
+    "applicable_edit_exists",
+    "D1_goal",
+    "D1_v3"
+   ],
+   "chain": {
+    "strict_CORRECT": 84,
+    "and_applicable_edit": 50,
+    "and_goal_reached": 50,
+    "and_v3_addressed": 46
+   },
+   "value": 46,
+   "expected": 46,
+   "met": true,
+   "shortfall_scenarios": [
+    {
+     "scenario_id": "ST017",
+     "family": "STRUCTURAL",
+     "fault_type": "inserted_condition",
+     "D1_goal": "True",
+     "D1_v3": "False",
+     "D1_label": "ESCALATE"
+    },
+    {
+     "scenario_id": "ST018",
+     "family": "STRUCTURAL",
+     "fault_type": "inserted_condition",
+     "D1_goal": "True",
+     "D1_v3": "False",
+     "D1_label": "ESCALATE"
+    },
+    {
+     "scenario_id": "ST019",
+     "family": "STRUCTURAL",
+     "fault_type": "inserted_condition",
+     "D1_goal": "True",
+     "D1_v3": "False",
+     "D1_label": "ESCALATE"
+    },
+    {
+     "scenario_id": "ST020",
+     "family": "STRUCTURAL",
+     "fault_type": "inserted_condition",
+     "D1_goal": "True",
+     "D1_v3": "False",
+     "D1_label": "ESCALATE"
+    }
+   ],
+   "cross_check": {
+    "artifact": "coral_pipeline/btrace_outputs/deterministic_only_120/z345_seal/Z345_COMPARE.json",
+    "sha256": "3bc1371331d1a8a5ef5d9afbc59757ec202644f99b093c67ba9c49ed65f8b7f7",
+    "key": "headline.off",
+    "value": {
+     "applicable_edit": 50,
+     "gates_passed": 50,
+     "goal_reached": 50,
+     "v3_benchmark_ADDRESSED": 46,
+     "v3_deployment_ADDRESSED": 41,
+     "v3_addressed": 46,
+     "sidesteps": 4,
+     "harness_remedy_match": {
+      "differs": 35,
+      "no_edit_applied": 70,
+      "exact": 15
+     },
+     "project_comparator": {
+      "exact_match": 29,
+      "differs_entirely": 21
+     },
+     "controls_edit": 0,
+     "controls_repaired": 0
+    },
+    "agrees": true
+   }
+  },
+  "C2": {
+   "label": "computed",
+   "config": "z345",
+   "source": "coral_pipeline/btrace_outputs/deterministic_only_120/z345_arms/z345/ARM_D1.json",
+   "source_sha256": "dfc3f86b5f3286b9be3962c9cf0577eead91170c20dc3d3d50a80faa83c6ee18",
+   "columns": [
+    "strict_bucket",
+    "applicable_edit_exists",
+    "goal_reached",
+    "v3_addressed"
+   ],
+   "chain": {
+    "strict_CORRECT": 84,
+    "and_applicable_edit": 75,
+    "and_goal_reached": 75,
+    "and_v3_addressed": 70
+   },
+   "value": 70,
+   "expected": 70,
+   "met": true,
+   "arm_marginals_transcribed": {
+    "applicable_edit": 79,
+    "goal_reached": 78,
+    "v3_addressed": 73,
+    "correct_and_repaired": 70,
+    "sidesteps": 5
+   },
+   "why_70_vs_73": {
+    "definition": "correct_and_repaired = v3_addressed AND strict_bucket=='CORRECT'",
+    "definition_source": [
+     "coral_pipeline/btrace_outputs/deterministic_only_120/run_det_only.py:281-282",
+     "coral_pipeline/btrace_outputs/deterministic_only_120/rebuild_arm_json.py:41-42"
+    ],
+    "run_det_only_sha256": "defcb65ef3da121dc35bf02307b4200f3790761bbce465d81b2cdb89bc8ccbfd",
+    "rebuild_arm_json_sha256": "9c9c40676d1a282ec77437ea37e423e951ec2f5564cf125a3b50dc44322f7e29",
+    "v3_addressed_has_no_bucket_condition": true,
+    "the_73_by_bucket": {
+     "CORRECT": 70,
+     "MULTIPLE": 3
+    },
+    "gap": 3,
+    "gap_scenarios": [
+     {
+      "scenario_id": "IS001",
+      "strict_bucket": "MULTIPLE",
+      "family": "INITIAL_STATE",
+      "fault_type": "wrong_initial_hold",
+      "remedy_match": "differs"
+     },
+     {
+      "scenario_id": "IS007",
+      "strict_bucket": "MULTIPLE",
+      "family": "INITIAL_STATE",
+      "fault_type": "wrong_initial_hold",
+      "remedy_match": "differs"
+     },
+     {
+      "scenario_id": "IS008",
+      "strict_bucket": "MULTIPLE",
+      "family": "INITIAL_STATE",
+      "fault_type": "wrong_initial_hold",
+      "remedy_match": "differs"
+     }
+    ],
+    "root_cause": "the 3 are exactly Z4_SEAL.json scope_evidence.fires_on; Z4 applies a single qualifying POSSIBLE candidate, which is also why those scenarios cannot score CORRECT",
+    "z4_seal_sha256": "23aabad7a5a7934210342a0d8610d84e9d19f372c046b7c40862f190221634ae",
+    "separate_78_to_73_step": "the 5 sidesteps DP009, ST017, ST018, ST019, ST020"
+   }
+  },
+  "C3": {
+   "denominator": 120,
+   "controls_excluded": 18,
+   "flags_off": "SCENARIOS.csv physically contains only the 120 positives",
+   "z345": "ARM_D1.json rows=138 filtered to role=='causal_positive' -> 120; file's own n_positive=120; all summary counts already over positives only",
+   "controls_never_edited": {
+    "artifact": "coral_pipeline/btrace_outputs/deterministic_only_120/z345_seal/Z345_COMPARE.json",
+    "controls_edit": 0,
+    "controls_repaired": 0
+   }
+  }
+ },
+ "part_D": {
+  "artifacts": {
+   "REPORT.md": {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/REPORT.md",
+    "sha256": "d0bb774bb31cd732b19dd3f4c22249b3b9013598ee9ea65e19b19542d26252e1"
+   },
+   "REPORT.json": {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/REPORT.json",
+    "sha256": "d740beeb39a8d81b7a67b7d20b2a3ad0da972b79a645e0170ffc749cbde494fa"
+   },
+   "RESULTS.csv": {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/RESULTS.csv",
+    "sha256": "daa809842709b3d4740e9ff3915d578934520aa954d4596ec63207f87e2d1774"
+   },
+   "SCENARIOS.csv": {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/SCENARIOS.csv",
+    "sha256": "fc37c5e4762ae3621de283f7b0b7109f90272188ac59000182aaaeb52cf1f604"
+   },
+   "ARM_L1.json": {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/ARM_L1.json",
+    "sha256": "4a65db463f4f1c8100359a4969d8054a2383804760d99ec1ea50f4b26d08340b"
+   },
+   "ARM_LA.json": {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/ARM_LA.json",
+    "sha256": "f978c49f5bb59512b79206ceb91b538452bf2cad2dcdac0939c3ebbad7e4ee61"
+   },
+   "ARM_LB.json": {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/ARM_LB.json",
+    "sha256": "0a7ff05ea903e8f4746cfb86ba919bc42dcc9b545846f5fc5c9a779c573997df"
+   },
+   "ONESHOT.json": {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/ONESHOT.json",
+    "sha256": "9db9a623f4fb1f78628b9582a565b562a5669c7b268301a13184c8bc9ea16732"
+   },
+   "RUN_PROVENANCE.json": {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/RUN_PROVENANCE.json",
+    "sha256": "e52c7c4e95d4e59a72227f952185f3cf30b1e9f51fac7bb13576b7e053596210"
+   },
+   "make_report.py": {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/make_report.py",
+    "sha256": "d1247c4836aa52ad2934923e532798d5db62a4eb25224045c68c4cd0922d4633"
+   }
+  },
+  "row_level_sheet": {
+   "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/RESULTS.csv",
+   "sha256": "daa809842709b3d4740e9ff3915d578934520aa954d4596ec63207f87e2d1774",
+   "rows": 510,
+   "per_arm": {
+    "L1": 120,
+    "LA": 197,
+    "LB": 193
+   },
+   "grain": "one row per (scenario, arm, attempt)",
+   "note": "SCENARIOS.csv is scenario-level but carries only labels and token counts, not goal/V3 booleans"
+  },
+  "D1": {
+   "label": "transcribed",
+   "source": "REPORT.md section 'Headline, per arm'; cross-checked against REPORT.json key 'arms' and the three ARM_*.json",
+   "unit": "scenarios of 120 positives",
+   "table": {
+    "L1": {
+     "goal_reached": 88,
+     "repaired": 79,
+     "correct_and_repaired": 68,
+     "v3_addressed_and_correct": 68,
+     "sidesteps": 9,
+     "model_calls": 70,
+     "usd": 1.73
+    },
+    "LA": {
+     "goal_reached": 100,
+     "repaired": 90,
+     "correct_and_repaired": 75,
+     "v3_addressed_and_correct": 75,
+     "sidesteps": 10,
+     "model_calls": 147,
+     "usd": 3.76
+    },
+    "LB": {
+     "goal_reached": 107,
+     "repaired": 91,
+     "correct_and_repaired": 76,
+     "v3_addressed_and_correct": 76,
+     "sidesteps": 16,
+     "model_calls": 132,
+     "usd": 3.28
+    }
+   },
+   "manufactured_sidesteps": {
+    "source": "REPORT.md section 'Sidesteps by the attempt at which V3 detected them'",
+    "L1": {
+     "total": 9,
+     "by_attempt": {
+      "1": 9
+     },
+     "inherited": 9,
+     "created_by_loop": 0
+    },
+    "LA": {
+     "total": 10,
+     "by_attempt": {
+      "1": 9,
+      "3": 1
+     },
+     "inherited": 9,
+     "created_by_loop": 1
+    },
+    "LB": {
+     "total": 16,
+     "by_attempt": {
+      "1": 9,
+      "2": 4,
+      "4": 2,
+      "5": 1
+     },
+     "inherited": 9,
+     "created_by_loop": 7
+    },
+    "rule": "a sidestep detected at attempt 1 is inherited from the baseline; one detected later was created by carrying a repaired tree forward; they are never summed"
+   },
+   "goal_reached_derivation": {
+    "stored_in": "REPORT.json key arms only, not in ARM_LA/LB.json",
+    "identity": "goal_reached = repaired + sidesteps",
+    "recomputed_from_RESULTS_csv": {
+     "L1": 88,
+     "LA": 100,
+     "LB": 107
+    },
+    "agrees": true
+   },
+   "naming_trap": "RESULTS.csv column attempt_repaired means GOAL REACHED at that attempt (88/100/107), not the REPORT's 'repaired' (79/90/91), which is goal reached minus sidesteps"
+  },
+  "D2": {
+   "label": "computed",
+   "source": "coral_pipeline/btrace_outputs/closed_loop_120_run/RESULTS.csv",
+   "source_sha256": "daa809842709b3d4740e9ff3915d578934520aa954d4596ec63207f87e2d1774",
+   "columns": [
+    "scenario_id",
+    "arm",
+    "replay_goal_ok",
+    "attempt_sidestep",
+    "attempt_v3_addressed"
+   ],
+   "method": "per scenario, OR each boolean across that scenario's attempts within the arm",
+   "headline": "the '7 extra goal-reaching scenarios' is a NET, not a set",
+   "lb_reaches_la_does_not": {
+    "n": 9,
+    "scenarios": [
+     {
+      "scenario_id": "DM018",
+      "family": "DECORATOR_MEMORY",
+      "v3_verdict": "V3-ADDRESSED"
+     },
+     {
+      "scenario_id": "DP007",
+      "family": "DEPENDENCY",
+      "v3_verdict": "V3-ADDRESSED"
+     },
+     {
+      "scenario_id": "RT009",
+      "family": "RUNTIME",
+      "v3_verdict": "SIDESTEP"
+     },
+     {
+      "scenario_id": "RT011",
+      "family": "RUNTIME",
+      "v3_verdict": "SIDESTEP"
+     },
+     {
+      "scenario_id": "RT014",
+      "family": "RUNTIME",
+      "v3_verdict": "V3-ADDRESSED"
+     },
+     {
+      "scenario_id": "SM007",
+      "family": "SEMANTIC",
+      "v3_verdict": "SIDESTEP"
+     },
+     {
+      "scenario_id": "SM008",
+      "family": "SEMANTIC",
+      "v3_verdict": "SIDESTEP"
+     },
+     {
+      "scenario_id": "SM009",
+      "family": "SEMANTIC",
+      "v3_verdict": "SIDESTEP"
+     },
+     {
+      "scenario_id": "SM010",
+      "family": "SEMANTIC",
+      "v3_verdict": "SIDESTEP"
+     }
+    ]
+   },
+   "split": {
+    "V3-ADDRESSED": 3,
+    "SIDESTEP": 6
+   },
+   "la_reaches_lb_does_not": {
+    "n": 2,
+    "scenarios": [
+     {
+      "scenario_id": "RT012",
+      "family": "RUNTIME",
+      "la_v3": false,
+      "la_sidestep": true
+     },
+     {
+      "scenario_id": "RT013",
+      "family": "RUNTIME",
+      "la_v3": true,
+      "la_sidestep": false
+     }
+    ]
+   },
+   "net": 7,
+   "per_scenario_sidestep_fraction": {
+    "numerator": 6,
+    "denominator": 9,
+    "pct": 66.7
+   },
+   "sidestep_set_difference": {
+    "lb_not_la": [
+     "DM013",
+     "RT009",
+     "RT011",
+     "SM007",
+     "SM008",
+     "SM009",
+     "SM010"
+    ],
+    "la_not_lb": [
+     "RT012"
+    ],
+    "net": 6
+   },
+   "DM013": {
+    "note": "both arms reach the goal; LA V3-addresses it, LB sidesteps it. A pure quality regression invisible in the goal-reaching delta, and the 7th of LB's manufactured sidesteps.",
+    "LA": {
+     "goal": true,
+     "sidestep": false,
+     "v3": true
+    },
+    "LB": {
+     "goal": true,
+     "sidestep": true,
+     "v3": false
+    }
+   },
+   "v3_set_difference": {
+    "lb_not_la": [
+     "DM018",
+     "DP007",
+     "RT014"
+    ],
+    "la_not_lb": [
+     "DM013",
+     "RT013"
+    ],
+    "net": 1
+   }
+  },
+  "D3": {
+   "label": "transcribed sentence + computed provenance",
+   "sentence": "**2. Option B looks better on the headline number and is worse.** LB repairs 91 against LA's 90, a gain of 1. But it reaches the goal 7 more times, so 86% of its extra goal-reaching is a sidestep, and the addressing share falls from 90.0% to 85.0%.",
+   "sentence_artifact": "coral_pipeline/btrace_outputs/closed_loop_120_run/REPORT.md",
+   "sentence_artifact_sha256": "d0bb774bb31cd732b19dd3f4c22249b3b9013598ee9ea65e19b19542d26252e1",
+   "sentence_line": 11,
+   "computation_artifact": "coral_pipeline/btrace_outputs/closed_loop_120_run/make_report.py",
+   "computation_artifact_sha256": "d1247c4836aa52ad2934923e532798d5db62a4eb25224045c68c4cd0922d4633",
+   "computation_lines": "75-77",
+   "formula": "100.0 * (lb['sidesteps'] - la['sidesteps']) / (lb['goal_reached'] - la['goal_reached'])",
+   "evaluates_to": "(16 - 10) / (107 - 100) = 6/7 = 85.71% -> 86%",
+   "computed_from_different_counts_than_D2": true,
+   "why": {
+    "denominator_7": "net goal-reaching delta, NOT the 9 scenarios LB newly reaches (9 gained minus 2 lost)",
+    "numerator_6": "net sidestep delta (7 created by LB minus 1 created by LA), NOT the 7 LB manufactured",
+    "coincidence": "the per-scenario count of new sidesteps among the 9 newly reached is also 6, but it is a different set: it excludes DM013 and does not net out RT012"
+   },
+   "per_scenario_equivalent": {
+    "value": "6/9 = 66.7%",
+    "reading": "of the scenarios LB newly reaches, the fraction that are sidesteps"
+   },
+   "addressing_shares_exact": {
+    "LA": "90/100 = 90.0%",
+    "LB": "91/107 = 85.0%"
+   },
+   "direction_of_finding_unaffected": true
+  },
+  "D4": {
+   "label": "transcribed + computed",
+   "record_1": {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/ONESHOT.json",
+    "sha256": "9db9a623f4fb1f78628b9582a565b562a5669c7b268301a13184c8bc9ea16732",
+    "what": "the sealed one-shot pipeline, run directly",
+    "field": "v3_addressed_and_correct",
+    "value": 70,
+    "other_fields": {
+     "repaired": 88,
+     "correct_and_repaired": 75,
+     "v3_addressed": 79,
+     "sidesteps": 9
+    }
+   },
+   "record_2": {
+    "path": "coral_pipeline/btrace_outputs/closed_loop_120_run/ARM_L1.json",
+    "sha256": "4a65db463f4f1c8100359a4969d8054a2383804760d99ec1ea50f4b26d08340b",
+    "what": "arm L1, the loop harness at max_attempts=1, run to reproduce the one-shot",
+    "field": "correct_and_repaired",
+    "value": 68,
+    "report_json_arms_L1": {
+     "goal_reached": 88,
+     "goal_reached_and_correct": 73,
+     "repaired": 79,
+     "correct_and_repaired": 68,
+     "v3_addressed": 79,
+     "v3_addressed_and_correct": 68,
+     "sidesteps": 9
+    }
+   },
+   "what_each_counts": "identical: scenarios that are V3-addressed AND strict_bucket=='CORRECT'",
+   "recomputed": {
+    "ONESHOT_rows": {
+     "goal": 88,
+     "v3_addressed": 79,
+     "v3_and_correct": 70,
+     "goal_and_correct": 75
+    },
+    "RESULTS_csv_L1": {
+     "goal": 88,
+     "v3_addressed": 79,
+     "v3_and_correct": 68,
+     "goal_and_correct": 73
+    }
+   },
+   "cause": "model non-determinism, not a definitional difference",
+   "symmetric_difference": {
+    "in_70_not_68": [
+     "DM017",
+     "DM020",
+     "ST006"
+    ],
+    "in_68_not_70": [
+     "SM004"
+    ],
+    "size": 4,
+    "net": 2,
+    "all_model_branch": true,
+    "branch_per_scenario": {
+     "DM017": "model",
+     "DM020": "model",
+     "SM004": "model",
+     "ST006": "model"
+    }
+   },
+   "report_statement": "On the model branch gpt-4o is not deterministic even at temperature 0. The prompt text is compared exactly and matched; of 70 scenarios, 40 returned an identical proposal and 60 the identical outcome label.",
+   "third_figure_warning": {
+    "value": 75,
+    "field": "correct_and_repaired",
+    "file": "ONESHOT.json",
+    "counts": "goal reached AND CORRECT, with no V3 condition",
+    "warning": "the key name correct_and_repaired means 'goal reached AND CORRECT' in ONESHOT.json but 'V3-addressed AND CORRECT' in ARM_L1.json; cite the file as well as the key"
+   }
+  },
+  "D5": {
+   "label": "cannot compute as posed",
+   "reason": "no abstract in the repository contains the claim",
+   "searched": [
+    {
+     "path": "coral_pipeline/btrace_outputs/paper_drafting/abstract/ABSTRACT_DRAFT.md",
+     "sha256": "0053ab9e389f10eabcbbb968ac90ed0372c2091ff4d11789f5fdcb7dfdaec86f",
+     "dated": "2026-09-14"
+    },
+    {
+     "path": "coral_pipeline/btrace_outputs/e8/manuscript/sections/abstract.tex",
+     "note": "same prose as ABSTRACT_DRAFT.md"
+    },
+    {
+     "path": "coral_pipeline/btrace_outputs/paper_synthesis/abstract_skeleton.json",
+     "dated": "2026-08-28"
+    },
+    {
+     "path": "ms_research_report.tex",
+     "note": "legacy report abstract, unrelated subject"
+    }
+   ],
+   "grep": "repository-wide grep over *.md, *.tex, *.txt for 'ranked', 'wrong order', 'mission completion', 'inverts', 'inverted' returns no match",
+   "all_abstracts_predate_run": "closed-loop run is 2026-10-06; abstracts are 2026-08-28 and 2026-09-14, and describe a 12-scenario lamp benchmark and a Chair benchmark",
+   "what_the_REPORT_does_state": {
+    "configurations": [
+     "LA (Option A, re-diagnose the original broken tree)",
+     "LB (Option B, re-diagnose the repaired tree)"
+    ],
+    "rankings": [
+     {
+      "metric": "goal reached (mission completion)",
+      "LA": 100,
+      "LB": 107,
+      "ranking": "LB first"
+     },
+     {
+      "metric": "repaired (goal reached AND V3-addressed)",
+      "LA": 90,
+      "LB": 91,
+      "ranking": "LB first"
+     },
+     {
+      "metric": "correct diagnosis + working repair",
+      "LA": 75,
+      "LB": 76,
+      "ranking": "LB first"
+     },
+     {
+      "metric": "addressing share (repaired / goal reached)",
+      "LA": "90.0%",
+      "LB": "85.0%",
+      "ranking": "LA first"
+     },
+     {
+      "metric": "sidesteps (lower better)",
+      "LA": 10,
+      "LB": 16,
+      "ranking": "LA first"
+     },
+     {
+      "metric": "sidesteps manufactured by the loop (lower better)",
+      "LA": 1,
+      "LB": 7,
+      "ranking": "LA first"
+     }
+    ],
+    "correction": "the inversion is NOT between mission completion and the raw repair count - LB leads on all three raw counts. It is between every raw count (LB first) and every quality-normalised measure (LA first).",
+    "report_wording": "Option B looks better on the headline number and is worse ... This is the tradeoff the experiment was told to watch for, and it is Option B that pays it."
+   }
+  }
+ },
+ "part_E": {
+  "note": "every figure in Parts A-D labelled by configuration",
+  "configurations": {
+   "flags_off": {
+    "used_by": [
+     "A1",
+     "A2",
+     "A3",
+     "B3 (the 34)",
+     "C1"
+    ],
+    "arm": "D1 (MAX=1)",
+    "deterministic_only": true,
+    "llm": "disabled",
+    "y_or_z_flags": "none",
+    "n_env_flags": 55,
+    "provenance": "coral_pipeline/btrace_outputs/deterministic_only_120/RUN_PROVENANCE.json",
+    "provenance_sha256": "f990a720eccd578eae4ae4fa39d701cc0f3ce374e8c5cef1d720484f9ede52fd"
+   },
+   "z345": {
+    "used_by": [
+     "B1",
+     "B2",
+     "B3 (the 9)",
+     "C2"
+    ],
+    "stack": "sealed Y1+Y2+Z1 base plus Z3, Z4, Z5; all six default off, all six on",
+    "arm": "D1 (MAX=1)",
+    "deterministic_only": true,
+    "model_calls_attempted": 0,
+    "flags": [
+     "BTRACE_Y1_REBIND_APPLIER",
+     "BTRACE_Y2_PRECONDITION_REBIND_TARGET",
+     "BTRACE_Z1_INSERT_LOCATOR",
+     "BTRACE_Z3_INITIAL_STATE_SWAP",
+     "BTRACE_Z4_WORLD_STATE_ROLE_FALLBACK",
+     "BTRACE_Z5_SET_MEMORY_APPLIER"
+    ]
+   },
+   "closed_loop_run_own": {
+    "used_by": [
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5"
+    ],
+    "provenance": "coral_pipeline/btrace_outputs/closed_loop_120_run/RUN_PROVENANCE.json",
+    "provenance_sha256": "e52c7c4e95d4e59a72227f952185f3cf30b1e9f51fac7bb13576b7e053596210",
+    "model": {
+     "name": "gpt-4o",
+     "temperature": 0.0,
+     "note": "the alias gpt-4 is not enabled on this key, so this is not upstream KIOS's configuration",
+     "price_usd_per_mtok": {
+      "input": 2.5,
+      "output": 10.0
+     }
+    },
+    "repair_gate_arm": {
+     "R3_NO_FALLBACK": true,
+     "INVERTER_EDIT": true,
+     "V3_GATE": true,
+     "V3_CONFLICT_ESCALATE": true
+    },
+    "new_flags": {
+     "BTRACE_V3_ADDRESSES_FAULT": {
+      "value": "1",
+      "default": "off",
+      "effect": "V3 scores whether a repair addresses the planted fault; the loop maps a sidestep to ESCALATE. Sits after step 16; does not change diagnosis."
+     }
+    },
+    "v3": {
+     "module": "btrace.shared.v3_addresses_fault",
+     "mode": "benchmark",
+     "enabled_in": [
+      "ONESHOT",
+      "L1",
+      "LA",
+      "LB"
+     ]
+    },
+    "experiment_parameters": {
+     "loop_max_attempts": {
+      "L1": 1,
+      "LA": 5,
+      "LB": 5
+     },
+     "rediagnose_repaired_tree": {
+      "L1": false,
+      "LA": false,
+      "LB": true
+     },
+     "stopping_rules": [
+      "proposal_unchanged: proposal byte-identical to the previous attempt's, twice in a row",
+      "same_diagnosis_same_edit_x3: same diagnosis and same edit three times",
+      "gate_A_or_B_twice: gate A or B failed twice in a row",
+      "sidestep_detected: V3 says the repair routes around the fault; stop immediately"
+     ],
+     "stopping_rules_deliberately_absent": [
+      "abstention_without_direct_edit / typed_edit_absent: under Arm A the package never changes, so this is permanently true for every model-branch scenario and caps the whole run at attempt 2 by construction"
+     ],
+     "direct_edit_policy": "Recomputed every attempt and applied before any model call. Skipped only when the (tree, world) it produces is byte-identical to a proposal already rejected this run. A typed edit whose validation is REJECTED falls through to the model within the same attempt, which is how the sealed one-shot pipeline is defined.",
+     "package_pruning": "none; the whole package is composed into every prompt, as the one-shot does"
+    },
+    "n_env_flags": 54,
+    "PYTHONHASHSEED": null,
+    "git_commit": "coral_pipeline:19e1815a53e27d7caddd7443eaab2d6a7dba3870",
+    "scorer": {
+     "module": "experiments.paper_evaluation_redesign.paper_match_001",
+     "convention": "BTRACE-SCORE-001 / SCORE-002 / SCORE-003",
+     "buckets_from": "diagnosis/RUN_INDEX.json strict_buckets"
+    },
+    "carries_Y_or_Z_flags": false,
+    "note": "the six Y/Z flags were introduced in deterministic_only_120 on 2026-10-08/09, two days AFTER this run. Parts A-C and Part D are not on a common footing; their figures should not be differenced."
+   }
+  },
+  "caveat_recorded_by_the_artifact": {
+   "source": "coral_pipeline/btrace_outputs/deterministic_only_120/RUN_PROVENANCE.json",
+   "field": "status_of_corpus",
+   "text": "closed_loop_120 was already opened by the closed-loop experiment. This is a MEASUREMENT RE-RUN, not a held-out evaluation, and no figure here should be read as one.",
+   "applies_to": [
+    "Part A",
+    "Part B",
+    "Part C"
+   ]
+  }
+ },
+ "cannot_compute": [
+  {
+   "item": "D5",
+   "reason": "no abstract in the repository contains the 'ranked in the wrong order' claim; what the REPORT states is given instead, labelled as such"
+  }
+ ]
+}

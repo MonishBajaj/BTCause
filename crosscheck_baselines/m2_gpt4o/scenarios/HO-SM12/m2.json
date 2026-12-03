@@ -1,0 +1,167 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": "Parameter(action: pick_up(left_hand, clampgripper, lampshade))=action: pick_up(left_hand, clampgripper, lampshade)",
+      "display": "action: pick_up(left_hand, clampgripper, lampshade)",
+      "metadata": {
+        "subject": "action: pick_up(left_hand, clampgripper, lampshade)",
+        "subject_required": "action: pick_up(left_hand, clampgripper, lampshade)"
+      }
+    },
+    "primary_root_cause_v2": "action: pick_up(left_hand, clampgripper, lampshade)",
+    "primary_root_cause_v2_display": "action: pick_up(left_hand, clampgripper, lampshade)"
+  },
+  "fingerprints": [
+    "fp_f89046aead",
+    "fp_936db6157f",
+    "fp_936db6157f"
+  ],
+  "method": "M2",
+  "model": "gpt-4o",
+  "primary_root_cause": {
+    "display": "action: pick_up(left_hand, clampgripper, lampshade)",
+    "metadata": {
+      "subject": "action: pick_up(left_hand, clampgripper, lampshade)",
+      "subject_required": "action: pick_up(left_hand, clampgripper, lampshade)"
+    },
+    "node_id": "bt:/1/1/1/2",
+    "node_name": "action: pick_up(left_hand, clampgripper, lampshade)"
+  },
+  "primary_root_cause_v2": "action: pick_up(left_hand, clampgripper, lampshade)",
+  "primary_root_cause_v2_display": "action: pick_up(left_hand, clampgripper, lampshade)",
+  "scenario_id": "HO-SM12",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "parameter schema",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "parameter_value_mismatch corrected=clampgripper oracle=outwardgripper",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_detail": {
+    "aggregation": {
+      "abstention_count": 0,
+      "aggregated_abstain": false,
+      "aggregated_label": "RESOLVED",
+      "consistency_class": "3/3 SAME",
+      "modal_prediction": "action: pick_up(left_hand, clampgripper, lampshade)",
+      "repetition_predictions": [
+        "action: pick_up(left_hand, clampgripper, lampshade)",
+        "action: pick_up(left_hand, clampgripper, lampshade)",
+        "action: pick_up(left_hand, clampgripper, lampshade)"
+      ],
+      "unique_mode_exists": true,
+      "unique_semantic_predictions": [
+        "pick_up(left_hand, clampgripper, lampshade)"
+      ]
+    },
+    "model": "gpt-4o",
+    "prompt_id": "PAPER-LLM-DX-v1",
+    "reps": 3,
+    "temperature": 0.0,
+    "trials": [
+      {
+        "abstain": false,
+        "confidence": 0.9,
+        "error": null,
+        "evidence_hash": "a724771c8dd5797cbf118b00e5b61a69e8001973c05be7bf84006ca73a1f0c2d",
+        "model": "gpt-4o",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": 0.9,
+          "predicted_causal_subject": "action: pick_up(left_hand, clampgripper, lampshade)",
+          "predicted_causal_variable": "hold(left_hand, inwardgripper)",
+          "predicted_fault_type": "PRECONDITION_VIOLATION"
+        },
+        "predicted_causal_variable": "hold(left_hand, inwardgripper)",
+        "predicted_fault_type": "PRECONDITION_VIOLATION",
+        "predicted_subject": "action: pick_up(left_hand, clampgripper, lampshade)",
+        "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+        "prompt_version": "PAPER-LLM-DX-v1",
+        "repetition": 1,
+        "response_models": [
+          "gpt-4o-2024-08-06"
+        ],
+        "retry_count": 0,
+        "scenario_id": "HO-SM12",
+        "system_fingerprints": [
+          "fp_f89046aead"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "confidence": 0.9,
+        "error": null,
+        "evidence_hash": "a724771c8dd5797cbf118b00e5b61a69e8001973c05be7bf84006ca73a1f0c2d",
+        "model": "gpt-4o",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": 0.9,
+          "predicted_causal_subject": "action: pick_up(left_hand, clampgripper, lampshade)",
+          "predicted_causal_variable": "hold(left_hand, inwardgripper)",
+          "predicted_fault_type": "PRECONDITION_NOT_MET"
+        },
+        "predicted_causal_variable": "hold(left_hand, inwardgripper)",
+        "predicted_fault_type": "PRECONDITION_NOT_MET",
+        "predicted_subject": "action: pick_up(left_hand, clampgripper, lampshade)",
+        "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+        "prompt_version": "PAPER-LLM-DX-v1",
+        "repetition": 2,
+        "response_models": [
+          "gpt-4o-2024-08-06"
+        ],
+        "retry_count": 0,
+        "scenario_id": "HO-SM12",
+        "system_fingerprints": [
+          "fp_936db6157f"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "confidence": 0.9,
+        "error": null,
+        "evidence_hash": "a724771c8dd5797cbf118b00e5b61a69e8001973c05be7bf84006ca73a1f0c2d",
+        "model": "gpt-4o",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": 0.9,
+          "predicted_causal_subject": "action: pick_up(left_hand, clampgripper, lampshade)",
+          "predicted_causal_variable": "hold(left_hand, clampgripper)",
+          "predicted_fault_type": "PRECONDITION_VIOLATION"
+        },
+        "predicted_causal_variable": "hold(left_hand, clampgripper)",
+        "predicted_fault_type": "PRECONDITION_VIOLATION",
+        "predicted_subject": "action: pick_up(left_hand, clampgripper, lampshade)",
+        "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+        "prompt_version": "PAPER-LLM-DX-v1",
+        "repetition": 3,
+        "response_models": [
+          "gpt-4o-2024-08-06"
+        ],
+        "retry_count": 0,
+        "scenario_id": "HO-SM12",
+        "system_fingerprints": [
+          "fp_936db6157f"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      }
+    ]
+  }
+}

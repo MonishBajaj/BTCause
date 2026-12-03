@@ -1,0 +1,128 @@
+{
+  "analysis_available": true,
+  "primary_root_cause": {
+    "cause_id": "UNKNOWN",
+    "display": "UNKNOWN",
+    "cause_type": "UNKNOWN"
+  },
+  "primary_root_cause_v2": "UNKNOWN",
+  "primary_root_cause_v2_display": "UNKNOWN",
+  "co_root_causes": [],
+  "upstream_causes": [],
+  "intermediate_causes": [],
+  "proximate_causes": [],
+  "alternative_actual_causes": [],
+  "explanandum_excluded": [],
+  "excluded_causes": [],
+  "replay_contradicted": [],
+  "inconclusive_causes": [
+    {
+      "hypothesis_id": "H1:UNMODELED_CAUSE",
+      "hypothesis_type": "UNMODELED_CAUSE",
+      "causal_status": "INELIGIBLE",
+      "actual_cause": false,
+      "ac1": false,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "not_eligible_inadmissible",
+      "evidence_method": "UNSUPPORTED"
+    },
+    {
+      "hypothesis_id": "H2:DECORATOR_PARAMETER",
+      "hypothesis_type": "DECORATOR_PARAMETER",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "cause_id": "hypothesis:H1:UNMODELED_CAUSE",
+      "hypothesis_id": "H1:UNMODELED_CAUSE",
+      "hypothesis_type": "UNMODELED_CAUSE",
+      "subject": "action: pick_up(left_hand, clampgripper, shaft1)",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+      "cause_id": "hypothesis:H2:DECORATOR_PARAMETER",
+      "hypothesis_id": "H2:DECORATOR_PARAMETER",
+      "hypothesis_type": "DECORATOR_PARAMETER",
+      "subject": "timeout: pick_bound_shaft1",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    }
+  ],
+  "latent_faults": [],
+  "inconclusive": [
+    {
+      "hypothesis_id": "H1:UNMODELED_CAUSE",
+      "hypothesis_type": "UNMODELED_CAUSE",
+      "causal_status": "INELIGIBLE",
+      "actual_cause": false,
+      "ac1": false,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "not_eligible_inadmissible",
+      "evidence_method": "UNSUPPORTED"
+    },
+    {
+      "hypothesis_id": "H2:DECORATOR_PARAMETER",
+      "hypothesis_type": "DECORATOR_PARAMETER",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "cause_id": "hypothesis:H1:UNMODELED_CAUSE",
+      "hypothesis_id": "H1:UNMODELED_CAUSE",
+      "hypothesis_type": "UNMODELED_CAUSE",
+      "subject": "action: pick_up(left_hand, clampgripper, shaft1)",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+      "cause_id": "hypothesis:H2:DECORATOR_PARAMETER",
+      "hypothesis_id": "H2:DECORATOR_PARAMETER",
+      "hypothesis_type": "DECORATOR_PARAMETER",
+      "subject": "timeout: pick_bound_shaft1",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    }
+  ],
+  "causal_chain": [],
+  "evidence_summary": {
+    "eligible_logical_causes": 0,
+    "root_candidates": 0,
+    "explanandum_excluded": 0,
+    "replay_contradicted": 0,
+    "co_roots": 0,
+    "policy": "topology_first_no_numeric_score",
+    "evidence_order_for_equivalence_only": [
+      "EXECUTABLE_REPLAY",
+      "STRUCTURAL_COUNTERFACTUAL",
+      "DIRECT_SYMBOLIC_STATE/DIRECT_EFFECT_REPAIR",
+      "CONTRACT_SIMULATION",
+      "MULTI_STEP_CONTRACT_SIMULATION",
+      "TRACE_ONLY"
+    ]
+  },
+  "selection_trace": [
+    {
+      "cause_id": "UNKNOWN",
+      "decision": "primary",
+      "reason": "no eligible validated root candidate",
+      "details": {}
+    }
+  ],
+  "validation_class": "UNRESOLVED",
+  "cause_type": "UNKNOWN",
+  "note": "Final causal diagnosis synthesizes Phase-12 ledger + Phase-13 replay. Does not overwrite MissionExplanation.root_cause or HP truth values.",
+  "consumed_by_legacy_root": false
+}

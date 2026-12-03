@@ -1,0 +1,18 @@
+{
+  "artifact_hashes": {
+    "E2_benchmark_integrity_seal": "a9c69fbacfaeb6eb3a22e25f76ed6a9c428847adb356ecdfe7f74995a2c0788c",
+    "E3_diagnosis_seal": "dc819d200663c718bde199e1d964cccc19b234b56607d430671735587d998be1",
+    "E4_1_consistency_readiness": "6fba0ce25c6dfe839e0d4e49e8005a6d701c518ff7da22b70ef6543d9dd7b015",
+    "E4_2_aggregate_metrics": "78af5bc52d5690fd61ea59968b326cf40f209d9c00d8afebfd6108b29a1e6ae9",
+    "E4_2_rescored_rows": "971167404886b49c7f3db400a9ff016256bccb9ef4aa1279ef0562de8cbf9705",
+    "E4_2_rescoring_readiness": "f0d93bd99bd93f1f6bc76132c81ec8f2b3670c781e7d2ec2bba74d694763f0c0",
+    "E4_original_repair_rows": "d99012009021f841a791cc8061884f098b248b34f287f335adc6f4597a039c0b",
+    "E4_repair_generation_seal": "861a329c72d5843a62aa0a9696e55feefa8742d19d86d2c6d5c5200f9ff4194e"
+  },
+  "benchmark_id": "INDEPENDENT_E2E_BT10_V1",
+  "date": "2026-08-28T22:07:03.989669+00:00",
+  "e42_verdict": "E42_ORACLE_RESCORED_READY_FOR_E5",
+  "missing": [],
+  "pass": true,
+  "verdict": "E5_INTEGRITY_PASS"
+}

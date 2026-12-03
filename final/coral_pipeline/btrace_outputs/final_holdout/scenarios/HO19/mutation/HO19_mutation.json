@@ -1,0 +1,22 @@
+{
+  "holdout_id": "HO19",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "mutation_operator": "replace_action",
+  "mutation_args": {
+    "from_action": "insert",
+    "to_action": "change_tool"
+  },
+  "mutation_meta": {
+    "operator": "replace_action",
+    "from_action": "insert",
+    "to_action": "change_tool",
+    "new_name": "action: change_tool(left_hand, clampgripper, shaft1, gearbase_hole1)",
+    "path": [
+      1,
+      3
+    ]
+  },
+  "runtime_faults": {},
+  "fault_mutation": "replace_action:{\"from_action\": \"insert\", \"to_action\": \"change_tool\"}",
+  "oracle_reversal": "Restore clean tree"
+}

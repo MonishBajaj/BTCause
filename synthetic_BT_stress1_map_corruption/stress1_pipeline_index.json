@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-03T18:50:56.003677+00:00",
+    "scenario": "stress1_latent_map_corruption_delayed_failure",
+    "ticks": 90,
+    "llm_enabled": false
+  },
+  "outputs": {
+    "step0_metadata": "synthetic_BT_stress1_map_corruption\\stress1_step0_metadata.json",
+    "step1_tick_capture": "synthetic_BT_stress1_map_corruption\\stress1_step1_tick_capture.json",
+    "step2_temporal_analysis": "synthetic_BT_stress1_map_corruption\\stress1_step2_temporal_analysis.json",
+    "step3_causal_graph": "synthetic_BT_stress1_map_corruption\\stress1_step3_causal_graph.json",
+    "step4_causality_testing": "synthetic_BT_stress1_map_corruption\\stress1_step4_causality_testing.json",
+    "step5_explanation": "synthetic_BT_stress1_map_corruption\\stress1_step5_explanation.json",
+    "step5_llm_report": "synthetic_BT_stress1_map_corruption\\stress1_llm_report.md",
+    "step6_merit": "synthetic_BT_stress1_map_corruption\\stress1_step6_merit.json",
+    "step7_replay_json": "synthetic_BT_stress1_map_corruption\\stress1_step7_replay.json",
+    "step7_replay_html": "synthetic_BT_stress1_map_corruption\\stress1_step7_replay.html",
+    "pipeline_index": "synthetic_BT_stress1_map_corruption\\stress1_pipeline_index.json",
+    "hidden_ground_truth": "synthetic_BT_stress1_map_corruption\\stress1_hidden_ground_truth.json",
+    "manual_validation": "synthetic_BT_stress1_map_corruption\\stress1_manual_validation.json"
+  },
+  "summary": {
+    "tick_records_count": 90,
+    "patterns_count": 0,
+    "changepoints_count": 13,
+    "failure_nodes_count": 6,
+    "graph_edges_count": 4,
+    "causality_results_count": 6,
+    "confirmed_causes_count": 1,
+    "mission_outcome": "FAILURE",
+    "step5_root_cause": {
+      "node_name": "MapFusion",
+      "tick": 12,
+      "responsibility": 1.0,
+      "mechanism": "structural_block",
+      "counterfactual": "When MapFusion is set to SUCCESS from tick 12, the mission outcome changes to SUCCESS."
+    },
+    "extended_hp_root_candidates": [
+      "MapFusion"
+    ],
+    "extended_hp_contains_hidden_ground_truth": true,
+    "merit_composite": 0.9833333333333334
+  }
+}

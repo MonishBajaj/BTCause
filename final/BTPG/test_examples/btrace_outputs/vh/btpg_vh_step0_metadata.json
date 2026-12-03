@@ -1,0 +1,20 @@
+{
+  "generated_at_utc": "2026-07-30T10:38:45.802331+00:00",
+  "scenario": "btpg_virtualhome_symbolic",
+  "goal_str": "IsSwitchedOn_tv & IsSwitchedOn_computer & IsIn_cutlets_microwave & IsClose_microwave ",
+  "btml_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/tree.btml",
+  "tick_records_count": 12,
+  "llm_enabled": false,
+  "headless": true,
+  "structure_map_event_coverage": {
+    "matched_node_events": 12,
+    "total_node_events": 12,
+    "ratio": 1.0,
+    "unique_missing_names": 0
+  },
+  "bt_registry": {
+    "enabled": true,
+    "source": "registry_hit",
+    "bt_id": "e4e64d5bb41589ec"
+  }
+}

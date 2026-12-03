@@ -1,0 +1,43 @@
+{
+  "mode": "benchmark",
+  "verdict": "ADDRESSED",
+  "authority": "benchmark",
+  "sidestep": false,
+  "benchmark": {
+    "verdict": "ADDRESSED",
+    "fault_still_active": false,
+    "fault_class": "tree",
+    "tree_remediable": true,
+    "recovers_despite_fault": null,
+    "tree_immunity": null,
+    "verdict_strict": "ADDRESSED",
+    "fault_present_after_repair": false,
+    "rule": "inserted_node",
+    "reason": "inserted name absent and no inverter wraps it",
+    "correction": null,
+    "detail": {
+      "inserted_name": "precondition: hold(left_hand, parallelgripper)"
+    },
+    "operator": "insert_precondition"
+  },
+  "deployment": {
+    "verdict": "ADDRESSED",
+    "targets_diagnosed_node": true,
+    "non_bypass": true,
+    "check": "unexpected-structure",
+    "reason": "removal is the corrective edit for UNEXPECTED_STRUCTURE_CANDIDATE",
+    "gate_decision": "SEND",
+    "gate_check": "unexpected-structure",
+    "gate_reason": "named node was removed",
+    "intervention_kind": "REMOVE_NODE",
+    "intervention_inferred": "REPLACE_BEHAVIOR",
+    "intervention_detail": {
+      "from": "precondition: hold(left_hand, parallelgripper)",
+      "to": "precondition: hold(left_hand, defaultgripper)"
+    },
+    "diagnosed_node_id": "bt:/1/0",
+    "tree_immunity": null
+  },
+  "modes_agree": true,
+  "check_that_fired": "inserted_node"
+}

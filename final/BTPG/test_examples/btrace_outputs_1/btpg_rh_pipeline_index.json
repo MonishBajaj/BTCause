@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-13T00:12:43.462082+00:00",
+    "scenario": "btpg_robothow_symbolic",
+    "goal_str": "IsIn_apple_fridge",
+    "btml_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/tree.btml",
+    "tick_records_count": 8,
+    "llm_enabled": false
+  },
+  "outputs": {
+    "step0_metadata": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/btpg_rh_step0_metadata.json",
+    "step1_tick_capture": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/btpg_rh_step1_tick_capture.json",
+    "step2_temporal_analysis": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/btpg_rh_step2_temporal_analysis.json",
+    "step3_causal_graph": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/btpg_rh_step3_causal_graph.json",
+    "step4_causality_testing": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/btpg_rh_step4_causality_testing.json",
+    "step5_explanation": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/btpg_rh_step5_explanation.json",
+    "step5_llm_report": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/btpg_rh_step5_llm_report.md",
+    "step6_merit": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/btpg_rh_step6_merit.json",
+    "step7_replay_json": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/btpg_rh_step7_replay.json",
+    "step7_replay_html": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/btpg_rh_step7_replay.html",
+    "pipeline_index": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/btpg_rh_pipeline_index.json"
+  },
+  "summary": {
+    "tick_records_count": 8,
+    "patterns_count": 0,
+    "changepoints_count": 1,
+    "failure_nodes_count": 0,
+    "graph_edges_count": 0,
+    "causality_results_count": 0,
+    "confirmed_causes_count": 0,
+    "mission_outcome": "SUCCESS",
+    "step5_root_cause": null,
+    "step5_reported_root": null,
+    "extended_hp_root_candidates": [],
+    "merit_composite": 1.0
+  }
+}

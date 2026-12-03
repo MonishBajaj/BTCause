@@ -1,0 +1,7 @@
+{
+  "scenario_name": "vh_remove_isleftholding_t4",
+  "fault_type": "remove_predicate",
+  "predicate": "IsLeftHolding(self,cutlets)",
+  "tick": 4,
+  "expected_root_cause": "LeftGrab(cutlets)"
+}

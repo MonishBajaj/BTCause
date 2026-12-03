@@ -1,0 +1,33 @@
+{
+  "all_match": true,
+  "checks": {
+    "0/5_oracle_valid_mission_pct": 0.0,
+    "0/8_strict_scenario_pct": 0.0,
+    "1/24_mission_pct": 4.2,
+    "1/8_mission_scenario_pct": 12.5,
+    "11/24_oracle_pct": 45.8,
+    "18/24_heuristic_pct": 75.0,
+    "2/8_confirmed_pct": 25.0,
+    "21/24_valid_pct": 87.5,
+    "3/8_possible_pct": 37.5,
+    "5/15_translation_pct": 33.3,
+    "5/8_coverage_pct": 62.5,
+    "6/9_independent_recovery_pct": 66.7,
+    "8/8_eligible_pct": 100.0
+  },
+  "expected": {
+    "0/5_oracle_valid_mission_pct": 0.0,
+    "0/8_strict_scenario_pct": 0.0,
+    "1/24_mission_pct": 4.2,
+    "1/8_mission_scenario_pct": 12.5,
+    "11/24_oracle_pct": 45.8,
+    "18/24_heuristic_pct": 75.0,
+    "2/8_confirmed_pct": 25.0,
+    "21/24_valid_pct": 87.5,
+    "3/8_possible_pct": 37.5,
+    "5/15_translation_pct": 33.3,
+    "5/8_coverage_pct": 62.5,
+    "6/9_independent_recovery_pct": 66.7,
+    "8/8_eligible_pct": 100.0
+  }
+}

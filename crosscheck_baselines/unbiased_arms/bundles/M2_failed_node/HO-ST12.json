@@ -1,0 +1,279 @@
+{
+  "behavior_contracts": {
+    "provides": [
+      {
+        "behavior": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+        "provision": {
+          "key": "hold(defaultgripper, chairleg1)",
+          "metadata": {},
+          "polarity": "ADD",
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+        "provision": {
+          "key": "is_empty(defaultgripper)",
+          "metadata": {},
+          "polarity": "DELETE",
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, defaultgripper, chairleg1, chairseatthread1)",
+        "provision": {
+          "key": "hold(defaultgripper, chairleg1)",
+          "metadata": {},
+          "polarity": "DELETE",
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, defaultgripper, chairleg1, chairseatthread1)",
+        "provision": {
+          "key": "is_empty(defaultgripper)",
+          "metadata": {},
+          "polarity": "ADD",
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, defaultgripper, chairleg1, chairseatthread1)",
+        "provision": {
+          "key": "is_screwed_to(chairleg1, chairseatthread1)",
+          "metadata": {},
+          "polarity": "ADD",
+          "value": true
+        }
+      }
+    ],
+    "requires": [
+      {
+        "behavior": "precondition: hold(left_hand, defaultgripper)",
+        "requirement": {
+          "key": "hold(left_hand, defaultgripper)",
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          },
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "precondition: is_empty(defaultgripper)",
+        "requirement": {
+          "key": "is_empty(defaultgripper)",
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          },
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+        "requirement": {
+          "key": "is_empty(defaultgripper)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+        "requirement": {
+          "key": "hold(left_hand, defaultgripper)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+        "requirement": {
+          "key": "can_manipulate(defaultgripper, chairleg1)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, defaultgripper, chairleg1, chairseatthread1)",
+        "requirement": {
+          "key": "hold(left_hand, defaultgripper)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, defaultgripper, chairleg1, chairseatthread1)",
+        "requirement": {
+          "key": "hold(defaultgripper, chairleg1)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: screw(left_hand, defaultgripper, chairleg1, chairseatthread1)",
+        "requirement": {
+          "key": "can_screw_to(chairleg1, chairseatthread1)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      }
+    ]
+  },
+  "behavior_tree": {
+    "children": [
+      {
+        "name": "target: is_screwed_to(chairleg1, chairseatthread1)",
+        "summary": "the target is to make the chairleg1 be screwed into the chairseatthread1"
+      },
+      {
+        "children": [
+          {
+            "name": "precondition: hold(left_hand, defaultgripper)",
+            "summary": "a precondition is the left_hand is holding defaultgripper"
+          },
+          {
+            "children": [
+              {
+                "name": "target: hold(defaultgripper, chairleg1)",
+                "summary": "the target is to make the defaultgripper hold the chairleg1"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: is_empty(defaultgripper)",
+                    "summary": "a precondition is the defaultgripper is empty"
+                  },
+                  {
+                    "name": "precondition: hold(left_hand, defaultgripper)",
+                    "summary": "a precondition is the left_hand is holding defaultgripper"
+                  },
+                  {
+                    "name": "action: pick_up(left_hand, defaultgripper, chairleg1)",
+                    "summary": "the action to pick up the chairleg1 with the defaultgripper in the left_hand"
+                  }
+                ],
+                "name": "sequence: pick_up(left_hand, defaultgripper, chairleg1)",
+                "summary": "sequence to pick up the chairleg1 with the defaultgripper in the left_hand"
+              }
+            ],
+            "name": "sequence: pick_up(left_hand, defaultgripper, chairleg1)",
+            "summary": "selector to pick up the chairleg1 with the defaultgripper in the left_hand",
+            "type_name": "sequence"
+          },
+          {
+            "name": "action: screw(left_hand, defaultgripper, chairleg1, chairseatthread1)",
+            "summary": "the action to screw the chairleg1 into the chairseatthread1 with the defaultgripper in the left_hand"
+          }
+        ],
+        "name": "sequence: screw(left_hand, defaultgripper, chairleg1, chairseatthread1)",
+        "summary": "sequence to screw the chairleg1 into the chairseatthread1 with the defaultgripper in the left_hand"
+      }
+    ],
+    "name": "selector: screw(left_hand, defaultgripper, chairleg1, chairseatthread1)",
+    "summary": "selector to screw the chairleg1 into the chairseatthread1 with the defaultgripper in the left_hand"
+  },
+  "execution_result": "failure",
+  "observed_failed_node": "target: hold(defaultgripper, chairleg1)",
+  "tick_trace_summary": [
+    {
+      "events": [],
+      "tick": 0
+    }
+  ],
+  "world_state_snapshot": {
+    "objects": [
+      {
+        "name": "clampgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "parallelgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "inwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "outwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "defaultgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "chairnut1",
+        "properties": []
+      },
+      {
+        "name": "chairnut2",
+        "properties": []
+      },
+      {
+        "name": "chairseat",
+        "properties": []
+      },
+      {
+        "name": "chairseatbolt1",
+        "properties": []
+      },
+      {
+        "name": "chairseatbolt2",
+        "properties": []
+      },
+      {
+        "name": "chairseatconnector",
+        "properties": []
+      },
+      {
+        "name": "chairseatthread1",
+        "properties": []
+      },
+      {
+        "name": "chairseatthread2",
+        "properties": []
+      },
+      {
+        "name": "chairback",
+        "properties": []
+      },
+      {
+        "name": "chairleg1",
+        "properties": []
+      },
+      {
+        "name": "chairleg2",
+        "properties": []
+      },
+      {
+        "name": "left_hand",
+        "properties": []
+      }
+    ],
+    "relations": [
+      {
+        "name": "hold",
+        "source": "left_hand",
+        "target": "defaultgripper"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "identical": false,
+  "structurally_same": false,
+  "node_count_before": 15,
+  "node_count_after": 21,
+  "removed": [],
+  "added": [
+    {
+      "node_id": "bt:/1/1/1/1/0",
+      "name": "target: hold(left_hand, clampgripper)"
+    },
+    {
+      "node_id": "bt:/1/1/1/1/1",
+      "name": "sequence: change_tool(left_hand, defaultgripper, clampgripper)"
+    },
+    {
+      "node_id": "bt:/1/1/1/1/1/0",
+      "name": "precondition: hold(left_hand, defaultgripper)"
+    },
+    {
+      "node_id": "bt:/1/1/1/1/1/1",
+      "name": "precondition: is_empty(defaultgripper)"
+    },
+    {
+      "node_id": "bt:/1/1/1/1/1/2",
+      "name": "action: change_tool(left_hand, defaultgripper, clampgripper)"
+    },
+    {
+      "node_id": "bt:/1/1/1/3",
+      "name": "action: pick_up(left_hand, clampgripper, lampbulb)"
+    }
+  ],
+  "changed": [
+    {
+      "node_id": "bt:/1/1/1/1",
+      "before": {
+        "name": "precondition: hold(left_hand, clampgripper)"
+      },
+      "after": {
+        "name": "selector: change_tool(left_hand, defaultgripper, clampgripper)"
+      }
+    },
+    {
+      "node_id": "bt:/1/1/1/2",
+      "before": {
+        "name": "action: pick_up(left_hand, clampgripper, lampbulb)"
+      },
+      "after": {
+        "name": "precondition: hold(left_hand, clampgripper)"
+      }
+    }
+  ],
+  "name_multiset_same": false
+}

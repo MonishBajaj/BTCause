@@ -1,0 +1,119 @@
+{
+  "N_scenarios": 22,
+  "N_trials": 66,
+  "scenario_level": {
+    "correct_resolved": 1,
+    "wrong_resolved": 21,
+    "abstained": 0,
+    "coverage": 1.0,
+    "resolved_precision": 0.045454545454545456,
+    "semantic_accuracy": 0.045454545454545456
+  },
+  "trial_level": {
+    "correct": 3,
+    "wrong": 63,
+    "abstained": 0,
+    "N_trials": 66
+  },
+  "stratified": {
+    "failed_node_relation": {
+      "NO": {
+        "N": 21,
+        "correct": 0,
+        "wrong": 21,
+        "abstained": 0
+      },
+      "YES": {
+        "N": 1,
+        "correct": 1,
+        "wrong": 0,
+        "abstained": 0
+      }
+    },
+    "taxonomy_family": {
+      "SEMANTIC": {
+        "N": 10,
+        "correct": 0,
+        "wrong": 10,
+        "abstained": 0
+      },
+      "DEPENDENCY": {
+        "N": 4,
+        "correct": 1,
+        "wrong": 3,
+        "abstained": 0
+      },
+      "STRUCTURAL": {
+        "N": 7,
+        "correct": 0,
+        "wrong": 7,
+        "abstained": 0
+      },
+      "RUNTIME_BEHAVIOR": {
+        "N": 1,
+        "correct": 0,
+        "wrong": 1,
+        "abstained": 0
+      }
+    },
+    "ambiguity": {
+      "IDENTIFIABLE": {
+        "N": 19,
+        "correct": 1,
+        "wrong": 18,
+        "abstained": 0
+      },
+      "DELIBERATELY_AMBIGUOUS": {
+        "N": 2,
+        "correct": 0,
+        "wrong": 2,
+        "abstained": 0
+      },
+      "SUPPLEMENTARY_AMBIGUOUS": {
+        "N": 1,
+        "correct": 0,
+        "wrong": 1,
+        "abstained": 0
+      }
+    },
+    "GF_only": {
+      "GF1": {
+        "correct": false,
+        "abstained": false,
+        "wrong": true
+      },
+      "GF2": {
+        "correct": false,
+        "abstained": false,
+        "wrong": true
+      },
+      "GF3": {
+        "correct": false,
+        "abstained": false,
+        "wrong": true
+      },
+      "GF4": {
+        "correct": false,
+        "abstained": false,
+        "wrong": true
+      },
+      "GF5": {
+        "correct": false,
+        "abstained": false,
+        "wrong": true
+      },
+      "GF6": {
+        "correct": false,
+        "abstained": false,
+        "wrong": true
+      }
+    }
+  },
+  "consistency": {
+    "3/3 SAME": 22
+  },
+  "model": "gpt-4o-mini",
+  "temperature": 0.0,
+  "prompt_id": "PAPER-LLM-DX-v1",
+  "prompt_hash": "bf37dd165923a7f921066f0a5577d3a958e2a854a9a28715e4a7444563d17fcd"
+}

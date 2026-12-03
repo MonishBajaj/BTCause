@@ -1,0 +1,36 @@
+{
+  "parsed_response": {
+    "abstain": false,
+    "confidence": 0.9,
+    "predicted_causal_subject": "timeout: pick_bound_gear3",
+    "predicted_causal_variable": "is_empty(outwardgripper)",
+    "predicted_fault_type": "TIMEOUT"
+  },
+  "raw_response": "{\n  \"predicted_causal_subject\": \"timeout: pick_bound_gear3\",\n  \"predicted_causal_variable\": \"is_empty(outwardgripper)\",\n  \"predicted_fault_type\": \"TIMEOUT\",\n  \"abstain\": false,\n  \"confidence\": 0.9\n}",
+  "timestamp_utc": "2026-11-08T20:15:52.864814+00:00",
+  "trial": {
+    "abstain": false,
+    "confidence": 0.9,
+    "error": null,
+    "evidence_hash": "50e18ba360364f53bc8fbd6bc2f4af5b681688999ff4ee762671c78474942d03",
+    "model": "gpt-4o",
+    "parse_success": true,
+    "predicted_causal_variable": "is_empty(outwardgripper)",
+    "predicted_fault_type": "TIMEOUT",
+    "predicted_subject": "timeout: pick_bound_gear3",
+    "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+    "prompt_version": "PAPER-LLM-DX-v1",
+    "raw_response": "{\n  \"predicted_causal_subject\": \"timeout: pick_bound_gear3\",\n  \"predicted_causal_variable\": \"is_empty(outwardgripper)\",\n  \"predicted_fault_type\": \"TIMEOUT\",\n  \"abstain\": false,\n  \"confidence\": 0.9\n}",
+    "repetition": 1,
+    "response_models": [
+      "gpt-4o-2024-08-06"
+    ],
+    "retry_count": 0,
+    "scenario_id": "HO-DM12",
+    "system_fingerprints": [
+      "fp_f89046aead"
+    ],
+    "temperature": 0.0,
+    "trial_status": "COMPLETED"
+  }
+}

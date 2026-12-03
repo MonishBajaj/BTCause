@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-03T16:36:19.958649+00:00",
+    "scenario": "synthetic_sequence_with_blocked_sibling",
+    "ticks": 30,
+    "llm_enabled": false
+  },
+  "causality_results": [
+    {
+      "node_name": "PlanPath",
+      "tick": 10,
+      "is_actual_cause": true,
+      "responsibility": 1.0,
+      "contingency_set": [],
+      "ac1_passed": true,
+      "ac2_passed": true,
+      "ac3_passed": true,
+      "intervention_result": "mission_success",
+      "root_cause_result": null
+    },
+    {
+      "node_name": "FollowPath",
+      "tick": 30,
+      "is_actual_cause": false,
+      "responsibility": 0.0,
+      "contingency_set": [],
+      "ac1_passed": false,
+      "ac2_passed": false,
+      "ac3_passed": true,
+      "intervention_result": "no_effect",
+      "root_cause_result": null
+    }
+  ],
+  "chain_ordering": {
+    "topological_order": [
+      "PlanPath"
+    ],
+    "propagation_depth": {
+      "PlanPath": 1
+    },
+    "downstream_chain": {
+      "PlanPath": [
+        "FollowPath"
+      ]
+    }
+  }
+}

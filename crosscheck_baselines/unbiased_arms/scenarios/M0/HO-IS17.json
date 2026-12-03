@@ -1,0 +1,62 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "precondition: is_empty(inwardgripper)",
+      "metadata": {
+        "subject": "precondition: is_empty(inwardgripper)",
+        "subject_required": "precondition: is_empty(inwardgripper)"
+      }
+    },
+    "primary_root_cause_v2": "precondition: is_empty(inwardgripper)",
+    "primary_root_cause_v2_display": "precondition: is_empty(inwardgripper)"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "equal",
+    "mapping": "norm(reported)='is_empty(inwardgripper)' vs norm(planted)='is_empty(inwardgripper)'",
+    "named_a_cause": true,
+    "planted": "is_empty(inwardgripper)",
+    "reported": "precondition: is_empty(inwardgripper)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "equal"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "precondition: is_empty(inwardgripper)",
+    "metadata": {
+      "subject": "precondition: is_empty(inwardgripper)",
+      "subject_required": "precondition: is_empty(inwardgripper)"
+    },
+    "node_id": "bt:/1/2/1/0",
+    "node_name": "precondition: is_empty(inwardgripper)"
+  },
+  "primary_root_cause_v2": "precondition: is_empty(inwardgripper)",
+  "primary_root_cause_v2_display": "precondition: is_empty(inwardgripper)",
+  "scenario_id": "HO-IS17",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no initial-state match",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no initial-state match",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 1e-06,
+    "execution_s": 0.002394,
+    "n_llm_calls": 0,
+    "total_s": 0.002395
+  }
+}

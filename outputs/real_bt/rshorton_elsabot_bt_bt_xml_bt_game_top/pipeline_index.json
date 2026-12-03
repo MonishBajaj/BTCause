@@ -1,0 +1,17 @@
+{
+  "bt_file": "C:\\Users\\LibraryUser\\Desktop\\RE-BT-Espresso-main\\coral_pipeline\\btrace\\btcpp_final\\rshorton_elsabot_bt_bt_xml_bt_game_top.xml",
+  "bt_stem": "rshorton_elsabot_bt_bt_xml_bt_game_top",
+  "run_timestamp": "2026-04-28T16:30:13.848176+00:00",
+  "ticks": 60,
+  "node_count": 11,
+  "injected_failures": [],
+  "outputs": {
+    "step1": "step1_tick_capture.json",
+    "step2": "step2_temporal.json",
+    "step3": "step3_causal_graph.json",
+    "step4": "step4_causality.json",
+    "step5": "step5_explanation.json",
+    "step6": "step6_merit.json",
+    "validation": "ground_truth_validation.json"
+  }
+}

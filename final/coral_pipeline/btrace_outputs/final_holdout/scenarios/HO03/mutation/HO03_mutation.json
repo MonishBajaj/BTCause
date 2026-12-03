@@ -1,0 +1,15 @@
+{
+  "holdout_id": "HO03",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "mutation_operator": "reparent_subtree_gear",
+  "mutation_args": {},
+  "mutation_meta": {
+    "operator": "reparent_subtree",
+    "removed_from": "sequence: insert(shaft1, gearbase_hole1, clampgripper, left_hand)",
+    "inserted_into": "selector: pick_up(left_hand, clampgripper, shaft1)[alternate_branch]",
+    "misplaced_subtree": "selector: put_down(left_hand, outwardgripper, gear2)"
+  },
+  "runtime_faults": {},
+  "fault_mutation": "reparent_subtree_gear:{}",
+  "oracle_reversal": "Restore put_down to gear insert main sequence"
+}

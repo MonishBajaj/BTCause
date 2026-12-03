@@ -1,0 +1,62 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "precondition: is_empty(clampgripper)",
+      "metadata": {
+        "subject": "precondition: is_empty(clampgripper)",
+        "subject_required": "precondition: is_empty(clampgripper)"
+      }
+    },
+    "primary_root_cause_v2": "precondition: is_empty(clampgripper)",
+    "primary_root_cause_v2_display": "precondition: is_empty(clampgripper)"
+  },
+  "identity": {
+    "loose_bucket": "WRONG",
+    "loose_reason": "no text match",
+    "mapping": "norm(reported)='is_empty(clampgripper)' vs norm(planted)='screw(left_hand, clampgripper, lampbulb, lampbase)'",
+    "named_a_cause": true,
+    "planted": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+    "reported": "precondition: is_empty(clampgripper)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "WRONG",
+    "strict_reason": "no identity match"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "precondition: is_empty(clampgripper)",
+    "metadata": {
+      "subject": "precondition: is_empty(clampgripper)",
+      "subject_required": "precondition: is_empty(clampgripper)"
+    },
+    "node_id": "bt:/1/0|bt:/1/2/1/0",
+    "node_name": "precondition: is_empty(clampgripper)"
+  },
+  "primary_root_cause_v2": "precondition: is_empty(clampgripper)",
+  "primary_root_cause_v2_display": "precondition: is_empty(clampgripper)",
+  "scenario_id": "HO-DM17",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no memory-substitution match",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no memory-substitution match",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 1e-06,
+    "execution_s": 0.002529,
+    "n_llm_calls": 0,
+    "total_s": 0.00253
+  }
+}

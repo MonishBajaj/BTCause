@@ -1,0 +1,49 @@
+{
+  "rows": [
+    {
+      "scenario_name": "vh_remove_isopen_fridge",
+      "fault_type": "remove_predicate",
+      "mission_outcome": "SUCCESS",
+      "tick_count": 12,
+      "unique_node_count": 11,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 0.9166666666666666,
+      "causal_edge_count": 0,
+      "provenance_edge_count": 11,
+      "changepoint_count": 2,
+      "temporal_signal_detected": true,
+      "merit_score": 1.0,
+      "root_cause": null,
+      "expected_root_cause": "IsOpen(fridge)",
+      "root_cause_match": false,
+      "explanation_summary": "outcome=SUCCESS; chain_len=0",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "remove_predicate",
+          "tick": 3,
+          "predicate": "IsOpen(fridge)",
+          "scenario_name": "vh_remove_isopen_fridge"
+        },
+        "fault_application": {
+          "fault_applied": false,
+          "fault_application_tick": 3,
+          "fault_effect": "no_op_missing_predicate",
+          "fault_message": "Predicate 'IsOpen(fridge)' not present in symbolic state after transition 3; remove_predicate had no effect."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "remove_predicate",
+        "tick": 3,
+        "predicate": "IsOpen(fridge)",
+        "scenario_name": "vh_remove_isopen_fridge"
+      },
+      "actual_root_cause": null,
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isopen_fridge.json",
+      "fault_applied": false,
+      "fault_application_tick": 3,
+      "fault_effect": "no_op_missing_predicate",
+      "fault_message": "Predicate 'IsOpen(fridge)' not present in symbolic state after transition 3; remove_predicate had no effect.",
+      "fault_effectiveness_warning": "Fault was configured but did not affect execution."
+    }
+  ]
+}

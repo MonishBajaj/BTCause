@@ -1,0 +1,449 @@
+{
+  "domain_name": "virtualhome",
+  "authoritative_outcome": "SUCCESS",
+  "btrace_reported_outcome": "SUCCESS",
+  "runtime_mission_outcome": "SUCCESS",
+  "achievement_timeline": [
+    {
+      "tick": 0,
+      "node": "IsClose(microwave)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "condition_success",
+      "related_goal": "IsClose(microwave)",
+      "confidence": 0.9,
+      "meaning": "Condition `IsClose(microwave)` success."
+    },
+    {
+      "tick": 0,
+      "node": "IsLeftHandEmpty(self)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "condition_success",
+      "related_goal": "IsLeftHandEmpty(self)",
+      "confidence": 0.9,
+      "meaning": "Condition `IsLeftHandEmpty(self)` success."
+    },
+    {
+      "tick": 0,
+      "node": "IsNear(self,microwave)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "condition_success",
+      "related_goal": "IsNear(self,microwave)",
+      "confidence": 0.9,
+      "meaning": "Condition `IsNear(self,microwave)` success."
+    },
+    {
+      "tick": 0,
+      "node": "Walk(microwave)",
+      "node_type": "Action",
+      "status": "SUCCESS",
+      "evidence_type": "action_success",
+      "related_goal": null,
+      "confidence": 0.7,
+      "meaning": "Action `Walk(microwave)` success."
+    },
+    {
+      "tick": 1,
+      "node": "IsOpen(microwave)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "condition_success",
+      "related_goal": "IsOpen(microwave)",
+      "confidence": 0.9,
+      "meaning": "Condition `IsOpen(microwave)` success."
+    },
+    {
+      "tick": 1,
+      "node": "Open(microwave)",
+      "node_type": "Action",
+      "status": "SUCCESS",
+      "evidence_type": "action_success",
+      "related_goal": null,
+      "confidence": 0.7,
+      "meaning": "Action `Open(microwave)` success."
+    },
+    {
+      "tick": 2,
+      "node": "IsNear(self,cutlets)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "condition_success",
+      "related_goal": "IsNear(self,cutlets)",
+      "confidence": 0.9,
+      "meaning": "Condition `IsNear(self,cutlets)` success."
+    },
+    {
+      "tick": 2,
+      "node": "Walk(cutlets)",
+      "node_type": "Action",
+      "status": "SUCCESS",
+      "evidence_type": "action_success",
+      "related_goal": null,
+      "confidence": 0.7,
+      "meaning": "Action `Walk(cutlets)` success."
+    },
+    {
+      "tick": 3,
+      "node": "IsLeftHandFull(self)",
+      "node_type": "Blackboard",
+      "status": "SUCCESS",
+      "evidence_type": "blackboard_update",
+      "related_goal": "IsLeftHandFull(self)",
+      "confidence": 0.88,
+      "meaning": "Blackboard `IsLeftHandFull(self)` success."
+    },
+    {
+      "tick": 3,
+      "node": "IsLeftHolding(self,cutlets)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "condition_success",
+      "related_goal": "IsLeftHolding(self,cutlets)",
+      "confidence": 0.9,
+      "meaning": "Condition `IsLeftHolding(self,cutlets)` success."
+    },
+    {
+      "tick": 4,
+      "node": "Walk(microwave)",
+      "node_type": "Action",
+      "status": "SUCCESS",
+      "evidence_type": "action_success",
+      "related_goal": null,
+      "confidence": 0.7,
+      "meaning": "Action `Walk(microwave)` success."
+    },
+    {
+      "tick": 5,
+      "node": "IsIn(cutlets,microwave)",
+      "node_type": "Blackboard",
+      "status": "SUCCESS",
+      "evidence_type": "blackboard_update",
+      "related_goal": "IsIn(cutlets,microwave)",
+      "confidence": 0.88,
+      "meaning": "Blackboard `IsIn(cutlets,microwave)` success."
+    },
+    {
+      "tick": 6,
+      "node": "Close(microwave)",
+      "node_type": "Action",
+      "status": "SUCCESS",
+      "evidence_type": "action_success",
+      "related_goal": null,
+      "confidence": 0.7,
+      "meaning": "Action `Close(microwave)` success."
+    },
+    {
+      "tick": 7,
+      "node": "IsNear(self,tv)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "condition_success",
+      "related_goal": "IsNear(self,tv)",
+      "confidence": 0.9,
+      "meaning": "Condition `IsNear(self,tv)` success."
+    },
+    {
+      "tick": 7,
+      "node": "Walk(tv)",
+      "node_type": "Action",
+      "status": "SUCCESS",
+      "evidence_type": "action_success",
+      "related_goal": null,
+      "confidence": 0.7,
+      "meaning": "Action `Walk(tv)` success."
+    },
+    {
+      "tick": 8,
+      "node": "IsSwitchedOn(tv)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "condition_success",
+      "related_goal": "IsSwitchedOn(tv)",
+      "confidence": 0.9,
+      "meaning": "Condition `IsSwitchedOn(tv)` success."
+    },
+    {
+      "tick": 8,
+      "node": "SwitchOn(tv)",
+      "node_type": "Action",
+      "status": "SUCCESS",
+      "evidence_type": "action_success",
+      "related_goal": null,
+      "confidence": 0.7,
+      "meaning": "Action `SwitchOn(tv)` success."
+    },
+    {
+      "tick": 9,
+      "node": "IsNear(self,computer)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "condition_success",
+      "related_goal": "IsNear(self,computer)",
+      "confidence": 0.9,
+      "meaning": "Condition `IsNear(self,computer)` success."
+    },
+    {
+      "tick": 9,
+      "node": "Walk(computer)",
+      "node_type": "Action",
+      "status": "SUCCESS",
+      "evidence_type": "action_success",
+      "related_goal": null,
+      "confidence": 0.7,
+      "meaning": "Action `Walk(computer)` success."
+    },
+    {
+      "tick": 10,
+      "node": "IsClose(microwave)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "final_goal_confirmation",
+      "related_goal": "IsClose(microwave)",
+      "confidence": 0.92,
+      "meaning": "Condition `IsClose(microwave)` success."
+    },
+    {
+      "tick": 10,
+      "node": "IsIn(cutlets,microwave)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "final_goal_confirmation",
+      "related_goal": "IsIn(cutlets,microwave)",
+      "confidence": 0.92,
+      "meaning": "Condition `IsIn(cutlets,microwave)` success."
+    },
+    {
+      "tick": 10,
+      "node": "IsLeftHandEmpty(self)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "final_goal_confirmation",
+      "related_goal": "IsLeftHandEmpty(self)",
+      "confidence": 0.92,
+      "meaning": "Condition `IsLeftHandEmpty(self)` success."
+    },
+    {
+      "tick": 10,
+      "node": "IsLeftHandFull(self)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "final_goal_confirmation",
+      "related_goal": "IsLeftHandFull(self)",
+      "confidence": 0.92,
+      "meaning": "Condition `IsLeftHandFull(self)` success."
+    },
+    {
+      "tick": 10,
+      "node": "IsNear(self,computer)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "final_goal_confirmation",
+      "related_goal": "IsNear(self,computer)",
+      "confidence": 0.92,
+      "meaning": "Condition `IsNear(self,computer)` success."
+    },
+    {
+      "tick": 10,
+      "node": "IsSwitchedOn(computer)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "condition_success",
+      "related_goal": "IsSwitchedOn(computer)",
+      "confidence": 0.9,
+      "meaning": "Condition `IsSwitchedOn(computer)` success."
+    },
+    {
+      "tick": 10,
+      "node": "IsSwitchedOn(computer)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "final_goal_confirmation",
+      "related_goal": "IsSwitchedOn(computer)",
+      "confidence": 0.92,
+      "meaning": "Condition `IsSwitchedOn(computer)` success."
+    },
+    {
+      "tick": 10,
+      "node": "IsSwitchedOn(tv)",
+      "node_type": "Condition",
+      "status": "SUCCESS",
+      "evidence_type": "final_goal_confirmation",
+      "related_goal": "IsSwitchedOn(tv)",
+      "confidence": 0.92,
+      "meaning": "Condition `IsSwitchedOn(tv)` success."
+    },
+    {
+      "tick": 10,
+      "node": "SwitchOn(computer)",
+      "node_type": "Action",
+      "status": "SUCCESS",
+      "evidence_type": "action_success",
+      "related_goal": null,
+      "confidence": 0.7,
+      "meaning": "Action `SwitchOn(computer)` success."
+    }
+  ],
+  "inferred_goal_candidates": [
+    {
+      "key": "IsClose(microwave)",
+      "source": "metadata.runtime_goal_predicates",
+      "confidence": 0.98,
+      "evidence": "Explicit goal predicate in metadata field 'runtime_goal_predicates'."
+    },
+    {
+      "key": "IsIn(cutlets,microwave)",
+      "source": "metadata.runtime_goal_predicates",
+      "confidence": 0.98,
+      "evidence": "Explicit goal predicate in metadata field 'runtime_goal_predicates'."
+    },
+    {
+      "key": "IsSwitchedOn(computer)",
+      "source": "metadata.runtime_goal_predicates",
+      "confidence": 0.98,
+      "evidence": "Explicit goal predicate in metadata field 'runtime_goal_predicates'."
+    },
+    {
+      "key": "IsSwitchedOn(tv)",
+      "source": "metadata.runtime_goal_predicates",
+      "confidence": 0.98,
+      "evidence": "Explicit goal predicate in metadata field 'runtime_goal_predicates'."
+    },
+    {
+      "key": "IsLeftHandEmpty(self)",
+      "source": "blackboard_update.false_to_true",
+      "confidence": 0.88,
+      "evidence": "Blackboard key `IsLeftHandEmpty(self)` became true at tick 5."
+    },
+    {
+      "key": "IsNear(self,computer)",
+      "source": "blackboard_update.false_to_true",
+      "confidence": 0.88,
+      "evidence": "Blackboard key `IsNear(self,computer)` became true at tick 9."
+    },
+    {
+      "key": "IsClose_microwave",
+      "source": "metadata.goal_str",
+      "confidence": 0.85,
+      "evidence": "Token from metadata goal_str expression."
+    },
+    {
+      "key": "IsIn_cutlets_microwave",
+      "source": "metadata.goal_str",
+      "confidence": 0.85,
+      "evidence": "Token from metadata goal_str expression."
+    },
+    {
+      "key": "IsSwitchedOn_computer",
+      "source": "metadata.goal_str",
+      "confidence": 0.85,
+      "evidence": "Token from metadata goal_str expression."
+    },
+    {
+      "key": "IsSwitchedOn_tv",
+      "source": "metadata.goal_str",
+      "confidence": 0.85,
+      "evidence": "Token from metadata goal_str expression."
+    },
+    {
+      "key": "IsLeftHandFull(self)",
+      "source": "blackboard_update.false_to_true",
+      "confidence": 0.65,
+      "evidence": "Blackboard key `IsLeftHandFull(self)` became true at tick 3."
+    },
+    {
+      "key": "IsLeftHolding(self,cutlets)",
+      "source": "blackboard_update.false_to_true",
+      "confidence": 0.55,
+      "evidence": "Blackboard key `IsLeftHolding(self,cutlets)` became true at tick 3."
+    },
+    {
+      "key": "IsNear(self,cutlets)",
+      "source": "blackboard_update.false_to_true",
+      "confidence": 0.55,
+      "evidence": "Blackboard key `IsNear(self,cutlets)` became true at tick 2."
+    },
+    {
+      "key": "IsNear(self,microwave)",
+      "source": "blackboard_update.false_to_true",
+      "confidence": 0.55,
+      "evidence": "Blackboard key `IsNear(self,microwave)` became true at tick 0."
+    },
+    {
+      "key": "IsNear(self,tv)",
+      "source": "blackboard_update.false_to_true",
+      "confidence": 0.55,
+      "evidence": "Blackboard key `IsNear(self,tv)` became true at tick 7."
+    },
+    {
+      "key": "IsOpen(microwave)",
+      "source": "blackboard_update.false_to_true",
+      "confidence": 0.55,
+      "evidence": "Blackboard key `IsOpen(microwave)` became true at tick 1."
+    }
+  ],
+  "evidence_summary": {
+    "final_blackboard_keys_true": [
+      "IsClose(cabinet)",
+      "IsClose(dishwasher)",
+      "IsClose(fridge)",
+      "IsClose(garbagecan)",
+      "IsClose(kitchencabinet)",
+      "IsClose(microwave)",
+      "IsClose(stove)",
+      "IsIn(cutlets,microwave)",
+      "IsLeftHandEmpty(self)",
+      "IsLeftHandFull(self)",
+      "IsNear(self,computer)",
+      "IsRightHandEmpty(self)",
+      "IsStanding(self)",
+      "IsSwitchedOff(coffeemaker)",
+      "IsSwitchedOff(dishwasher)",
+      "IsSwitchedOff(faucet)",
+      "IsSwitchedOff(lightswitch)",
+      "IsSwitchedOff(microwave)",
+      "IsSwitchedOff(stove)",
+      "IsSwitchedOff(tablelamp)",
+      "IsSwitchedOff(toaster)",
+      "IsSwitchedOn(computer)",
+      "IsSwitchedOn(tv)"
+    ],
+    "final_tick": 10,
+    "first_achievement_tick": 0,
+    "successful_action_count": 9,
+    "achievement_entry_count": 28,
+    "inferred_goal_count": 16,
+    "high_confidence_goal_count": 10,
+    "unresolved_failed_conditions": [],
+    "goal_inference_low_confidence": false
+  },
+  "event_relevance_counts": {
+    "goal_candidate": 42,
+    "failed_condition": 47,
+    "non_goal_condition": 39,
+    "achievement_action": 9,
+    "unknown": 2
+  },
+  "goal_satisfaction_proof": [
+    {
+      "predicate": "IsClose(microwave)",
+      "satisfied": true
+    },
+    {
+      "predicate": "IsIn(cutlets,microwave)",
+      "satisfied": true
+    },
+    {
+      "predicate": "IsSwitchedOn(computer)",
+      "satisfied": true
+    },
+    {
+      "predicate": "IsSwitchedOn(tv)",
+      "satisfied": true
+    }
+  ],
+  "semantics_source": "generic_bt_records",
+  "generic_bt_semantics_applied": true,
+  "domain_aware_report_generated": true
+}

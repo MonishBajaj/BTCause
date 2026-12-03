@@ -1,0 +1,48 @@
+{
+  "holdout_id": "HO09",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "benchmark_version": "final_untouched_holdout_v1",
+  "source_tree_id": "G2_TREE_GEARSET",
+  "topology_label": "gear_insert_shaft",
+  "taxonomy_family": "DEPENDENCY",
+  "fault_type": "BLOCKING_PREREQUISITE",
+  "fault_subtype": "insert_precondition",
+  "mutation_operator": "insert_precondition",
+  "mutation_args": {
+    "parent_name_contains": "sequence: insert(shaft1, gearbase_hole1, clampgripper, left_hand)",
+    "name": "precondition: hold(left_hand, parallelgripper)",
+    "summary": "injected parallelgripper guard on gear insert",
+    "index": 0
+  },
+  "mutation_meta": {
+    "operator": "insert_precondition",
+    "parent_name": "sequence: insert(shaft1, gearbase_hole1, clampgripper, left_hand)",
+    "inserted_name": "precondition: hold(left_hand, parallelgripper)",
+    "index": 0,
+    "path": [
+      1
+    ]
+  },
+  "runtime_faults": {},
+  "oracle_causal_subject": "precondition: hold(left_hand, parallelgripper)",
+  "oracle_causal_variable": "NodePresence(blocking_precondition)=TRUE",
+  "observed_failed_node": "precondition: hold(left_hand, parallelgripper)",
+  "failed_node_equals_cause": true,
+  "structural_distance_category": "0",
+  "structural_parent_chain_distance": 0,
+  "dependency_distance": 0,
+  "ambiguity": "IDENTIFIABLE",
+  "replayability_class": "EXECUTABLE_INTERVENTION_EXPECTED",
+  "compensatory_structure": null,
+  "ambiguity_detail": null,
+  "rationale": "Injected guard on gear insert sequence.",
+  "human_name": "gear_insert_blocking_parallelgripper_guard",
+  "oracle_reversal_note": "Remove injected precondition node",
+  "identifiability_note": "Failed node equals injected guard.",
+  "btrace_not_run": true,
+  "clean_tree_hash": "b6da969b86ec317713658d22f2f1a82df0dc9390d764a90e03170155ff27fc5b",
+  "faulty_tree_hash": "00799067706f14c6ac816ec604a7b7a1f236bf2d445eef6721092db36b11da8b",
+  "clean_tree_path": "btrace_outputs/final_holdout/scenarios/HO09/clean/HO09_clean.json",
+  "faulty_tree_path": "btrace_outputs/final_holdout/scenarios/HO09/faulty/HO09_faulty.json",
+  "oracle_hash": "71fb64ffd444a768c47583d18a32a2c8a2ec0cc8e36c8c1e116b223f09e4b54a"
+}

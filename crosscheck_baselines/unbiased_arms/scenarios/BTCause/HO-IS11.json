@@ -1,0 +1,144 @@
+{
+  "abstain": false,
+  "diagnosis_id": "H4:STATE_REQUIREMENT_FAILURE",
+  "diagnosis_scored": {
+    "cause_type": "STATE",
+    "primary_root_cause": {
+      "actual_proposition": "State(is_empty(clampgripper))=FALSE",
+      "ancestry": [],
+      "causal_position": "UPSTREAM",
+      "cause_id": "semantic:H4:STATE_REQUIREMENT_FAILURE",
+      "cause_type": "STATE",
+      "confidence": "INCONCLUSIVE",
+      "counterfactual_repair": "State(is_empty(clampgripper))=TRUE",
+      "descendants": [],
+      "display": "State(is_empty(clampgripper))=FALSE",
+      "execution_validation": "NOT_ATTEMPTED",
+      "member_cause_ids": [
+        "semantic:H4:STATE_REQUIREMENT_FAILURE"
+      ],
+      "metadata": {
+        "causal_disambiguation": {
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "causal_correspondence": "INDIRECT",
+          "cause_id": "semantic:H4:STATE_REQUIREMENT_FAILURE",
+          "hypothesis_id": "H4:STATE_REQUIREMENT_FAILURE",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "intervention_target_correspondence": "DIRECT",
+          "metadata": {},
+          "peer_abnormality_persists": false,
+          "projection_relationship": "INDEPENDENT",
+          "replay_evidence": {
+            "intervention_kind": "STATE_INITIALIZATION_REPAIR",
+            "replay_outcome": "SUCCESS",
+            "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN"
+          },
+          "root_authority": "NONE",
+          "self_abnormality_removed": null,
+          "stronger_peer_persists": false,
+          "trace_evidence": [
+            "causal_gap=UNSATISFIED_REQUIREMENT:precondition: is_empty(clampgripper):is_empty(clampgripper):8",
+            "provenance=OBSERVED_STATE"
+          ]
+        },
+        "hypothesis_id": "H4:STATE_REQUIREMENT_FAILURE",
+        "legacy_source": false,
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "semantic_source": true,
+        "subject": "is_empty(clampgripper)",
+        "subject_observed": "is_empty(clampgripper)"
+      },
+      "minimality": "singleton",
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "responsibility": 1.0,
+      "selection_eligibility": "ELIGIBLE",
+      "validation_class": "UNRESOLVED",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "why_it_matters": "Required state was false and carried the failure between upstream mechanism and proximate event."
+    },
+    "primary_root_cause_v2": "semantic:H4:STATE_REQUIREMENT_FAILURE",
+    "primary_root_cause_v2_display": "State(is_empty(clampgripper))=FALSE"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "planted substring of reported",
+    "mapping": "norm(reported)='state(is_empty(clampgripper))=false' vs norm(planted)='is_empty(clampgripper)'",
+    "named_a_cause": true,
+    "planted": "is_empty(clampgripper)",
+    "reported": "State(is_empty(clampgripper))=FALSE",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "planted substring of reported"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "State(is_empty(clampgripper))=FALSE",
+    "metadata": {
+      "causal_disambiguation": {
+        "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+        "causal_correspondence": "INDIRECT",
+        "cause_id": "semantic:H4:STATE_REQUIREMENT_FAILURE",
+        "hypothesis_id": "H4:STATE_REQUIREMENT_FAILURE",
+        "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+        "intervention_target_correspondence": "DIRECT",
+        "metadata": {},
+        "peer_abnormality_persists": false,
+        "projection_relationship": "INDEPENDENT",
+        "replay_evidence": {
+          "intervention_kind": "STATE_INITIALIZATION_REPAIR",
+          "replay_outcome": "SUCCESS",
+          "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN"
+        },
+        "root_authority": "NONE",
+        "self_abnormality_removed": null,
+        "stronger_peer_persists": false,
+        "trace_evidence": [
+          "causal_gap=UNSATISFIED_REQUIREMENT:precondition: is_empty(clampgripper):is_empty(clampgripper):8",
+          "provenance=OBSERVED_STATE"
+        ]
+      },
+      "hypothesis_id": "H4:STATE_REQUIREMENT_FAILURE",
+      "legacy_source": false,
+      "node_name": null,
+      "replay_outcome": "SUCCESS",
+      "semantic_source": true,
+      "subject": "is_empty(clampgripper)",
+      "subject_observed": "is_empty(clampgripper)"
+    },
+    "node_id": null,
+    "node_name": "State(is_empty(clampgripper))=FALSE"
+  },
+  "primary_root_cause_v2": "semantic:H4:STATE_REQUIREMENT_FAILURE",
+  "primary_root_cause_v2_display": "State(is_empty(clampgripper))=FALSE",
+  "scenario_id": "HO-IS11",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "initial state subject",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "initial state subject",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 0.393897,
+    "execution_s": 0.007469,
+    "load_s": 0.000426,
+    "n_llm_calls": 0,
+    "total_s": 0.401791
+  }
+}

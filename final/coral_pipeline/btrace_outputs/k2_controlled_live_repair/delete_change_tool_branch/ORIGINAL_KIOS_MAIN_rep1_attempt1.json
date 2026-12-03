@@ -1,0 +1,56 @@
+{
+  "alignment": {
+    "addressed_candidate_ids": [],
+    "alignment": "NO_BTRACE_GUIDANCE",
+    "arm": "ORIGINAL_KIOS_MAIN",
+    "edit_metrics": {
+      "actions_changed": true,
+      "actions_original": [
+        "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "action: screw(left_hand, clampgripper, lampbulb, lampbase)"
+      ],
+      "actions_repaired": [
+        "action: unload_tool(left_hand, defaultgripper)",
+        "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "action: screw(left_hand, clampgripper, lampbulb, lampbase)"
+      ],
+      "n_added": 6,
+      "n_removed": 0,
+      "nodes_added": [
+        "action: unload_tool(left_hand, defaultgripper)",
+        "precondition: hold(left_hand, defaultgripper)",
+        "precondition: is_empty(defaultgripper)",
+        "selector: unload_tool(left_hand, defaultgripper)",
+        "sequence: unload_tool(left_hand, defaultgripper)",
+        "target: is_empty(left_hand)"
+      ],
+      "nodes_removed": [],
+      "original_fingerprint": "e012f57bde1192f5c3338688307716b6eec48eecd3d838cdd6955957b886b2fa",
+      "repaired_fingerprint": "fbb5db4c6cd94b88337e2ee19c64fb0cf4b78ce423c05b32fc9c4ecdd530f08f",
+      "total_structural_edit_count": 6
+    },
+    "failed_node_override": false,
+    "out_of_btrace_guidance": false,
+    "status_inflation": false
+  },
+  "arm": "ORIGINAL_KIOS_MAIN",
+  "attempt_index": 1,
+  "candidate_ids_supplied": [],
+  "diagnosis_id": "k1:delete_change_tool_branch",
+  "error": null,
+  "error_kind": null,
+  "execution_result": null,
+  "failed_node_name": "precondition: hold(left_hand, clampgripper)",
+  "goal_ok": false,
+  "guidance_status": null,
+  "input_tree_fingerprint": "e012f57bde1192f5c3338688307716b6eec48eecd3d838cdd6955957b886b2fa",
+  "latency_execution_ms": 0.0,
+  "latency_repair_ms": 13070.86506600001,
+  "model_response_fingerprint": "0286dbc664ef336f8215e619471674176bd9eaaae7fb9539970e7755e30ada8f",
+  "outcome": "INVALID_TREE",
+  "output_tree_fingerprint": "fbb5db4c6cd94b88337e2ee19c64fb0cf4b78ce423c05b32fc9c4ecdd530f08f",
+  "prompt_fingerprint": "ec99e77a8c9dae2c44a20b7b07205eedb621deb5036209f0e96bee6e63788d4d",
+  "raw_thought": "The last behavior tree failed because the left hand is not holding the clampgripper, which is a precondition for picking up the lampbulb. To fix this, I need to first ensure that the left hand is holding the clampgripper. Since the left hand is currently holding the defaultgripper, I will create a sequence to unload the defaultgripper before loading the clampgripper. After that, I can proceed to pick up the lampbulb and screw it into the lampbase.",
+  "repetition": 1,
+  "scenario_id": "delete_change_tool_branch"
+}

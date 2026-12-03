@@ -1,0 +1,62 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "precondition: is_empty(defaultgripper)",
+      "metadata": {
+        "subject": "precondition: is_empty(defaultgripper)",
+        "subject_required": "precondition: is_empty(defaultgripper)"
+      }
+    },
+    "primary_root_cause_v2": "precondition: is_empty(defaultgripper)",
+    "primary_root_cause_v2_display": "precondition: is_empty(defaultgripper)"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "equal",
+    "mapping": "norm(reported)='is_empty(defaultgripper)' vs norm(planted)='is_empty(defaultgripper)'",
+    "named_a_cause": true,
+    "planted": "is_empty(defaultgripper)",
+    "reported": "precondition: is_empty(defaultgripper)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "equal"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "precondition: is_empty(defaultgripper)",
+    "metadata": {
+      "subject": "precondition: is_empty(defaultgripper)",
+      "subject_required": "precondition: is_empty(defaultgripper)"
+    },
+    "node_id": "bt:/1/1/1/0",
+    "node_name": "precondition: is_empty(defaultgripper)"
+  },
+  "primary_root_cause_v2": "precondition: is_empty(defaultgripper)",
+  "primary_root_cause_v2_display": "precondition: is_empty(defaultgripper)",
+  "scenario_id": "HO-IS12",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no initial-state match",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no initial-state match",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 1e-06,
+    "execution_s": 0.004034,
+    "n_llm_calls": 0,
+    "total_s": 0.004035
+  }
+}

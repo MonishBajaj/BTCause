@@ -1,0 +1,640 @@
+{
+  "analysis_available": true,
+  "note": "Causal evidence ledger. Does not select MissionExplanation.root_cause. actual_cause and admissibility are independent dimensions.",
+  "entries": [
+    {
+      "cause_id": "legacy:precondition: hold(left_hand, parallelgripper)",
+      "source": "LEGACY_HP",
+      "causal_variables": [
+        {
+          "variable_id": "NodeOutcome(precondition: hold(left_hand, parallelgripper))",
+          "variable_type": "NODE_OUTCOME",
+          "subject": "precondition: hold(left_hand, parallelgripper)",
+          "actual_value": "FAILURE",
+          "counterfactual_value": "SUCCESS"
+        }
+      ],
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": true,
+      "responsibility": 0.0,
+      "semantic_role": "STATE",
+      "causal_position": "UNKNOWN",
+      "admissibility": "ADMISSIBLE",
+      "evidence_method": "STRUCTURAL_COUNTERFACTUAL",
+      "assumptions": [
+        "NO_PHYSICAL_REPLAY",
+        "STRUCTURAL_NODE_INTERVENTION"
+      ],
+      "ancestry": [
+        "legacy:sequence: screw(lampbulb, lampbase, clampgripper, left_hand)"
+      ],
+      "descendants": [],
+      "alternatives": [],
+      "provenance": [
+        "LEGACY_HP",
+        "STEP4_HP"
+      ],
+      "subject": "precondition: hold(left_hand, parallelgripper)",
+      "stable_identity": "precondition: hold(left_hand, parallelgripper)",
+      "group_id": "group:precondition: hold(left_hand, parallelgripper)",
+      "same_underlying_event": true,
+      "minimal_set_id": null,
+      "hypothesis_id": null,
+      "node_name": "precondition: hold(left_hand, parallelgripper)",
+      "needs_stronger_validation": false,
+      "metadata": {
+        "node_type": "Condition",
+        "legacy_ac3_constant": true
+      },
+      "replay_validation": null,
+      "replay_outcome": null,
+      "initial_state_equivalence": null,
+      "replay_trace_reference": null,
+      "symbolic_replay_conflict": false
+    },
+    {
+      "cause_id": "legacy:sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+      "source": "LEGACY_HP",
+      "causal_variables": [
+        {
+          "variable_id": "NodeOutcome(sequence: screw(lampbulb, lampbase, clampgripper, left_hand))",
+          "variable_type": "NODE_OUTCOME",
+          "subject": "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+          "actual_value": "FAILURE",
+          "counterfactual_value": null
+        }
+      ],
+      "actual_cause": false,
+      "ac1": false,
+      "ac2": false,
+      "ac3": true,
+      "responsibility": 0.0,
+      "semantic_role": "CONTROL",
+      "causal_position": "UNKNOWN",
+      "admissibility": "UNKNOWN",
+      "evidence_method": "STRUCTURAL_COUNTERFACTUAL",
+      "assumptions": [
+        "NO_PHYSICAL_REPLAY",
+        "STRUCTURAL_NODE_INTERVENTION"
+      ],
+      "ancestry": [],
+      "descendants": [
+        "legacy:precondition: hold(left_hand, parallelgripper)",
+        "legacy:action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "legacy:selector: change_tool(left_hand, defaultgripper, clampgripper)",
+        "legacy:selector: pick_up(left_hand, clampgripper, lampbulb)"
+      ],
+      "alternatives": [],
+      "provenance": [
+        "LEGACY_HP",
+        "STEP4_HP"
+      ],
+      "subject": "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+      "stable_identity": "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+      "group_id": null,
+      "same_underlying_event": false,
+      "minimal_set_id": null,
+      "hypothesis_id": null,
+      "node_name": "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+      "needs_stronger_validation": false,
+      "metadata": {
+        "node_type": "Sequence",
+        "legacy_ac3_constant": true
+      },
+      "replay_validation": null,
+      "replay_outcome": null,
+      "initial_state_equivalence": null,
+      "replay_trace_reference": null,
+      "symbolic_replay_conflict": false
+    },
+    {
+      "cause_id": "legacy:action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+      "source": "LEGACY_HP",
+      "causal_variables": [
+        {
+          "variable_id": "NodeOutcome(action: screw(left_hand, clampgripper, lampbulb, lampbase))",
+          "variable_type": "BEHAVIOR_OUTCOME",
+          "subject": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+          "actual_value": null,
+          "counterfactual_value": null
+        }
+      ],
+      "actual_cause": false,
+      "ac1": false,
+      "ac2": false,
+      "ac3": true,
+      "responsibility": 0.0,
+      "semantic_role": "MECHANISM",
+      "causal_position": "PROXIMATE",
+      "admissibility": "ADMISSIBLE",
+      "evidence_method": "STRUCTURAL_COUNTERFACTUAL",
+      "assumptions": [
+        "NO_PHYSICAL_REPLAY",
+        "STRUCTURAL_NODE_INTERVENTION"
+      ],
+      "ancestry": [
+        "legacy:sequence: screw(lampbulb, lampbase, clampgripper, left_hand)"
+      ],
+      "descendants": [],
+      "alternatives": [],
+      "provenance": [
+        "LEGACY_HP",
+        "STEP4_HP"
+      ],
+      "subject": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+      "stable_identity": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+      "group_id": null,
+      "same_underlying_event": false,
+      "minimal_set_id": null,
+      "hypothesis_id": null,
+      "node_name": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+      "needs_stronger_validation": false,
+      "metadata": {
+        "node_type": "Action",
+        "legacy_ac3_constant": true,
+        "terminal_mechanism": true
+      },
+      "replay_validation": null,
+      "replay_outcome": null,
+      "initial_state_equivalence": null,
+      "replay_trace_reference": null,
+      "symbolic_replay_conflict": false
+    },
+    {
+      "cause_id": "legacy:selector: change_tool(left_hand, defaultgripper, clampgripper)",
+      "source": "LEGACY_HP",
+      "causal_variables": [
+        {
+          "variable_id": "NodeOutcome(selector: change_tool(left_hand, defaultgripper, clampgripper))",
+          "variable_type": "NODE_OUTCOME",
+          "subject": "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+          "actual_value": null,
+          "counterfactual_value": null
+        }
+      ],
+      "actual_cause": false,
+      "ac1": false,
+      "ac2": false,
+      "ac3": true,
+      "responsibility": 0.0,
+      "semantic_role": "CONTROL",
+      "causal_position": "UNKNOWN",
+      "admissibility": "UNKNOWN",
+      "evidence_method": "STRUCTURAL_COUNTERFACTUAL",
+      "assumptions": [
+        "NO_PHYSICAL_REPLAY",
+        "STRUCTURAL_NODE_INTERVENTION"
+      ],
+      "ancestry": [
+        "legacy:sequence: screw(lampbulb, lampbase, clampgripper, left_hand)"
+      ],
+      "descendants": [],
+      "alternatives": [],
+      "provenance": [
+        "LEGACY_HP",
+        "STEP4_HP"
+      ],
+      "subject": "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+      "stable_identity": "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+      "group_id": null,
+      "same_underlying_event": false,
+      "minimal_set_id": null,
+      "hypothesis_id": null,
+      "node_name": "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+      "needs_stronger_validation": false,
+      "metadata": {
+        "node_type": "Selector",
+        "legacy_ac3_constant": true
+      },
+      "replay_validation": null,
+      "replay_outcome": null,
+      "initial_state_equivalence": null,
+      "replay_trace_reference": null,
+      "symbolic_replay_conflict": false
+    },
+    {
+      "cause_id": "legacy:selector: pick_up(left_hand, clampgripper, lampbulb)",
+      "source": "LEGACY_HP",
+      "causal_variables": [
+        {
+          "variable_id": "NodeOutcome(selector: pick_up(left_hand, clampgripper, lampbulb))",
+          "variable_type": "NODE_OUTCOME",
+          "subject": "selector: pick_up(left_hand, clampgripper, lampbulb)",
+          "actual_value": null,
+          "counterfactual_value": null
+        }
+      ],
+      "actual_cause": false,
+      "ac1": false,
+      "ac2": false,
+      "ac3": true,
+      "responsibility": 0.0,
+      "semantic_role": "CONTROL",
+      "causal_position": "UNKNOWN",
+      "admissibility": "UNKNOWN",
+      "evidence_method": "STRUCTURAL_COUNTERFACTUAL",
+      "assumptions": [
+        "NO_PHYSICAL_REPLAY",
+        "STRUCTURAL_NODE_INTERVENTION"
+      ],
+      "ancestry": [
+        "legacy:sequence: screw(lampbulb, lampbase, clampgripper, left_hand)"
+      ],
+      "descendants": [],
+      "alternatives": [],
+      "provenance": [
+        "LEGACY_HP",
+        "STEP4_HP"
+      ],
+      "subject": "selector: pick_up(left_hand, clampgripper, lampbulb)",
+      "stable_identity": "selector: pick_up(left_hand, clampgripper, lampbulb)",
+      "group_id": null,
+      "same_underlying_event": false,
+      "minimal_set_id": null,
+      "hypothesis_id": null,
+      "node_name": "selector: pick_up(left_hand, clampgripper, lampbulb)",
+      "needs_stronger_validation": false,
+      "metadata": {
+        "node_type": "Selector",
+        "legacy_ac3_constant": true
+      },
+      "replay_validation": null,
+      "replay_outcome": null,
+      "initial_state_equivalence": null,
+      "replay_trace_reference": null,
+      "symbolic_replay_conflict": false
+    },
+    {
+      "cause_id": "semantic:H1:STATE_REQUIREMENT_FAILURE",
+      "source": "SEMANTIC_HP",
+      "causal_variables": [
+        {
+          "variable_id": "State(hold(left_hand, parallelgripper))",
+          "variable_type": "STATE_VALUE",
+          "subject": "hold(left_hand, parallelgripper)",
+          "actual_value": false,
+          "counterfactual_value": true,
+          "provenance": [
+            "OBSERVED_STATE",
+            "PHASE10_STATE_REPAIR"
+          ],
+          "causal_role": "INTERMEDIATE_STATE",
+          "parameter_name": null,
+          "effect_key": null,
+          "producer": null,
+          "consumer": null,
+          "ac1_supported": true,
+          "ac1_reason": null
+        }
+      ],
+      "actual_cause": true,
+      "ac1": true,
+      "ac2": true,
+      "ac3": true,
+      "responsibility": 1.0,
+      "semantic_role": "STATE",
+      "causal_position": "UPSTREAM",
+      "admissibility": "ADMISSIBLE",
+      "evidence_method": "MULTI_STEP_CONTRACT_SIMULATION",
+      "assumptions": [
+        "SUCCESSFUL_CONTRACT_EXECUTION",
+        "SUCCESSFUL_CONTRACT_EXECUTION",
+        "SUCCESSFUL_CONTRACT_EXECUTION",
+        "NO_PHYSICAL_REPLAY"
+      ],
+      "ancestry": [],
+      "descendants": [],
+      "alternatives": [],
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11"
+      ],
+      "subject": "hold(left_hand, parallelgripper)",
+      "stable_identity": null,
+      "group_id": null,
+      "same_underlying_event": false,
+      "minimal_set_id": null,
+      "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+      "node_name": null,
+      "needs_stronger_validation": true,
+      "metadata": {
+        "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+        "eligibility": "eligible",
+        "replay": {
+          "replay_validation": "CONTRADICTS_SYMBOLIC_CAUSE",
+          "replay_outcome": "FAILURE",
+          "runtime_outcome": "FAILURE",
+          "initial_state_equivalence": "VERIFIED",
+          "intervention_applied": true,
+          "symbolic_evidence_method": "MULTI_STEP_CONTRACT_SIMULATION",
+          "replay_evidence_method": "EXECUTABLE_REPLAY",
+          "symbolic_replay_conflict": true,
+          "limitations": [],
+          "insertion_context": null
+        },
+        "symbolic_replay_conflict": true,
+        "reconciliation_status": "SYMBOLIC_CAUSE_REPLAY_CONTRADICTED"
+      },
+      "replay_validation": "CONTRADICTS_SYMBOLIC_CAUSE",
+      "replay_outcome": "FAILURE",
+      "initial_state_equivalence": "VERIFIED",
+      "replay_trace_reference": null,
+      "symbolic_replay_conflict": true
+    },
+    {
+      "cause_id": "semantic:H3:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "source": "SEMANTIC_HP",
+      "causal_variables": [
+        {
+          "variable_id": "NodePresence(precondition: hold(left_hand, parallelgripper))",
+          "variable_type": "NODE_PRESENCE",
+          "subject": "precondition: hold(left_hand, parallelgripper)",
+          "actual_value": true,
+          "counterfactual_value": false,
+          "provenance": [
+            "STRUCTURE",
+            "TRACE",
+            "UNEXPECTED_STRUCTURE",
+            "PHASE10_REMOVE_NODE"
+          ],
+          "causal_role": "STRUCTURAL",
+          "parameter_name": null,
+          "effect_key": null,
+          "producer": null,
+          "consumer": null,
+          "ac1_supported": true,
+          "ac1_reason": null
+        }
+      ],
+      "actual_cause": true,
+      "ac1": true,
+      "ac2": true,
+      "ac3": true,
+      "responsibility": 1.0,
+      "semantic_role": "STRUCTURE",
+      "causal_position": "UPSTREAM",
+      "admissibility": "ADMISSIBLE",
+      "evidence_method": "MULTI_STEP_CONTRACT_SIMULATION",
+      "assumptions": [
+        "REMOVE_NODE_NOT_STATUS_FORCING",
+        "REMOVE_NODE_STRUCTURAL_ABSENCE",
+        "inferred_not_planted_restore",
+        "removed_node:precondition: hold(left_hand, parallelgripper)",
+        "removed_from_parent:sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+        "removed_child_index:0",
+        "SUCCESSFUL_CONTRACT_EXECUTION",
+        "SUCCESSFUL_CONTRACT_EXECUTION",
+        "SUCCESSFUL_CONTRACT_EXECUTION",
+        "NO_PHYSICAL_REPLAY"
+      ],
+      "ancestry": [],
+      "descendants": [],
+      "alternatives": [],
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY"
+      ],
+      "subject": "precondition: hold(left_hand, parallelgripper)",
+      "stable_identity": "precondition: hold(left_hand, parallelgripper)",
+      "group_id": "group:precondition: hold(left_hand, parallelgripper)",
+      "same_underlying_event": true,
+      "minimal_set_id": null,
+      "hypothesis_id": "H3:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "node_name": null,
+      "needs_stronger_validation": true,
+      "metadata": {
+        "hypothesis_type": "UNEXPECTED_STRUCTURE_CANDIDATE",
+        "eligibility": "eligible",
+        "replay": {
+          "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE",
+          "replay_outcome": "SUCCESS",
+          "runtime_outcome": "SUCCESS",
+          "initial_state_equivalence": "VERIFIED",
+          "intervention_applied": true,
+          "symbolic_evidence_method": "MULTI_STEP_CONTRACT_SIMULATION",
+          "replay_evidence_method": "EXECUTABLE_REPLAY",
+          "symbolic_replay_conflict": false,
+          "limitations": [],
+          "insertion_context": {
+            "parent_name": "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+            "parent_type": "sequence",
+            "child_index": 0,
+            "removed_node": "precondition: hold(left_hand, parallelgripper)",
+            "removed_node_type": "precondition",
+            "siblings_before": [
+              "precondition: hold(left_hand, parallelgripper)",
+              "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+              "selector: pick_up(left_hand, clampgripper, lampbulb)",
+              "action: screw(left_hand, clampgripper, lampbulb, lampbase)"
+            ],
+            "siblings_after": [
+              "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+              "selector: pick_up(left_hand, clampgripper, lampbulb)",
+              "action: screw(left_hand, clampgripper, lampbulb, lampbase)"
+            ],
+            "structural_path": [
+              1,
+              0
+            ],
+            "operation": "REMOVE",
+            "parent_collapsed": false,
+            "empty_parent": false,
+            "resolve_reason": "parent_child_index_exact_name",
+            "constructed_from": "INFERRED_HYPOTHESIS",
+            "not_planted_reference_restore": true,
+            "inferred_not_planted_restore": true,
+            "node_absent": true,
+            "not_force_success": true,
+            "hypothesis_id": "H3:UNEXPECTED_STRUCTURE_CANDIDATE",
+            "blocker_predicate": "hold(left_hand, parallelgripper)",
+            "justification_status": "NOT_JUSTIFIED_BY_AVAILABLE_COMPLETE_SEMANTICS",
+            "no_reference_tree": true,
+            "original_world_unchanged": true,
+            "initial_world_unchanged": true
+          }
+        }
+      },
+      "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE",
+      "replay_outcome": "SUCCESS",
+      "initial_state_equivalence": "VERIFIED",
+      "replay_trace_reference": null,
+      "symbolic_replay_conflict": false
+    }
+  ],
+  "inconclusive": [
+    {
+      "hypothesis_id": "H4:REACHABILITY_CANDIDATE",
+      "hypothesis_type": "REACHABILITY_CANDIDATE",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H8:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_status": "NOT_ACTUAL_CAUSE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H9:REACHABILITY_CANDIDATE",
+      "hypothesis_type": "REACHABILITY_CANDIDATE",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    }
+  ],
+  "relations": [
+    {
+      "source_id": "legacy:sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+      "target_id": "legacy:precondition: hold(left_hand, parallelgripper)",
+      "relation": "control_parent",
+      "evidence": "bt_structure"
+    },
+    {
+      "source_id": "legacy:sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+      "target_id": "legacy:action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+      "relation": "control_parent",
+      "evidence": "bt_structure"
+    },
+    {
+      "source_id": "legacy:sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+      "target_id": "legacy:selector: change_tool(left_hand, defaultgripper, clampgripper)",
+      "relation": "control_parent",
+      "evidence": "bt_structure"
+    },
+    {
+      "source_id": "legacy:sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+      "target_id": "legacy:selector: pick_up(left_hand, clampgripper, lampbulb)",
+      "relation": "control_parent",
+      "evidence": "bt_structure"
+    }
+  ],
+  "reconciliation": [
+    {
+      "status": "CONFLICT",
+      "cause_ids": [
+        "legacy:precondition: hold(left_hand, parallelgripper)",
+        "semantic:H3:UNEXPECTED_STRUCTURE_CANDIDATE"
+      ],
+      "group_id": "group:precondition: hold(left_hand, parallelgripper)",
+      "same_underlying_event": true,
+      "legacy_model": "structural_failure_node",
+      "semantic_model": "semantic_causal_variable",
+      "evidence_methods": [
+        "STRUCTURAL_COUNTERFACTUAL",
+        "MULTI_STEP_CONTRACT_SIMULATION"
+      ],
+      "note": "Same node identity; legacy and semantic actual-cause truth differ. Different causal models; not automatically resolved."
+    },
+    {
+      "status": "SEMANTIC_ONLY",
+      "cause_ids": [
+        "semantic:H1:STATE_REQUIREMENT_FAILURE"
+      ],
+      "group_id": null,
+      "same_underlying_event": false,
+      "legacy_model": null,
+      "semantic_model": "semantic_causal_variable",
+      "evidence_methods": [
+        "MULTI_STEP_CONTRACT_SIMULATION"
+      ],
+      "note": "No legacy FailureNode counterpart (often absent/unexecuted structure)."
+    }
+  ],
+  "minimal_sets": [],
+  "admissible_actual_causes": [
+    "semantic:H1:STATE_REQUIREMENT_FAILURE",
+    "semantic:H3:UNEXPECTED_STRUCTURE_CANDIDATE"
+  ],
+  "explanandum_excluded_actual_causes": [],
+  "upstream_actual_causes": [
+    "semantic:H1:STATE_REQUIREMENT_FAILURE",
+    "semantic:H3:UNEXPECTED_STRUCTURE_CANDIDATE"
+  ],
+  "intermediate_actual_causes": [],
+  "proximate_actual_causes": [],
+  "needs_stronger_validation": [
+    "semantic:H1:STATE_REQUIREMENT_FAILURE",
+    "semantic:H3:UNEXPECTED_STRUCTURE_CANDIDATE"
+  ],
+  "metrics": {
+    "legacy_actual_causes": 0,
+    "semantic_actual_causes": 2,
+    "admissible_causes": 2,
+    "explanandum_excluded": 0,
+    "unknown_admissibility": 3,
+    "upstream_causes": 2,
+    "intermediate_causes": 0,
+    "proximate_causes": 0,
+    "environmental_causes": 0,
+    "representational_equivalences": 0,
+    "agreements": 0,
+    "conflicts": 1,
+    "legacy_only": 0,
+    "semantic_only": 1,
+    "structural_evidence_causes": 0,
+    "symbolic_evidence_causes": 0,
+    "contract_simulation_causes": 0,
+    "multi_step_simulation_causes": 2,
+    "needs_replay_validation": 2
+  },
+  "evidence_strength_partial_order": [
+    "TRACE_ONLY",
+    "CONTRACT_SIMULATION",
+    "MULTI_STEP_CONTRACT_SIMULATION",
+    "DIRECT_SYMBOLIC_STATE",
+    "DIRECT_EFFECT_REPAIR",
+    "STRUCTURAL_COUNTERFACTUAL",
+    "EXECUTABLE_REPLAY"
+  ],
+  "consumed_by_root_selection": false
+}

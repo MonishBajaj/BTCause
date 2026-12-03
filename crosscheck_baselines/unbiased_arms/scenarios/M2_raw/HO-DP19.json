@@ -1,0 +1,201 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "chairnut1",
+      "metadata": {
+        "subject": "chairnut1",
+        "subject_required": "chairnut1"
+      }
+    },
+    "primary_root_cause_v2": "chairnut1",
+    "primary_root_cause_v2_display": "chairnut1"
+  },
+  "identity": {
+    "loose_bucket": "WRONG",
+    "loose_reason": "no text match",
+    "mapping": "norm(reported)='chairnut1' vs norm(planted)='hold(left_hand, parallelgripper)'",
+    "named_a_cause": true,
+    "planted": "precondition: hold(left_hand, parallelgripper)",
+    "reported": "chairnut1",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "WRONG",
+    "strict_reason": "no identity match"
+  },
+  "method": "M2_raw",
+  "primary_root_cause": {
+    "display": "chairnut1",
+    "metadata": {
+      "subject": "chairnut1",
+      "subject_required": "chairnut1"
+    },
+    "node_id": null,
+    "node_name": "chairnut1"
+  },
+  "primary_root_cause_v2": "chairnut1",
+  "primary_root_cause_v2_display": "chairnut1",
+  "scenario_id": "HO-DP19",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no blocking match",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no blocking match",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_detail": {
+    "aggregation": {
+      "abstention_count": 0,
+      "aggregated_abstain": false,
+      "aggregated_label": "RESOLVED",
+      "consistency_class": "2/3 SAME",
+      "modal_prediction": "chairnut1",
+      "repetition_predictions": [
+        "chairnut1",
+        "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "chairnut1"
+      ],
+      "unique_mode_exists": true,
+      "unique_semantic_predictions": [
+        "chairnut1",
+        "screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+      ]
+    },
+    "n_gaps": null,
+    "trials": [
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.1257832480000616
+        ],
+        "confidence": null,
+        "elapsed_s": 1.1448,
+        "error": null,
+        "evidence_hash": "1d39f2d5ae324c9783ad09fe18f9ff61df1ead3dab3c276d59c0cfc535586e7c",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "chairnut1",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "chairnut1",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 1,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-DP19",
+        "system_fingerprints": [
+          "fp_65ae270b29"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.6529669860001377
+        ],
+        "confidence": null,
+        "elapsed_s": 1.6769,
+        "error": null,
+        "evidence_hash": "1d39f2d5ae324c9783ad09fe18f9ff61df1ead3dab3c276d59c0cfc535586e7c",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 2,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-DP19",
+        "system_fingerprints": [
+          "fp_3a3c79652c"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.0101141879999886
+        ],
+        "confidence": null,
+        "elapsed_s": 1.0673,
+        "error": null,
+        "evidence_hash": "1d39f2d5ae324c9783ad09fe18f9ff61df1ead3dab3c276d59c0cfc535586e7c",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "chairnut1",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "chairnut1",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 3,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-DP19",
+        "system_fingerprints": [
+          "fp_b11ef98e16"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      }
+    ]
+  },
+  "selection_rule": "PAPER-LLM-DX-v1-raw / gpt-4o-mini / temp 0.0 / 3 reps / modal",
+  "timing": {
+    "diagnose_if_3way_parallel_s": 1.6769,
+    "diagnose_s": 3.889,
+    "execution_s": 0.000876,
+    "n_llm_calls": 3,
+    "per_trial_s": [
+      1.1448,
+      1.6769,
+      1.0673
+    ],
+    "total_s": 3.889876
+  }
+}

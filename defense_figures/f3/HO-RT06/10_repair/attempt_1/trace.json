@@ -1,0 +1,11 @@
+{
+  "result": "timeout",
+  "mission_succeeded": false,
+  "tick_count": 81,
+  "final_node": {
+    "summary": "the action to change tool in left_hand from defaultgripper to clampgripper",
+    "identifier": 4,
+    "name": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+    "effects": []
+  }
+}

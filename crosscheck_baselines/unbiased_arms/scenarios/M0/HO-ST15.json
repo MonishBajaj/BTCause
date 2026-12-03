@@ -1,0 +1,62 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "action: put_down(left_hand, clampgripper, lampbulb)",
+      "metadata": {
+        "subject": "action: put_down(left_hand, clampgripper, lampbulb)",
+        "subject_required": "action: put_down(left_hand, clampgripper, lampbulb)"
+      }
+    },
+    "primary_root_cause_v2": "action: put_down(left_hand, clampgripper, lampbulb)",
+    "primary_root_cause_v2_display": "action: put_down(left_hand, clampgripper, lampbulb)"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "equal",
+    "mapping": "norm(reported)='put_down(left_hand, clampgripper, lampbulb)' vs norm(planted)='put_down(left_hand, clampgripper, lampbulb)'",
+    "named_a_cause": true,
+    "planted": "action: put_down(left_hand, clampgripper, lampbulb)",
+    "reported": "action: put_down(left_hand, clampgripper, lampbulb)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "equal"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "action: put_down(left_hand, clampgripper, lampbulb)",
+    "metadata": {
+      "subject": "action: put_down(left_hand, clampgripper, lampbulb)",
+      "subject_required": "action: put_down(left_hand, clampgripper, lampbulb)"
+    },
+    "node_id": "bt:/1/2",
+    "node_name": "action: put_down(left_hand, clampgripper, lampbulb)"
+  },
+  "primary_root_cause_v2": "action: put_down(left_hand, clampgripper, lampbulb)",
+  "primary_root_cause_v2_display": "action: put_down(left_hand, clampgripper, lampbulb)",
+  "scenario_id": "HO-ST15",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no inserted-behavior match",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no inserted-behavior match",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 6e-06,
+    "execution_s": 0.094247,
+    "n_llm_calls": 0,
+    "total_s": 0.094252
+  }
+}

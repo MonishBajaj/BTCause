@@ -1,0 +1,88 @@
+{
+  "N_scenarios": 18,
+  "by_arm": {
+    "A_ORIGINAL_KIOS": {
+      "N": 54,
+      "arm": "A_ORIGINAL_KIOS",
+      "ce2e_success": 0,
+      "ce2e_success_rate": 0.0,
+      "mission_success": 6,
+      "mission_success_rate": 0.1111111111111111,
+      "oracle_causal_alignment": 0,
+      "oracle_causal_alignment_rate": 0.0,
+      "valid_bt": 6,
+      "valid_bt_rate": 0.1111111111111111
+    },
+    "B_FAILURE_LOCATION_GUIDANCE": {
+      "N": 54,
+      "arm": "B_FAILURE_LOCATION_GUIDANCE",
+      "ce2e_success": 0,
+      "ce2e_success_rate": 0.0,
+      "mission_success": 9,
+      "mission_success_rate": 0.16666666666666666,
+      "oracle_causal_alignment": 0,
+      "oracle_causal_alignment_rate": 0.0,
+      "valid_bt": 11,
+      "valid_bt_rate": 0.2037037037037037
+    },
+    "C_BTRACE_CAUSAL_GUIDANCE": {
+      "N": 54,
+      "arm": "C_BTRACE_CAUSAL_GUIDANCE",
+      "ce2e_success": 0,
+      "ce2e_success_rate": 0.0,
+      "mission_success": 10,
+      "mission_success_rate": 0.18518518518518517,
+      "oracle_causal_alignment": 0,
+      "oracle_causal_alignment_rate": 0.0,
+      "valid_bt": 17,
+      "valid_bt_rate": 0.3148148148148148
+    },
+    "D_ORACLE_CAUSAL_GUIDANCE": {
+      "N": 54,
+      "arm": "D_ORACLE_CAUSAL_GUIDANCE",
+      "ce2e_success": 0,
+      "ce2e_success_rate": 0.0,
+      "mission_success": 8,
+      "mission_success_rate": 0.14814814814814814,
+      "oracle_causal_alignment": 0,
+      "oracle_causal_alignment_rate": 0.0,
+      "valid_bt": 8,
+      "valid_bt_rate": 0.14814814814814814
+    }
+  },
+  "completed_trials": 216,
+  "generated_at_utc": "2026-08-31T03:29:04.695088+00:00",
+  "mcnemar": {
+    "A_vs_B_ce2e": {
+      "a_only": 0,
+      "arm_a": "A_ORIGINAL_KIOS",
+      "arm_b": "B_FAILURE_LOCATION_GUIDANCE",
+      "b_only": 0,
+      "exact_p_value": 1.0,
+      "metric": "ce2e_success",
+      "n_discordant": 0
+    },
+    "B_vs_C_ce2e": {
+      "a_only": 0,
+      "arm_a": "B_FAILURE_LOCATION_GUIDANCE",
+      "arm_b": "C_BTRACE_CAUSAL_GUIDANCE",
+      "b_only": 0,
+      "exact_p_value": 1.0,
+      "metric": "ce2e_success",
+      "n_discordant": 0
+    },
+    "C_vs_D_ce2e": {
+      "a_only": 0,
+      "arm_a": "C_BTRACE_CAUSAL_GUIDANCE",
+      "arm_b": "D_ORACLE_CAUSAL_GUIDANCE",
+      "b_only": 0,
+      "exact_p_value": 1.0,
+      "metric": "ce2e_success",
+      "n_discordant": 0
+    }
+  },
+  "paper_claim_oracle_ceiling": "SUPPORTED",
+  "paper_claim_repair": "NOT_SUPPORTED",
+  "rq4_conclusion": "REPAIR_PLANNER_DOMINANT_BOTTLENECK",
+  "scheduled_trials": 216
+}

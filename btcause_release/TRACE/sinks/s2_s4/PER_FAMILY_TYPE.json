@@ -1,0 +1,278 @@
+{
+  "per_family": {
+    "DECORATOR_MEMORY": {
+      "B1": 0,
+      "BTCause": 15,
+      "M0": 0,
+      "n": 20
+    },
+    "DEPENDENCY": {
+      "B1": 6,
+      "BTCause": 20,
+      "M0": 6,
+      "n": 20
+    },
+    "INITIAL_STATE": {
+      "B1": 0,
+      "BTCause": 17,
+      "M0": 0,
+      "n": 20
+    },
+    "RUNTIME": {
+      "B1": 0,
+      "BTCause": 4,
+      "M0": 4,
+      "n": 20
+    },
+    "SEMANTIC": {
+      "B1": 0,
+      "BTCause": 15,
+      "M0": 0,
+      "n": 20
+    },
+    "STRUCTURAL": {
+      "B1": 4,
+      "BTCause": 20,
+      "M0": 4,
+      "n": 20
+    }
+  },
+  "per_fault_type": {
+    "behavior_substitution": {
+      "B1": 0,
+      "BTCause": 5,
+      "M0": 0,
+      "n": 5
+    },
+    "blocking_prerequisite": {
+      "B1": 6,
+      "BTCause": 6,
+      "M0": 6,
+      "n": 6
+    },
+    "control_flow_substitution": {
+      "B1": 0,
+      "BTCause": 4,
+      "M0": 0,
+      "n": 4
+    },
+    "drop_object_loss": {
+      "B1": 0,
+      "BTCause": 0,
+      "M0": 0,
+      "n": 4
+    },
+    "effect_realization": {
+      "B1": 0,
+      "BTCause": 0,
+      "M0": 0,
+      "n": 4
+    },
+    "environment_state": {
+      "B1": 0,
+      "BTCause": 10,
+      "M0": 0,
+      "n": 10
+    },
+    "execution_failure": {
+      "B1": 0,
+      "BTCause": 4,
+      "M0": 0,
+      "n": 4
+    },
+    "inserted_action": {
+      "B1": 0,
+      "BTCause": 4,
+      "M0": 0,
+      "n": 4
+    },
+    "inserted_condition": {
+      "B1": 4,
+      "BTCause": 4,
+      "M0": 4,
+      "n": 4
+    },
+    "inverter_inserted": {
+      "B1": 0,
+      "BTCause": 5,
+      "M0": 0,
+      "n": 5
+    },
+    "inverter_removed": {
+      "B1": 0,
+      "BTCause": 5,
+      "M0": 0,
+      "n": 5
+    },
+    "memory_substitution": {
+      "B1": 0,
+      "BTCause": 5,
+      "M0": 0,
+      "n": 5
+    },
+    "midrun_belief_loss": {
+      "B1": 0,
+      "BTCause": 0,
+      "M0": 0,
+      "n": 4
+    },
+    "misplacement": {
+      "B1": 0,
+      "BTCause": 4,
+      "M0": 0,
+      "n": 4
+    },
+    "missing_behavior": {
+      "B1": 0,
+      "BTCause": 7,
+      "M0": 0,
+      "n": 7
+    },
+    "missing_prerequisite_subtree": {
+      "B1": 0,
+      "BTCause": 7,
+      "M0": 0,
+      "n": 7
+    },
+    "ordering": {
+      "B1": 0,
+      "BTCause": 4,
+      "M0": 0,
+      "n": 4
+    },
+    "parameter_grounding_consumer": {
+      "B1": 0,
+      "BTCause": 5,
+      "M0": 0,
+      "n": 5
+    },
+    "parameter_grounding_producer": {
+      "B1": 0,
+      "BTCause": 0,
+      "M0": 0,
+      "n": 5
+    },
+    "parameter_grounding_split_usage": {
+      "B1": 0,
+      "BTCause": 5,
+      "M0": 0,
+      "n": 5
+    },
+    "running_stall": {
+      "B1": 0,
+      "BTCause": 0,
+      "M0": 4,
+      "n": 4
+    },
+    "timeout_duration": {
+      "B1": 0,
+      "BTCause": 0,
+      "M0": 0,
+      "n": 5
+    },
+    "wrong_initial_hold": {
+      "B1": 0,
+      "BTCause": 7,
+      "M0": 0,
+      "n": 10
+    }
+  },
+  "per_line": {
+    "CHAIR": {
+      "BTCause": 33,
+      "n": 40
+    },
+    "GEAR": {
+      "BTCause": 28,
+      "n": 40
+    },
+    "LAMP": {
+      "BTCause": 30,
+      "n": 40
+    }
+  },
+  "types_all_correct": {
+    "B1": [
+      "blocking_prerequisite",
+      "inserted_condition"
+    ],
+    "BTCause": [
+      "behavior_substitution",
+      "blocking_prerequisite",
+      "control_flow_substitution",
+      "environment_state",
+      "execution_failure",
+      "inserted_action",
+      "inserted_condition",
+      "inverter_inserted",
+      "inverter_removed",
+      "memory_substitution",
+      "misplacement",
+      "missing_behavior",
+      "missing_prerequisite_subtree",
+      "ordering",
+      "parameter_grounding_consumer",
+      "parameter_grounding_split_usage"
+    ],
+    "M0": [
+      "blocking_prerequisite",
+      "inserted_condition",
+      "running_stall"
+    ]
+  },
+  "types_zero_correct": {
+    "B1": [
+      "behavior_substitution",
+      "control_flow_substitution",
+      "drop_object_loss",
+      "effect_realization",
+      "environment_state",
+      "execution_failure",
+      "inserted_action",
+      "inverter_inserted",
+      "inverter_removed",
+      "memory_substitution",
+      "midrun_belief_loss",
+      "misplacement",
+      "missing_behavior",
+      "missing_prerequisite_subtree",
+      "ordering",
+      "parameter_grounding_consumer",
+      "parameter_grounding_producer",
+      "parameter_grounding_split_usage",
+      "running_stall",
+      "timeout_duration",
+      "wrong_initial_hold"
+    ],
+    "BTCause": [
+      "drop_object_loss",
+      "effect_realization",
+      "midrun_belief_loss",
+      "parameter_grounding_producer",
+      "running_stall",
+      "timeout_duration"
+    ],
+    "M0": [
+      "behavior_substitution",
+      "control_flow_substitution",
+      "drop_object_loss",
+      "effect_realization",
+      "environment_state",
+      "execution_failure",
+      "inserted_action",
+      "inverter_inserted",
+      "inverter_removed",
+      "memory_substitution",
+      "midrun_belief_loss",
+      "misplacement",
+      "missing_behavior",
+      "missing_prerequisite_subtree",
+      "ordering",
+      "parameter_grounding_consumer",
+      "parameter_grounding_producer",
+      "parameter_grounding_split_usage",
+      "timeout_duration",
+      "wrong_initial_hold"
+    ]
+  }
+}

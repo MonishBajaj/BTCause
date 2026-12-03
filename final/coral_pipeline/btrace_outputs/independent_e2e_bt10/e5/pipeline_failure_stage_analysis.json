@@ -1,0 +1,66 @@
+{
+  "date": "2026-08-28T22:07:03.991643+00:00",
+  "primary_bottleneck_by_scenario": {
+    "BT01": "N/A",
+    "BT02": "N/A",
+    "BT03": "KIOS_CORRECT_CONCEPT_WRONG_LOCATION",
+    "BT04": "VALID_ALIGNED_REPAIR_EXECUTION_FAILURE",
+    "BT05": "VALID_ALIGNED_REPAIR_EXECUTION_FAILURE",
+    "BT06": "KIOS_GENERATION_FAILURE",
+    "BT07": "UPSTREAM_BTRACE_CAUSE_MISSING",
+    "BT08": "PERSISTENT_RUNTIME_ENVIRONMENT_LIMIT",
+    "BT09": "KIOS_WRONG_CAUSAL_EDIT",
+    "BT10": "UPSTREAM_BTRACE_CAUSE_MISSING"
+  },
+  "secondary_observations": {
+    "BT03": [
+      "NON_STRICT_MISSION_RECOVERY on BT03_R2"
+    ],
+    "BT04": [
+      "BTRACE_UNCERTAIN_BUT_USEFUL (POSSIBLE, UNKNOWN package)"
+    ],
+    "BT05": [
+      "BTRACE_UNCERTAIN_BUT_USEFUL (POSSIBLE_UNCONFIRMED)"
+    ],
+    "BT07": [
+      "KIOS independent oracle recovery despite upstream miss"
+    ],
+    "BT08": [
+      "Heuristic alignment 3/3 but oracle 0/3 (NullEffect)"
+    ],
+    "BT09": [
+      "BTRACE_UNCERTAIN_BUT_USEFUL; runtime state loss not compensated"
+    ],
+    "BT10": [
+      "KIOS independent oracle recovery despite upstream miss"
+    ]
+  },
+  "stage_loss_summary": {
+    "btrace_uncertain_but_useful": [
+      "BT04",
+      "BT05",
+      "BT09"
+    ],
+    "kios_correct_concept_wrong_location": [
+      "BT03"
+    ],
+    "kios_generation_failure": [
+      "BT06"
+    ],
+    "kios_wrong_causal_edit": [
+      "BT09"
+    ],
+    "persistent_runtime_environment_limit": [
+      "BT08"
+    ],
+    "upstream_btrace_cause_missing": [
+      "BT07",
+      "BT08",
+      "BT10"
+    ],
+    "valid_aligned_repair_execution_failure": [
+      "BT04",
+      "BT05"
+    ]
+  }
+}

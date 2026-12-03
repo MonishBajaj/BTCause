@@ -1,0 +1,2076 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-03T16:36:19.958649+00:00",
+    "scenario": "synthetic_sequence_with_blocked_sibling",
+    "ticks": 30,
+    "llm_enabled": false
+  },
+  "explanation": {
+    "mission_outcome": "FAILURE",
+    "root_cause": {
+      "node_name": "PlanPath",
+      "tick": 10,
+      "responsibility": 1.0,
+      "mechanism": "structural_block",
+      "counterfactual": "When PlanPath is set to SUCCESS from tick 10, the mission outcome changes to SUCCESS."
+    },
+    "causal_chain": [
+      {
+        "from_node": "PlanPath",
+        "to_node": "FollowPath",
+        "link_type": "structural_block",
+        "temporal_gap": 20,
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": true
+          },
+          "criterion3": {
+            "key_overlap": true,
+            "structural_block": true
+          },
+          "temporal_gap": 20,
+          "path_type": "structural_block",
+          "counterfactual_type": "key_overlap",
+          "shared_keys": [
+            "waypoints"
+          ],
+          "provenance": false
+        }
+      }
+    ],
+    "node_summaries": [
+      {
+        "node_name": "FollowPath",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 30,
+        "total_ticks_active": 30,
+        "first_failure_tick": null,
+        "status_at_end": "RUNNING",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "Navigate",
+        "node_type": "Action",
+        "success_count": 25,
+        "failure_count": 0,
+        "running_count": 5,
+        "total_ticks_active": 30,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "PlanPath",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 20,
+        "running_count": 10,
+        "total_ticks_active": 30,
+        "first_failure_tick": 10,
+        "status_at_end": "FAILURE",
+        "is_root_cause": true,
+        "is_in_causal_chain": true
+      }
+    ],
+    "timeline": [
+      {
+        "tick_range": [
+          0,
+          9
+        ],
+        "summary": "Ticks 0-9: normal execution.",
+        "significance": "normal"
+      },
+      {
+        "tick": 10,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 10: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "first_failure"
+      },
+      {
+        "tick": 11,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 11: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 12,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 12: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 13,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 13: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 14,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 14: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 15,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 15: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 16,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 16: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 17,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 17: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 18,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 18: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 19,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 19: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 20,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 20: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 21,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 21: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 22,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 22: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 23,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 23: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 24,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 24: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 25,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 25: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 26,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 26: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 27,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 27: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 28,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 28: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 29,
+        "failures": [
+          "root_sequence",
+          "PlanPath"
+        ],
+        "summary": "Tick 29: failed nodes ['root_sequence', 'PlanPath'].",
+        "significance": "cascade"
+      }
+    ],
+    "temporal_context": {
+      "recurring_patterns": [
+        {
+          "pattern": [
+            [
+              "root_sequence",
+              "PlanPath",
+              "FAILURE"
+            ]
+          ],
+          "support": 20,
+          "tick_ranges": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ],
+            [
+              23,
+              23
+            ],
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ],
+            [
+              26,
+              26
+            ],
+            [
+              27,
+              27
+            ],
+            [
+              28,
+              28
+            ],
+            [
+              29,
+              29
+            ]
+          ]
+        },
+        {
+          "pattern": [
+            [
+              "root_sequence",
+              "PlanPath",
+              "FAILURE"
+            ],
+            [
+              "root_sequence",
+              "PlanPath",
+              "FAILURE"
+            ]
+          ],
+          "support": 19,
+          "tick_ranges": [
+            [
+              10,
+              11
+            ],
+            [
+              11,
+              12
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              13,
+              14
+            ],
+            [
+              14,
+              15
+            ],
+            [
+              15,
+              16
+            ],
+            [
+              16,
+              17
+            ],
+            [
+              17,
+              18
+            ],
+            [
+              18,
+              19
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              20,
+              21
+            ],
+            [
+              21,
+              22
+            ],
+            [
+              22,
+              23
+            ],
+            [
+              23,
+              24
+            ],
+            [
+              24,
+              25
+            ],
+            [
+              25,
+              26
+            ],
+            [
+              26,
+              27
+            ],
+            [
+              27,
+              28
+            ],
+            [
+              28,
+              29
+            ]
+          ]
+        },
+        {
+          "pattern": [
+            [
+              "root_sequence",
+              "PlanPath",
+              "FAILURE"
+            ],
+            [
+              "root_sequence",
+              "PlanPath",
+              "FAILURE"
+            ],
+            [
+              "root_sequence",
+              "PlanPath",
+              "FAILURE"
+            ]
+          ],
+          "support": 18,
+          "tick_ranges": [
+            [
+              10,
+              12
+            ],
+            [
+              11,
+              13
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              13,
+              15
+            ],
+            [
+              14,
+              16
+            ],
+            [
+              15,
+              17
+            ],
+            [
+              16,
+              18
+            ],
+            [
+              17,
+              19
+            ],
+            [
+              18,
+              20
+            ],
+            [
+              19,
+              21
+            ],
+            [
+              20,
+              22
+            ],
+            [
+              21,
+              23
+            ],
+            [
+              22,
+              24
+            ],
+            [
+              23,
+              25
+            ],
+            [
+              24,
+              26
+            ],
+            [
+              25,
+              27
+            ],
+            [
+              26,
+              28
+            ],
+            [
+              27,
+              29
+            ]
+          ]
+        },
+        {
+          "pattern": [
+            [
+              "root_sequence",
+              "PlanPath",
+              "FAILURE"
+            ],
+            [
+              "root_sequence",
+              "PlanPath",
+              "FAILURE"
+            ],
+            [
+              "root_sequence",
+              "PlanPath",
+              "FAILURE"
+            ],
+            [
+              "root_sequence",
+              "PlanPath",
+              "FAILURE"
+            ]
+          ],
+          "support": 17,
+          "tick_ranges": [
+            [
+              10,
+              13
+            ],
+            [
+              11,
+              14
+            ],
+            [
+              12,
+              15
+            ],
+            [
+              13,
+              16
+            ],
+            [
+              14,
+              17
+            ],
+            [
+              15,
+              18
+            ],
+            [
+              16,
+              19
+            ],
+            [
+              17,
+              20
+            ],
+            [
+              18,
+              21
+            ],
+            [
+              19,
+              22
+            ],
+            [
+              20,
+              23
+            ],
+            [
+              21,
+              24
+            ],
+            [
+              22,
+              25
+            ],
+            [
+              23,
+              26
+            ],
+            [
+              24,
+              27
+            ],
+            [
+              25,
+              28
+            ],
+            [
+              26,
+              29
+            ]
+          ]
+        },
+        {
+          "pattern": [
+            [
+              "root_sequence",
+              "PlanPath",
+              "FAILURE"
+            ],
+            [
+              "root_sequence",
+              "PlanPath",
+              "FAILURE"
+            ],
+            [
+              "root_sequence",
+              "PlanPath",
+              "FAILURE"
+            ],
+            [
+              "root_sequence",
+              "PlanPath",
+              "FAILURE"
+            ],
+            [
+              "root_sequence",
+              "PlanPath",
+              "FAILURE"
+            ]
+          ],
+          "support": 16,
+          "tick_ranges": [
+            [
+              10,
+              14
+            ],
+            [
+              11,
+              15
+            ],
+            [
+              12,
+              16
+            ],
+            [
+              13,
+              17
+            ],
+            [
+              14,
+              18
+            ],
+            [
+              15,
+              19
+            ],
+            [
+              16,
+              20
+            ],
+            [
+              17,
+              21
+            ],
+            [
+              18,
+              22
+            ],
+            [
+              19,
+              23
+            ],
+            [
+              20,
+              24
+            ],
+            [
+              21,
+              25
+            ],
+            [
+              22,
+              26
+            ],
+            [
+              23,
+              27
+            ],
+            [
+              24,
+              28
+            ],
+            [
+              25,
+              29
+            ]
+          ]
+        }
+      ],
+      "phase_transition": [
+        {
+          "tick": 5,
+          "magnitude": 0.3333333333333333,
+          "before_mean": 0.0,
+          "after_mean": 0.3333333333333333
+        },
+        {
+          "tick": 15,
+          "magnitude": 0.0,
+          "before_mean": 0.0,
+          "after_mean": 0.0
+        }
+      ],
+      "failure_classification": "sudden"
+    },
+    "blackboard_narrative": [
+      "PlanPath was expected to write waypoints and FollowPath was expected to read it, but neither executed successfully. This is a structural data dependency."
+    ]
+  },
+  "pipeline_context": {
+    "mission_summary": {
+      "mission_outcome": "FAILURE",
+      "root_cause": {
+        "node_name": "PlanPath",
+        "tick": 10,
+        "responsibility": 1.0,
+        "mechanism": "structural_block",
+        "counterfactual": "When PlanPath is set to SUCCESS from tick 10, the mission outcome changes to SUCCESS."
+      },
+      "causal_chain": [
+        {
+          "from_node": "PlanPath",
+          "to_node": "FollowPath",
+          "link_type": "structural_block",
+          "temporal_gap": 20,
+          "evidence": {
+            "criterion1_temporal": true,
+            "criterion2": {
+              "structural_block": true,
+              "key_overlap": true
+            },
+            "criterion3": {
+              "key_overlap": true,
+              "structural_block": true
+            },
+            "temporal_gap": 20,
+            "path_type": "structural_block",
+            "counterfactual_type": "key_overlap",
+            "shared_keys": [
+              "waypoints"
+            ],
+            "provenance": false
+          }
+        }
+      ],
+      "node_summaries": [
+        {
+          "node_name": "FollowPath",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 0,
+          "running_count": 30,
+          "total_ticks_active": 30,
+          "first_failure_tick": null,
+          "status_at_end": "RUNNING",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "Navigate",
+          "node_type": "Action",
+          "success_count": 25,
+          "failure_count": 0,
+          "running_count": 5,
+          "total_ticks_active": 30,
+          "first_failure_tick": null,
+          "status_at_end": "SUCCESS",
+          "is_root_cause": false,
+          "is_in_causal_chain": false
+        },
+        {
+          "node_name": "PlanPath",
+          "node_type": "Action",
+          "success_count": 0,
+          "failure_count": 20,
+          "running_count": 10,
+          "total_ticks_active": 30,
+          "first_failure_tick": 10,
+          "status_at_end": "FAILURE",
+          "is_root_cause": true,
+          "is_in_causal_chain": true
+        }
+      ],
+      "timeline": [
+        {
+          "tick_range": [
+            0,
+            9
+          ],
+          "summary": "Ticks 0-9: normal execution.",
+          "significance": "normal"
+        },
+        {
+          "tick": 10,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 10: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "first_failure"
+        },
+        {
+          "tick": 11,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 11: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 12,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 12: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 13,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 13: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 14,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 14: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 15,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 15: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 16,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 16: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 17,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 17: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 18,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 18: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 19,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 19: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 20,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 20: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 21,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 21: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 22,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 22: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 23,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 23: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 24,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 24: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 25,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 25: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 26,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 26: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 27,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 27: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 28,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 28: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        },
+        {
+          "tick": 29,
+          "failures": [
+            "root_sequence",
+            "PlanPath"
+          ],
+          "summary": "Tick 29: failed nodes ['root_sequence', 'PlanPath'].",
+          "significance": "cascade"
+        }
+      ],
+      "temporal_context": {
+        "recurring_patterns": [
+          {
+            "pattern": [
+              [
+                "root_sequence",
+                "PlanPath",
+                "FAILURE"
+              ]
+            ],
+            "support": 20,
+            "tick_ranges": [
+              [
+                10,
+                10
+              ],
+              [
+                11,
+                11
+              ],
+              [
+                12,
+                12
+              ],
+              [
+                13,
+                13
+              ],
+              [
+                14,
+                14
+              ],
+              [
+                15,
+                15
+              ],
+              [
+                16,
+                16
+              ],
+              [
+                17,
+                17
+              ],
+              [
+                18,
+                18
+              ],
+              [
+                19,
+                19
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                21,
+                21
+              ],
+              [
+                22,
+                22
+              ],
+              [
+                23,
+                23
+              ],
+              [
+                24,
+                24
+              ],
+              [
+                25,
+                25
+              ],
+              [
+                26,
+                26
+              ],
+              [
+                27,
+                27
+              ],
+              [
+                28,
+                28
+              ],
+              [
+                29,
+                29
+              ]
+            ]
+          },
+          {
+            "pattern": [
+              [
+                "root_sequence",
+                "PlanPath",
+                "FAILURE"
+              ],
+              [
+                "root_sequence",
+                "PlanPath",
+                "FAILURE"
+              ]
+            ],
+            "support": 19,
+            "tick_ranges": [
+              [
+                10,
+                11
+              ],
+              [
+                11,
+                12
+              ],
+              [
+                12,
+                13
+              ],
+              [
+                13,
+                14
+              ],
+              [
+                14,
+                15
+              ],
+              [
+                15,
+                16
+              ],
+              [
+                16,
+                17
+              ],
+              [
+                17,
+                18
+              ],
+              [
+                18,
+                19
+              ],
+              [
+                19,
+                20
+              ],
+              [
+                20,
+                21
+              ],
+              [
+                21,
+                22
+              ],
+              [
+                22,
+                23
+              ],
+              [
+                23,
+                24
+              ],
+              [
+                24,
+                25
+              ],
+              [
+                25,
+                26
+              ],
+              [
+                26,
+                27
+              ],
+              [
+                27,
+                28
+              ],
+              [
+                28,
+                29
+              ]
+            ]
+          },
+          {
+            "pattern": [
+              [
+                "root_sequence",
+                "PlanPath",
+                "FAILURE"
+              ],
+              [
+                "root_sequence",
+                "PlanPath",
+                "FAILURE"
+              ],
+              [
+                "root_sequence",
+                "PlanPath",
+                "FAILURE"
+              ]
+            ],
+            "support": 18,
+            "tick_ranges": [
+              [
+                10,
+                12
+              ],
+              [
+                11,
+                13
+              ],
+              [
+                12,
+                14
+              ],
+              [
+                13,
+                15
+              ],
+              [
+                14,
+                16
+              ],
+              [
+                15,
+                17
+              ],
+              [
+                16,
+                18
+              ],
+              [
+                17,
+                19
+              ],
+              [
+                18,
+                20
+              ],
+              [
+                19,
+                21
+              ],
+              [
+                20,
+                22
+              ],
+              [
+                21,
+                23
+              ],
+              [
+                22,
+                24
+              ],
+              [
+                23,
+                25
+              ],
+              [
+                24,
+                26
+              ],
+              [
+                25,
+                27
+              ],
+              [
+                26,
+                28
+              ],
+              [
+                27,
+                29
+              ]
+            ]
+          },
+          {
+            "pattern": [
+              [
+                "root_sequence",
+                "PlanPath",
+                "FAILURE"
+              ],
+              [
+                "root_sequence",
+                "PlanPath",
+                "FAILURE"
+              ],
+              [
+                "root_sequence",
+                "PlanPath",
+                "FAILURE"
+              ],
+              [
+                "root_sequence",
+                "PlanPath",
+                "FAILURE"
+              ]
+            ],
+            "support": 17,
+            "tick_ranges": [
+              [
+                10,
+                13
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                12,
+                15
+              ],
+              [
+                13,
+                16
+              ],
+              [
+                14,
+                17
+              ],
+              [
+                15,
+                18
+              ],
+              [
+                16,
+                19
+              ],
+              [
+                17,
+                20
+              ],
+              [
+                18,
+                21
+              ],
+              [
+                19,
+                22
+              ],
+              [
+                20,
+                23
+              ],
+              [
+                21,
+                24
+              ],
+              [
+                22,
+                25
+              ],
+              [
+                23,
+                26
+              ],
+              [
+                24,
+                27
+              ],
+              [
+                25,
+                28
+              ],
+              [
+                26,
+                29
+              ]
+            ]
+          },
+          {
+            "pattern": [
+              [
+                "root_sequence",
+                "PlanPath",
+                "FAILURE"
+              ],
+              [
+                "root_sequence",
+                "PlanPath",
+                "FAILURE"
+              ],
+              [
+                "root_sequence",
+                "PlanPath",
+                "FAILURE"
+              ],
+              [
+                "root_sequence",
+                "PlanPath",
+                "FAILURE"
+              ],
+              [
+                "root_sequence",
+                "PlanPath",
+                "FAILURE"
+              ]
+            ],
+            "support": 16,
+            "tick_ranges": [
+              [
+                10,
+                14
+              ],
+              [
+                11,
+                15
+              ],
+              [
+                12,
+                16
+              ],
+              [
+                13,
+                17
+              ],
+              [
+                14,
+                18
+              ],
+              [
+                15,
+                19
+              ],
+              [
+                16,
+                20
+              ],
+              [
+                17,
+                21
+              ],
+              [
+                18,
+                22
+              ],
+              [
+                19,
+                23
+              ],
+              [
+                20,
+                24
+              ],
+              [
+                21,
+                25
+              ],
+              [
+                22,
+                26
+              ],
+              [
+                23,
+                27
+              ],
+              [
+                24,
+                28
+              ],
+              [
+                25,
+                29
+              ]
+            ]
+          }
+        ],
+        "phase_transition": [
+          {
+            "tick": 5,
+            "magnitude": 0.3333333333333333,
+            "before_mean": 0.0,
+            "after_mean": 0.3333333333333333
+          },
+          {
+            "tick": 15,
+            "magnitude": 0.0,
+            "before_mean": 0.0,
+            "after_mean": 0.0
+          }
+        ],
+        "failure_classification": "sudden"
+      },
+      "blackboard_narrative": [
+        "PlanPath was expected to write waypoints and FollowPath was expected to read it, but neither executed successfully. This is a structural data dependency."
+      ]
+    },
+    "tick_summary": {
+      "tick_count": 30,
+      "first_failure_tick": 10
+    },
+    "temporal_patterns": [
+      {
+        "pattern": [
+          [
+            "root_sequence",
+            "PlanPath",
+            "FAILURE"
+          ]
+        ],
+        "support": 20,
+        "tick_ranges": [
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            26,
+            26
+          ],
+          [
+            27,
+            27
+          ],
+          [
+            28,
+            28
+          ],
+          [
+            29,
+            29
+          ]
+        ]
+      },
+      {
+        "pattern": [
+          [
+            "root_sequence",
+            "PlanPath",
+            "FAILURE"
+          ],
+          [
+            "root_sequence",
+            "PlanPath",
+            "FAILURE"
+          ]
+        ],
+        "support": 19,
+        "tick_ranges": [
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            28,
+            29
+          ]
+        ]
+      },
+      {
+        "pattern": [
+          [
+            "root_sequence",
+            "PlanPath",
+            "FAILURE"
+          ],
+          [
+            "root_sequence",
+            "PlanPath",
+            "FAILURE"
+          ],
+          [
+            "root_sequence",
+            "PlanPath",
+            "FAILURE"
+          ]
+        ],
+        "support": 18,
+        "tick_ranges": [
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            18,
+            20
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            21,
+            23
+          ],
+          [
+            22,
+            24
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            24,
+            26
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            26,
+            28
+          ],
+          [
+            27,
+            29
+          ]
+        ]
+      },
+      {
+        "pattern": [
+          [
+            "root_sequence",
+            "PlanPath",
+            "FAILURE"
+          ],
+          [
+            "root_sequence",
+            "PlanPath",
+            "FAILURE"
+          ],
+          [
+            "root_sequence",
+            "PlanPath",
+            "FAILURE"
+          ],
+          [
+            "root_sequence",
+            "PlanPath",
+            "FAILURE"
+          ]
+        ],
+        "support": 17,
+        "tick_ranges": [
+          [
+            10,
+            13
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            17,
+            20
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            19,
+            22
+          ],
+          [
+            20,
+            23
+          ],
+          [
+            21,
+            24
+          ],
+          [
+            22,
+            25
+          ],
+          [
+            23,
+            26
+          ],
+          [
+            24,
+            27
+          ],
+          [
+            25,
+            28
+          ],
+          [
+            26,
+            29
+          ]
+        ]
+      },
+      {
+        "pattern": [
+          [
+            "root_sequence",
+            "PlanPath",
+            "FAILURE"
+          ],
+          [
+            "root_sequence",
+            "PlanPath",
+            "FAILURE"
+          ],
+          [
+            "root_sequence",
+            "PlanPath",
+            "FAILURE"
+          ],
+          [
+            "root_sequence",
+            "PlanPath",
+            "FAILURE"
+          ],
+          [
+            "root_sequence",
+            "PlanPath",
+            "FAILURE"
+          ]
+        ],
+        "support": 16,
+        "tick_ranges": [
+          [
+            10,
+            14
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            15,
+            19
+          ],
+          [
+            16,
+            20
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            18,
+            22
+          ],
+          [
+            19,
+            23
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            21,
+            25
+          ],
+          [
+            22,
+            26
+          ],
+          [
+            23,
+            27
+          ],
+          [
+            24,
+            28
+          ],
+          [
+            25,
+            29
+          ]
+        ]
+      }
+    ],
+    "changepoints": [
+      {
+        "tick": 5,
+        "magnitude": 0.3333333333333333,
+        "before_mean": 0.0,
+        "after_mean": 0.3333333333333333
+      },
+      {
+        "tick": 15,
+        "magnitude": 0.0,
+        "before_mean": 0.0,
+        "after_mean": 0.0
+      }
+    ],
+    "causal_graph_edges": [
+      {
+        "source": "PlanPath",
+        "target": "FollowPath",
+        "evidence": {
+          "criterion1_temporal": true,
+          "criterion2": {
+            "structural_block": true,
+            "key_overlap": true
+          },
+          "criterion3": {
+            "key_overlap": true,
+            "structural_block": true
+          },
+          "temporal_gap": 20,
+          "path_type": "structural_block",
+          "counterfactual_type": "key_overlap",
+          "shared_keys": [
+            "waypoints"
+          ],
+          "provenance": false
+        }
+      }
+    ],
+    "causality_verdicts": [
+      {
+        "node_name": "PlanPath",
+        "tick": 10,
+        "is_actual_cause": true,
+        "responsibility": 1.0,
+        "contingency_set": [],
+        "ac1_passed": true,
+        "ac2_passed": true,
+        "ac3_passed": true,
+        "intervention_result": "mission_success",
+        "root_cause_result": null
+      },
+      {
+        "node_name": "FollowPath",
+        "tick": 30,
+        "is_actual_cause": false,
+        "responsibility": 0.0,
+        "contingency_set": [],
+        "ac1_passed": false,
+        "ac2_passed": false,
+        "ac3_passed": true,
+        "intervention_result": "no_effect",
+        "root_cause_result": null
+      }
+    ],
+    "chain_ordering": {
+      "topological_order": [
+        "PlanPath"
+      ],
+      "propagation_depth": {
+        "PlanPath": 1
+      },
+      "downstream_chain": {
+        "PlanPath": [
+          "FollowPath"
+        ]
+      }
+    }
+  },
+  "llm_report": null
+}

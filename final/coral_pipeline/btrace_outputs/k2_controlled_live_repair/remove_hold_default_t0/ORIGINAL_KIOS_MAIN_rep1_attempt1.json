@@ -1,0 +1,56 @@
+{
+  "alignment": {
+    "addressed_candidate_ids": [],
+    "alignment": "NO_BTRACE_GUIDANCE",
+    "arm": "ORIGINAL_KIOS_MAIN",
+    "edit_metrics": {
+      "actions_changed": true,
+      "actions_original": [
+        "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "action: screw(left_hand, clampgripper, lampbulb, lampbase)"
+      ],
+      "actions_repaired": [
+        "action: put_down(left_hand, defaultgripper, lampbulb)",
+        "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "action: screw(left_hand, clampgripper, lampbulb, lampbase)"
+      ],
+      "n_added": 4,
+      "n_removed": 0,
+      "nodes_added": [
+        "action: put_down(left_hand, defaultgripper, lampbulb)",
+        "selector: unload_tool(left_hand, defaultgripper)",
+        "sequence: unload_tool(left_hand, defaultgripper)",
+        "target: hold(left_hand, defaultgripper)"
+      ],
+      "nodes_removed": [],
+      "original_fingerprint": "8689de1c32a4ae71568f5c061ee29527af2ef6c0354fb839e8901e7c1f98d4b3",
+      "repaired_fingerprint": "e666872db3570a91ea44f6ed004bbc7fdbedd89b624adaff671afc5dbb6295d1",
+      "total_structural_edit_count": 4
+    },
+    "failed_node_override": false,
+    "out_of_btrace_guidance": false,
+    "status_inflation": false
+  },
+  "arm": "ORIGINAL_KIOS_MAIN",
+  "attempt_index": 1,
+  "candidate_ids_supplied": [],
+  "diagnosis_id": "k1:remove_hold_default_t0",
+  "error": null,
+  "error_kind": null,
+  "execution_result": null,
+  "failed_node_name": "precondition: hold(left_hand, defaultgripper)",
+  "goal_ok": false,
+  "guidance_status": null,
+  "input_tree_fingerprint": "8689de1c32a4ae71568f5c061ee29527af2ef6c0354fb839e8901e7c1f98d4b3",
+  "latency_execution_ms": 0.0,
+  "latency_repair_ms": 12785.766031000094,
+  "model_response_fingerprint": "a393876b0b2afdd9f54b6663a6640869d087d119ac44d610437c1717d6a7c0f8",
+  "outcome": "INVALID_TREE",
+  "output_tree_fingerprint": "e666872db3570a91ea44f6ed004bbc7fdbedd89b624adaff671afc5dbb6295d1",
+  "prompt_fingerprint": "834c69568ec1f3915765b7a5a938b42f4f298156682189d9840949cd067015dd",
+  "raw_thought": "The last behavior tree failed because the left hand is not holding the defaultgripper, which is a precondition for changing the tool to the clampgripper. To resolve this, I need to first unload the defaultgripper from the left hand. After that, I can change the tool to the clampgripper and then pick up the lampbulb to screw it into the lampbase.",
+  "repetition": 1,
+  "scenario_id": "remove_hold_default_t0"
+}

@@ -1,0 +1,158 @@
+{
+  "abstain": false,
+  "diagnosis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+  "diagnosis_scored": {
+    "cause_type": "BT_STRUCTURE",
+    "primary_root_cause": {
+      "actual_proposition": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+      "ancestry": [],
+      "causal_position": "UPSTREAM",
+      "cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "cause_type": "BT_STRUCTURE",
+      "confidence": "INCONCLUSIVE",
+      "counterfactual_repair": "NodePresence(precondition: hold(left_hand, parallelgripper))=FALSE",
+      "descendants": [],
+      "display": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+      "execution_validation": "NOT_ATTEMPTED",
+      "member_cause_ids": [
+        "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE"
+      ],
+      "metadata": {
+        "bt_path": [
+          1,
+          0
+        ],
+        "causal_disambiguation": {
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "causal_correspondence": "INDIRECT",
+          "cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+          "hypothesis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "intervention_target_correspondence": "DIRECT",
+          "metadata": {},
+          "peer_abnormality_persists": false,
+          "projection_relationship": "INDEPENDENT",
+          "replay_evidence": {
+            "intervention_kind": "REMOVE_NODE",
+            "replay_outcome": "SUCCESS",
+            "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN"
+          },
+          "root_authority": "NONE",
+          "self_abnormality_removed": null,
+          "stronger_peer_persists": false,
+          "trace_evidence": [
+            "causal_gap=PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):pick_up:hold(left_hand, parallelgripper):0",
+            "causal_gap=PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):change_tool:hold(left_hand, parallelgripper):0",
+            "provenance=TRACE",
+            "provenance=REQUIREMENT_GRAPH"
+          ]
+        },
+        "hypothesis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "legacy_source": false,
+        "node_id": "bt:/1/0",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "semantic_source": true,
+        "subject": "precondition: hold(left_hand, parallelgripper)",
+        "subject_observed": "precondition: hold(left_hand, parallelgripper)"
+      },
+      "minimality": "singleton",
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "responsibility": 1.0,
+      "selection_eligibility": "ELIGIBLE",
+      "validation_class": "UNRESOLVED",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "why_it_matters": "Upstream structural omission/presence change alters availability of required behavior."
+    },
+    "primary_root_cause_v2": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+    "primary_root_cause_v2_display": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "planted substring of reported",
+    "mapping": "norm(reported)='nodepresence(precondition: hold(left_hand, parallelgripper))=true' vs norm(planted)='hold(left_hand, parallelgripper)'",
+    "named_a_cause": true,
+    "planted": "precondition: hold(left_hand, parallelgripper)",
+    "reported": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "planted substring of reported"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+    "metadata": {
+      "bt_path": [
+        1,
+        0
+      ],
+      "causal_disambiguation": {
+        "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+        "causal_correspondence": "INDIRECT",
+        "cause_id": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "hypothesis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+        "intervention_target_correspondence": "DIRECT",
+        "metadata": {},
+        "peer_abnormality_persists": false,
+        "projection_relationship": "INDEPENDENT",
+        "replay_evidence": {
+          "intervention_kind": "REMOVE_NODE",
+          "replay_outcome": "SUCCESS",
+          "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN"
+        },
+        "root_authority": "NONE",
+        "self_abnormality_removed": null,
+        "stronger_peer_persists": false,
+        "trace_evidence": [
+          "causal_gap=PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):pick_up:hold(left_hand, parallelgripper):0",
+          "causal_gap=PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):change_tool:hold(left_hand, parallelgripper):0",
+          "provenance=TRACE",
+          "provenance=REQUIREMENT_GRAPH"
+        ]
+      },
+      "hypothesis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "legacy_source": false,
+      "node_id": "bt:/1/0",
+      "node_name": null,
+      "replay_outcome": "SUCCESS",
+      "semantic_source": true,
+      "subject": "precondition: hold(left_hand, parallelgripper)",
+      "subject_observed": "precondition: hold(left_hand, parallelgripper)"
+    },
+    "node_id": "bt:/1/0",
+    "node_name": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE"
+  },
+  "primary_root_cause_v2": "semantic:H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+  "primary_root_cause_v2_display": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+  "scenario_id": "HO-DP19",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "blocking subject",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "blocking subject",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 0.142656,
+    "execution_s": 0.004482,
+    "load_s": 0.00076,
+    "n_llm_calls": 0,
+    "total_s": 0.147899
+  }
+}

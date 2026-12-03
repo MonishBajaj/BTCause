@@ -1,0 +1,201 @@
+{
+  "primary_root_cause": {
+    "cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+    "display": "Present(change_tool)=FALSE",
+    "cause_type": "BT_STRUCTURE",
+    "actual_proposition": "Present(change_tool)=FALSE",
+    "counterfactual_repair": "Present(change_tool)=TRUE",
+    "why_it_matters": "Upstream structural omission/presence change alters availability of required behavior.",
+    "validation_method": "MULTI_STEP_CONTRACT_SIMULATION",
+    "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+    "execution_validation": "CONFIRMED",
+    "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+    "confidence": "REPLAY_CONFIRMED",
+    "minimality": "singleton",
+    "responsibility": 1.0,
+    "causal_position": "UPSTREAM",
+    "selection_eligibility": "ELIGIBLE",
+    "member_cause_ids": [
+      "semantic:H1:MISSING_BEHAVIOR_CANDIDATE"
+    ],
+    "provenance": [
+      "SEMANTIC_HP",
+      "PHASE11",
+      "EXECUTABLE_REPLAY",
+      "MULTI_STEP_CONTRACT_SIMULATION"
+    ],
+    "ancestry": [],
+    "descendants": [
+      "semantic:H7:STATE_REQUIREMENT_FAILURE"
+    ],
+    "metadata": {
+      "legacy_source": false,
+      "semantic_source": true,
+      "subject": "change_tool",
+      "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+      "node_name": null,
+      "replay_outcome": "SUCCESS",
+      "subject_observed": "change_tool",
+      "causal_disambiguation": {
+        "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+        "cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+        "intervention_class": "ROOT_CAUSAL_INTERVENTION",
+        "causal_correspondence": "INDIRECT",
+        "intervention_target_correspondence": "DIRECT",
+        "self_abnormality_removed": null,
+        "peer_abnormality_persists": false,
+        "stronger_peer_persists": false,
+        "root_authority": "ROOT",
+        "authority_reason": "replay_confirmed_with_trace_support",
+        "trace_evidence": [
+          "causal_gap=UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, clampgripper):hold(left_hand, clampgripper):0",
+          "causal_gap=UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, clampgripper):hold(left_hand, clampgripper):0",
+          "causal_gap=PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, clampgripper):pick_up:hold(left_hand, clampgripper):0",
+          "provenance=REQUIREMENT_GRAPH"
+        ],
+        "replay_evidence": {
+          "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE",
+          "replay_outcome": "SUCCESS",
+          "intervention_kind": "INSERT_BEHAVIOR"
+        },
+        "projection_relationship": "INDEPENDENT",
+        "metadata": {}
+      }
+    }
+  },
+  "primary_root_cause_v2": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+  "primary_root_cause_v2_display": "Present(change_tool)=FALSE",
+  "alternative_actual_causes": [],
+  "intermediate_causes": [
+    {
+      "cause_id": "semantic:H7:STATE_REQUIREMENT_FAILURE",
+      "display": "State(hold(left_hand, clampgripper))=FALSE",
+      "cause_type": "STATE",
+      "actual_proposition": "State(hold(left_hand, clampgripper))=FALSE",
+      "counterfactual_repair": "State(hold(left_hand, clampgripper))=TRUE",
+      "why_it_matters": "Required state was false and carried the failure between upstream mechanism and proximate event.",
+      "validation_method": "MULTI_STEP_CONTRACT_SIMULATION",
+      "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+      "execution_validation": "CONFIRMED",
+      "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+      "confidence": "REPLAY_CONFIRMED",
+      "minimality": "singleton",
+      "responsibility": 1.0,
+      "causal_position": "INTERMEDIATE",
+      "selection_eligibility": "ELIGIBLE",
+      "member_cause_ids": [
+        "semantic:H7:STATE_REQUIREMENT_FAILURE"
+      ],
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "MULTI_STEP_CONTRACT_SIMULATION"
+      ],
+      "ancestry": [
+        "semantic:H1:MISSING_BEHAVIOR_CANDIDATE"
+      ],
+      "descendants": [],
+      "metadata": {
+        "legacy_source": false,
+        "semantic_source": true,
+        "subject": "hold(left_hand, clampgripper)",
+        "hypothesis_id": "H7:STATE_REQUIREMENT_FAILURE",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "subject_observed": "hold(left_hand, clampgripper)",
+        "causal_disambiguation": {
+          "hypothesis_id": "H7:STATE_REQUIREMENT_FAILURE",
+          "cause_id": "semantic:H7:STATE_REQUIREMENT_FAILURE",
+          "intervention_class": "ROOT_CAUSAL_INTERVENTION",
+          "causal_correspondence": "INDIRECT",
+          "intervention_target_correspondence": "DIRECT",
+          "self_abnormality_removed": null,
+          "peer_abnormality_persists": false,
+          "stronger_peer_persists": false,
+          "root_authority": "ROOT",
+          "authority_reason": "replay_confirmed_with_trace_support",
+          "trace_evidence": [
+            "causal_gap=UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, clampgripper):hold(left_hand, clampgripper):0",
+            "causal_gap=UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, clampgripper):hold(left_hand, clampgripper):0",
+            "provenance=OBSERVED_STATE"
+          ],
+          "replay_evidence": {
+            "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE",
+            "replay_outcome": "SUCCESS",
+            "intervention_kind": "STATE_INITIALIZATION_REPAIR"
+          },
+          "projection_relationship": "INDEPENDENT",
+          "metadata": {}
+        }
+      }
+    }
+  ],
+  "co_root_causes": [],
+  "upstream_causes": [
+    {
+      "cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+      "display": "Present(change_tool)=FALSE",
+      "cause_type": "BT_STRUCTURE",
+      "actual_proposition": "Present(change_tool)=FALSE",
+      "counterfactual_repair": "Present(change_tool)=TRUE",
+      "why_it_matters": "Upstream structural omission/presence change alters availability of required behavior.",
+      "validation_method": "MULTI_STEP_CONTRACT_SIMULATION",
+      "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+      "execution_validation": "CONFIRMED",
+      "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+      "confidence": "REPLAY_CONFIRMED",
+      "minimality": "singleton",
+      "responsibility": 1.0,
+      "causal_position": "UPSTREAM",
+      "selection_eligibility": "ELIGIBLE",
+      "member_cause_ids": [
+        "semantic:H1:MISSING_BEHAVIOR_CANDIDATE"
+      ],
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "MULTI_STEP_CONTRACT_SIMULATION"
+      ],
+      "ancestry": [],
+      "descendants": [
+        "semantic:H7:STATE_REQUIREMENT_FAILURE"
+      ],
+      "metadata": {
+        "legacy_source": false,
+        "semantic_source": true,
+        "subject": "change_tool",
+        "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "subject_observed": "change_tool",
+        "causal_disambiguation": {
+          "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+          "cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+          "intervention_class": "ROOT_CAUSAL_INTERVENTION",
+          "causal_correspondence": "INDIRECT",
+          "intervention_target_correspondence": "DIRECT",
+          "self_abnormality_removed": null,
+          "peer_abnormality_persists": false,
+          "stronger_peer_persists": false,
+          "root_authority": "ROOT",
+          "authority_reason": "replay_confirmed_with_trace_support",
+          "trace_evidence": [
+            "causal_gap=UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, clampgripper):hold(left_hand, clampgripper):0",
+            "causal_gap=UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, clampgripper):hold(left_hand, clampgripper):0",
+            "causal_gap=PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, clampgripper):pick_up:hold(left_hand, clampgripper):0",
+            "provenance=REQUIREMENT_GRAPH"
+          ],
+          "replay_evidence": {
+            "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE",
+            "replay_outcome": "SUCCESS",
+            "intervention_kind": "INSERT_BEHAVIOR"
+          },
+          "projection_relationship": "INDEPENDENT",
+          "metadata": {}
+        }
+      }
+    }
+  ]
+}

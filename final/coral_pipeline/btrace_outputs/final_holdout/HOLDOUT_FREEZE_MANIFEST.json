@@ -1,0 +1,101 @@
+{
+  "generated_at_utc": "2026-08-30T21:29:40.806402+00:00",
+  "benchmark_version": "final_untouched_holdout_v1",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "algorithm_freeze_reference": "BTRACE_FINAL_ALGORITHM_FROZEN",
+  "target_denominator": 21,
+  "accepted_count": 21,
+  "rejected_count": 0,
+  "freeze_verdict": "FINAL_UNTOUCHED_HOLDOUT_FROZEN",
+  "btrace_never_run": true,
+  "leakage_scan": {
+    "patterns": [
+      "HO01",
+      "HO02",
+      "HO03",
+      "HO04",
+      "HO05",
+      "HO06",
+      "HO07",
+      "HO08",
+      "HO09",
+      "HO10",
+      "HO11",
+      "HO12",
+      "HO13",
+      "HO14",
+      "HO15",
+      "HO16",
+      "HO17",
+      "HO18",
+      "HO19",
+      "HO20",
+      "HO21",
+      "final_untouched_holdout",
+      "FINAL_UNTOUCHED_HOLDOUT"
+    ],
+    "hits": [],
+    "pass": true
+  },
+  "predeclared_metrics": [
+    "hypothesis_recall",
+    "confirmed_coverage",
+    "resolved_coverage",
+    "resolved_precision",
+    "abstention_rate",
+    "wrong_resolution_rate"
+  ],
+  "baseline_plan": {
+    "M0": "failure location",
+    "M1": "trace/HP-only extraction if applicable",
+    "M2": "frozen LLM diagnostician",
+    "M3": "frozen strengthened BTRACE"
+  },
+  "composition": {
+    "taxonomy_family": {
+      "STRUCTURAL": 6,
+      "DEPENDENCY": 4,
+      "RUNTIME_BEHAVIOR": 4,
+      "SEMANTIC": 5,
+      "INITIAL_STATE": 2
+    },
+    "fault_type": {
+      "ORDERING": 3,
+      "STRUCTURAL_MISPLACEMENT": 1,
+      "CONTROL_FLOW_STRUCTURE": 2,
+      "MISSING_BEHAVIOR_OR_PRODUCER": 1,
+      "MISSING_PREREQUISITE_SUBTREE": 1,
+      "BLOCKING_PREREQUISITE": 2,
+      "EXECUTION_FAILURE": 2,
+      "EFFECT_REALIZATION_FAILURE": 1,
+      "MID_RUN_STATE_FAILURE": 1,
+      "PARAMETER_GROUNDING": 3,
+      "BEHAVIOR_SUBSTITUTION": 2,
+      "INITIAL_STATE_FAILURE": 2
+    },
+    "topology": {
+      "gear_insert_shaft": 9,
+      "chair_screw_nut": 4,
+      "lamp_place_shade": 8
+    },
+    "ambiguity": {
+      "IDENTIFIABLE": 19,
+      "DELIBERATELY_AMBIGUOUS": 2
+    },
+    "replayability_class": {
+      "EXECUTABLE_INTERVENTION_EXPECTED": 14,
+      "NON_EXECUTABLE_OR_PARTIAL_INTERVENTION_EXPECTED": 7
+    },
+    "failed_node_equals_cause": {
+      "False": 16,
+      "True": 5
+    },
+    "structural_distance_category": {
+      "3+": 3,
+      "NOT_COMPUTABLE": 6,
+      "0": 7,
+      "1": 5
+    },
+    "denominator": 21
+  }
+}

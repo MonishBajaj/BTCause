@@ -1,0 +1,154 @@
+{
+  "abstain": false,
+  "diagnosis_id": "H7:UNEXPECTED_STRUCTURE_CANDIDATE",
+  "diagnosis_scored": {
+    "cause_type": "BT_STRUCTURE",
+    "primary_root_cause": {
+      "actual_proposition": "NodePresence(action: put_down(left_hand, outwardgripper, gear2))=TRUE",
+      "ancestry": [],
+      "causal_position": "UPSTREAM",
+      "cause_id": "semantic:H7:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "cause_type": "BT_STRUCTURE",
+      "confidence": "INCONCLUSIVE",
+      "counterfactual_repair": "NodePresence(action: put_down(left_hand, outwardgripper, gear2))=FALSE",
+      "descendants": [],
+      "display": "NodePresence(action: put_down(left_hand, outwardgripper, gear2))=TRUE",
+      "execution_validation": "NOT_ATTEMPTED",
+      "member_cause_ids": [
+        "semantic:H7:UNEXPECTED_STRUCTURE_CANDIDATE"
+      ],
+      "metadata": {
+        "bt_path": [
+          1,
+          1
+        ],
+        "causal_disambiguation": {
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "causal_correspondence": "NONE",
+          "cause_id": "semantic:H7:UNEXPECTED_STRUCTURE_CANDIDATE",
+          "hypothesis_id": "H7:UNEXPECTED_STRUCTURE_CANDIDATE",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "intervention_target_correspondence": "DIRECT",
+          "metadata": {},
+          "peer_abnormality_persists": false,
+          "projection_relationship": "INDEPENDENT",
+          "replay_evidence": {
+            "intervention_kind": "REMOVE_NODE",
+            "replay_outcome": "SUCCESS",
+            "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN"
+          },
+          "root_authority": "NONE",
+          "self_abnormality_removed": null,
+          "stronger_peer_persists": false,
+          "trace_evidence": [
+            "provenance=TRACE",
+            "provenance=REQUIREMENT_GRAPH"
+          ]
+        },
+        "hypothesis_id": "H7:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "legacy_source": false,
+        "node_id": "bt:/1/1",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "semantic_source": true,
+        "subject": "action: put_down(left_hand, outwardgripper, gear2)",
+        "subject_observed": "action: put_down(left_hand, outwardgripper, gear2)"
+      },
+      "minimality": "singleton",
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "responsibility": 1.0,
+      "selection_eligibility": "ELIGIBLE",
+      "validation_class": "UNRESOLVED",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "why_it_matters": "Upstream structural omission/presence change alters availability of required behavior."
+    },
+    "primary_root_cause_v2": "semantic:H7:UNEXPECTED_STRUCTURE_CANDIDATE",
+    "primary_root_cause_v2_display": "NodePresence(action: put_down(left_hand, outwardgripper, gear2))=TRUE"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "planted substring of reported",
+    "mapping": "norm(reported)='nodepresence(action: put_down(left_hand, outwardgripper, gear2))=true' vs norm(planted)='put_down(left_hand, outwardgripper, gear2)'",
+    "named_a_cause": true,
+    "planted": "action: put_down(left_hand, outwardgripper, gear2)",
+    "reported": "NodePresence(action: put_down(left_hand, outwardgripper, gear2))=TRUE",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "planted substring of reported"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "NodePresence(action: put_down(left_hand, outwardgripper, gear2))=TRUE",
+    "metadata": {
+      "bt_path": [
+        1,
+        1
+      ],
+      "causal_disambiguation": {
+        "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+        "causal_correspondence": "NONE",
+        "cause_id": "semantic:H7:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "hypothesis_id": "H7:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+        "intervention_target_correspondence": "DIRECT",
+        "metadata": {},
+        "peer_abnormality_persists": false,
+        "projection_relationship": "INDEPENDENT",
+        "replay_evidence": {
+          "intervention_kind": "REMOVE_NODE",
+          "replay_outcome": "SUCCESS",
+          "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN"
+        },
+        "root_authority": "NONE",
+        "self_abnormality_removed": null,
+        "stronger_peer_persists": false,
+        "trace_evidence": [
+          "provenance=TRACE",
+          "provenance=REQUIREMENT_GRAPH"
+        ]
+      },
+      "hypothesis_id": "H7:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "legacy_source": false,
+      "node_id": "bt:/1/1",
+      "node_name": null,
+      "replay_outcome": "SUCCESS",
+      "semantic_source": true,
+      "subject": "action: put_down(left_hand, outwardgripper, gear2)",
+      "subject_observed": "action: put_down(left_hand, outwardgripper, gear2)"
+    },
+    "node_id": "bt:/1/1",
+    "node_name": "NodePresence(action: put_down(left_hand, outwardgripper, gear2))=TRUE"
+  },
+  "primary_root_cause_v2": "semantic:H7:UNEXPECTED_STRUCTURE_CANDIDATE",
+  "primary_root_cause_v2_display": "NodePresence(action: put_down(left_hand, outwardgripper, gear2))=TRUE",
+  "scenario_id": "HO-ST13",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "inserted subject",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "inserted subject",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 5.158143,
+    "execution_s": 0.009768,
+    "load_s": 0.00022,
+    "n_llm_calls": 0,
+    "total_s": 5.168132
+  }
+}

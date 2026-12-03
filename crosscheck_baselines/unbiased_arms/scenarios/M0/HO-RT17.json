@@ -1,0 +1,62 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+      "metadata": {
+        "subject": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+        "subject_required": "action: insert(left_hand, outwardgripper, gear3, shaft3)"
+      }
+    },
+    "primary_root_cause_v2": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+    "primary_root_cause_v2_display": "action: insert(left_hand, outwardgripper, gear3, shaft3)"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "equal",
+    "mapping": "norm(reported)='insert(left_hand, outwardgripper, gear3, shaft3)' vs norm(planted)='insert(left_hand, outwardgripper, gear3, shaft3)'",
+    "named_a_cause": true,
+    "planted": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+    "reported": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "equal"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+    "metadata": {
+      "subject": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+      "subject_required": "action: insert(left_hand, outwardgripper, gear3, shaft3)"
+    },
+    "node_id": "bt:/1/2",
+    "node_name": "action: insert(left_hand, outwardgripper, gear3, shaft3)"
+  },
+  "primary_root_cause_v2": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+  "primary_root_cause_v2_display": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+  "scenario_id": "HO-RT17",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "running stall subject",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "running stall subject",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 1e-06,
+    "execution_s": 0.002581,
+    "n_llm_calls": 0,
+    "total_s": 0.002582
+  }
+}

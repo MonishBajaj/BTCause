@@ -1,0 +1,98 @@
+[
+  {
+    "scenario_id": "g2_chair_01",
+    "ac1": true,
+    "ac2": false,
+    "ac3": false,
+    "validation": "EXECUTABLE_REPLAY_CONFIRMED",
+    "outcome": "CORRECT_CONFIRMED"
+  },
+  {
+    "scenario_id": "g2_chair_02",
+    "ac1": true,
+    "ac2": false,
+    "ac3": false,
+    "validation": "EXECUTABLE_REPLAY_CONFIRMED",
+    "outcome": "CORRECT_CONFIRMED"
+  },
+  {
+    "scenario_id": "g2_chair_03",
+    "ac1": false,
+    "ac2": false,
+    "ac3": false,
+    "validation": "UNRESOLVED",
+    "outcome": "CORRECT_CONFIRMED"
+  },
+  {
+    "scenario_id": "g2_chair_04",
+    "ac1": true,
+    "ac2": false,
+    "ac3": false,
+    "validation": "UNRESOLVED",
+    "outcome": "WRONG_AVAILABLE"
+  },
+  {
+    "scenario_id": "g2_gear_01",
+    "ac1": true,
+    "ac2": false,
+    "ac3": false,
+    "validation": "UNRESOLVED",
+    "outcome": "CORRECT_CONFIRMED"
+  },
+  {
+    "scenario_id": "g2_gear_02",
+    "ac1": true,
+    "ac2": false,
+    "ac3": false,
+    "validation": "EXECUTABLE_REPLAY_CONFIRMED",
+    "outcome": "CORRECT_CONFIRMED"
+  },
+  {
+    "scenario_id": "g2_gear_03",
+    "ac1": true,
+    "ac2": false,
+    "ac3": false,
+    "validation": "UNRESOLVED",
+    "outcome": "HEALTHY_UNKNOWN"
+  },
+  {
+    "scenario_id": "g2_gear_04",
+    "ac1": false,
+    "ac2": false,
+    "ac3": false,
+    "validation": "UNRESOLVED",
+    "outcome": "HEALTHY_UNKNOWN"
+  },
+  {
+    "scenario_id": "g2_place_01",
+    "ac1": true,
+    "ac2": false,
+    "ac3": false,
+    "validation": "UNRESOLVED",
+    "outcome": "HEALTHY_UNKNOWN"
+  },
+  {
+    "scenario_id": "g2_place_02",
+    "ac1": true,
+    "ac2": false,
+    "ac3": false,
+    "validation": "UNRESOLVED",
+    "outcome": "HEALTHY_UNKNOWN"
+  },
+  {
+    "scenario_id": "g2_place_03",
+    "ac1": true,
+    "ac2": false,
+    "ac3": false,
+    "validation": "UNRESOLVED",
+    "outcome": "CORRECT_CONFIRMED"
+  },
+  {
+    "scenario_id": "g2_place_04",
+    "ac1": true,
+    "ac2": false,
+    "ac3": false,
+    "validation": "EXECUTABLE_REPLAY_CONFIRMED",
+    "outcome": "CORRECT_CONFIRMED"
+  }
+]

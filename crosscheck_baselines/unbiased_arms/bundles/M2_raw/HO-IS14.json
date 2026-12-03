@@ -1,0 +1,207 @@
+{
+  "behavior_tree": {
+    "children": [
+      {
+        "name": "target: is_screwed_to(lampbulb, lampbase)",
+        "summary": "the target is to make the lampbulb be screwed into the lampbase"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "name": "target: hold(left_hand, clampgripper)",
+                "summary": "the target is to make left_hand hold clampgripper"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: hold(left_hand, defaultgripper)",
+                    "summary": "a precondition is left_hand is holding defaultgripper"
+                  },
+                  {
+                    "children": [
+                      {
+                        "name": "target: is_empty(defaultgripper)",
+                        "summary": "the target is to make the defaultgripper empty"
+                      },
+                      {
+                        "children": [
+                          {
+                            "name": "precondition: hold(left_hand, defaultgripper)",
+                            "summary": "a precondition is the left_hand is holding defaultgripper"
+                          },
+                          {
+                            "name": "precondition: hold(defaultgripper, cube)",
+                            "summary": "a precondition is the defaultgripper is holding cube"
+                          },
+                          {
+                            "name": "action: put_down(left_hand, defaultgripper, cube)",
+                            "summary": "the action to put down the cube held by the defaultgripper in the left_hand"
+                          }
+                        ],
+                        "name": "sequence: put_down(left_hand, defaultgripper, cube)",
+                        "summary": "sequence to put down the cube held by the defaultgripper in the left_hand"
+                      }
+                    ],
+                    "name": "selector: put_down(left_hand, defaultgripper, cube)",
+                    "summary": "selector to put down the cube held by the defaultgripper in the left_hand"
+                  },
+                  {
+                    "name": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+                    "summary": "the action to change tool in left_hand from defaultgripper to clampgripper"
+                  }
+                ],
+                "name": "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+                "summary": "sequence to change tool in left_hand from defaultgripper to clampgripper"
+              }
+            ],
+            "name": "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+            "summary": "selector to change tool in left_hand from defaultgripper to clampgripper"
+          },
+          {
+            "children": [
+              {
+                "name": "target: hold(clampgripper, lampbulb)",
+                "summary": "the target is to make the clampgripper hold the lampbulb"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: is_empty(clampgripper)",
+                    "summary": "a precondition is the clampgripper is empty"
+                  },
+                  {
+                    "name": "precondition: hold(left_hand, clampgripper)",
+                    "summary": "a precondition is the left_hand is holding clampgripper"
+                  },
+                  {
+                    "name": "action: pick_up(left_hand, clampgripper, lampbulb)",
+                    "summary": "the action to pick up the lampbulb with the clampgripper in the left_hand"
+                  }
+                ],
+                "name": "sequence: pick_up(left_hand, clampgripper, lampbulb)",
+                "summary": "sequence to pick up the lampbulb with the clampgripper in the left_hand"
+              }
+            ],
+            "name": "selector: pick_up(left_hand, clampgripper, lampbulb)",
+            "summary": "selector to pick up the lampbulb with the clampgripper in the left_hand"
+          },
+          {
+            "name": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+            "summary": "the action to screw the lampbulb into the lampbase with the clampgripper in the left_hand"
+          }
+        ],
+        "name": "sequence: screw(left_hand, clampgripper, lampbulb, lampbase)",
+        "summary": "sequence to screw the lampbulb into the lampbase with the clampgripper in the left_hand"
+      }
+    ],
+    "name": "selector: screw(left_hand, clampgripper, lampbulb, lampbase)",
+    "summary": "selector to screw the lampbulb into the lampbase with the clampgripper in the left_hand"
+  },
+  "execution_result": "failure",
+  "tick_trace_summary": [
+    {
+      "events": [],
+      "tick": 0
+    },
+    {
+      "events": [],
+      "tick": 1
+    },
+    {
+      "events": [],
+      "tick": 2
+    },
+    {
+      "events": [],
+      "tick": 3
+    },
+    {
+      "events": [],
+      "tick": 4
+    },
+    {
+      "events": [],
+      "tick": 5
+    },
+    {
+      "events": [],
+      "tick": 6
+    },
+    {
+      "events": [],
+      "tick": 7
+    },
+    {
+      "events": [],
+      "tick": 8
+    }
+  ],
+  "world_state_snapshot": {
+    "objects": [
+      {
+        "name": "clampgripper",
+        "properties": []
+      },
+      {
+        "name": "parallelgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "inwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "outwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "defaultgripper",
+        "properties": []
+      },
+      {
+        "name": "lampbase",
+        "properties": []
+      },
+      {
+        "name": "lampshade",
+        "properties": []
+      },
+      {
+        "name": "lampbulb",
+        "properties": []
+      },
+      {
+        "name": "cube",
+        "properties": []
+      },
+      {
+        "name": "designring",
+        "properties": []
+      },
+      {
+        "name": "left_hand",
+        "properties": []
+      }
+    ],
+    "relations": [
+      {
+        "name": "hold",
+        "source": "left_hand",
+        "target": "defaultgripper"
+      },
+      {
+        "name": "hold",
+        "source": "defaultgripper",
+        "target": "cube"
+      }
+    ]
+  }
+}

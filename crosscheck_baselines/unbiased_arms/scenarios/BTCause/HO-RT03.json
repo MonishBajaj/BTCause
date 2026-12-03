@@ -1,0 +1,95 @@
+{
+  "abstain": false,
+  "diagnosis_id": "legacy:action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+  "diagnosis_scored": {
+    "cause_type": "BEHAVIOR_EXECUTION",
+    "primary_root_cause": {
+      "actual_proposition": "BehaviorOutcome(action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1))=FAILURE",
+      "ancestry": [],
+      "causal_position": "PROXIMATE",
+      "cause_id": "legacy:action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+      "cause_type": "BEHAVIOR_EXECUTION",
+      "confidence": "STRUCTURALLY_VALIDATED",
+      "counterfactual_repair": "BehaviorOutcome(action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1))=SUCCESS",
+      "descendants": [],
+      "display": "BehaviorOutcome(action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1))=FAILURE",
+      "execution_validation": "NOT_REQUIRED",
+      "member_cause_ids": [
+        "legacy:action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+      ],
+      "metadata": {
+        "hypothesis_id": null,
+        "legacy_source": true,
+        "node_name": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "replay_outcome": null,
+        "semantic_source": false,
+        "subject": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+      },
+      "minimality": "singleton",
+      "provenance": [
+        "LEGACY_HP",
+        "STEP4_HP",
+        "STRUCTURAL_COUNTERFACTUAL"
+      ],
+      "replay_status": null,
+      "responsibility": 1.0,
+      "selection_eligibility": "ELIGIBLE",
+      "validation_class": "STRUCTURAL_COUNTERFACTUAL_VALIDATED",
+      "validation_method": "STRUCTURAL_COUNTERFACTUAL",
+      "why_it_matters": "Behavior execution failure is a validated mechanism on the path to mission failure."
+    },
+    "primary_root_cause_v2": "legacy:action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+    "primary_root_cause_v2_display": "BehaviorOutcome(action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1))=FAILURE"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "planted substring of reported",
+    "mapping": "norm(reported)='behavioroutcome(action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1))=failure' vs norm(planted)='screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)'",
+    "named_a_cause": true,
+    "planted": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+    "reported": "BehaviorOutcome(action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1))=FAILURE",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "planted substring of reported"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "BehaviorOutcome(action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1))=FAILURE",
+    "metadata": {
+      "hypothesis_id": null,
+      "legacy_source": true,
+      "node_name": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+      "replay_outcome": null,
+      "semantic_source": false,
+      "subject": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)"
+    },
+    "node_id": "bt:/1/3",
+    "node_name": "BehaviorOutcome(action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1))=FAILURE"
+  },
+  "primary_root_cause_v2": "legacy:action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+  "primary_root_cause_v2_display": "BehaviorOutcome(action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1))=FAILURE",
+  "scenario_id": "HO-RT03",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "execution subject",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "execution subject",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 0.312069,
+    "execution_s": 0.02107,
+    "load_s": 0.00124,
+    "n_llm_calls": 0,
+    "total_s": 0.334379
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "timeout: pick_bound_lampbulb",
+      "metadata": {
+        "subject": "timeout: pick_bound_lampbulb",
+        "subject_required": "timeout: pick_bound_lampbulb"
+      }
+    },
+    "primary_root_cause_v2": "timeout: pick_bound_lampbulb",
+    "primary_root_cause_v2_display": "timeout: pick_bound_lampbulb"
+  },
+  "fingerprints": [
+    "fp_4590ff8d48",
+    "fp_4590ff8d48",
+    "fp_4590ff8d48"
+  ],
+  "method": "M2",
+  "primary_root_cause": {
+    "counterfactual_repair": null,
+    "display": "timeout: pick_bound_lampbulb",
+    "metadata": {
+      "subject": "timeout: pick_bound_lampbulb",
+      "subject_required": "timeout: pick_bound_lampbulb"
+    },
+    "node_id": "bt:/1/1/1",
+    "node_name": "timeout: pick_bound_lampbulb"
+  },
+  "primary_root_cause_v2": "timeout: pick_bound_lampbulb",
+  "primary_root_cause_v2_display": "timeout: pick_bound_lampbulb",
+  "scenario_id": "HO-DM14",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "decorator parameter subject",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "decorator_parameter_value_mismatch planted=1 correct=12 blamed=[] corrected=[]",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_detail": {
+    "aggregation": {
+      "abstention_count": 0,
+      "aggregated_abstain": false,
+      "aggregated_label": "RESOLVED",
+      "consistency_class": "3/3 SAME",
+      "modal_prediction": "timeout: pick_bound_lampbulb",
+      "repetition_predictions": [
+        "timeout: pick_bound_lampbulb",
+        "timeout: pick_bound_lampbulb",
+        "timeout: pick_bound_lampbulb"
+      ],
+      "unique_mode_exists": true,
+      "unique_semantic_predictions": [
+        "timeout: pick_bound_lampbulb"
+      ]
+    },
+    "model": "gpt-4o-mini",
+    "prompt_id": "PAPER-LLM-DX-v1",
+    "reps": 3,
+    "temperature": 0.0,
+    "trials": [
+      {
+        "abstain": false,
+        "confidence": null,
+        "error": null,
+        "evidence_hash": "91a4dedd6a475d5488e5f63c98515dfc20bbdcca877d43ec592d9d707fd13036",
+        "last_usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 2654
+        },
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "timeout: pick_bound_lampbulb",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "timeout: pick_bound_lampbulb",
+        "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+        "prompt_version": "PAPER-LLM-DX-v1",
+        "repetition": 1,
+        "response_ids": [
+          "chatcmpl-Ei3O0WxKIAB1jFgt0bC7DEQw3SgSI"
+        ],
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "retry_count": 0,
+        "scenario_id": "HO-DM14",
+        "system_fingerprints": [
+          "fp_4590ff8d48"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "confidence": null,
+        "error": null,
+        "evidence_hash": "91a4dedd6a475d5488e5f63c98515dfc20bbdcca877d43ec592d9d707fd13036",
+        "last_usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 2654
+        },
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "timeout: pick_bound_lampbulb",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "timeout: pick_bound_lampbulb",
+        "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+        "prompt_version": "PAPER-LLM-DX-v1",
+        "repetition": 2,
+        "response_ids": [
+          "chatcmpl-Ei3O0UpMeQcXuO7djpmUs5voBKqZj"
+        ],
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "retry_count": 0,
+        "scenario_id": "HO-DM14",
+        "system_fingerprints": [
+          "fp_4590ff8d48"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "confidence": null,
+        "error": null,
+        "evidence_hash": "91a4dedd6a475d5488e5f63c98515dfc20bbdcca877d43ec592d9d707fd13036",
+        "last_usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 2654
+        },
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": null,
+          "predicted_causal_subject": "timeout: pick_bound_lampbulb",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "timeout: pick_bound_lampbulb",
+        "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+        "prompt_version": "PAPER-LLM-DX-v1",
+        "repetition": 3,
+        "response_ids": [
+          "chatcmpl-Ei3O0x8FgKuzUkqSrvSBBOcu64C49"
+        ],
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "retry_count": 0,
+        "scenario_id": "HO-DM14",
+        "system_fingerprints": [
+          "fp_4590ff8d48"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      }
+    ]
+  }
+}

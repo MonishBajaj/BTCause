@@ -1,0 +1,8 @@
+{
+  "result": "failure",
+  "mission_succeeded": false,
+  "tick_count": 6,
+  "final_node": {
+    "name": "timeout: pick_bound_shaft1"
+  }
+}

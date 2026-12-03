@@ -1,0 +1,5650 @@
+{
+  "bt_file": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace/btcpp_final/rschurade_Ingnomia_content_ai_gnome_standard.xml",
+  "tick_records_count": 60,
+  "tick_records": [
+    {
+      "tick": 0,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 1,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 2,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 3,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 4,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 5,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 6,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 7,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 8,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 9,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 10,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 11,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 12,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 13,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 14,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 15,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 16,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 17,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 18,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 19,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 20,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 21,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 22,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 23,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 24,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 25,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 26,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 27,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 28,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 29,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 30,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 31,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 32,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 33,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 34,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 35,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 36,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 37,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 38,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 39,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 40,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 41,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 42,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 43,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 44,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 45,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 46,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 47,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 48,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 49,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 50,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 51,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 52,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 53,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 54,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 55,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 56,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 57,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 58,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    },
+    {
+      "tick": 59,
+      "node_events": [
+        {
+          "node_name": "Fallback",
+          "node_type": "Selector",
+          "status": "SUCCESS"
+        },
+        {
+          "node_name": "AlarmTree",
+          "node_type": "Action",
+          "status": "SUCCESS"
+        }
+      ],
+      "control_flow": [
+        {
+          "composite_name": "Fallback",
+          "composite_type": "Selector",
+          "children": [
+            "AlarmTree",
+            "Combat",
+            "Mission",
+            "Needs",
+            "GnomeStandard"
+          ],
+          "final_status": "SUCCESS",
+          "failed_child": null
+        }
+      ],
+      "blackboard_state": {},
+      "blackboard_updates": [],
+      "blackboard_reads": []
+    }
+  ],
+  "visitor_records": [
+    {
+      "tick_id": 0,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680089,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 0,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6800942,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 0,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680097,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 0,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6800985,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 0,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6801002,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 0,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6801012,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 1,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6801348,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 1,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6801362,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 1,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6801372,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 1,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6801383,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 1,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6801393,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 1,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6801403,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 2,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6801584,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 2,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6801598,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 2,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680161,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 2,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680162,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 2,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680163,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 2,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6801636,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 3,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6801775,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 3,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6801784,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 3,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6801794,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 3,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6801803,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 3,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6801813,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 3,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680182,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 4,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6801944,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 4,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6801953,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 4,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6801963,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 4,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6801975,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 4,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6801982,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 4,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680199,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 5,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6802099,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 5,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6802108,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 5,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680212,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 5,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680213,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 5,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802137,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 5,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802146,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 6,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680227,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 6,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680228,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 6,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802292,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 6,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802301,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 6,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680231,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 6,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680232,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 7,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6802418,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 7,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680243,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 7,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802437,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 7,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802444,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 7,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802452,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 7,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802464,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 8,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6802554,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 8,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6802564,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 8,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802573,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 8,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680258,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 8,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802588,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 8,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802595,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 9,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6802688,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 9,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6802695,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 9,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802707,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 9,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802714,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 9,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802723,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 9,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680273,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 10,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6802826,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 10,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6802835,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 10,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802845,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 10,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802852,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 10,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802862,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 10,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680288,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 11,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680298,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 11,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680299,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 11,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6802998,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 11,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803005,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 11,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803014,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 11,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803021,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 12,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6803122,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 12,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6803129,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 12,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803138,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 12,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803145,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 12,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803155,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 12,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803164,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 13,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6803257,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 13,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6803265,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 13,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803274,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 13,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803281,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 13,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803288,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 13,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803298,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 14,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6803396,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 14,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6803405,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 14,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803415,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 14,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803422,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 14,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803432,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 14,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803439,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 15,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6803536,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 15,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6803544,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 15,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803553,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 15,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803563,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 15,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803572,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 15,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680358,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 16,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6803677,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 16,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6803687,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 16,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803694,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 16,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803703,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 16,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803713,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 16,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680372,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 17,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6803827,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 17,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6803837,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 17,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803844,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 17,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803856,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 17,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803863,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 17,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803882,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 18,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6803975,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 18,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6803987,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 18,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6803997,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 18,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804004,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 18,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680401,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 18,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804018,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 19,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6804113,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 19,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6804125,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 19,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804132,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 19,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680414,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 19,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804147,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 19,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804154,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 20,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6804252,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 20,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680426,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 20,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804268,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 20,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804276,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 20,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804283,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 20,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680429,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 21,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6804395,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 21,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6804407,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 21,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804414,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 21,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804423,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 21,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680443,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 21,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680444,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 22,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6804533,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 22,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6804545,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 22,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804552,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 22,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680456,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 22,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804566,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 22,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804574,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 23,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6804671,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 23,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6804686,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 23,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804693,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 23,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.68047,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 23,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804707,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 23,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804717,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 24,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6804812,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 24,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6804824,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 24,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804833,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 24,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680484,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 24,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680485,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 24,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680486,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 25,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680496,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 25,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680497,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 25,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804976,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 25,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804984,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 25,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6804996,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 25,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6805215,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 26,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680535,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 26,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6805363,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 26,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680537,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 26,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680538,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 26,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6805387,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 26,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6805394,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 27,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6805503,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 27,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6805515,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 27,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6805525,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 27,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6805532,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 27,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680554,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 27,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6805549,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 28,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6805644,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 28,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6805656,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 28,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6805663,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 28,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6805673,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 28,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680568,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 28,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680569,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 29,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6805797,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 29,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6805806,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 29,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6805816,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 29,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6805823,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 29,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680583,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 29,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680584,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 30,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680594,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 30,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680595,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 30,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6805956,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 30,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6805966,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 30,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6805973,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 30,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680598,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 31,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6806076,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 31,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6806083,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 31,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680609,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 31,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806097,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 31,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680611,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 31,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806116,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 32,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680621,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 32,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6806219,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 32,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806226,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 32,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806233,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 32,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806245,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 32,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806252,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 33,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6806343,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 33,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6806352,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 33,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806362,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 33,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806371,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 33,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806378,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 33,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806388,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 34,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6806479,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 34,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6806488,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 34,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806495,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 34,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806505,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 34,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806512,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 34,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806521,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 35,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6806612,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 35,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6806622,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 35,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680663,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 35,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806638,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 35,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806645,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 35,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806653,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 36,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6806748,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 36,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6806755,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 36,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806765,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 36,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806774,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 36,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806781,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 36,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806788,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 37,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6806881,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 37,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6806889,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 37,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806896,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 37,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806905,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 37,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806912,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 37,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6806922,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 38,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6807015,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 38,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6807024,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 38,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680704,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 38,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680705,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 38,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807058,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 38,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807067,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 39,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680716,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 39,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680717,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 39,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807177,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 39,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807187,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 39,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807194,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 39,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.68072,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 40,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6807296,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 40,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6807303,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 40,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680731,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 40,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680732,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 40,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680733,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 40,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807337,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 41,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6807432,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 41,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6807442,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 41,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680745,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 41,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680746,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 41,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807468,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 41,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807475,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 42,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6807585,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 42,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6807597,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 42,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807604,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 42,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807613,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 42,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680762,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 42,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807628,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 43,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6807728,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 43,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6807737,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 43,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807747,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 43,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807754,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 43,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807761,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 43,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680777,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 44,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6807868,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 44,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680788,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 44,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807888,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 44,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807895,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 44,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807904,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 44,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6807916,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 45,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6808016,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 45,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6808023,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 45,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808033,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 45,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680805,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 45,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808057,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 45,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808064,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 46,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6808164,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 46,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6808174,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 46,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680818,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 46,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808193,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 46,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808197,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 46,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808205,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 47,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6808302,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 47,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6808312,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 47,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680832,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 47,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808329,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 47,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808338,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 47,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808345,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 48,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6808443,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 48,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680845,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 48,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808457,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 48,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808467,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 48,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808474,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 48,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680851,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 49,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680861,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 49,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6808617,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 49,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808627,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 49,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808634,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 49,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808643,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 49,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808653,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 50,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6808748,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 50,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6808758,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 50,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808765,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 50,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808777,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 50,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808784,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 50,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680879,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 51,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6808925,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 51,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6808934,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 51,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808944,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 51,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808956,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 51,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6808963,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 51,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680897,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 52,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6809092,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 52,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6809099,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 52,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6809108,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 52,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6809115,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 52,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6809134,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 52,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6809142,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 53,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6809251,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 53,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6809263,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 53,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6809392,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 53,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6809404,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 53,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680941,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 53,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6809418,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 54,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6809537,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 54,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.680955,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 54,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680956,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 54,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6809566,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 54,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6809576,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 54,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6809583,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 55,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6809692,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 55,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6809702,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 55,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680971,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 55,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680972,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 55,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6809728,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 55,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6809735,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 56,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6809843,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 56,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6809855,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 56,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6809862,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 56,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6809871,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 56,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680988,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 56,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.680989,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 57,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6810012,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 57,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6810021,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 57,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.681003,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 57,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6810038,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 57,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6810048,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 57,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6810055,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 58,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.681017,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 58,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.6810179,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 58,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6810186,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 58,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6810195,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 58,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6810205,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 58,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6810215,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 59,
+      "node_id": "Fallback",
+      "node_name": "Fallback",
+      "node_type": "composite",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.681032,
+      "bb_snapshot": {},
+      "parent_id": null
+    },
+    {
+      "tick_id": 59,
+      "node_id": "AlarmTree",
+      "node_name": "AlarmTree",
+      "node_type": "action",
+      "status": "SUCCESS",
+      "timestamp": 1778468155.681033,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 59,
+      "node_id": "Combat",
+      "node_name": "Combat",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6810336,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 59,
+      "node_id": "Mission",
+      "node_name": "Mission",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6810346,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 59,
+      "node_id": "Needs",
+      "node_name": "Needs",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6810362,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    },
+    {
+      "tick_id": 59,
+      "node_id": "GnomeStandard",
+      "node_name": "GnomeStandard",
+      "node_type": "action",
+      "status": "INVALID",
+      "timestamp": 1778468155.6810374,
+      "bb_snapshot": {},
+      "parent_id": "Fallback"
+    }
+  ],
+  "structure_map": {
+    "AlarmTree": {
+      "node_name": "AlarmTree",
+      "tick": -1,
+      "node_type": "Action",
+      "depth": 1,
+      "child_index": 0,
+      "sibling_count": 5,
+      "parent_name": "Fallback",
+      "parent_type": "Selector",
+      "blackboard_reads": [],
+      "blackboard_writes": []
+    },
+    "Combat": {
+      "node_name": "Combat",
+      "tick": -1,
+      "node_type": "Action",
+      "depth": 1,
+      "child_index": 1,
+      "sibling_count": 5,
+      "parent_name": "Fallback",
+      "parent_type": "Selector",
+      "blackboard_reads": [],
+      "blackboard_writes": []
+    },
+    "Mission": {
+      "node_name": "Mission",
+      "tick": -1,
+      "node_type": "Action",
+      "depth": 1,
+      "child_index": 2,
+      "sibling_count": 5,
+      "parent_name": "Fallback",
+      "parent_type": "Selector",
+      "blackboard_reads": [],
+      "blackboard_writes": []
+    },
+    "Needs": {
+      "node_name": "Needs",
+      "tick": -1,
+      "node_type": "Action",
+      "depth": 1,
+      "child_index": 3,
+      "sibling_count": 5,
+      "parent_name": "Fallback",
+      "parent_type": "Selector",
+      "blackboard_reads": [],
+      "blackboard_writes": []
+    },
+    "GnomeStandard": {
+      "node_name": "GnomeStandard",
+      "tick": -1,
+      "node_type": "Action",
+      "depth": 1,
+      "child_index": 4,
+      "sibling_count": 5,
+      "parent_name": "Fallback",
+      "parent_type": "Selector",
+      "blackboard_reads": [],
+      "blackboard_writes": []
+    }
+  }
+}

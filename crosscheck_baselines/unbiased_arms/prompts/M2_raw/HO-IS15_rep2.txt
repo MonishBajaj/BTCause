@@ -1,0 +1,25 @@
+You are a diagnostic analyst for Behavior Tree execution failures in a robot assembly domain.
+
+Given the evidence below, return ONLY a JSON object matching the schema. Do not include chain-of-thought or explanation text outside JSON.
+
+Evidence classes provided:
+- Behavior tree structure (JSON)
+- Execution tick trace with node SUCCESS/FAILURE
+- Mission outcome (success or failure)
+- Relevant world-state relations/properties available to the symbolic runner
+
+Forbidden: oracle labels, expected fault type, benchmark answers, diagnosis/repair outcomes, scenario IDs as hints, a distinguished failed-node field, behavior-contract dumps, causal-gap lists.
+
+Schema:
+{
+  "predicted_causal_subject": "<BT node or state subject string, or null>",
+  "predicted_causal_variable": "<optional causal variable string, or null>",
+  "predicted_fault_type": "<taxonomy fault type string or UNKNOWN>",
+  "abstain": true/false,
+  "confidence": <number 0-1 or null>
+}
+
+If evidence is insufficient for a unique causal subject, set abstain=true and predicted_causal_subject=null.
+
+EVIDENCE:
+{"behavior_tree": {"children": [{"name": "target: is_placed_to(lampshade, lampbulb)", "summary": "the target is to make the lampshade be placed into the lampbulb"}, {"children": [{"children": [{"name": "target: hold(left_hand, outwardgripper)", "summary": "the target is to make left_hand hold outwardgripper"}, {"children": [{"name": "precondition: hold(left_hand, inwardgripper)", "summary": "a precondition is left_hand is holding inwardgripper"}, {"name": "precondition: is_empty(inwardgripper)", "summary": "a precondition is inwardgripper is empty"}, {"name": "action: change_tool(left_hand, inwardgripper, outwardgripper)", "summary": "the action to change tool in left_hand from inwardgripper to outwardgripper"}], "name": "sequence: change_tool(left_hand, inwardgripper, outwardgripper)", "summary": "sequence to change tool in left_hand from inwardgripper to outwardgripper"}], "name": "selector: change_tool(left_hand, inwardgripper, outwardgripper)", "summary": "selector to change tool in left_hand from inwardgripper to outwardgripper"}, {"children": [{"name": "target: hold(outwardgripper, lampshade)", "summary": "the target is to make the outwardgripper hold the lampshade"}, {"children": [{"name": "precondition: is_empty(outwardgripper)", "summary": "a precondition is the outwardgripper is empty"}, {"name": "precondition: hold(left_hand, outwardgripper)", "summary": "a precondition is the left_hand is holding outwardgripper"}, {"name": "action: pick_up(left_hand, outwardgripper, lampshade)", "summary": "the action to pick up the lampshade with the outwardgripper in the left_hand"}], "name": "sequence: pick_up(left_hand, outwardgripper, lampshade)", "summary": "sequence to pick up the lampshade with the outwardgripper in the left_hand"}], "name": "selector: pick_up(left_hand, outwardgripper, lampshade)", "summary": "selector to pick up the lampshade with the outwardgripper in the left_hand"}, {"name": "action: place(left_hand, outwardgripper, lampshade, lampbulb)", "summary": "the action to place the lampshade into the lampbulb with the outwardgripper in the left_hand"}], "name": "sequence: place(left_hand, outwardgripper, lampshade, lampbulb)", "summary": "sequence to place the lampshade into the lampbulb with the outwardgripper in the left_hand"}], "name": "selector: place(left_hand, outwardgripper, lampshade, lampbulb)", "summary": "selector to place the lampshade into the lampbulb with the outwardgripper in the left_hand"}, "execution_result": "failure", "tick_trace_summary": [{"events": [], "tick": 0}, {"events": [], "tick": 1}, {"events": [], "tick": 2}, {"events": [], "tick": 3}, {"events": [], "tick": 4}], "world_state_snapshot": {"objects": [{"name": "clampgripper", "properties": ["is_empty"]}, {"name": "parallelgripper", "properties": ["is_empty"]}, {"name": "inwardgripper", "properties": ["is_empty"]}, {"name": "outwardgripper", "properties": []}, {"name": "defaultgripper", "properties": ["is_empty"]}, {"name": "lampbase", "properties": []}, {"name": "lampshade", "properties": []}, {"name": "lampbulb", "properties": []}, {"name": "cube", "properties": []}, {"name": "designring", "properties": []}, {"name": "left_hand", "properties": []}], "relations": [{"name": "hold", "source": "left_hand", "target": "inwardgripper"}, {"name": "is_screwed_to", "source": "lampbulb", "target": "lampbase"}]}}

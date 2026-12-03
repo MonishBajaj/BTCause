@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BTrace KIOS replay — lamp_auto_pipeline</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+    .wrap {
+      display: grid;
+      grid-template-columns: 2.2fr 1fr;
+      gap: 12px;
+      padding: 12px;
+    }
+    .panel {
+      background: #111827;
+      border: 1px solid #243244;
+      border-radius: 8px;
+      padding: 12px;
+    }
+    .controls {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .tree {
+      min-height: 540px;
+      overflow: auto;
+      border: 1px solid #263444;
+      border-radius: 6px;
+      padding: 0;
+      background: #0b1220;
+    }
+    .tree-svg {
+      display: block;
+      width: 100%;
+      min-height: 540px;
+      background: #0b1220;
+    }
+    .node-box {
+      rx: 6;
+      ry: 6;
+      fill: rgba(148,163,184,0.20);
+      stroke: #64748b;
+      stroke-width: 1.2;
+    }
+    .node-text {
+      font-size: 12px;
+      fill: #e2e8f0;
+      dominant-baseline: middle;
+    }
+    .node-meta {
+      opacity: 0.78;
+      font-size: 11px;
+      fill: #cbd5e1;
+      dominant-baseline: middle;
+    }
+    .s-SUCCESS .node-box { fill: rgba(34,197,94,0.25); stroke: #22c55e; }
+    .s-FAILURE .node-box { fill: rgba(239,68,68,0.25); stroke: #ef4444; }
+    .s-RUNNING .node-box { fill: rgba(59,130,246,0.25); stroke: #3b82f6; }
+    .s-UNKNOWN .node-box,
+    .s-INVALID .node-box { fill: rgba(148,163,184,0.20); stroke: #64748b; }
+    .root-cause .node-box {
+      stroke: #f43f5e;
+      stroke-width: 2.2;
+      filter: drop-shadow(0 0 6px rgba(244,63,94,0.55));
+    }
+    .causal-edge {
+      fill: none;
+      stroke: #FF9800;
+      stroke-width: 2;
+      opacity: 0.95;
+      marker-end: url(#edgeArrow);
+    }
+    .toggle {
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 6px;
+      border: 1px solid #334155;
+      border-radius: 999px;
+      font-size: 11px;
+      margin-right: 6px;
+    }
+    .log {
+      max-height: 260px;
+      overflow: auto;
+      border: 1px solid #263444;
+      border-radius: 6px;
+      padding: 8px;
+      background: #0b1220;
+      font-size: 12px;
+      line-height: 1.35;
+    }
+    button {
+      background: #1f2937;
+      color: #e5e7eb;
+      border: 1px solid #374151;
+      border-radius: 6px;
+      padding: 6px 10px;
+      cursor: pointer;
+    }
+    button:hover { background: #2a3647; }
+    input[type="range"] { width: 280px; }
+    .small { font-size: 12px; opacity: 0.8; }
+    .title {
+      margin: 0 0 8px;
+      font-size: 18px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="panel">
+      <h1 class="title">BTrace Tick Replay</h1>
+      <div class="controls">
+        <button id="btnPrev">Prev</button>
+        <button id="btnPlay">Play</button>
+        <button id="btnNext">Next</button>
+        <label>Tick: <span id="tickLbl">0</span></label>
+        <input id="tickSlider" type="range" min="0" value="0" step="1"/>
+        <span class="small" id="totalLbl"></span>
+      </div>
+      <label class="toggle">
+        <input id="visitedOnlyToggle" type="checkbox" />
+        Show visited nodes only
+      </label>
+      <div class="tree" id="tree">
+        <svg id="treeSvg" class="tree-svg" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <marker id="edgeArrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth">
+              <path d="M0,0 L10,4 L0,8 z" fill="#FF9800"></path>
+            </marker>
+          </defs>
+          <g id="edgeLayer"></g>
+          <g id="nodeLayer"></g>
+        </svg>
+      </div>
+    </div>
+    <div class="panel">
+      <h2 class="title" style="font-size:16px;">Causal Overlay</h2>
+      <div id="overlay"></div>
+      <h2 class="title" style="font-size:16px;margin-top:14px;">Blackboard Updates</h2>
+      <div class="log" id="bbLog"></div>
+      <h2 class="title" style="font-size:16px;margin-top:14px;">Causal Chain</h2>
+      <div class="log" id="chainLog"></div>
+    </div>
+  </div>
+  <script>
+    const payload = {"metadata": {"kios_tree_result": {"result": "failure", "summary": "Behavior tree tick returns failure. The reason could be: A condition failed and an action to satisfy it is not present; An action node failed and no alternative is available; the node is against the definition in domain knowledge; The tree is not well-structured.", "final_node": {"summary": "check the precondition that the left hand is holding the defaultgripper", "identifier": 6, "name": "precondition: hold(left_hand, defaultgripper)", "conditions": [{"object_name": "left_hand", "property_name": "hold", "property_value": "defaultgripper", "status": true}]}, "world_state": {"objects": [{"name": "clampgripper", "properties": ["is_empty"]}, {"name": "parallelgripper", "properties": ["is_empty"]}, {"name": "inwardgripper", "properties": ["is_empty"]}, {"name": "outwardgripper", "properties": ["is_empty"]}, {"name": "defaultgripper", "properties": ["is_empty"]}, {"name": "lampbase", "properties": []}, {"name": "lampshade", "properties": []}, {"name": "lampbulb", "properties": []}, {"name": "left_hand", "properties": []}], "constraints": [{"source": "clampgripper", "name": "can_manipulate", "target": "lampbulb"}, {"source": "outwardgripper", "name": "can_manipulate", "target": "lampshade"}, {"source": "lampbulb", "name": "can_screw_to", "target": "lampbase"}, {"source": "lampshade", "name": "can_place_to", "target": "lampbulb"}], "relations": [{"source": "left_hand", "name": "hold", "target": "parallelgripper"}]}}, "goal_predicates": ["is_screwed_to(lampbulb, lampbase)"], "pipeline": "lamp_auto_pipeline", "scenario": "lamp_auto_pipeline", "domain": "kios_assembly", "tick_records_count": 1, "structure_map_node_count": 13, "llm_enabled": false, "root_node_name": "selector: screw(lampbulb, lampbase, clampgripper, left_hand)", "root_source": "EXPLICIT_ROOT", "hp_dag_passed": true, "find_root_cause_reachable": false, "runtime_outcome": "FAILURE", "btrace_outcome": "FAILURE", "outcome_alignment": true, "outcome_policy": "ROOT_STATUS", "outcome_source": "root_status", "hp_mission_outcome": "FAILURE", "explainer_mission_outcome": "FAILURE", "semantic_capabilities": {"level": "WORLD_MODEL_AWARE", "state_snapshots": true, "behavior_contracts": true, "tree_contracts": true, "domain_catalogue": true, "effect_commit_semantics": true, "effect_commit_events": false, "world_model": true, "counterfactual_executor": false, "consumed_by_hp": false}, "candidate_discovery_mode": "CATALOGUE_ONLY", "registry_discovery_enabled": false, "contract_coverage": {"behavior_count": 13, "with_contract": 7, "without_contract": 6, "requires_count": 12, "provides_count": 7, "reads_count": 12, "writes_count": 7, "by_source": {"DECLARED_DOMAIN_MODEL": 7}}, "causal_gap_analysis_available": true, "causal_gap_metrics": {"gap_count": 4, "gap_count_by_type": {"UNSATISFIED_REQUIREMENT": 1, "UNESTABLISHED_REQUIRED_STATE": 1, "PRODUCER_NOT_EXECUTED": 2}, "requirements_checked": 1, "requirements_satisfied": 0, "requirements_unsatisfied": 1, "requirements_unknown": 0, "effects_checked": 0, "effects_satisfied": 0, "effects_missing": 0, "effects_unknown": 0, "producer_not_executed_count": 2, "unestablished_state_count": 1, "domain_behaviors_known": 11, "tree_behaviors": 13, "executed_behaviors": 1, "off_tree_producer_candidates": 4, "grounded_producer_candidates": 1, "ambiguous_producer_candidates": 0, "effect_commit_known": 3, "effect_commit_unknown": 4, "confirmed_effect_checks": 0, "insufficient_effect_checks": 0}, "requirement_graph_available": true, "requirement_graph_metrics": {"graph_count": 1, "node_count": 36, "edge_count": 46, "requirement_nodes": 7, "behavior_nodes": 12, "satisfied_leaf_count": 3, "unknown_leaf_count": 0, "environmental_leaf_count": 0, "dead_end_count": 3, "cycle_count": 0, "truncated_count": 0, "max_depth": 5, "average_branching": 2.2857142857142856, "fully_grounded_behavior_nodes": 3, "partial_grounded_behavior_nodes": 9, "ambiguous_groundings": 0, "unresolved_parameter_nodes": 11, "no_requirement_gap": false}, "semantic_hypotheses_available": true, "semantic_hypothesis_metrics": {"hypothesis_count": 7, "hypothesis_count_by_type": {"STATE_REQUIREMENT_FAILURE": 1, "REACHABILITY_CANDIDATE": 2, "MISSING_BEHAVIOR_CANDIDATE": 4}, "strong_model_supported": 1, "model_supported": 2, "ambiguous": 4, "insufficient": 0, "direct_feasible_missing_candidates": 0, "multi_step_missing_candidates": 1, "parameter_mismatch_count": 0, "effect_failure_count": 0, "execution_failure_count": 0, "reachability_count": 2, "ordering_count": 0, "environmental_count": 0, "substitution_count": 0, "unexpected_structure_count": 0}, "semantic_counterfactuals_available": true, "semantic_counterfactual_metrics": {"hypotheses_evaluated": 7, "hypotheses_supported": 2, "hypotheses_prevent_failure": 0, "hypotheses_do_not_prevent_failure": 0, "hypotheses_inconclusive": 7, "hypotheses_unsupported": 0, "by_hypothesis_type": {"STATE_REQUIREMENT_FAILURE": 1, "REACHABILITY_CANDIDATE": 2, "MISSING_BEHAVIOR_CANDIDATE": 4}, "by_validation": {"INCONCLUSIVE": 7}, "direct_repairs": 0, "contract_simulations": 1, "multi_step_simulations": 0, "unknown_downstream_count": 2, "state_variables_changed": 3, "behaviors_symbolically_executed": 1}, "semantic_actual_causes_available": true, "semantic_actual_cause_metrics": {"semantic_hypotheses_total": 7, "semantic_hypotheses_eligible": 7, "semantic_actual_causes": 1, "semantic_not_causes": 0, "semantic_inconclusive": 6, "ac1_failures": 0, "ac2_failures": 6, "ac3_failures": 0, "singleton_causes": 1, "conjunctive_causes": 0, "multiple_minimal_cause_sets": 0, "average_contingency_size": 0.0, "max_contingency_size_observed": 0, "search_truncations": 0, "causes_by_hypothesis_type": {"STATE_REQUIREMENT_FAILURE": 1}, "causes_by_evidence_method": {"MULTI_STEP_SIMULATION": 1}, "hp_definition": "BTRACE_SEMANTIC_HP_2015_ADAPTED", "phase16_replay_resolved_actual_causes": 0, "phase16_escalation": {"escalation_candidates": 6, "escalation_eligible": 4, "escalation_attempted": 4, "resolved_success": 0, "resolved_failure": 1, "replay_inconclusive": 3, "not_eligible": 2}}, "causal_evidence_ledger_available": true, "causal_evidence_ledger_metrics": {"legacy_actual_causes": 0, "semantic_actual_causes": 1, "admissible_causes": 1, "explanandum_excluded": 0, "unknown_admissibility": 1, "upstream_causes": 1, "intermediate_causes": 0, "proximate_causes": 0, "environmental_causes": 0, "representational_equivalences": 0, "agreements": 0, "conflicts": 0, "legacy_only": 0, "semantic_only": 1, "structural_evidence_causes": 0, "symbolic_evidence_causes": 0, "contract_simulation_causes": 0, "multi_step_simulation_causes": 1, "needs_replay_validation": 1}, "executable_replay_available": true, "executable_replay_metrics": {"replay_candidates": 1, "replay_supported": 1, "replay_confirmed": 1, "replay_contradicted": 0, "replay_inconclusive": 0, "replay_unsupported": 0, "replay_execution_errors": 0, "by_cause_type": {"STATE_REQUIREMENT_FAILURE": {"candidates": 1, "confirmed": 1, "contradicted": 0, "inconclusive": 0, "unsupported": 0}}, "initial_state_verified": 1, "initial_state_partial": 0, "initial_state_unverified": 0, "symbolic_vs_replay_agreement": 1, "symbolic_vs_replay_conflict": 0, "structural_control_agreement": 0, "structural_control_conflict": 0}, "final_causal_diagnosis_available": true, "primary_root_cause_v2": "semantic:H1:STATE_REQUIREMENT_FAILURE", "primary_root_cause_v2_display": "State(hold(left_hand, defaultgripper))=FALSE", "domain_catalogue_available": true, "domain_catalogue_size": 11, "structure_map_event_coverage": {"matched_node_events": 1, "total_node_events": 1, "ratio": 1.0, "unique_missing_names": 0}, "counterfactual_escalation_available": true, "counterfactual_escalation_metrics": {"escalation_candidates": 6, "escalation_eligible": 4, "escalation_attempted": 4, "resolved_success": 0, "resolved_failure": 1, "replay_inconclusive": 3, "not_eligible": 2}}, "tree_structure": [{"name": "selector: screw(lampbulb, lampbase, clampgripper, left_hand)", "parent": null, "type": "Selector", "depth": 0, "child_index": 0}, {"name": "target: is_screwed_to(lampbulb, lampbase)", "parent": "selector: screw(lampbulb, lampbase, clampgripper, left_hand)", "type": "Unknown", "depth": 1, "child_index": 0}, {"name": "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)", "parent": "selector: screw(lampbulb, lampbase, clampgripper, left_hand)", "type": "Sequence", "depth": 1, "child_index": 1}, {"name": "selector: change_tool(left_hand, defaultgripper, clampgripper)", "parent": "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)", "type": "Selector", "depth": 2, "child_index": 0}, {"name": "selector: pick_up(left_hand, clampgripper, lampbulb)", "parent": "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)", "type": "Selector", "depth": 2, "child_index": 1}, {"name": "action: screw(left_hand, clampgripper, lampbulb, lampbase)", "parent": "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)", "type": "Action", "depth": 2, "child_index": 2}, {"name": "target: hold(left_hand, clampgripper)", "parent": "selector: change_tool(left_hand, defaultgripper, clampgripper)", "type": "Unknown", "depth": 3, "child_index": 0}, {"name": "sequence: change_tool(left_hand, defaultgripper, clampgripper)", "parent": "selector: change_tool(left_hand, defaultgripper, clampgripper)", "type": "Sequence", "depth": 3, "child_index": 1}, {"name": "sequence: pick_up(left_hand, clampgripper, lampbulb)", "parent": "selector: pick_up(left_hand, clampgripper, lampbulb)", "type": "Sequence", "depth": 3, "child_index": 1}, {"name": "precondition: hold(left_hand, defaultgripper)", "parent": "sequence: change_tool(left_hand, defaultgripper, clampgripper)", "type": "Condition", "depth": 4, "child_index": 0}, {"name": "precondition: is_empty(defaultgripper)", "parent": "sequence: change_tool(left_hand, defaultgripper, clampgripper)", "type": "Condition", "depth": 4, "child_index": 1}, {"name": "action: change_tool(left_hand, defaultgripper, clampgripper)", "parent": "sequence: change_tool(left_hand, defaultgripper, clampgripper)", "type": "Action", "depth": 4, "child_index": 2}, {"name": "precondition: is_empty(clampgripper)", "parent": "sequence: pick_up(left_hand, clampgripper, lampbulb)", "type": "Condition", "depth": 4, "child_index": 0}, {"name": "precondition: hold(left_hand, clampgripper)", "parent": "sequence: pick_up(left_hand, clampgripper, lampbulb)", "type": "Condition", "depth": 4, "child_index": 1}, {"name": "action: pick_up(left_hand, clampgripper, lampbulb)", "parent": "sequence: pick_up(left_hand, clampgripper, lampbulb)", "type": "Action", "depth": 4, "child_index": 2}], "frames": [{"tick": 0, "nodes": {"precondition: hold(left_hand, defaultgripper)": "FAILURE", "selector: screw(lampbulb, lampbase, clampgripper, left_hand)": "FAILURE", "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)": "FAILURE", "selector: change_tool(left_hand, defaultgripper, clampgripper)": "FAILURE", "sequence: change_tool(left_hand, defaultgripper, clampgripper)": "FAILURE"}, "failed_children": {"selector: screw(lampbulb, lampbase, clampgripper, left_hand)": "target: is_screwed_to(lampbulb, lampbase)", "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)": "selector: change_tool(left_hand, defaultgripper, clampgripper)", "selector: change_tool(left_hand, defaultgripper, clampgripper)": "target: hold(left_hand, clampgripper)", "sequence: change_tool(left_hand, defaultgripper, clampgripper)": "precondition: hold(left_hand, defaultgripper)"}, "blackboard_updates": [], "blackboard_reads": [{"node_name": "precondition: hold(left_hand, defaultgripper)", "key": "hold(left_hand, defaultgripper)"}], "blackboard_state": {"is_empty(clampgripper)": true, "is_empty(parallelgripper)": true, "is_empty(inwardgripper)": true, "is_empty(outwardgripper)": true, "is_empty(defaultgripper)": true, "hold(left_hand, parallelgripper)": true, "can_manipulate(clampgripper, lampbulb)": true, "can_manipulate(outwardgripper, lampshade)": true, "can_screw_to(lampbulb, lampbase)": true, "can_place_to(lampshade, lampbulb)": true}}], "root_cause": null, "causal_chain": [], "responsibility": {}, "merit_composite": 0.9692307692307692, "chain_ordering": {"topological_order": [], "propagation_depth": {}, "downstream_chain": {}}, "frame_count": 1, "max_tick": 0, "mission_outcome": "FAILURE", "btrace_reported_outcome": null, "inferred_outcome": null, "changepoints": []};
+    const frames = payload.frames || [];
+    const treeStructure = payload.tree_structure || [];
+    let idx = 0;
+    let timer = null;
+
+    const tickSlider = document.getElementById("tickSlider");
+    const tickLbl = document.getElementById("tickLbl");
+    const totalLbl = document.getElementById("totalLbl");
+    const treeEl = document.getElementById("tree");
+    const treeSvg = document.getElementById("treeSvg");
+    const nodeLayer = document.getElementById("nodeLayer");
+    const edgeLayer = document.getElementById("edgeLayer");
+    const bbLog = document.getElementById("bbLog");
+    const chainLog = document.getElementById("chainLog");
+    const overlay = document.getElementById("overlay");
+    const btnPlay = document.getElementById("btnPlay");
+    const visitedOnlyToggle = document.getElementById("visitedOnlyToggle");
+    const showVisitedStorageKey = "btrace_show_visited_only";
+
+    const statusByName = (frame) => (frame && frame.nodes) ? frame.nodes : {};
+    const maxIdx = Math.max(0, frames.length - 1);
+    tickSlider.max = String(maxIdx);
+    totalLbl.textContent = `Frames: ${frames.length}`;
+
+    const responsibility = payload.responsibility || {};
+    const causalAnnotations = payload.causal_annotations || {};
+    const causalChain = causalAnnotations.causal_chain || payload.causal_chain || [];
+    const rootCause = payload.root_cause || null;
+    let rootCauseTick = Number.isFinite(Number(causalAnnotations.root_cause_tick))
+      ? Number(causalAnnotations.root_cause_tick)
+      : (
+          Number.isFinite(Number(payload.root_cause_tick))
+            ? Number(payload.root_cause_tick)
+            : null
+        );
+    if (rootCauseTick === null && rootCause) {
+      const first = frames.find(f => ((f.nodes || {})[rootCause] || "").toUpperCase() === "FAILURE");
+      if (first) rootCauseTick = Number(first.tick);
+    }
+    if (rootCauseTick === null) rootCauseTick = Number.MAX_SAFE_INTEGER;
+
+    let showVisitedOnly = localStorage.getItem(showVisitedStorageKey) === "1";
+    visitedOnlyToggle.checked = showVisitedOnly;
+
+    function renderOverlay() {
+      let html = "";
+      html += `<div class="badge">Root Cause: ${rootCause || "none"}</div>`;
+      html += `<div class="badge">Root Cause Tick: ${rootCauseTick === Number.MAX_SAFE_INTEGER ? "n/a" : rootCauseTick}</div>`;
+      html += `<div class="badge">MERIT: ${payload.merit_composite ?? "n/a"}</div>`;
+      overlay.innerHTML = html;
+      chainLog.innerHTML = causalChain.length
+        ? causalChain.map(e => `${e[0]} → ${e[1]}`).join("<br>")
+        : "No causal edges";
+    }
+
+    function renderFrame(i) {
+      idx = Math.max(0, Math.min(maxIdx, i));
+      tickSlider.value = String(idx);
+      const frame = frames[idx] || { tick: 0, nodes: {}, blackboard_updates: [] };
+      const nodeStatuses = statusByName(frame);
+
+      tickLbl.textContent = String(frame.tick);
+      nodeLayer.innerHTML = "";
+      edgeLayer.innerHTML = "";
+      const sortedNodes = [...treeStructure].sort((a,b) => {
+        if ((a.depth||0) !== (b.depth||0)) return (a.depth||0) - (b.depth||0);
+        if ((a.parent||"") !== (b.parent||"")) return (a.parent||"").localeCompare(b.parent||"");
+        if ((a.child_index||0) !== (b.child_index||0)) return (a.child_index||0) - (b.child_index||0);
+        return (a.name||"").localeCompare(b.name||"");
+      });
+
+      const rowHeight = 52;
+      const boxHeight = 40;
+      const leftPadding = 14;
+      const xStep = 26;
+      const approxCharPx = 7;
+      const nodeBoxes = {};
+      let maxX = 900;
+
+      for (const n of sortedNodes) {
+        const rawStatus = nodeStatuses[n.name];
+        const status = (rawStatus || "UNKNOWN").toUpperCase();
+        const hidden = showVisitedOnly && (!Object.prototype.hasOwnProperty.call(nodeStatuses, n.name) || status === "INVALID");
+        const resp = responsibility[n.name];
+        const respText = (resp !== undefined) ? ` responsibility=${Number(resp).toFixed(3)}` : "";
+        const failChild = (frame.failed_children && frame.failed_children[n.name]) ? ` failed_child=${frame.failed_children[n.name]}` : "";
+        const labelMain = `${n.name}`;
+        const labelMeta = `[${n.type}] status=${status}${respText}${failChild}`;
+        const boxWidth = Math.max(170, (Math.max(labelMain.length, labelMeta.length) * approxCharPx) + 24);
+        const x = leftPadding + Math.max(0, (n.depth || 0) * xStep);
+        const y = 8 + nodeLayer.childElementCount * rowHeight;
+        maxX = Math.max(maxX, x + boxWidth + 24);
+
+        const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+        g.setAttribute("class", `node s-${status}`);
+        g.setAttribute("data-name", n.name);
+        if (hidden) {
+          g.style.display = "none";
+        }
+        if (rootCause && n.name === rootCause) {
+          g.classList.add("root-cause");
+        }
+
+        const rect = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+        rect.setAttribute("class", "node-box");
+        rect.setAttribute("x", String(x));
+        rect.setAttribute("y", String(y));
+        rect.setAttribute("width", String(boxWidth));
+        rect.setAttribute("height", String(boxHeight));
+        g.appendChild(rect);
+
+        const t1 = document.createElementNS("http://www.w3.org/2000/svg", "text");
+        t1.setAttribute("class", "node-text");
+        t1.setAttribute("x", String(x + 10));
+        t1.setAttribute("y", String(y + 14));
+        t1.textContent = labelMain;
+        g.appendChild(t1);
+
+        const t2 = document.createElementNS("http://www.w3.org/2000/svg", "text");
+        t2.setAttribute("class", "node-meta");
+        t2.setAttribute("x", String(x + 10));
+        t2.setAttribute("y", String(y + 29));
+        t2.textContent = labelMeta;
+        g.appendChild(t2);
+
+        nodeLayer.appendChild(g);
+        nodeBoxes[n.name] = {
+          x, y, width: boxWidth, height: boxHeight,
+          visible: !hidden
+        };
+      }
+
+      const contentHeight = Math.max(560, 24 + sortedNodes.length * rowHeight);
+      treeSvg.setAttribute("viewBox", `0 0 ${maxX} ${contentHeight}`);
+      treeSvg.setAttribute("height", String(contentHeight));
+
+      if ((frame.tick || 0) >= rootCauseTick) {
+        for (const edge of causalChain) {
+          const from = edge[0];
+          const to = edge[1];
+          if (!from || !to) continue;
+          const src = nodeBoxes[from];
+          const dst = nodeBoxes[to];
+          if (!src || !dst || !src.visible || !dst.visible) continue;
+          const x1 = src.x + (src.width / 2);
+          const y1 = src.y + src.height;
+          const x2 = dst.x + (dst.width / 2);
+          const y2 = dst.y;
+          const cy = (y1 + y2) / 2;
+          const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+          p.setAttribute("class", "causal-edge");
+          p.setAttribute("d", `M ${x1} ${y1} C ${x1} ${cy}, ${x2} ${cy}, ${x2} ${y2}`);
+          edgeLayer.appendChild(p);
+        }
+      }
+
+      const updates = frame.blackboard_updates || [];
+      bbLog.innerHTML = updates.length
+        ? updates.map(u => `t${u.tick}: ${u.key}  ${JSON.stringify(u.old_value)} → ${JSON.stringify(u.new_value)}  (writer=${u.writer_node || "unknown"})`).join("<br>")
+        : "No blackboard updates";
+    }
+
+    function playPause() {
+      if (timer) {
+        clearInterval(timer);
+        timer = null;
+        btnPlay.textContent = "Play";
+        return;
+      }
+      btnPlay.textContent = "Pause";
+      timer = setInterval(() => {
+        if (idx >= maxIdx) {
+          clearInterval(timer);
+          timer = null;
+          btnPlay.textContent = "Play";
+          return;
+        }
+        renderFrame(idx + 1);
+      }, 450);
+    }
+
+    document.getElementById("btnPrev").addEventListener("click", () => renderFrame(idx - 1));
+    document.getElementById("btnNext").addEventListener("click", () => renderFrame(idx + 1));
+    document.getElementById("btnPlay").addEventListener("click", playPause);
+    tickSlider.addEventListener("input", (e) => renderFrame(parseInt(e.target.value, 10) || 0));
+    visitedOnlyToggle.addEventListener("change", (e) => {
+      showVisitedOnly = !!e.target.checked;
+      localStorage.setItem(showVisitedStorageKey, showVisitedOnly ? "1" : "0");
+      renderFrame(idx);
+    });
+
+    renderOverlay();
+    renderFrame(0);
+  </script>
+</body>
+</html>

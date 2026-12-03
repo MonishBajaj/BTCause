@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-13T04:27:38.395073+00:00",
+    "scenario": "btpg_robothow_symbolic",
+    "goal_str": "IsIn_apple_fridge",
+    "btml_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/tree.btml",
+    "tick_records_count": 8,
+    "llm_enabled": false
+  },
+  "patterns": [],
+  "changepoints": [
+    {
+      "tick": 5,
+      "magnitude": 0.6666666666666665,
+      "before_mean": 3.0,
+      "after_mean": 3.6666666666666665
+    }
+  ]
+}

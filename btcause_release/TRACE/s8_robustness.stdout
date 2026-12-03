@@ -1,0 +1,5 @@
+repeat: exact 2040 ordered 0 differ 0 outcome diffs 0
+text matcher {'BTCause': (91, 77), 'failed node': (14, 29), 'LLM diagnoser': (14, 29)}
+bootstrap {'point': 0.7583, 'ci95': [0.6822, 0.8279]} {'point': 0.9891, 'ci95': [0.9659, 1.0]} 27
+wall {'first (HO-120 v1.2)': {'log': 'btrace_outputs/heldout120/v1_2_18flag/logs/diag_ho.log', 'scenarios': 120, 'wall_s': 345}, 'second (this experiment)': {'log': 'heldout_paper/raw/logs/diag_second.log', 'scenarios': 120, 'wall_s': 1015}, 'hardware': {'cpu': 'Intel(R) Core(TM) Ultra 9 275HX', 'cpus': '24', 'ram_gb': '30', 'os': 'Linux-7.0.0-38-generic-x86_64-with-glibc2.39', 'python': '3.12.3', 'note': 'single process, sequential over the 120 scenarios; other jobs shared the machine'}}
+TRACE s8_robustness.json exit=0 modules=205 opens=4088 err=None

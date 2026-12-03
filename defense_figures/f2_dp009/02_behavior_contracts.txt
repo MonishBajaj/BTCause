@@ -1,0 +1,15 @@
+precondition: is_empty(outwardgripper)
+  requires: [{"key": "is_empty(outwardgripper)", "value": true, "negated": false, "metadata": {"semantic_role": "STATE_REQUIREMENT"}}]
+  provides: []
+
+precondition: hold(left_hand, outwardgripper)
+  requires: [{"key": "hold(left_hand, outwardgripper)", "value": true, "negated": false, "metadata": {"semantic_role": "STATE_REQUIREMENT"}}]
+  provides: []
+
+action: pick_up(left_hand, outwardgripper, gear3)
+  requires: [{"key": "is_empty(outwardgripper)", "value": true, "negated": false, "metadata": {}}, {"key": "hold(left_hand, outwardgripper)", "value": true, "negated": false, "metadata": {}}, {"key": "can_manipulate(outwardgripper, gear3)", "value": true, "negated": false, "metadata": {}}]
+  provides: [{"key": "hold(outwardgripper, gear3)", "value": true, "polarity": "ADD", "metadata": {}}, {"key": "is_empty(outwardgripper)", "value": true, "polarity": "DELETE", "metadata": {}}]
+
+action: insert(left_hand, outwardgripper, gear3, shaft3)
+  requires: [{"key": "hold(left_hand, outwardgripper)", "value": true, "negated": false, "metadata": {}}, {"key": "hold(outwardgripper, gear3)", "value": true, "negated": false, "metadata": {}}, {"key": "can_insert_to(gear3, shaft3)", "value": true, "negated": false, "metadata": {}}]
+  provides: [{"key": "hold(outwardgripper, gear3)", "value": true, "polarity": "DELETE", "metadata": {}}, {"key": "is_empty(outwardgripper)", "value": true, "polarity": "ADD", "metadata": {}}, {"key": "is_inserted_to(gear3, shaft3)", "value": true, "polarity": "ADD", "metadata": {}}]

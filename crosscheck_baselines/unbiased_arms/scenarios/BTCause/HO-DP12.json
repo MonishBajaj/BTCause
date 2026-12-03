@@ -1,0 +1,148 @@
+{
+  "abstain": false,
+  "diagnosis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+  "diagnosis_scored": {
+    "cause_type": "BT_STRUCTURE",
+    "primary_root_cause": {
+      "actual_proposition": "Present(change_tool)=FALSE",
+      "ancestry": [],
+      "causal_position": "UPSTREAM",
+      "cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+      "cause_type": "BT_STRUCTURE",
+      "confidence": "REPLAY_CONFIRMED",
+      "counterfactual_repair": "Present(change_tool)=TRUE",
+      "descendants": [],
+      "display": "Present(change_tool)=FALSE",
+      "execution_validation": "CONFIRMED",
+      "member_cause_ids": [
+        "semantic:H1:MISSING_BEHAVIOR_CANDIDATE"
+      ],
+      "metadata": {
+        "causal_disambiguation": {
+          "authority_reason": "replay_confirmed_with_trace_support",
+          "causal_correspondence": "INDIRECT",
+          "cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+          "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+          "intervention_class": "ROOT_CAUSAL_INTERVENTION",
+          "intervention_target_correspondence": "DIRECT",
+          "metadata": {},
+          "peer_abnormality_persists": false,
+          "projection_relationship": "INDEPENDENT",
+          "replay_evidence": {
+            "intervention_kind": "INSERT_BEHAVIOR",
+            "replay_outcome": "SUCCESS",
+            "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE"
+          },
+          "root_authority": "ROOT",
+          "self_abnormality_removed": null,
+          "stronger_peer_persists": false,
+          "trace_evidence": [
+            "causal_gap=UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, inwardgripper):hold(left_hand, inwardgripper):4",
+            "causal_gap=UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, inwardgripper):hold(left_hand, inwardgripper):4",
+            "causal_gap=PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, inwardgripper):pick_up:hold(left_hand, inwardgripper):4",
+            "provenance=REQUIREMENT_GRAPH"
+          ]
+        },
+        "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+        "legacy_source": false,
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "semantic_source": true,
+        "subject": "change_tool",
+        "subject_observed": "change_tool"
+      },
+      "minimality": "singleton",
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "MULTI_STEP_CONTRACT_SIMULATION"
+      ],
+      "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+      "responsibility": 1.0,
+      "selection_eligibility": "ELIGIBLE",
+      "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+      "validation_method": "MULTI_STEP_CONTRACT_SIMULATION",
+      "why_it_matters": "Upstream structural omission/presence change alters availability of required behavior."
+    },
+    "primary_root_cause_v2": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+    "primary_root_cause_v2_display": "Present(change_tool)=FALSE"
+  },
+  "identity": {
+    "loose_bucket": "WRONG",
+    "loose_reason": "no text match",
+    "mapping": "norm(reported)='present(change_tool)=false' vs norm(planted)='change_tool(left_hand, defaultgripper, inwardgripper)'",
+    "named_a_cause": true,
+    "planted": "selector: change_tool(left_hand, defaultgripper, inwardgripper)",
+    "reported": "Present(change_tool)=FALSE",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "WRONG",
+    "strict_reason": "no identity match"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "Present(change_tool)=FALSE",
+    "metadata": {
+      "causal_disambiguation": {
+        "authority_reason": "replay_confirmed_with_trace_support",
+        "causal_correspondence": "INDIRECT",
+        "cause_id": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+        "intervention_class": "ROOT_CAUSAL_INTERVENTION",
+        "intervention_target_correspondence": "DIRECT",
+        "metadata": {},
+        "peer_abnormality_persists": false,
+        "projection_relationship": "INDEPENDENT",
+        "replay_evidence": {
+          "intervention_kind": "INSERT_BEHAVIOR",
+          "replay_outcome": "SUCCESS",
+          "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE"
+        },
+        "root_authority": "ROOT",
+        "self_abnormality_removed": null,
+        "stronger_peer_persists": false,
+        "trace_evidence": [
+          "causal_gap=UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, inwardgripper):hold(left_hand, inwardgripper):4",
+          "causal_gap=UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, inwardgripper):hold(left_hand, inwardgripper):4",
+          "causal_gap=PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, inwardgripper):pick_up:hold(left_hand, inwardgripper):4",
+          "provenance=REQUIREMENT_GRAPH"
+        ]
+      },
+      "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+      "legacy_source": false,
+      "node_name": null,
+      "replay_outcome": "SUCCESS",
+      "semantic_source": true,
+      "subject": "change_tool",
+      "subject_observed": "change_tool"
+    },
+    "node_id": null,
+    "node_name": "Present(change_tool)=FALSE"
+  },
+  "primary_root_cause_v2": "semantic:H1:MISSING_BEHAVIOR_CANDIDATE",
+  "primary_root_cause_v2_display": "Present(change_tool)=FALSE",
+  "scenario_id": "HO-DP12",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "present stem, single instance",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "present instance",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 0.051673,
+    "execution_s": 0.001972,
+    "load_s": 0.000251,
+    "n_llm_calls": 0,
+    "total_s": 0.053897
+  }
+}

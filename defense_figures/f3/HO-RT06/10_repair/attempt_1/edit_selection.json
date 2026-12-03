@@ -1,0 +1,124 @@
+{
+  "selector_status": "none",
+  "n_candidates": 3,
+  "n_qualifying": 0,
+  "applicable_edit_exists": false,
+  "chosen": null,
+  "blocking_reason": "kind_has_no_applier",
+  "other_blocking_reasons": [],
+  "candidates": [
+    {
+      "rank": 1,
+      "role": "confirmed",
+      "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+      "hypothesis_type": "BEHAVIOR_EXECUTION_FAILURE",
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "kind": "REMOVE_EXECUTION_FAULT",
+      "repairability": "COUNTERFACTUAL_ONLY",
+      "node_id": "bt:/1/0/1/2",
+      "bt_path": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "world_direct": false,
+      "applier_in_CHECKS": false,
+      "applier_reachable_by_selector": false,
+      "payload_fields_present": [
+        "bt_path",
+        "causal_status",
+        "hypothesis_id",
+        "intervention_kind",
+        "node_id",
+        "provenance",
+        "schema_version",
+        "structural_target",
+        "subject"
+      ],
+      "payload_fields_missing": [],
+      "qualifies": false,
+      "selector_reason": "repairability=COUNTERFACTUAL_ONLY",
+      "blocking_reasons": [
+        "kind_has_no_applier"
+      ],
+      "primary_blocking_reason": "kind_has_no_applier"
+    },
+    {
+      "rank": 2,
+      "role": "possible",
+      "hypothesis_id": "H1:BEHAVIOR_EFFECT_FAILURE",
+      "hypothesis_type": "BEHAVIOR_EFFECT_FAILURE",
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "kind": "REMOVE_EFFECT_FAULT",
+      "repairability": "COUNTERFACTUAL_ONLY",
+      "node_id": "bt:/1/0/1/2",
+      "bt_path": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "world_direct": false,
+      "applier_in_CHECKS": false,
+      "applier_reachable_by_selector": false,
+      "payload_fields_present": [
+        "bt_path",
+        "causal_status",
+        "hypothesis_id",
+        "intervention_kind",
+        "node_id",
+        "provenance",
+        "schema_version",
+        "structural_target",
+        "subject"
+      ],
+      "payload_fields_missing": [],
+      "qualifies": false,
+      "selector_reason": "repairability=COUNTERFACTUAL_ONLY",
+      "blocking_reasons": [
+        "kind_has_no_applier"
+      ],
+      "primary_blocking_reason": "kind_has_no_applier"
+    },
+    {
+      "rank": 3,
+      "role": "possible",
+      "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+      "hypothesis_type": "BEHAVIOR_EXECUTION_FAILURE",
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "kind": "REMOVE_EXECUTION_FAULT",
+      "repairability": "COUNTERFACTUAL_ONLY",
+      "node_id": "bt:/1/0/1/2",
+      "bt_path": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "world_direct": false,
+      "applier_in_CHECKS": false,
+      "applier_reachable_by_selector": false,
+      "payload_fields_present": [
+        "bt_path",
+        "causal_status",
+        "hypothesis_id",
+        "intervention_kind",
+        "node_id",
+        "provenance",
+        "schema_version",
+        "structural_target",
+        "subject"
+      ],
+      "payload_fields_missing": [],
+      "qualifies": false,
+      "selector_reason": "repairability=COUNTERFACTUAL_ONLY",
+      "blocking_reasons": [
+        "kind_has_no_applier"
+      ],
+      "primary_blocking_reason": "kind_has_no_applier"
+    }
+  ],
+  "direct_edit_applied": false,
+  "direct_edit_status": "none"
+}

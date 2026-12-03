@@ -1,0 +1,56 @@
+{
+  "holdout_id": "HO21",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "benchmark_version": "final_untouched_holdout_v1",
+  "source_tree_id": "G2_TREE_PLACE_SHADE",
+  "topology_label": "lamp_place_shade",
+  "taxonomy_family": "INITIAL_STATE",
+  "fault_type": "INITIAL_STATE_FAILURE",
+  "fault_subtype": "wrong_initial_hold",
+  "mutation_operator": "wrong_initial_hold",
+  "mutation_args": {
+    "hand": "left_hand",
+    "from_tool": "defaultgripper",
+    "to_tool": "clampgripper"
+  },
+  "mutation_meta": {
+    "operator": "wrong_initial_hold",
+    "hand": "left_hand",
+    "from_tool": "defaultgripper",
+    "to_tool": "clampgripper",
+    "tree_unchanged": true
+  },
+  "runtime_faults": {},
+  "oracle_causal_subject": "hold(left_hand, defaultgripper)",
+  "oracle_causal_variable": "State(hold(left_hand, defaultgripper))=FALSE (initial)",
+  "observed_failed_node": "precondition: hold(left_hand, inwardgripper)",
+  "failed_node_equals_cause": false,
+  "structural_distance_category": "0",
+  "structural_parent_chain_distance": 0,
+  "dependency_distance": 0,
+  "ambiguity": "DELIBERATELY_AMBIGUOUS",
+  "replayability_class": "EXECUTABLE_INTERVENTION_EXPECTED",
+  "compensatory_structure": null,
+  "ambiguity_detail": {
+    "alternative_a": {
+      "label": "initial hold(left_hand, clampgripper) blocks defaultgripper acquisition (oracle)",
+      "subject": "hold(left_hand, defaultgripper)"
+    },
+    "alternative_b": {
+      "label": "change_tool failed to release clampgripper before inwardgripper switch",
+      "subject": "change_tool(left_hand, inwardgripper, outwardgripper)"
+    },
+    "why_both_fit": "Failure at hold(left_hand,inwardgripper) with clampgripper initially on hand.",
+    "distinguishing_evidence": "Initial-world snapshot shows clampgripper hold before any change_tool tick."
+  },
+  "rationale": "Initial clampgripper hold on place tree; symmetric with missing defaultgripper vs wrong initial tool.",
+  "human_name": "place_symmetric_initial_hold_ambiguity",
+  "oracle_reversal_note": "Restore defaultgripper initial hold",
+  "identifiability_note": "",
+  "btrace_not_run": true,
+  "clean_tree_hash": "e0aebfab70496ebf08208a5139ac0cba515db3d597d59a27557fcdbb1ef1f01d",
+  "faulty_tree_hash": "e0aebfab70496ebf08208a5139ac0cba515db3d597d59a27557fcdbb1ef1f01d",
+  "clean_tree_path": "btrace_outputs/final_holdout/scenarios/HO21/clean/HO21_clean.json",
+  "faulty_tree_path": "btrace_outputs/final_holdout/scenarios/HO21/faulty/HO21_faulty.json",
+  "oracle_hash": "1a89747b45636caefda3ed80daac5b310f54aa982fc4c6518ac4aa6342f06432"
+}

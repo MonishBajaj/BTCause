@@ -1,0 +1,192 @@
+{
+  "B1_code_vs_stored": [],
+  "M0_code_vs_stored": [],
+  "M0_raw_vs_code": [
+    {
+      "code": "precondition: hold(left_hand, clampgripper)",
+      "raw": null,
+      "scenario": "HO-DM01",
+      "tick": 8
+    },
+    {
+      "code": "precondition: hold(left_hand, outwardgripper)",
+      "raw": null,
+      "scenario": "HO-DM02",
+      "tick": 8
+    },
+    {
+      "code": "precondition: hold(left_hand, clampgripper)",
+      "raw": null,
+      "scenario": "HO-DM03",
+      "tick": 4
+    },
+    {
+      "code": "precondition: hold(left_hand, inwardgripper)",
+      "raw": null,
+      "scenario": "HO-DM04",
+      "tick": 8
+    },
+    {
+      "code": "precondition: hold(left_hand, defaultgripper)",
+      "raw": null,
+      "scenario": "HO-DM05",
+      "tick": 0
+    },
+    {
+      "code": "timeout: pick_bound_shaft1",
+      "raw": null,
+      "scenario": "HO-DM11",
+      "tick": 5
+    },
+    {
+      "code": "timeout: pick_bound_gear3",
+      "raw": null,
+      "scenario": "HO-DM12",
+      "tick": 9
+    },
+    {
+      "code": "timeout: pick_bound_lampshade",
+      "raw": null,
+      "scenario": "HO-DM13",
+      "tick": 5
+    },
+    {
+      "code": "timeout: pick_bound_lampbulb",
+      "raw": null,
+      "scenario": "HO-DM14",
+      "tick": 9
+    },
+    {
+      "code": "timeout: pick_bound_chairleg2",
+      "raw": null,
+      "scenario": "HO-DM15",
+      "tick": 9
+    },
+    {
+      "code": "target: hold(left_hand, clampgripper)",
+      "raw": null,
+      "scenario": "HO-ST09",
+      "tick": 0
+    },
+    {
+      "code": "target: hold(clampgripper, lampbulb)",
+      "raw": null,
+      "scenario": "HO-ST10",
+      "tick": 4
+    },
+    {
+      "code": "target: is_screwed_to(chairnut1, chairseatbolt1)",
+      "raw": null,
+      "scenario": "HO-ST11",
+      "tick": 0
+    },
+    {
+      "code": "target: hold(defaultgripper, chairleg1)",
+      "raw": null,
+      "scenario": "HO-ST12",
+      "tick": 0
+    },
+    {
+      "code": null,
+      "raw": "precondition: hold(outwardgripper, lampshade)",
+      "scenario": "HO-NC01",
+      "tick": 7
+    },
+    {
+      "code": null,
+      "raw": "precondition: hold(clampgripper, shaft1)",
+      "scenario": "HO-NC02",
+      "tick": 11
+    },
+    {
+      "code": null,
+      "raw": "precondition: hold(outwardgripper, compoundgear)",
+      "scenario": "HO-NC03",
+      "tick": 3
+    },
+    {
+      "code": null,
+      "raw": "precondition: hold(defaultgripper, shaft3)",
+      "scenario": "HO-NC04",
+      "tick": 7
+    },
+    {
+      "code": null,
+      "raw": "precondition: hold(defaultgripper, chairleg2)",
+      "scenario": "HO-NC05",
+      "tick": 11
+    }
+  ],
+  "M0_raw_vs_stored": [
+    {
+      "raw": null,
+      "scenario": "HO-DM01",
+      "stored": "precondition: hold(left_hand, clampgripper)"
+    },
+    {
+      "raw": null,
+      "scenario": "HO-DM02",
+      "stored": "precondition: hold(left_hand, outwardgripper)"
+    },
+    {
+      "raw": null,
+      "scenario": "HO-DM03",
+      "stored": "precondition: hold(left_hand, clampgripper)"
+    },
+    {
+      "raw": null,
+      "scenario": "HO-DM04",
+      "stored": "precondition: hold(left_hand, inwardgripper)"
+    },
+    {
+      "raw": null,
+      "scenario": "HO-DM05",
+      "stored": "precondition: hold(left_hand, defaultgripper)"
+    },
+    {
+      "raw": null,
+      "scenario": "HO-DM11",
+      "stored": "timeout: pick_bound_shaft1"
+    },
+    {
+      "raw": null,
+      "scenario": "HO-DM12",
+      "stored": "timeout: pick_bound_gear3"
+    },
+    {
+      "raw": null,
+      "scenario": "HO-DM13",
+      "stored": "timeout: pick_bound_lampshade"
+    },
+    {
+      "raw": null,
+      "scenario": "HO-DM14",
+      "stored": "timeout: pick_bound_lampbulb"
+    },
+    {
+      "raw": null,
+      "scenario": "HO-DM15",
+      "stored": "timeout: pick_bound_chairleg2"
+    },
+    {
+      "raw": null,
+      "scenario": "HO-ST09",
+      "stored": "target: hold(left_hand, clampgripper)"
+    },
+    {
+      "raw": null,
+      "scenario": "HO-ST10",
+      "stored": "target: hold(clampgripper, lampbulb)"
+    },
+    {
+      "raw": null,
+      "scenario": "HO-ST11",
+      "stored": "target: is_screwed_to(chairnut1, chairseatbolt1)"
+    },
+    {
+      "raw": null,
+      "scenario": "HO-ST12",
+      "stored": "target: hold(defaultgripper, chairleg1)"
+    }
+  ]
+}

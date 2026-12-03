@@ -1,0 +1,200 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+      "metadata": {
+        "subject": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+        "subject_required": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)"
+      }
+    },
+    "primary_root_cause_v2": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+    "primary_root_cause_v2_display": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)"
+  },
+  "identity": {
+    "loose_bucket": "WRONG",
+    "loose_reason": "no text match",
+    "mapping": "norm(reported)='insert(left_hand, outwardgripper, compoundgear, cylindershaft)' vs norm(planted)='put_down(left_hand, outwardgripper, compoundgear)'",
+    "named_a_cause": true,
+    "planted": "action: put_down(left_hand, outwardgripper, compoundgear)",
+    "reported": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "WRONG",
+    "strict_reason": "no identity match"
+  },
+  "method": "M2_raw",
+  "primary_root_cause": {
+    "display": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+    "metadata": {
+      "subject": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+      "subject_required": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)"
+    },
+    "node_id": "bt:/1/2",
+    "node_name": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)"
+  },
+  "primary_root_cause_v2": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+  "primary_root_cause_v2_display": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+  "scenario_id": "HO-SM17",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "substitution did not name the wrong behavior and the remedy",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "substitution did not name the wrong behavior and the remedy",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_detail": {
+    "aggregation": {
+      "abstention_count": 0,
+      "aggregated_abstain": false,
+      "aggregated_label": "RESOLVED",
+      "consistency_class": "3/3 SAME",
+      "modal_prediction": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+      "repetition_predictions": [
+        "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+        "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+        "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)"
+      ],
+      "unique_mode_exists": true,
+      "unique_semantic_predictions": [
+        "insert(left_hand, outwardgripper, compoundgear, cylindershaft)"
+      ]
+    },
+    "n_gaps": null,
+    "trials": [
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.5425909739997223
+        ],
+        "confidence": 0.7,
+        "elapsed_s": 1.5539,
+        "error": null,
+        "evidence_hash": "c39b3ba527295a312e3dbba76a1fe4a7fc40342a02d33b4818777b91399e22fc",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": 0.7,
+          "predicted_causal_subject": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 1,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-SM17",
+        "system_fingerprints": [
+          "fp_3a3c79652c"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.5659431199997016
+        ],
+        "confidence": 0.7,
+        "elapsed_s": 1.6039,
+        "error": null,
+        "evidence_hash": "c39b3ba527295a312e3dbba76a1fe4a7fc40342a02d33b4818777b91399e22fc",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": 0.7,
+          "predicted_causal_subject": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 2,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-SM17",
+        "system_fingerprints": [
+          "fp_65ae270b29"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.419523878000291
+        ],
+        "confidence": 0.7,
+        "elapsed_s": 1.4349,
+        "error": null,
+        "evidence_hash": "c39b3ba527295a312e3dbba76a1fe4a7fc40342a02d33b4818777b91399e22fc",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": 0.7,
+          "predicted_causal_subject": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 3,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-SM17",
+        "system_fingerprints": [
+          "fp_65ae270b29"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      }
+    ]
+  },
+  "selection_rule": "PAPER-LLM-DX-v1-raw / gpt-4o-mini / temp 0.0 / 3 reps / modal",
+  "timing": {
+    "diagnose_if_3way_parallel_s": 1.6039,
+    "diagnose_s": 4.5927,
+    "execution_s": 0.011641,
+    "n_llm_calls": 3,
+    "per_trial_s": [
+      1.5539,
+      1.6039,
+      1.4349
+    ],
+    "total_s": 4.604341
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "behavior_tree": {
+    "children": [
+      {
+        "name": "target: is_screwed_to(chairleg2, chairseatthread2)",
+        "summary": "the target is to make the chairleg2 be screwed into the chairseatthread2"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "name": "target: hold(left_hand, defaultgripper)",
+                "summary": "the target is to make left_hand hold defaultgripper"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: hold(left_hand, clampgripper)",
+                    "summary": "a precondition is left_hand is holding clampgripper"
+                  },
+                  {
+                    "children": [
+                      {
+                        "name": "target: is_empty(clampgripper)",
+                        "summary": "the target is to make the clampgripper empty"
+                      },
+                      {
+                        "children": [
+                          {
+                            "name": "precondition: hold(left_hand, clampgripper)",
+                            "summary": "a precondition is the left_hand is holding clampgripper"
+                          },
+                          {
+                            "name": "precondition: hold(clampgripper, chairback)",
+                            "summary": "a precondition is the clampgripper is holding chairback"
+                          },
+                          {
+                            "name": "action: put_down(left_hand, clampgripper, chairback)",
+                            "summary": "the action to put down the chairback held by the clampgripper in the left_hand"
+                          }
+                        ],
+                        "name": "sequence: put_down(left_hand, clampgripper, chairback)",
+                        "summary": "sequence to put down the chairback held by the clampgripper in the left_hand"
+                      }
+                    ],
+                    "name": "selector: put_down(left_hand, clampgripper, chairback)",
+                    "summary": "selector to put down the chairback held by the clampgripper in the left_hand"
+                  },
+                  {
+                    "name": "action: change_tool(left_hand, clampgripper, defaultgripper)",
+                    "summary": "the action to change tool in left_hand from clampgripper to defaultgripper"
+                  }
+                ],
+                "name": "sequence: change_tool(left_hand, clampgripper, defaultgripper)",
+                "summary": "sequence to change tool in left_hand from clampgripper to defaultgripper"
+              }
+            ],
+            "name": "selector: change_tool(left_hand, clampgripper, defaultgripper)",
+            "summary": "selector to change tool in left_hand from clampgripper to defaultgripper"
+          },
+          {
+            "children": [
+              {
+                "name": "target: hold(defaultgripper, chairleg2)",
+                "summary": "the target is to make the defaultgripper hold the chairleg2"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "name": "precondition: hold(defaultgripper, chairleg2)",
+                        "summary": "false until pick"
+                      }
+                    ],
+                    "name": "inverter: not_yet_chairleg2",
+                    "summary": "not-yet-holding guard"
+                  },
+                  {
+                    "name": "precondition: is_empty(defaultgripper)",
+                    "summary": "a precondition is the defaultgripper is empty"
+                  },
+                  {
+                    "name": "precondition: hold(left_hand, defaultgripper)",
+                    "summary": "a precondition is the left_hand is holding defaultgripper"
+                  },
+                  {
+                    "name": "action: pick_up(left_hand, defaultgripper, chairleg2)",
+                    "summary": "the action to pick up the chairleg2 with the defaultgripper in the left_hand"
+                  }
+                ],
+                "name": "sequence: pick_up(left_hand, defaultgripper, chairleg2)",
+                "summary": "sequence to pick up the chairleg2 with the defaultgripper in the left_hand"
+              }
+            ],
+            "name": "selector: pick_up(left_hand, defaultgripper, chairleg2)",
+            "summary": "selector to pick up the chairleg2 with the defaultgripper in the left_hand"
+          },
+          {
+            "name": "action: screw(left_hand, defaultgripper, chairleg2, chairseatthread2)",
+            "summary": "the action to screw the chairleg2 into the chairseatthread2 with the defaultgripper in the left_hand"
+          }
+        ],
+        "name": "sequence: screw(left_hand, defaultgripper, chairleg2, chairseatthread2)",
+        "summary": "sequence to screw the chairleg2 into the chairseatthread2 with the defaultgripper in the left_hand"
+      }
+    ],
+    "name": "selector: screw(left_hand, defaultgripper, chairleg2, chairseatthread2)",
+    "summary": "selector to screw the chairleg2 into the chairseatthread2 with the defaultgripper in the left_hand"
+  },
+  "execution_result": "success",
+  "tick_trace_summary": [
+    {
+      "events": [],
+      "tick": 0
+    },
+    {
+      "events": [],
+      "tick": 1
+    },
+    {
+      "events": [],
+      "tick": 2
+    },
+    {
+      "events": [],
+      "tick": 3
+    },
+    {
+      "events": [],
+      "tick": 4
+    },
+    {
+      "events": [],
+      "tick": 5
+    },
+    {
+      "events": [],
+      "tick": 6
+    },
+    {
+      "events": [],
+      "tick": 7
+    },
+    {
+      "events": [],
+      "tick": 8
+    },
+    {
+      "events": [],
+      "tick": 9
+    },
+    {
+      "events": [],
+      "tick": 10
+    },
+    {
+      "events": [],
+      "tick": 11
+    },
+    {
+      "events": [],
+      "tick": 12
+    },
+    {
+      "events": [],
+      "tick": 13
+    },
+    {
+      "events": [],
+      "tick": 14
+    },
+    {
+      "events": [],
+      "tick": 15
+    },
+    {
+      "events": [],
+      "tick": 16
+    }
+  ],
+  "world_state_snapshot": {
+    "objects": [
+      {
+        "name": "clampgripper",
+        "properties": []
+      },
+      {
+        "name": "parallelgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "inwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "outwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "defaultgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "chairnut1",
+        "properties": []
+      },
+      {
+        "name": "chairnut2",
+        "properties": []
+      },
+      {
+        "name": "chairseat",
+        "properties": []
+      },
+      {
+        "name": "chairseatbolt1",
+        "properties": []
+      },
+      {
+        "name": "chairseatbolt2",
+        "properties": []
+      },
+      {
+        "name": "chairseatconnector",
+        "properties": []
+      },
+      {
+        "name": "chairseatthread1",
+        "properties": []
+      },
+      {
+        "name": "chairseatthread2",
+        "properties": []
+      },
+      {
+        "name": "chairback",
+        "properties": []
+      },
+      {
+        "name": "chairleg1",
+        "properties": []
+      },
+      {
+        "name": "chairleg2",
+        "properties": []
+      },
+      {
+        "name": "left_hand",
+        "properties": []
+      }
+    ],
+    "relations": [
+      {
+        "name": "hold",
+        "source": "left_hand",
+        "target": "clampgripper"
+      },
+      {
+        "name": "hold",
+        "source": "clampgripper",
+        "target": "chairback"
+      }
+    ]
+  }
+}

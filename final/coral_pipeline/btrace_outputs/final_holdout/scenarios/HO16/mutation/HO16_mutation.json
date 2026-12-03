@@ -1,0 +1,22 @@
+{
+  "holdout_id": "HO16",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "mutation_operator": "replace_action",
+  "mutation_args": {
+    "from_action": "place",
+    "to_action": "change_tool"
+  },
+  "mutation_meta": {
+    "operator": "replace_action",
+    "from_action": "place",
+    "to_action": "change_tool",
+    "new_name": "action: change_tool(left_hand, outwardgripper, lampshade, lampbulb)",
+    "path": [
+      1,
+      2
+    ]
+  },
+  "runtime_faults": {},
+  "fault_mutation": "replace_action:{\"from_action\": \"place\", \"to_action\": \"change_tool\"}",
+  "oracle_reversal": "Restore clean tree (replace_action reversal unsafe)"
+}

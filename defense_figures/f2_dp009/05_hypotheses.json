@@ -1,0 +1,2174 @@
+{
+  "hypotheses": [
+    {
+      "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "change_tool",
+      "related_requirement": "hold(left_hand, outwardgripper)",
+      "related_behavior": "change_tool",
+      "proposed_binding": {
+        "hand": "left_hand",
+        "tool2": "outwardgripper",
+        "tool1": "defaultgripper"
+      },
+      "evidence": {
+        "evidence_class": "DIRECT_FEASIBLE",
+        "branch": {
+          "root_requirement": "r1",
+          "behavior_schema": "change_tool",
+          "behavior_node": "b37",
+          "binding": {
+            "hand": "left_hand",
+            "tool2": "outwardgripper",
+            "tool1": "defaultgripper"
+          },
+          "binding_status": "GROUNDED",
+          "membership": "DOMAIN_ONLY",
+          "qualification": "PARTIAL_GROUNDING",
+          "requirements_total": 2,
+          "requirements_observed_satisfied": 2,
+          "requirements_unsatisfied": 0,
+          "requirements_unknown": 0,
+          "additional_behavior_depth": 2,
+          "off_tree_behavior_count": 1,
+          "in_tree_unexecuted_count": 0,
+          "executed_behavior_count": 0,
+          "unbound_parameter_count": 0,
+          "ambiguous_binding_count": 0,
+          "cycle_count": 0,
+          "dead_end_count": 0
+        },
+        "in_domain_catalogue": true,
+        "in_current_tree": false,
+        "executed_in_trace": false,
+        "requirements_observed_satisfied": 2,
+        "requirements_total": 2,
+        "additional_behavior_depth": 2,
+        "additional_behavior_count": 0,
+        "tree_membership": "DOMAIN_ONLY",
+        "note": "candidate_not_actual_cause"
+      },
+      "confidence_class": "STRONG_MODEL_SUPPORTED",
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false,
+      "source_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, outwardgripper):pick_up:hold(left_hand, outwardgripper):0"
+      ],
+      "source_requirement_graph_nodes": [
+        "b37"
+      ],
+      "alternatives": [
+        "H2:MISSING_BEHAVIOR_CANDIDATE",
+        "H3:MISSING_BEHAVIOR_CANDIDATE",
+        "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "H6:REACHABILITY_CANDIDATE",
+        "H7:STATE_REQUIREMENT_FAILURE"
+      ],
+      "evidence_class": "DIRECT_FEASIBLE",
+      "provenance": [
+        "REQUIREMENT_GRAPH",
+        "DECLARED_DOMAIN_MODEL",
+        "SEMANTIC_UNIFICATION"
+      ],
+      "objective": "hold(left_hand, outwardgripper)"
+    },
+    {
+      "hypothesis_id": "H2:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "detach",
+      "related_requirement": "hold(left_hand, outwardgripper)",
+      "related_behavior": "detach",
+      "proposed_binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "evidence": {
+        "evidence_class": "PARTIALLY_GROUNDED",
+        "branch": {
+          "root_requirement": "r1",
+          "behavior_schema": "detach",
+          "behavior_node": "b22",
+          "binding": {
+            "tool": "left_hand",
+            "part1": "outwardgripper"
+          },
+          "binding_status": "PARTIAL",
+          "membership": "DOMAIN_ONLY",
+          "qualification": "PARTIAL_GROUNDING",
+          "requirements_total": 4,
+          "requirements_observed_satisfied": 2,
+          "requirements_unsatisfied": 2,
+          "requirements_unknown": 0,
+          "additional_behavior_depth": 4,
+          "off_tree_behavior_count": 5,
+          "in_tree_unexecuted_count": 1,
+          "executed_behavior_count": 0,
+          "unbound_parameter_count": 10,
+          "ambiguous_binding_count": 0,
+          "cycle_count": 0,
+          "dead_end_count": 2
+        },
+        "in_domain_catalogue": true,
+        "in_current_tree": false,
+        "executed_in_trace": false,
+        "requirements_observed_satisfied": 2,
+        "requirements_total": 4,
+        "additional_behavior_depth": 4,
+        "additional_behavior_count": 5,
+        "tree_membership": "DOMAIN_ONLY",
+        "note": "candidate_not_actual_cause"
+      },
+      "confidence_class": "AMBIGUOUS",
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false,
+      "source_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, outwardgripper):pick_up:hold(left_hand, outwardgripper):0"
+      ],
+      "source_requirement_graph_nodes": [
+        "b22"
+      ],
+      "alternatives": [
+        "H1:MISSING_BEHAVIOR_CANDIDATE",
+        "H3:MISSING_BEHAVIOR_CANDIDATE",
+        "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "H6:REACHABILITY_CANDIDATE",
+        "H7:STATE_REQUIREMENT_FAILURE"
+      ],
+      "evidence_class": "PARTIALLY_GROUNDED",
+      "provenance": [
+        "REQUIREMENT_GRAPH",
+        "DECLARED_DOMAIN_MODEL",
+        "SEMANTIC_UNIFICATION"
+      ],
+      "objective": "hold(left_hand, outwardgripper)"
+    },
+    {
+      "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "load_tool",
+      "related_requirement": "hold(left_hand, outwardgripper)",
+      "related_behavior": "load_tool",
+      "proposed_binding": {
+        "hand": "left_hand",
+        "tool": "outwardgripper"
+      },
+      "evidence": {
+        "evidence_class": "REQUIRES_ADDITIONAL_BEHAVIOR",
+        "branch": {
+          "root_requirement": "r1",
+          "behavior_schema": "load_tool",
+          "behavior_node": "b31",
+          "binding": {
+            "hand": "left_hand",
+            "tool": "outwardgripper"
+          },
+          "binding_status": "GROUNDED",
+          "membership": "DOMAIN_ONLY",
+          "qualification": "REQUIRES_ADDITIONAL_STATE",
+          "requirements_total": 5,
+          "requirements_observed_satisfied": 3,
+          "requirements_unsatisfied": 2,
+          "requirements_unknown": 0,
+          "additional_behavior_depth": 4,
+          "off_tree_behavior_count": 6,
+          "in_tree_unexecuted_count": 1,
+          "executed_behavior_count": 0,
+          "unbound_parameter_count": 9,
+          "ambiguous_binding_count": 0,
+          "cycle_count": 0,
+          "dead_end_count": 1
+        },
+        "in_domain_catalogue": true,
+        "in_current_tree": false,
+        "executed_in_trace": false,
+        "requirements_observed_satisfied": 3,
+        "requirements_total": 5,
+        "additional_behavior_depth": 4,
+        "additional_behavior_count": 6,
+        "tree_membership": "DOMAIN_ONLY",
+        "note": "candidate_not_actual_cause"
+      },
+      "confidence_class": "MODEL_SUPPORTED",
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false,
+      "source_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, outwardgripper):pick_up:hold(left_hand, outwardgripper):0"
+      ],
+      "source_requirement_graph_nodes": [
+        "b31"
+      ],
+      "alternatives": [
+        "H1:MISSING_BEHAVIOR_CANDIDATE",
+        "H2:MISSING_BEHAVIOR_CANDIDATE",
+        "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "H6:REACHABILITY_CANDIDATE",
+        "H7:STATE_REQUIREMENT_FAILURE"
+      ],
+      "evidence_class": "REQUIRES_ADDITIONAL_BEHAVIOR",
+      "provenance": [
+        "REQUIREMENT_GRAPH",
+        "DECLARED_DOMAIN_MODEL",
+        "SEMANTIC_UNIFICATION"
+      ],
+      "objective": "hold(left_hand, outwardgripper)"
+    },
+    {
+      "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "pull",
+      "related_requirement": "hold(left_hand, outwardgripper)",
+      "related_behavior": "pull",
+      "proposed_binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "evidence": {
+        "evidence_class": "PARTIALLY_GROUNDED",
+        "branch": {
+          "root_requirement": "r1",
+          "behavior_schema": "pull",
+          "behavior_node": "b25",
+          "binding": {
+            "tool": "left_hand",
+            "part1": "outwardgripper"
+          },
+          "binding_status": "PARTIAL",
+          "membership": "DOMAIN_ONLY",
+          "qualification": "PARTIAL_GROUNDING",
+          "requirements_total": 4,
+          "requirements_observed_satisfied": 2,
+          "requirements_unsatisfied": 2,
+          "requirements_unknown": 0,
+          "additional_behavior_depth": 4,
+          "off_tree_behavior_count": 5,
+          "in_tree_unexecuted_count": 1,
+          "executed_behavior_count": 0,
+          "unbound_parameter_count": 10,
+          "ambiguous_binding_count": 0,
+          "cycle_count": 0,
+          "dead_end_count": 2
+        },
+        "in_domain_catalogue": true,
+        "in_current_tree": false,
+        "executed_in_trace": false,
+        "requirements_observed_satisfied": 2,
+        "requirements_total": 4,
+        "additional_behavior_depth": 4,
+        "additional_behavior_count": 5,
+        "tree_membership": "DOMAIN_ONLY",
+        "note": "candidate_not_actual_cause"
+      },
+      "confidence_class": "AMBIGUOUS",
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false,
+      "source_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, outwardgripper):pick_up:hold(left_hand, outwardgripper):0"
+      ],
+      "source_requirement_graph_nodes": [
+        "b25"
+      ],
+      "alternatives": [
+        "H1:MISSING_BEHAVIOR_CANDIDATE",
+        "H2:MISSING_BEHAVIOR_CANDIDATE",
+        "H3:MISSING_BEHAVIOR_CANDIDATE",
+        "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "H6:REACHABILITY_CANDIDATE",
+        "H7:STATE_REQUIREMENT_FAILURE"
+      ],
+      "evidence_class": "PARTIALLY_GROUNDED",
+      "provenance": [
+        "REQUIREMENT_GRAPH",
+        "DECLARED_DOMAIN_MODEL",
+        "SEMANTIC_UNIFICATION"
+      ],
+      "objective": "hold(left_hand, outwardgripper)"
+    },
+    {
+      "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "unscrew",
+      "related_requirement": "hold(left_hand, outwardgripper)",
+      "related_behavior": "unscrew",
+      "proposed_binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "evidence": {
+        "evidence_class": "PARTIALLY_GROUNDED",
+        "branch": {
+          "root_requirement": "r1",
+          "behavior_schema": "unscrew",
+          "behavior_node": "b28",
+          "binding": {
+            "tool": "left_hand",
+            "part1": "outwardgripper"
+          },
+          "binding_status": "PARTIAL",
+          "membership": "DOMAIN_ONLY",
+          "qualification": "PARTIAL_GROUNDING",
+          "requirements_total": 4,
+          "requirements_observed_satisfied": 2,
+          "requirements_unsatisfied": 2,
+          "requirements_unknown": 0,
+          "additional_behavior_depth": 4,
+          "off_tree_behavior_count": 5,
+          "in_tree_unexecuted_count": 1,
+          "executed_behavior_count": 0,
+          "unbound_parameter_count": 10,
+          "ambiguous_binding_count": 0,
+          "cycle_count": 0,
+          "dead_end_count": 2
+        },
+        "in_domain_catalogue": true,
+        "in_current_tree": false,
+        "executed_in_trace": false,
+        "requirements_observed_satisfied": 2,
+        "requirements_total": 4,
+        "additional_behavior_depth": 4,
+        "additional_behavior_count": 5,
+        "tree_membership": "DOMAIN_ONLY",
+        "note": "candidate_not_actual_cause"
+      },
+      "confidence_class": "AMBIGUOUS",
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false,
+      "source_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, outwardgripper):pick_up:hold(left_hand, outwardgripper):0"
+      ],
+      "source_requirement_graph_nodes": [
+        "b28"
+      ],
+      "alternatives": [
+        "H1:MISSING_BEHAVIOR_CANDIDATE",
+        "H2:MISSING_BEHAVIOR_CANDIDATE",
+        "H3:MISSING_BEHAVIOR_CANDIDATE",
+        "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "H6:REACHABILITY_CANDIDATE",
+        "H7:STATE_REQUIREMENT_FAILURE"
+      ],
+      "evidence_class": "PARTIALLY_GROUNDED",
+      "provenance": [
+        "REQUIREMENT_GRAPH",
+        "DECLARED_DOMAIN_MODEL",
+        "SEMANTIC_UNIFICATION"
+      ],
+      "objective": "hold(left_hand, outwardgripper)"
+    },
+    {
+      "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+      "hypothesis_type": "REACHABILITY_CANDIDATE",
+      "subject": "pick_up",
+      "related_requirement": "hold(left_hand, outwardgripper)",
+      "related_behavior": "pick_up",
+      "proposed_binding": {
+        "tool": "left_hand",
+        "part": "outwardgripper"
+      },
+      "evidence": {
+        "in_current_tree": true,
+        "executed": false,
+        "evidence_class": "PARTIALLY_GROUNDED",
+        "note": "not_deciding_unreachability_mechanism"
+      },
+      "confidence_class": "AMBIGUOUS",
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false,
+      "source_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, outwardgripper):pick_up:hold(left_hand, outwardgripper):0"
+      ],
+      "source_requirement_graph_nodes": [
+        "b2"
+      ],
+      "alternatives": [
+        "H1:MISSING_BEHAVIOR_CANDIDATE",
+        "H2:MISSING_BEHAVIOR_CANDIDATE",
+        "H3:MISSING_BEHAVIOR_CANDIDATE",
+        "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "H7:STATE_REQUIREMENT_FAILURE"
+      ],
+      "evidence_class": "PARTIALLY_GROUNDED",
+      "provenance": [
+        "REQUIREMENT_GRAPH",
+        "TRACE"
+      ],
+      "objective": "hold(left_hand, outwardgripper)"
+    },
+    {
+      "hypothesis_id": "H7:STATE_REQUIREMENT_FAILURE",
+      "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+      "subject": "hold(left_hand, outwardgripper)",
+      "related_requirement": "hold(left_hand, outwardgripper)",
+      "related_behavior": null,
+      "proposed_binding": {},
+      "evidence": {
+        "predicate": {
+          "key": "hold(left_hand, outwardgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          }
+        },
+        "observed": false,
+        "consumer": "precondition: hold(left_hand, outwardgripper)",
+        "state_role": "UNKNOWN",
+        "note": "does_not_blame_consumer"
+      },
+      "confidence_class": "MODEL_SUPPORTED",
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false,
+      "source_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0"
+      ],
+      "source_requirement_graph_nodes": [],
+      "alternatives": [
+        "H1:MISSING_BEHAVIOR_CANDIDATE",
+        "H2:MISSING_BEHAVIOR_CANDIDATE",
+        "H3:MISSING_BEHAVIOR_CANDIDATE",
+        "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "H6:REACHABILITY_CANDIDATE"
+      ],
+      "evidence_class": null,
+      "provenance": [
+        "OBSERVED_STATE"
+      ],
+      "objective": "hold(left_hand, outwardgripper)"
+    },
+    {
+      "hypothesis_id": "H8:WRONG_INITIAL_STATE",
+      "hypothesis_type": "WRONG_INITIAL_STATE",
+      "subject": "hold(left_hand, defaultgripper)",
+      "related_requirement": "hold(left_hand, outwardgripper)",
+      "related_behavior": null,
+      "proposed_binding": {},
+      "evidence": {
+        "predicate": {
+          "key": "hold(left_hand, defaultgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "WRONG_INITIAL_STATE"
+          }
+        },
+        "observed": true,
+        "required_hold": "hold(left_hand, outwardgripper)",
+        "required_tool": "outwardgripper",
+        "observed_tool": "defaultgripper",
+        "hand": "left_hand",
+        "failure_tick": 0,
+        "intervention_kind": "SET_INITIAL_STATE",
+        "intervention": {
+          "kind": "SET_INITIAL_STATE",
+          "target_node_id": "world:/",
+          "parameters": {
+            "relation": "hold",
+            "source": "left_hand",
+            "from_target": "defaultgripper",
+            "to_target": "outwardgripper"
+          }
+        },
+        "note": "unexpected_initial_hold_not_in_faulted_tree_or_contracts"
+      },
+      "confidence_class": "MODEL_SUPPORTED",
+      "causal_status": "UNTESTED",
+      "is_actual_cause": false,
+      "source_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0"
+      ],
+      "source_requirement_graph_nodes": [],
+      "alternatives": [],
+      "evidence_class": null,
+      "provenance": [
+        "OBSERVED_STATE",
+        "TRACE"
+      ],
+      "objective": "hold(left_hand, defaultgripper)"
+    }
+  ],
+  "results": [
+    {
+      "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_variables": [
+        {
+          "variable_id": "Present(change_tool)",
+          "variable_type": "BEHAVIOR_PRESENCE",
+          "subject": "change_tool",
+          "actual_value": false,
+          "counterfactual_value": true,
+          "provenance": [
+            "REQUIREMENT_GRAPH",
+            "PHASE10_INSERT_AND_EXECUTE"
+          ],
+          "causal_role": "UPSTREAM",
+          "parameter_name": null,
+          "effect_key": null,
+          "producer": null,
+          "consumer": null,
+          "ac1_supported": true,
+          "ac1_reason": null
+        }
+      ],
+      "ac1_passed": true,
+      "ac2_passed": true,
+      "ac3_passed": true,
+      "is_actual_cause": true,
+      "causal_status": "ACTUAL_CAUSE",
+      "contingency": [],
+      "but_for_cause": true,
+      "minimal_cause_sets": [
+        [
+          "Present(change_tool)"
+        ]
+      ],
+      "minimal_cause_set": [
+        "Present(change_tool)"
+      ],
+      "counterfactual_result": {
+        "hypothesis_id": "H1:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "intervention_type": "InsertAndExecuteBehavior",
+        "intervention_applied": true,
+        "initial_state": {
+          "is_empty(clampgripper)": true,
+          "is_empty(parallelgripper)": true,
+          "is_empty(inwardgripper)": true,
+          "is_empty(outwardgripper)": true,
+          "is_empty(defaultgripper)": true,
+          "hold(left_hand, defaultgripper)": true,
+          "can_manipulate(clampgripper, shaft1)": true,
+          "can_manipulate(parallelgripper, gear1)": true,
+          "can_insert_to(gear2, shaft2)": true,
+          "can_insert_to(shaft3, gearbase_hole3)": true,
+          "can_manipulate(defaultgripper, shaft3)": true,
+          "can_insert_to(gear3, shaft3)": true,
+          "can_manipulate(outwardgripper, gear2)": true,
+          "can_manipulate(outwardgripper, gear3)": true,
+          "can_insert_to(gear1, shaft1)": true,
+          "can_insert_to(shaft1, gearbase_hole1)": true
+        },
+        "final_state": {
+          "is_empty(clampgripper)": true,
+          "is_empty(parallelgripper)": true,
+          "is_empty(inwardgripper)": true,
+          "is_empty(outwardgripper)": true,
+          "is_empty(defaultgripper)": true,
+          "hold(left_hand, defaultgripper)": false,
+          "can_manipulate(clampgripper, shaft1)": true,
+          "can_manipulate(parallelgripper, gear1)": true,
+          "can_insert_to(gear2, shaft2)": true,
+          "can_insert_to(shaft3, gearbase_hole3)": true,
+          "can_manipulate(defaultgripper, shaft3)": true,
+          "can_insert_to(gear3, shaft3)": true,
+          "can_manipulate(outwardgripper, gear2)": true,
+          "can_manipulate(outwardgripper, gear3)": true,
+          "can_insert_to(gear1, shaft1)": true,
+          "can_insert_to(shaft1, gearbase_hole1)": true,
+          "hold(left_hand, outwardgripper)": true,
+          "hold(outwardgripper, gear3)": false,
+          "is_inserted_to(gear3, shaft3)": true
+        },
+        "changed_state_variables": {
+          "hold(left_hand, outwardgripper)": {
+            "before": null,
+            "after": true,
+            "existed": false
+          },
+          "hold(left_hand, defaultgripper)": {
+            "before": true,
+            "after": false,
+            "existed": true
+          },
+          "hold(outwardgripper, gear3)": {
+            "before": true,
+            "after": false,
+            "existed": true
+          },
+          "is_empty(outwardgripper)": {
+            "before": false,
+            "after": true,
+            "existed": true
+          },
+          "is_inserted_to(gear3, shaft3)": {
+            "before": null,
+            "after": true,
+            "existed": false
+          }
+        },
+        "affected_behaviors": [
+          "change_tool",
+          "bt:/1/0/1/2",
+          "bt:/1/1"
+        ],
+        "counterfactual_root_status": "SUCCESS",
+        "counterfactual_outcome": "MISSION_SUCCESS",
+        "unresolved_requirements": [],
+        "unknown_nodes": [],
+        "method": "SYMBOLIC_STRUCTURAL_REPAIR",
+        "evidence_strength": "CONTRACT_SIMULATION",
+        "limitations": [],
+        "counterfactual_validation": "PREVENTS_FAILURE",
+        "evaluation_mode": "CONTRACT_SIMULATION",
+        "assumptions": [
+          "SUCCESSFUL_CONTRACT_EXECUTION",
+          "SUCCESSFUL_CONTRACT_EXECUTION"
+        ],
+        "symbolically_executed": [
+          "change_tool",
+          "bt:/1/0/1/2",
+          "bt:/1/1"
+        ],
+        "execution_status": "EXECUTED_SYMBOLICALLY",
+        "structural_root_status": "SUCCESS",
+        "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+        "required_effect": "hold(left_hand, outwardgripper)",
+        "observed_binding": {},
+        "counterfactual_binding": {
+          "hand": "left_hand",
+          "tool2": "outwardgripper",
+          "tool1": "defaultgripper"
+        },
+        "counterfactual_order": null,
+        "consumed_by_hp": false,
+        "causal_status": "UNTESTED",
+        "is_actual_cause": false
+      },
+      "responsibility": 1.0,
+      "evidence_method": "MULTI_STEP_SIMULATION",
+      "evaluation_mode": "CONTRACT_SIMULATION",
+      "assumptions": [
+        "SUCCESSFUL_CONTRACT_EXECUTION",
+        "SUCCESSFUL_CONTRACT_EXECUTION"
+      ],
+      "search_complete": true,
+      "search_truncated": false,
+      "eligibility": "eligible",
+      "ancestry": [
+        {
+          "from_hypothesis": "H1:MISSING_BEHAVIOR_CANDIDATE",
+          "to": "mission_failure",
+          "relation": "proximate_or_upstream"
+        }
+      ],
+      "hp_definition": "BTRACE_SEMANTIC_HP_2015_ADAPTED",
+      "note": "PREVENTS_FAILURE is necessary evidence for semantic causality, not itself an HP actual-cause result."
+    },
+    {
+      "hypothesis_id": "H2:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_variables": [
+        {
+          "variable_id": "Present(detach)",
+          "variable_type": "BEHAVIOR_PRESENCE",
+          "subject": "detach",
+          "actual_value": false,
+          "counterfactual_value": true,
+          "provenance": [
+            "REQUIREMENT_GRAPH",
+            "PHASE10_INSERT_AND_EXECUTE"
+          ],
+          "causal_role": "UPSTREAM",
+          "parameter_name": null,
+          "effect_key": null,
+          "producer": null,
+          "consumer": null,
+          "ac1_supported": true,
+          "ac1_reason": null
+        }
+      ],
+      "ac1_passed": true,
+      "ac2_passed": false,
+      "ac3_passed": false,
+      "is_actual_cause": false,
+      "causal_status": "INCONCLUSIVE",
+      "contingency": [],
+      "but_for_cause": false,
+      "minimal_cause_sets": [],
+      "minimal_cause_set": [],
+      "counterfactual_result": {
+        "hypothesis_id": "H2:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "intervention_type": "InsertAndExecuteBehavior",
+        "intervention_applied": false,
+        "initial_state": {
+          "is_empty(clampgripper)": true,
+          "is_empty(parallelgripper)": true,
+          "is_empty(inwardgripper)": true,
+          "is_empty(outwardgripper)": true,
+          "is_empty(defaultgripper)": true,
+          "hold(left_hand, defaultgripper)": true,
+          "can_manipulate(clampgripper, shaft1)": true,
+          "can_manipulate(parallelgripper, gear1)": true,
+          "can_insert_to(gear2, shaft2)": true,
+          "can_insert_to(shaft3, gearbase_hole3)": true,
+          "can_manipulate(defaultgripper, shaft3)": true,
+          "can_insert_to(gear3, shaft3)": true,
+          "can_manipulate(outwardgripper, gear2)": true,
+          "can_manipulate(outwardgripper, gear3)": true,
+          "can_insert_to(gear1, shaft1)": true,
+          "can_insert_to(shaft1, gearbase_hole1)": true
+        },
+        "final_state": {
+          "is_empty(clampgripper)": true,
+          "is_empty(parallelgripper)": true,
+          "is_empty(inwardgripper)": true,
+          "is_empty(outwardgripper)": true,
+          "is_empty(defaultgripper)": true,
+          "hold(left_hand, defaultgripper)": true,
+          "can_manipulate(clampgripper, shaft1)": true,
+          "can_manipulate(parallelgripper, gear1)": true,
+          "can_insert_to(gear2, shaft2)": true,
+          "can_insert_to(shaft3, gearbase_hole3)": true,
+          "can_manipulate(defaultgripper, shaft3)": true,
+          "can_insert_to(gear3, shaft3)": true,
+          "can_manipulate(outwardgripper, gear2)": true,
+          "can_manipulate(outwardgripper, gear3)": true,
+          "can_insert_to(gear1, shaft1)": true,
+          "can_insert_to(shaft1, gearbase_hole1)": true
+        },
+        "changed_state_variables": {},
+        "affected_behaviors": [],
+        "counterfactual_root_status": null,
+        "counterfactual_outcome": "INTERVENTION_NOT_APPLICABLE",
+        "unresolved_requirements": [
+          {
+            "key": "hold(?hand, left_hand)",
+            "status": "UNSATISFIED"
+          },
+          {
+            "key": "is_empty(left_hand)",
+            "status": "UNSATISFIED"
+          },
+          {
+            "key": "can_manipulate(left_hand, outwardgripper)",
+            "status": "UNSATISFIED"
+          },
+          {
+            "key": "is_placed_to(outwardgripper, ?part2)",
+            "status": "UNSATISFIED"
+          }
+        ],
+        "unknown_nodes": [],
+        "method": "SYMBOLIC_STATE",
+        "evidence_strength": "UNSUPPORTED",
+        "limitations": [
+          "REQUIREMENTS_NOT_SATISFIED"
+        ],
+        "counterfactual_validation": "INCONCLUSIVE",
+        "evaluation_mode": "CONTRACT_SIMULATION",
+        "assumptions": [],
+        "symbolically_executed": [],
+        "execution_status": "NOT_EXECUTABLE",
+        "structural_root_status": null,
+        "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+        "required_effect": "hold(left_hand, outwardgripper)",
+        "observed_binding": {},
+        "counterfactual_binding": {
+          "tool": "left_hand",
+          "part1": "outwardgripper"
+        },
+        "counterfactual_order": null,
+        "consumed_by_hp": false,
+        "causal_status": "UNTESTED",
+        "is_actual_cause": false,
+        "phase16_escalation": {
+          "hypothesis_id": "H2:MISSING_BEHAVIOR_CANDIDATE",
+          "symbolic_result": "INTERVENTION_NOT_APPLICABLE",
+          "symbolic_validation": "INCONCLUSIVE",
+          "eligibility": {
+            "eligible": true,
+            "gates": [
+              {
+                "name": "semantic_hypothesis_exists",
+                "passed": true,
+                "detail": "H2:MISSING_BEHAVIOR_CANDIDATE"
+              },
+              {
+                "name": "ac1_supported",
+                "passed": true,
+                "detail": "actual-world proposition must hold"
+              },
+              {
+                "name": "not_explanandum_outcome",
+                "passed": true,
+                "detail": "role=None type=MISSING_BEHAVIOR_CANDIDATE"
+              },
+              {
+                "name": "symbolic_not_already_success",
+                "passed": true,
+                "detail": "use existing Phase-11 path"
+              },
+              {
+                "name": "symbolic_not_definitive_failure",
+                "passed": true,
+                "detail": "Phase-16 does not escalate symbolic FAILURE by default"
+              },
+              {
+                "name": "symbolic_unknown_or_inconclusive",
+                "passed": true,
+                "detail": "validation=INCONCLUSIVE outcome=INTERVENTION_NOT_APPLICABLE"
+              },
+              {
+                "name": "intervention_concrete",
+                "passed": true,
+                "detail": "kind=INSERT_BEHAVIOR limitations=[]"
+              },
+              {
+                "name": "intervention_semantics_compatible",
+                "passed": true,
+                "detail": ""
+              },
+              {
+                "name": "no_structural_replacement_required",
+                "passed": true,
+                "detail": "ok"
+              },
+              {
+                "name": "executor_supports_intervention",
+                "passed": true,
+                "detail": "INSERT_BEHAVIOR"
+              }
+            ],
+            "reason": "eligible"
+          },
+          "replay_attempted": true,
+          "replay_result": "INCONCLUSIVE",
+          "replay_outcome": null,
+          "resolved_counterfactual_status": "REPLAY_INCONCLUSIVE",
+          "evidence_method": null,
+          "assumptions": [
+            "EXECUTABLE_REPLAY_ESCALATION"
+          ],
+          "initial_state_equivalence": "VERIFIED",
+          "limitations": [
+            "could_not_construct_inferred_subtree"
+          ],
+          "intervention_kind": "INSERT_BEHAVIOR",
+          "ac2_evidence": "INCONCLUSIVE_REPLAY",
+          "metadata": {
+            "adequacy": {
+              "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+              "intervention_kind": "INSERT_BEHAVIOR",
+              "hypothesis_id": "H2:MISSING_BEHAVIOR_CANDIDATE",
+              "testable": true,
+              "reason": "adequate_intervention_test"
+            },
+            "feature_flags": {
+              "A1": false,
+              "A3": false,
+              "A4": true,
+              "B2": true
+            },
+            "blocking_nodes": [],
+            "replay": {
+              "replay_validation": "INCONCLUSIVE",
+              "mission_outcome": null,
+              "initial_state_equivalence": "VERIFIED",
+              "supported": true
+            }
+          }
+        },
+        "symbolic_ac2": "INCONCLUSIVE_SYMBOLIC"
+      },
+      "responsibility": 0.0,
+      "evidence_method": "CONTRACT_SIMULATION",
+      "evaluation_mode": "CONTRACT_SIMULATION",
+      "assumptions": [],
+      "search_complete": true,
+      "search_truncated": false,
+      "eligibility": "search_inconclusive",
+      "ancestry": [
+        {
+          "from_hypothesis": "H2:MISSING_BEHAVIOR_CANDIDATE",
+          "to": "mission_failure",
+          "relation": "proximate_or_upstream"
+        }
+      ],
+      "hp_definition": "BTRACE_SEMANTIC_HP_2015_ADAPTED",
+      "note": "PREVENTS_FAILURE is necessary evidence for semantic causality, not itself an HP actual-cause result."
+    },
+    {
+      "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_variables": [
+        {
+          "variable_id": "Present(load_tool)",
+          "variable_type": "BEHAVIOR_PRESENCE",
+          "subject": "load_tool",
+          "actual_value": false,
+          "counterfactual_value": true,
+          "provenance": [
+            "REQUIREMENT_GRAPH",
+            "PHASE10_INSERT_AND_EXECUTE"
+          ],
+          "causal_role": "UPSTREAM",
+          "parameter_name": null,
+          "effect_key": null,
+          "producer": null,
+          "consumer": null,
+          "ac1_supported": true,
+          "ac1_reason": null
+        }
+      ],
+      "ac1_passed": true,
+      "ac2_passed": false,
+      "ac3_passed": false,
+      "is_actual_cause": false,
+      "causal_status": "NOT_ACTUAL_CAUSE",
+      "contingency": [],
+      "but_for_cause": false,
+      "minimal_cause_sets": [],
+      "minimal_cause_set": [],
+      "counterfactual_result": {
+        "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "intervention_type": "InsertAndExecuteBehavior",
+        "intervention_applied": false,
+        "initial_state": {
+          "is_empty(clampgripper)": true,
+          "is_empty(parallelgripper)": true,
+          "is_empty(inwardgripper)": true,
+          "is_empty(outwardgripper)": true,
+          "is_empty(defaultgripper)": true,
+          "hold(left_hand, defaultgripper)": true,
+          "can_manipulate(clampgripper, shaft1)": true,
+          "can_manipulate(parallelgripper, gear1)": true,
+          "can_insert_to(gear2, shaft2)": true,
+          "can_insert_to(shaft3, gearbase_hole3)": true,
+          "can_manipulate(defaultgripper, shaft3)": true,
+          "can_insert_to(gear3, shaft3)": true,
+          "can_manipulate(outwardgripper, gear2)": true,
+          "can_manipulate(outwardgripper, gear3)": true,
+          "can_insert_to(gear1, shaft1)": true,
+          "can_insert_to(shaft1, gearbase_hole1)": true
+        },
+        "final_state": {
+          "is_empty(clampgripper)": true,
+          "is_empty(parallelgripper)": true,
+          "is_empty(inwardgripper)": true,
+          "is_empty(outwardgripper)": true,
+          "is_empty(defaultgripper)": true,
+          "hold(left_hand, defaultgripper)": true,
+          "can_manipulate(clampgripper, shaft1)": true,
+          "can_manipulate(parallelgripper, gear1)": true,
+          "can_insert_to(gear2, shaft2)": true,
+          "can_insert_to(shaft3, gearbase_hole3)": true,
+          "can_manipulate(defaultgripper, shaft3)": true,
+          "can_insert_to(gear3, shaft3)": true,
+          "can_manipulate(outwardgripper, gear2)": true,
+          "can_manipulate(outwardgripper, gear3)": true,
+          "can_insert_to(gear1, shaft1)": true,
+          "can_insert_to(shaft1, gearbase_hole1)": true
+        },
+        "changed_state_variables": {},
+        "affected_behaviors": [],
+        "counterfactual_root_status": null,
+        "counterfactual_outcome": "INTERVENTION_NOT_APPLICABLE",
+        "unresolved_requirements": [],
+        "unknown_nodes": [],
+        "method": "SYMBOLIC_STATE",
+        "evidence_strength": "UNSUPPORTED",
+        "limitations": [
+          "PARTIALLY_GROUNDED",
+          "COUNTERFACTUAL_REQUIRES_MULTI_STEP_REPAIR"
+        ],
+        "counterfactual_validation": "INCONCLUSIVE",
+        "evaluation_mode": "CONTRACT_SIMULATION",
+        "assumptions": [],
+        "symbolically_executed": [],
+        "execution_status": "NOT_EXECUTABLE",
+        "structural_root_status": null,
+        "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+        "required_effect": "hold(left_hand, outwardgripper)",
+        "observed_binding": {},
+        "counterfactual_binding": {
+          "hand": "left_hand",
+          "tool": "outwardgripper"
+        },
+        "counterfactual_order": null,
+        "consumed_by_hp": false,
+        "causal_status": "UNTESTED",
+        "is_actual_cause": false,
+        "phase16_escalation": {
+          "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+          "symbolic_result": "INTERVENTION_NOT_APPLICABLE",
+          "symbolic_validation": "INCONCLUSIVE",
+          "eligibility": {
+            "eligible": true,
+            "gates": [
+              {
+                "name": "semantic_hypothesis_exists",
+                "passed": true,
+                "detail": "H3:MISSING_BEHAVIOR_CANDIDATE"
+              },
+              {
+                "name": "ac1_supported",
+                "passed": true,
+                "detail": "actual-world proposition must hold"
+              },
+              {
+                "name": "not_explanandum_outcome",
+                "passed": true,
+                "detail": "role=None type=MISSING_BEHAVIOR_CANDIDATE"
+              },
+              {
+                "name": "symbolic_not_already_success",
+                "passed": true,
+                "detail": "use existing Phase-11 path"
+              },
+              {
+                "name": "symbolic_not_definitive_failure",
+                "passed": true,
+                "detail": "Phase-16 does not escalate symbolic FAILURE by default"
+              },
+              {
+                "name": "symbolic_unknown_or_inconclusive",
+                "passed": true,
+                "detail": "validation=INCONCLUSIVE outcome=INTERVENTION_NOT_APPLICABLE"
+              },
+              {
+                "name": "intervention_concrete",
+                "passed": true,
+                "detail": "kind=INSERT_BEHAVIOR limitations=[]"
+              },
+              {
+                "name": "intervention_semantics_compatible",
+                "passed": true,
+                "detail": ""
+              },
+              {
+                "name": "no_structural_replacement_required",
+                "passed": true,
+                "detail": "ok"
+              },
+              {
+                "name": "executor_supports_intervention",
+                "passed": true,
+                "detail": "INSERT_BEHAVIOR"
+              }
+            ],
+            "reason": "eligible"
+          },
+          "replay_attempted": true,
+          "replay_result": "CONTRADICTS_SYMBOLIC_CAUSE",
+          "replay_outcome": "FAILURE",
+          "resolved_counterfactual_status": "RESOLVED_FAILURE_BY_REPLAY",
+          "evidence_method": null,
+          "assumptions": [
+            "EXECUTABLE_REPLAY_ESCALATION"
+          ],
+          "initial_state_equivalence": "VERIFIED",
+          "limitations": [],
+          "intervention_kind": "INSERT_BEHAVIOR",
+          "ac2_evidence": "VIOLATED_REPLAY",
+          "metadata": {
+            "adequacy": {
+              "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+              "intervention_kind": "INSERT_BEHAVIOR",
+              "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+              "testable": true,
+              "reason": "adequate_intervention_test"
+            },
+            "feature_flags": {
+              "A1": false,
+              "A3": false,
+              "A4": true,
+              "B2": true
+            },
+            "blocking_nodes": [
+              "precondition: is_equippable(outwardgripper)"
+            ],
+            "replay": {
+              "replay_validation": "CONTRADICTS_SYMBOLIC_CAUSE",
+              "mission_outcome": "FAILURE",
+              "initial_state_equivalence": "VERIFIED",
+              "supported": true
+            }
+          }
+        },
+        "symbolic_ac2": "INCONCLUSIVE_SYMBOLIC",
+        "replay_ac2": "VIOLATED_REPLAY",
+        "ac2_evidence": "EXECUTABLE_REPLAY",
+        "v2_causal_state_transition": {
+          "prior_actual_cause": false,
+          "new_actual_cause": false,
+          "transition_reason": "REPLAY_CONTRADICTION",
+          "evidence_source": "CounterfactualEscalationAnalyzer"
+        }
+      },
+      "responsibility": 0.0,
+      "evidence_method": "CONTRACT_SIMULATION",
+      "evaluation_mode": "CONTRACT_SIMULATION",
+      "assumptions": [],
+      "search_complete": true,
+      "search_truncated": false,
+      "eligibility": "search_inconclusive",
+      "ancestry": [
+        {
+          "from_hypothesis": "H3:MISSING_BEHAVIOR_CANDIDATE",
+          "to": "mission_failure",
+          "relation": "proximate_or_upstream"
+        }
+      ],
+      "hp_definition": "BTRACE_SEMANTIC_HP_2015_ADAPTED",
+      "note": "Phase-16: executable replay of the do-intervention yielded mission FAILURE; replay_ac2=VIOLATED. Symbolic AC2 remained inconclusive."
+    },
+    {
+      "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_variables": [
+        {
+          "variable_id": "Present(pull)",
+          "variable_type": "BEHAVIOR_PRESENCE",
+          "subject": "pull",
+          "actual_value": false,
+          "counterfactual_value": true,
+          "provenance": [
+            "REQUIREMENT_GRAPH",
+            "PHASE10_INSERT_AND_EXECUTE"
+          ],
+          "causal_role": "UPSTREAM",
+          "parameter_name": null,
+          "effect_key": null,
+          "producer": null,
+          "consumer": null,
+          "ac1_supported": true,
+          "ac1_reason": null
+        }
+      ],
+      "ac1_passed": true,
+      "ac2_passed": false,
+      "ac3_passed": false,
+      "is_actual_cause": false,
+      "causal_status": "INCONCLUSIVE",
+      "contingency": [],
+      "but_for_cause": false,
+      "minimal_cause_sets": [],
+      "minimal_cause_set": [],
+      "counterfactual_result": {
+        "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "intervention_type": "InsertAndExecuteBehavior",
+        "intervention_applied": false,
+        "initial_state": {
+          "is_empty(clampgripper)": true,
+          "is_empty(parallelgripper)": true,
+          "is_empty(inwardgripper)": true,
+          "is_empty(outwardgripper)": true,
+          "is_empty(defaultgripper)": true,
+          "hold(left_hand, defaultgripper)": true,
+          "can_manipulate(clampgripper, shaft1)": true,
+          "can_manipulate(parallelgripper, gear1)": true,
+          "can_insert_to(gear2, shaft2)": true,
+          "can_insert_to(shaft3, gearbase_hole3)": true,
+          "can_manipulate(defaultgripper, shaft3)": true,
+          "can_insert_to(gear3, shaft3)": true,
+          "can_manipulate(outwardgripper, gear2)": true,
+          "can_manipulate(outwardgripper, gear3)": true,
+          "can_insert_to(gear1, shaft1)": true,
+          "can_insert_to(shaft1, gearbase_hole1)": true
+        },
+        "final_state": {
+          "is_empty(clampgripper)": true,
+          "is_empty(parallelgripper)": true,
+          "is_empty(inwardgripper)": true,
+          "is_empty(outwardgripper)": true,
+          "is_empty(defaultgripper)": true,
+          "hold(left_hand, defaultgripper)": true,
+          "can_manipulate(clampgripper, shaft1)": true,
+          "can_manipulate(parallelgripper, gear1)": true,
+          "can_insert_to(gear2, shaft2)": true,
+          "can_insert_to(shaft3, gearbase_hole3)": true,
+          "can_manipulate(defaultgripper, shaft3)": true,
+          "can_insert_to(gear3, shaft3)": true,
+          "can_manipulate(outwardgripper, gear2)": true,
+          "can_manipulate(outwardgripper, gear3)": true,
+          "can_insert_to(gear1, shaft1)": true,
+          "can_insert_to(shaft1, gearbase_hole1)": true
+        },
+        "changed_state_variables": {},
+        "affected_behaviors": [],
+        "counterfactual_root_status": null,
+        "counterfactual_outcome": "INTERVENTION_NOT_APPLICABLE",
+        "unresolved_requirements": [
+          {
+            "key": "hold(?hand, left_hand)",
+            "status": "UNSATISFIED"
+          },
+          {
+            "key": "is_empty(left_hand)",
+            "status": "UNSATISFIED"
+          },
+          {
+            "key": "is_inserted_to(outwardgripper, ?part2)",
+            "status": "UNSATISFIED"
+          },
+          {
+            "key": "can_manipulate(left_hand, outwardgripper)",
+            "status": "UNSATISFIED"
+          }
+        ],
+        "unknown_nodes": [],
+        "method": "SYMBOLIC_STATE",
+        "evidence_strength": "UNSUPPORTED",
+        "limitations": [
+          "REQUIREMENTS_NOT_SATISFIED"
+        ],
+        "counterfactual_validation": "INCONCLUSIVE",
+        "evaluation_mode": "CONTRACT_SIMULATION",
+        "assumptions": [],
+        "symbolically_executed": [],
+        "execution_status": "NOT_EXECUTABLE",
+        "structural_root_status": null,
+        "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+        "required_effect": "hold(left_hand, outwardgripper)",
+        "observed_binding": {},
+        "counterfactual_binding": {
+          "tool": "left_hand",
+          "part1": "outwardgripper"
+        },
+        "counterfactual_order": null,
+        "consumed_by_hp": false,
+        "causal_status": "UNTESTED",
+        "is_actual_cause": false,
+        "phase16_escalation": {
+          "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+          "symbolic_result": "INTERVENTION_NOT_APPLICABLE",
+          "symbolic_validation": "INCONCLUSIVE",
+          "eligibility": {
+            "eligible": true,
+            "gates": [
+              {
+                "name": "semantic_hypothesis_exists",
+                "passed": true,
+                "detail": "H4:MISSING_BEHAVIOR_CANDIDATE"
+              },
+              {
+                "name": "ac1_supported",
+                "passed": true,
+                "detail": "actual-world proposition must hold"
+              },
+              {
+                "name": "not_explanandum_outcome",
+                "passed": true,
+                "detail": "role=None type=MISSING_BEHAVIOR_CANDIDATE"
+              },
+              {
+                "name": "symbolic_not_already_success",
+                "passed": true,
+                "detail": "use existing Phase-11 path"
+              },
+              {
+                "name": "symbolic_not_definitive_failure",
+                "passed": true,
+                "detail": "Phase-16 does not escalate symbolic FAILURE by default"
+              },
+              {
+                "name": "symbolic_unknown_or_inconclusive",
+                "passed": true,
+                "detail": "validation=INCONCLUSIVE outcome=INTERVENTION_NOT_APPLICABLE"
+              },
+              {
+                "name": "intervention_concrete",
+                "passed": true,
+                "detail": "kind=INSERT_BEHAVIOR limitations=[]"
+              },
+              {
+                "name": "intervention_semantics_compatible",
+                "passed": true,
+                "detail": ""
+              },
+              {
+                "name": "no_structural_replacement_required",
+                "passed": true,
+                "detail": "ok"
+              },
+              {
+                "name": "executor_supports_intervention",
+                "passed": true,
+                "detail": "INSERT_BEHAVIOR"
+              }
+            ],
+            "reason": "eligible"
+          },
+          "replay_attempted": true,
+          "replay_result": "INCONCLUSIVE",
+          "replay_outcome": null,
+          "resolved_counterfactual_status": "REPLAY_INCONCLUSIVE",
+          "evidence_method": null,
+          "assumptions": [
+            "EXECUTABLE_REPLAY_ESCALATION"
+          ],
+          "initial_state_equivalence": "VERIFIED",
+          "limitations": [
+            "could_not_construct_inferred_subtree"
+          ],
+          "intervention_kind": "INSERT_BEHAVIOR",
+          "ac2_evidence": "INCONCLUSIVE_REPLAY",
+          "metadata": {
+            "adequacy": {
+              "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+              "intervention_kind": "INSERT_BEHAVIOR",
+              "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+              "testable": true,
+              "reason": "adequate_intervention_test"
+            },
+            "feature_flags": {
+              "A1": false,
+              "A3": false,
+              "A4": true,
+              "B2": true
+            },
+            "blocking_nodes": [],
+            "replay": {
+              "replay_validation": "INCONCLUSIVE",
+              "mission_outcome": null,
+              "initial_state_equivalence": "VERIFIED",
+              "supported": true
+            }
+          }
+        },
+        "symbolic_ac2": "INCONCLUSIVE_SYMBOLIC"
+      },
+      "responsibility": 0.0,
+      "evidence_method": "CONTRACT_SIMULATION",
+      "evaluation_mode": "CONTRACT_SIMULATION",
+      "assumptions": [],
+      "search_complete": true,
+      "search_truncated": false,
+      "eligibility": "search_inconclusive",
+      "ancestry": [
+        {
+          "from_hypothesis": "H4:MISSING_BEHAVIOR_CANDIDATE",
+          "to": "mission_failure",
+          "relation": "proximate_or_upstream"
+        }
+      ],
+      "hp_definition": "BTRACE_SEMANTIC_HP_2015_ADAPTED",
+      "note": "PREVENTS_FAILURE is necessary evidence for semantic causality, not itself an HP actual-cause result."
+    },
+    {
+      "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_variables": [
+        {
+          "variable_id": "Present(unscrew)",
+          "variable_type": "BEHAVIOR_PRESENCE",
+          "subject": "unscrew",
+          "actual_value": false,
+          "counterfactual_value": true,
+          "provenance": [
+            "REQUIREMENT_GRAPH",
+            "PHASE10_INSERT_AND_EXECUTE"
+          ],
+          "causal_role": "UPSTREAM",
+          "parameter_name": null,
+          "effect_key": null,
+          "producer": null,
+          "consumer": null,
+          "ac1_supported": true,
+          "ac1_reason": null
+        }
+      ],
+      "ac1_passed": true,
+      "ac2_passed": false,
+      "ac3_passed": false,
+      "is_actual_cause": false,
+      "causal_status": "INCONCLUSIVE",
+      "contingency": [],
+      "but_for_cause": false,
+      "minimal_cause_sets": [],
+      "minimal_cause_set": [],
+      "counterfactual_result": {
+        "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "intervention_type": "InsertAndExecuteBehavior",
+        "intervention_applied": false,
+        "initial_state": {
+          "is_empty(clampgripper)": true,
+          "is_empty(parallelgripper)": true,
+          "is_empty(inwardgripper)": true,
+          "is_empty(outwardgripper)": true,
+          "is_empty(defaultgripper)": true,
+          "hold(left_hand, defaultgripper)": true,
+          "can_manipulate(clampgripper, shaft1)": true,
+          "can_manipulate(parallelgripper, gear1)": true,
+          "can_insert_to(gear2, shaft2)": true,
+          "can_insert_to(shaft3, gearbase_hole3)": true,
+          "can_manipulate(defaultgripper, shaft3)": true,
+          "can_insert_to(gear3, shaft3)": true,
+          "can_manipulate(outwardgripper, gear2)": true,
+          "can_manipulate(outwardgripper, gear3)": true,
+          "can_insert_to(gear1, shaft1)": true,
+          "can_insert_to(shaft1, gearbase_hole1)": true
+        },
+        "final_state": {
+          "is_empty(clampgripper)": true,
+          "is_empty(parallelgripper)": true,
+          "is_empty(inwardgripper)": true,
+          "is_empty(outwardgripper)": true,
+          "is_empty(defaultgripper)": true,
+          "hold(left_hand, defaultgripper)": true,
+          "can_manipulate(clampgripper, shaft1)": true,
+          "can_manipulate(parallelgripper, gear1)": true,
+          "can_insert_to(gear2, shaft2)": true,
+          "can_insert_to(shaft3, gearbase_hole3)": true,
+          "can_manipulate(defaultgripper, shaft3)": true,
+          "can_insert_to(gear3, shaft3)": true,
+          "can_manipulate(outwardgripper, gear2)": true,
+          "can_manipulate(outwardgripper, gear3)": true,
+          "can_insert_to(gear1, shaft1)": true,
+          "can_insert_to(shaft1, gearbase_hole1)": true
+        },
+        "changed_state_variables": {},
+        "affected_behaviors": [],
+        "counterfactual_root_status": null,
+        "counterfactual_outcome": "INTERVENTION_NOT_APPLICABLE",
+        "unresolved_requirements": [
+          {
+            "key": "hold(?hand, left_hand)",
+            "status": "UNSATISFIED"
+          },
+          {
+            "key": "is_empty(left_hand)",
+            "status": "UNSATISFIED"
+          },
+          {
+            "key": "is_screwed_to(outwardgripper, ?part2)",
+            "status": "UNSATISFIED"
+          },
+          {
+            "key": "can_manipulate(left_hand, outwardgripper)",
+            "status": "UNSATISFIED"
+          }
+        ],
+        "unknown_nodes": [],
+        "method": "SYMBOLIC_STATE",
+        "evidence_strength": "UNSUPPORTED",
+        "limitations": [
+          "REQUIREMENTS_NOT_SATISFIED"
+        ],
+        "counterfactual_validation": "INCONCLUSIVE",
+        "evaluation_mode": "CONTRACT_SIMULATION",
+        "assumptions": [],
+        "symbolically_executed": [],
+        "execution_status": "NOT_EXECUTABLE",
+        "structural_root_status": null,
+        "insertion_before": "precondition: hold(left_hand, outwardgripper)",
+        "required_effect": "hold(left_hand, outwardgripper)",
+        "observed_binding": {},
+        "counterfactual_binding": {
+          "tool": "left_hand",
+          "part1": "outwardgripper"
+        },
+        "counterfactual_order": null,
+        "consumed_by_hp": false,
+        "causal_status": "UNTESTED",
+        "is_actual_cause": false,
+        "phase16_escalation": {
+          "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+          "symbolic_result": "INTERVENTION_NOT_APPLICABLE",
+          "symbolic_validation": "INCONCLUSIVE",
+          "eligibility": {
+            "eligible": true,
+            "gates": [
+              {
+                "name": "semantic_hypothesis_exists",
+                "passed": true,
+                "detail": "H5:MISSING_BEHAVIOR_CANDIDATE"
+              },
+              {
+                "name": "ac1_supported",
+                "passed": true,
+                "detail": "actual-world proposition must hold"
+              },
+              {
+                "name": "not_explanandum_outcome",
+                "passed": true,
+                "detail": "role=None type=MISSING_BEHAVIOR_CANDIDATE"
+              },
+              {
+                "name": "symbolic_not_already_success",
+                "passed": true,
+                "detail": "use existing Phase-11 path"
+              },
+              {
+                "name": "symbolic_not_definitive_failure",
+                "passed": true,
+                "detail": "Phase-16 does not escalate symbolic FAILURE by default"
+              },
+              {
+                "name": "symbolic_unknown_or_inconclusive",
+                "passed": true,
+                "detail": "validation=INCONCLUSIVE outcome=INTERVENTION_NOT_APPLICABLE"
+              },
+              {
+                "name": "intervention_concrete",
+                "passed": true,
+                "detail": "kind=INSERT_BEHAVIOR limitations=[]"
+              },
+              {
+                "name": "intervention_semantics_compatible",
+                "passed": true,
+                "detail": ""
+              },
+              {
+                "name": "no_structural_replacement_required",
+                "passed": true,
+                "detail": "ok"
+              },
+              {
+                "name": "executor_supports_intervention",
+                "passed": true,
+                "detail": "INSERT_BEHAVIOR"
+              }
+            ],
+            "reason": "eligible"
+          },
+          "replay_attempted": true,
+          "replay_result": "INCONCLUSIVE",
+          "replay_outcome": null,
+          "resolved_counterfactual_status": "REPLAY_INCONCLUSIVE",
+          "evidence_method": null,
+          "assumptions": [
+            "EXECUTABLE_REPLAY_ESCALATION"
+          ],
+          "initial_state_equivalence": "VERIFIED",
+          "limitations": [
+            "could_not_construct_inferred_subtree"
+          ],
+          "intervention_kind": "INSERT_BEHAVIOR",
+          "ac2_evidence": "INCONCLUSIVE_REPLAY",
+          "metadata": {
+            "adequacy": {
+              "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+              "intervention_kind": "INSERT_BEHAVIOR",
+              "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+              "testable": true,
+              "reason": "adequate_intervention_test"
+            },
+            "feature_flags": {
+              "A1": false,
+              "A3": false,
+              "A4": true,
+              "B2": true
+            },
+            "blocking_nodes": [],
+            "replay": {
+              "replay_validation": "INCONCLUSIVE",
+              "mission_outcome": null,
+              "initial_state_equivalence": "VERIFIED",
+              "supported": true
+            }
+          }
+        },
+        "symbolic_ac2": "INCONCLUSIVE_SYMBOLIC"
+      },
+      "responsibility": 0.0,
+      "evidence_method": "CONTRACT_SIMULATION",
+      "evaluation_mode": "CONTRACT_SIMULATION",
+      "assumptions": [],
+      "search_complete": true,
+      "search_truncated": false,
+      "eligibility": "search_inconclusive",
+      "ancestry": [
+        {
+          "from_hypothesis": "H5:MISSING_BEHAVIOR_CANDIDATE",
+          "to": "mission_failure",
+          "relation": "proximate_or_upstream"
+        }
+      ],
+      "hp_definition": "BTRACE_SEMANTIC_HP_2015_ADAPTED",
+      "note": "PREVENTS_FAILURE is necessary evidence for semantic causality, not itself an HP actual-cause result."
+    },
+    {
+      "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+      "hypothesis_type": "REACHABILITY_CANDIDATE",
+      "causal_variables": [
+        {
+          "variable_id": "Executed(pick_up)",
+          "variable_type": "BEHAVIOR_EXECUTED",
+          "subject": "pick_up",
+          "actual_value": false,
+          "counterfactual_value": true,
+          "provenance": [
+            "TRACE",
+            "PHASE10_REACHABILITY_REPAIR"
+          ],
+          "causal_role": "STRUCTURAL",
+          "parameter_name": null,
+          "effect_key": null,
+          "producer": null,
+          "consumer": null,
+          "ac1_supported": true,
+          "ac1_reason": null
+        }
+      ],
+      "ac1_passed": true,
+      "ac2_passed": false,
+      "ac3_passed": false,
+      "is_actual_cause": false,
+      "causal_status": "INCONCLUSIVE",
+      "contingency": [],
+      "but_for_cause": false,
+      "minimal_cause_sets": [],
+      "minimal_cause_set": [],
+      "counterfactual_result": {
+        "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+        "hypothesis_type": "REACHABILITY_CANDIDATE",
+        "intervention_type": "SYMBOLIC_REACHABILITY_REPAIR",
+        "intervention_applied": false,
+        "initial_state": {
+          "is_empty(clampgripper)": true,
+          "is_empty(parallelgripper)": true,
+          "is_empty(inwardgripper)": true,
+          "is_empty(outwardgripper)": true,
+          "is_empty(defaultgripper)": true,
+          "hold(left_hand, defaultgripper)": true,
+          "can_manipulate(clampgripper, shaft1)": true,
+          "can_manipulate(parallelgripper, gear1)": true,
+          "can_insert_to(gear2, shaft2)": true,
+          "can_insert_to(shaft3, gearbase_hole3)": true,
+          "can_manipulate(defaultgripper, shaft3)": true,
+          "can_insert_to(gear3, shaft3)": true,
+          "can_manipulate(outwardgripper, gear2)": true,
+          "can_manipulate(outwardgripper, gear3)": true,
+          "can_insert_to(gear1, shaft1)": true,
+          "can_insert_to(shaft1, gearbase_hole1)": true
+        },
+        "final_state": {
+          "is_empty(clampgripper)": true,
+          "is_empty(parallelgripper)": true,
+          "is_empty(inwardgripper)": true,
+          "is_empty(outwardgripper)": true,
+          "is_empty(defaultgripper)": true,
+          "hold(left_hand, defaultgripper)": true,
+          "can_manipulate(clampgripper, shaft1)": true,
+          "can_manipulate(parallelgripper, gear1)": true,
+          "can_insert_to(gear2, shaft2)": true,
+          "can_insert_to(shaft3, gearbase_hole3)": true,
+          "can_manipulate(defaultgripper, shaft3)": true,
+          "can_insert_to(gear3, shaft3)": true,
+          "can_manipulate(outwardgripper, gear2)": true,
+          "can_manipulate(outwardgripper, gear3)": true,
+          "can_insert_to(gear1, shaft1)": true,
+          "can_insert_to(shaft1, gearbase_hole1)": true
+        },
+        "changed_state_variables": {},
+        "affected_behaviors": [],
+        "counterfactual_root_status": null,
+        "counterfactual_outcome": "INTERVENTION_NOT_APPLICABLE",
+        "unresolved_requirements": [
+          {
+            "key": "is_empty(left_hand)",
+            "status": "UNSATISFIED"
+          },
+          {
+            "key": "hold(?hand, left_hand)",
+            "status": "UNSATISFIED"
+          },
+          {
+            "key": "can_manipulate(left_hand, outwardgripper)",
+            "status": "UNSATISFIED"
+          }
+        ],
+        "unknown_nodes": [],
+        "method": "SYMBOLIC_STATE",
+        "evidence_strength": "UNSUPPORTED",
+        "limitations": [
+          "REQUIREMENTS_NOT_SATISFIED"
+        ],
+        "counterfactual_validation": "INCONCLUSIVE",
+        "evaluation_mode": "CONTRACT_SIMULATION",
+        "assumptions": [],
+        "symbolically_executed": [],
+        "execution_status": "NOT_EXECUTABLE",
+        "structural_root_status": null,
+        "insertion_before": null,
+        "required_effect": null,
+        "observed_binding": {},
+        "counterfactual_binding": {},
+        "counterfactual_order": null,
+        "consumed_by_hp": false,
+        "causal_status": "UNTESTED",
+        "is_actual_cause": false,
+        "phase16_escalation": {
+          "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+          "symbolic_result": "INTERVENTION_NOT_APPLICABLE",
+          "symbolic_validation": "INCONCLUSIVE",
+          "eligibility": {
+            "eligible": false,
+            "gates": [
+              {
+                "name": "semantic_hypothesis_exists",
+                "passed": true,
+                "detail": "H6:REACHABILITY_CANDIDATE"
+              },
+              {
+                "name": "ac1_supported",
+                "passed": true,
+                "detail": "actual-world proposition must hold"
+              },
+              {
+                "name": "not_explanandum_outcome",
+                "passed": true,
+                "detail": "role=None type=REACHABILITY_CANDIDATE"
+              },
+              {
+                "name": "symbolic_not_already_success",
+                "passed": true,
+                "detail": "use existing Phase-11 path"
+              },
+              {
+                "name": "symbolic_not_definitive_failure",
+                "passed": true,
+                "detail": "Phase-16 does not escalate symbolic FAILURE by default"
+              },
+              {
+                "name": "symbolic_unknown_or_inconclusive",
+                "passed": true,
+                "detail": "validation=INCONCLUSIVE outcome=INTERVENTION_NOT_APPLICABLE"
+              },
+              {
+                "name": "intervention_concrete",
+                "passed": false,
+                "detail": "kind=REACHABILITY_REPAIR limitations=['requires_concrete_structural_control_intervention']"
+              },
+              {
+                "name": "intervention_semantics_compatible",
+                "passed": true,
+                "detail": ""
+              },
+              {
+                "name": "no_structural_replacement_required",
+                "passed": true,
+                "detail": "ok"
+              },
+              {
+                "name": "executor_supports_intervention",
+                "passed": false,
+                "detail": "REACHABILITY_REPAIR"
+              }
+            ],
+            "reason": "intervention_concrete:kind=REACHABILITY_REPAIR limitations=['requires_concrete_structural_control_intervention']"
+          },
+          "replay_attempted": false,
+          "replay_result": null,
+          "replay_outcome": null,
+          "resolved_counterfactual_status": "NOT_ELIGIBLE",
+          "evidence_method": null,
+          "assumptions": [
+            "EXECUTABLE_REPLAY_ESCALATION"
+          ],
+          "initial_state_equivalence": null,
+          "limitations": [
+            "intervention_concrete:kind=REACHABILITY_REPAIR limitations=['requires_concrete_structural_control_intervention']"
+          ],
+          "intervention_kind": "REACHABILITY_REPAIR",
+          "ac2_evidence": null,
+          "metadata": {
+            "adequacy": {
+              "hypothesis_type": "REACHABILITY_CANDIDATE",
+              "intervention_kind": "REACHABILITY_REPAIR",
+              "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+              "testable": false,
+              "reason": "order_reach_missing_executable_sequence_plan"
+            },
+            "feature_flags": {
+              "A1": false,
+              "A3": false,
+              "A4": true,
+              "B2": true
+            }
+          }
+        },
+        "symbolic_ac2": "INCONCLUSIVE_SYMBOLIC"
+      },
+      "responsibility": 0.0,
+      "evidence_method": "CONTRACT_SIMULATION",
+      "evaluation_mode": "CONTRACT_SIMULATION",
+      "assumptions": [],
+      "search_complete": true,
+      "search_truncated": false,
+      "eligibility": "search_inconclusive",
+      "ancestry": [],
+      "hp_definition": "BTRACE_SEMANTIC_HP_2015_ADAPTED",
+      "note": "PREVENTS_FAILURE is necessary evidence for semantic causality, not itself an HP actual-cause result."
+    },
+    {
+      "hypothesis_id": "H7:STATE_REQUIREMENT_FAILURE",
+      "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+      "causal_variables": [
+        {
+          "variable_id": "State(hold(left_hand, outwardgripper))",
+          "variable_type": "STATE_VALUE",
+          "subject": "hold(left_hand, outwardgripper)",
+          "actual_value": false,
+          "counterfactual_value": true,
+          "provenance": [
+            "OBSERVED_STATE",
+            "PHASE10_STATE_REPAIR"
+          ],
+          "causal_role": "INTERMEDIATE_STATE",
+          "parameter_name": null,
+          "effect_key": null,
+          "producer": null,
+          "consumer": null,
+          "ac1_supported": true,
+          "ac1_reason": null
+        }
+      ],
+      "ac1_passed": true,
+      "ac2_passed": true,
+      "ac3_passed": true,
+      "is_actual_cause": true,
+      "causal_status": "ACTUAL_CAUSE",
+      "contingency": [],
+      "but_for_cause": true,
+      "minimal_cause_sets": [
+        [
+          "State(hold(left_hand, outwardgripper))"
+        ]
+      ],
+      "minimal_cause_set": [
+        "State(hold(left_hand, outwardgripper))"
+      ],
+      "counterfactual_result": {
+        "hypothesis_id": "H7:STATE_REQUIREMENT_FAILURE",
+        "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+        "intervention_type": "STATE_REPAIR",
+        "intervention_applied": true,
+        "initial_state": {
+          "is_empty(clampgripper)": true,
+          "is_empty(parallelgripper)": true,
+          "is_empty(inwardgripper)": true,
+          "is_empty(outwardgripper)": true,
+          "is_empty(defaultgripper)": true,
+          "hold(left_hand, defaultgripper)": true,
+          "can_manipulate(clampgripper, shaft1)": true,
+          "can_manipulate(parallelgripper, gear1)": true,
+          "can_insert_to(gear2, shaft2)": true,
+          "can_insert_to(shaft3, gearbase_hole3)": true,
+          "can_manipulate(defaultgripper, shaft3)": true,
+          "can_insert_to(gear3, shaft3)": true,
+          "can_manipulate(outwardgripper, gear2)": true,
+          "can_manipulate(outwardgripper, gear3)": true,
+          "can_insert_to(gear1, shaft1)": true,
+          "can_insert_to(shaft1, gearbase_hole1)": true
+        },
+        "final_state": {
+          "is_empty(clampgripper)": true,
+          "is_empty(parallelgripper)": true,
+          "is_empty(inwardgripper)": true,
+          "is_empty(outwardgripper)": true,
+          "is_empty(defaultgripper)": true,
+          "hold(left_hand, defaultgripper)": true,
+          "can_manipulate(clampgripper, shaft1)": true,
+          "can_manipulate(parallelgripper, gear1)": true,
+          "can_insert_to(gear2, shaft2)": true,
+          "can_insert_to(shaft3, gearbase_hole3)": true,
+          "can_manipulate(defaultgripper, shaft3)": true,
+          "can_insert_to(gear3, shaft3)": true,
+          "can_manipulate(outwardgripper, gear2)": true,
+          "can_manipulate(outwardgripper, gear3)": true,
+          "can_insert_to(gear1, shaft1)": true,
+          "can_insert_to(shaft1, gearbase_hole1)": true,
+          "hold(left_hand, outwardgripper)": true,
+          "hold(outwardgripper, gear3)": false,
+          "is_inserted_to(gear3, shaft3)": true
+        },
+        "changed_state_variables": {
+          "hold(left_hand, outwardgripper)": {
+            "before": null,
+            "after": true,
+            "existed": false
+          },
+          "hold(outwardgripper, gear3)": {
+            "before": true,
+            "after": false,
+            "existed": true
+          },
+          "is_empty(outwardgripper)": {
+            "before": false,
+            "after": true,
+            "existed": true
+          },
+          "is_inserted_to(gear3, shaft3)": {
+            "before": null,
+            "after": true,
+            "existed": false
+          }
+        },
+        "affected_behaviors": [
+          "bt:/1/0/1/2",
+          "bt:/1/1"
+        ],
+        "counterfactual_root_status": "SUCCESS",
+        "counterfactual_outcome": "MISSION_SUCCESS",
+        "unresolved_requirements": [],
+        "unknown_nodes": [],
+        "method": "SYMBOLIC_STRUCTURAL_REPAIR",
+        "evidence_strength": "CONTRACT_SIMULATION",
+        "limitations": [
+          "state_repair_does_not_identify_producer"
+        ],
+        "counterfactual_validation": "PREVENTS_FAILURE",
+        "evaluation_mode": "CONTRACT_SIMULATION",
+        "assumptions": [
+          "SUCCESSFUL_CONTRACT_EXECUTION",
+          "SUCCESSFUL_CONTRACT_EXECUTION"
+        ],
+        "symbolically_executed": [
+          "bt:/1/0/1/2",
+          "bt:/1/1"
+        ],
+        "execution_status": null,
+        "structural_root_status": "SUCCESS",
+        "insertion_before": null,
+        "required_effect": "hold(left_hand, outwardgripper)",
+        "observed_binding": {},
+        "counterfactual_binding": {},
+        "counterfactual_order": null,
+        "consumed_by_hp": false,
+        "causal_status": "UNTESTED",
+        "is_actual_cause": false
+      },
+      "responsibility": 1.0,
+      "evidence_method": "MULTI_STEP_SIMULATION",
+      "evaluation_mode": "CONTRACT_SIMULATION",
+      "assumptions": [
+        "SUCCESSFUL_CONTRACT_EXECUTION",
+        "SUCCESSFUL_CONTRACT_EXECUTION"
+      ],
+      "search_complete": true,
+      "search_truncated": false,
+      "eligibility": "eligible",
+      "ancestry": [
+        {
+          "from_hypothesis": "H1:MISSING_BEHAVIOR_CANDIDATE",
+          "to_hypothesis": "H7:STATE_REQUIREMENT_FAILURE",
+          "relation": "produces_state"
+        }
+      ],
+      "hp_definition": "BTRACE_SEMANTIC_HP_2015_ADAPTED",
+      "note": "PREVENTS_FAILURE is necessary evidence for semantic causality, not itself an HP actual-cause result."
+    },
+    {
+      "hypothesis_id": "H8:WRONG_INITIAL_STATE",
+      "hypothesis_type": "WRONG_INITIAL_STATE",
+      "causal_variables": [
+        {
+          "variable_id": "State(hold(left_hand, defaultgripper))",
+          "variable_type": "STATE_VALUE",
+          "subject": "hold(left_hand, defaultgripper)",
+          "actual_value": true,
+          "counterfactual_value": false,
+          "provenance": [
+            "OBSERVED_STATE",
+            "SET_INITIAL_STATE"
+          ],
+          "causal_role": "INTERMEDIATE_STATE",
+          "parameter_name": null,
+          "effect_key": null,
+          "producer": null,
+          "consumer": null,
+          "ac1_supported": true,
+          "ac1_reason": null
+        }
+      ],
+      "ac1_passed": true,
+      "ac2_passed": true,
+      "ac3_passed": true,
+      "is_actual_cause": true,
+      "causal_status": "ACTUAL_CAUSE",
+      "contingency": [],
+      "but_for_cause": true,
+      "minimal_cause_sets": [
+        [
+          "State(hold(left_hand, defaultgripper))"
+        ]
+      ],
+      "minimal_cause_set": [
+        "State(hold(left_hand, defaultgripper))"
+      ],
+      "counterfactual_result": {
+        "hypothesis_id": "H8:WRONG_INITIAL_STATE",
+        "hypothesis_type": "WRONG_INITIAL_STATE",
+        "intervention_type": "SET_INITIAL_STATE",
+        "intervention_applied": true,
+        "initial_state": {
+          "is_empty(clampgripper)": true,
+          "is_empty(parallelgripper)": true,
+          "is_empty(inwardgripper)": true,
+          "is_empty(outwardgripper)": true,
+          "is_empty(defaultgripper)": true,
+          "hold(left_hand, defaultgripper)": true,
+          "can_manipulate(clampgripper, shaft1)": true,
+          "can_manipulate(parallelgripper, gear1)": true,
+          "can_insert_to(gear2, shaft2)": true,
+          "can_insert_to(shaft3, gearbase_hole3)": true,
+          "can_manipulate(defaultgripper, shaft3)": true,
+          "can_insert_to(gear3, shaft3)": true,
+          "can_manipulate(outwardgripper, gear2)": true,
+          "can_manipulate(outwardgripper, gear3)": true,
+          "can_insert_to(gear1, shaft1)": true,
+          "can_insert_to(shaft1, gearbase_hole1)": true
+        },
+        "final_state": {
+          "is_empty(clampgripper)": true,
+          "is_empty(parallelgripper)": true,
+          "is_empty(inwardgripper)": true,
+          "is_empty(outwardgripper)": true,
+          "is_empty(defaultgripper)": true,
+          "hold(left_hand, defaultgripper)": false,
+          "can_manipulate(clampgripper, shaft1)": true,
+          "can_manipulate(parallelgripper, gear1)": true,
+          "can_insert_to(gear2, shaft2)": true,
+          "can_insert_to(shaft3, gearbase_hole3)": true,
+          "can_manipulate(defaultgripper, shaft3)": true,
+          "can_insert_to(gear3, shaft3)": true,
+          "can_manipulate(outwardgripper, gear2)": true,
+          "can_manipulate(outwardgripper, gear3)": true,
+          "can_insert_to(gear1, shaft1)": true,
+          "can_insert_to(shaft1, gearbase_hole1)": true,
+          "hold(left_hand, outwardgripper)": true,
+          "hold(outwardgripper, gear3)": false,
+          "is_inserted_to(gear3, shaft3)": true
+        },
+        "changed_state_variables": {
+          "hold(left_hand, defaultgripper)": {
+            "before": true,
+            "after": false,
+            "existed": true
+          },
+          "hold(left_hand, outwardgripper)": {
+            "before": null,
+            "after": true,
+            "existed": false
+          },
+          "hold(outwardgripper, gear3)": {
+            "before": true,
+            "after": false,
+            "existed": true
+          },
+          "is_empty(outwardgripper)": {
+            "before": false,
+            "after": true,
+            "existed": true
+          },
+          "is_inserted_to(gear3, shaft3)": {
+            "before": null,
+            "after": true,
+            "existed": false
+          }
+        },
+        "affected_behaviors": [
+          "bt:/1/0/1/2",
+          "bt:/1/1"
+        ],
+        "counterfactual_root_status": "SUCCESS",
+        "counterfactual_outcome": "MISSION_SUCCESS",
+        "unresolved_requirements": [],
+        "unknown_nodes": [],
+        "method": "SYMBOLIC_STRUCTURAL_REPAIR",
+        "evidence_strength": "CONTRACT_SIMULATION",
+        "limitations": [
+          "set_initial_state_replaces_wrong_hold"
+        ],
+        "counterfactual_validation": "PREVENTS_FAILURE",
+        "evaluation_mode": "CONTRACT_SIMULATION",
+        "assumptions": [
+          "SUCCESSFUL_CONTRACT_EXECUTION",
+          "SUCCESSFUL_CONTRACT_EXECUTION"
+        ],
+        "symbolically_executed": [
+          "bt:/1/0/1/2",
+          "bt:/1/1"
+        ],
+        "execution_status": null,
+        "structural_root_status": "SUCCESS",
+        "insertion_before": null,
+        "required_effect": "hold(left_hand, outwardgripper)",
+        "observed_binding": {},
+        "counterfactual_binding": {
+          "intervention_kind": "SET_INITIAL_STATE",
+          "from_hold": "hold(left_hand, defaultgripper)",
+          "to_hold": "hold(left_hand, outwardgripper)",
+          "hand": "left_hand",
+          "from_target": "defaultgripper",
+          "to_target": "outwardgripper"
+        },
+        "counterfactual_order": null,
+        "consumed_by_hp": false,
+        "causal_status": "UNTESTED",
+        "is_actual_cause": false
+      },
+      "responsibility": 1.0,
+      "evidence_method": "MULTI_STEP_SIMULATION",
+      "evaluation_mode": "CONTRACT_SIMULATION",
+      "assumptions": [
+        "SUCCESSFUL_CONTRACT_EXECUTION",
+        "SUCCESSFUL_CONTRACT_EXECUTION"
+      ],
+      "search_complete": true,
+      "search_truncated": false,
+      "eligibility": "eligible",
+      "ancestry": [],
+      "hp_definition": "BTRACE_SEMANTIC_HP_2015_ADAPTED",
+      "note": "PREVENTS_FAILURE is necessary evidence for semantic causality, not itself an HP actual-cause result."
+    }
+  ],
+  "metrics": {
+    "semantic_hypotheses_total": 8,
+    "semantic_hypotheses_eligible": 8,
+    "semantic_actual_causes": 3,
+    "semantic_not_causes": 0,
+    "semantic_inconclusive": 5,
+    "ac1_failures": 0,
+    "ac2_failures": 5,
+    "ac3_failures": 0,
+    "singleton_causes": 3,
+    "conjunctive_causes": 0,
+    "multiple_minimal_cause_sets": 0,
+    "average_contingency_size": 0.0,
+    "max_contingency_size_observed": 0,
+    "search_truncations": 0,
+    "causes_by_hypothesis_type": {
+      "MISSING_BEHAVIOR_CANDIDATE": 1,
+      "STATE_REQUIREMENT_FAILURE": 1,
+      "WRONG_INITIAL_STATE": 1
+    },
+    "causes_by_evidence_method": {
+      "MULTI_STEP_SIMULATION": 3
+    },
+    "hp_definition": "BTRACE_SEMANTIC_HP_2015_ADAPTED",
+    "phase16_replay_resolved_actual_causes": 0,
+    "phase16_escalation": {
+      "escalation_candidates": 5,
+      "escalation_eligible": 4,
+      "escalation_attempted": 4,
+      "resolved_success": 0,
+      "resolved_failure": 1,
+      "replay_inconclusive": 3,
+      "not_eligible": 1
+    }
+  }
+}

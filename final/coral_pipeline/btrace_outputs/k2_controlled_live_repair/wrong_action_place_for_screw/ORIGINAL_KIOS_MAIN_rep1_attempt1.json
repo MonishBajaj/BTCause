@@ -1,0 +1,54 @@
+{
+  "alignment": {
+    "addressed_candidate_ids": [],
+    "alignment": "NO_BTRACE_GUIDANCE",
+    "arm": "ORIGINAL_KIOS_MAIN",
+    "edit_metrics": {
+      "actions_changed": true,
+      "actions_original": [
+        "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "action: place(left_hand, clampgripper, lampbulb, lampbase)"
+      ],
+      "actions_repaired": [
+        "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "action: screw(left_hand, clampgripper, lampbulb, lampbase)"
+      ],
+      "n_added": 1,
+      "n_removed": 1,
+      "nodes_added": [
+        "action: screw(left_hand, clampgripper, lampbulb, lampbase)"
+      ],
+      "nodes_removed": [
+        "action: place(left_hand, clampgripper, lampbulb, lampbase)"
+      ],
+      "original_fingerprint": "85c26a1eb4cc03b4629121ac7f6d8f7d5cb2d72da878ede116c5e92ac17bb93d",
+      "repaired_fingerprint": "7b66b757fa9cba37fb52199f818461392fb2d4c7fd0fc92e62df716dc38cd306",
+      "total_structural_edit_count": 2
+    },
+    "failed_node_override": false,
+    "out_of_btrace_guidance": false,
+    "status_inflation": false
+  },
+  "arm": "ORIGINAL_KIOS_MAIN",
+  "attempt_index": 1,
+  "candidate_ids_supplied": [],
+  "diagnosis_id": "k1:wrong_action_place_for_screw",
+  "error": null,
+  "error_kind": null,
+  "execution_result": "success",
+  "failed_node_name": "action: pick_up(left_hand, clampgripper, lampbulb)",
+  "goal_ok": true,
+  "guidance_status": null,
+  "input_tree_fingerprint": "85c26a1eb4cc03b4629121ac7f6d8f7d5cb2d72da878ede116c5e92ac17bb93d",
+  "latency_execution_ms": 3.2904719998896326,
+  "latency_repair_ms": 9269.93342600008,
+  "model_response_fingerprint": "755ca7be712c096cc8825092acb3487530389afd60281409c41cb0f08833c82b",
+  "outcome": "SUCCESS",
+  "output_tree_fingerprint": "7b66b757fa9cba37fb52199f818461392fb2d4c7fd0fc92e62df716dc38cd306",
+  "prompt_fingerprint": "b38b9738d4639d16a9c4acc5bfc82d45f27c52320acad6f077c422e2175f9de2",
+  "raw_thought": "The last behavior tree failed at the action to pick up the lampbulb with the clampgripper because the clampgripper was not empty. To resolve this, I need to first ensure that the clampgripper is empty before attempting to pick up the lampbulb. This can be achieved by changing the tool in the left hand from the defaultgripper to the clampgripper, and then I can pick up the lampbulb. After that, I can screw the lampbulb into the lampbase.",
+  "repetition": 1,
+  "scenario_id": "wrong_action_place_for_screw"
+}

@@ -1,0 +1,62 @@
+{
+  "abstain": true,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "UNKNOWN",
+      "metadata": {
+        "subject": "UNKNOWN",
+        "subject_required": "UNKNOWN"
+      }
+    },
+    "primary_root_cause_v2": "UNKNOWN",
+    "primary_root_cause_v2_display": "UNKNOWN"
+  },
+  "identity": {
+    "loose_bucket": "UNKNOWN",
+    "loose_reason": "abstention",
+    "mapping": "abstain token",
+    "named_a_cause": false,
+    "planted": "",
+    "reported": "UNKNOWN",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "UNKNOWN",
+    "strict_reason": "abstention"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "UNKNOWN",
+    "metadata": {
+      "subject": "UNKNOWN",
+      "subject_required": "UNKNOWN"
+    },
+    "node_id": null,
+    "node_name": null
+  },
+  "primary_root_cause_v2": "UNKNOWN",
+  "primary_root_cause_v2_display": "UNKNOWN",
+  "scenario_id": "HO-NC12",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "UNKNOWN",
+      "matched": false,
+      "matcher_rule": "abstention",
+      "outcome": "UNKNOWN"
+    },
+    "strict": {
+      "bucket": "UNKNOWN",
+      "matched": false,
+      "matcher_rule": "abstention",
+      "outcome": "UNKNOWN"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 5e-06,
+    "execution_s": 0.018785,
+    "n_llm_calls": 0,
+    "total_s": 0.01879
+  }
+}

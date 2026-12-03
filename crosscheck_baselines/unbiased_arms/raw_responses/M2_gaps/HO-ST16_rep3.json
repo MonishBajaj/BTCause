@@ -1,0 +1,42 @@
+{
+  "parsed_response": {
+    "abstain": false,
+    "confidence": 0.8,
+    "predicted_causal_subject": "action: put_down(left_hand, inwardgripper, chairnut1)",
+    "predicted_causal_variable": "hold(inwardgripper, chairnut1)",
+    "predicted_fault_type": "UNSATISFIED_REQUIREMENT"
+  },
+  "raw_response": "{\n  \"predicted_causal_subject\": \"action: put_down(left_hand, inwardgripper, chairnut1)\",\n  \"predicted_causal_variable\": \"hold(inwardgripper, chairnut1)\",\n  \"predicted_fault_type\": \"UNSATISFIED_REQUIREMENT\",\n  \"abstain\": false,\n  \"confidence\": 0.8\n}",
+  "timestamp_utc": "2026-11-08T20:33:17.009387+00:00",
+  "trial": {
+    "abstain": false,
+    "arm": "M2_gaps",
+    "attempt_elapsed_s": [
+      3.0176541630003157
+    ],
+    "confidence": 0.8,
+    "elapsed_s": 3.0296,
+    "error": null,
+    "evidence_hash": "250470e0fcdcc64f5938328cd34e4a2115c2f53b8e118a2961ced36030c858cb",
+    "model": "gpt-4o-mini",
+    "parse_success": true,
+    "predicted_causal_variable": "hold(inwardgripper, chairnut1)",
+    "predicted_fault_type": "UNSATISFIED_REQUIREMENT",
+    "predicted_subject": "action: put_down(left_hand, inwardgripper, chairnut1)",
+    "prompt_hash": "c0ffc968564ef43a4579278bb8acf445368eaa0d144c8f668806368d3d2024fa",
+    "prompt_version": "PAPER-LLM-DX-v1-gaps",
+    "raw_response": "{\n  \"predicted_causal_subject\": \"action: put_down(left_hand, inwardgripper, chairnut1)\",\n  \"predicted_causal_variable\": \"hold(inwardgripper, chairnut1)\",\n  \"predicted_fault_type\": \"UNSATISFIED_REQUIREMENT\",\n  \"abstain\": false,\n  \"confidence\": 0.8\n}",
+    "repetition": 3,
+    "response_models": [
+      "gpt-4o-mini-2024-07-18"
+    ],
+    "resumed": false,
+    "retry_count": 0,
+    "scenario_id": "HO-ST16",
+    "system_fingerprints": [
+      "fp_f3e96e7d97"
+    ],
+    "temperature": 0.0,
+    "trial_status": "COMPLETED"
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "behavior_tree": {
+    "children": [
+      {
+        "identifier": 1,
+        "name": "target: is_screwed_to(chairnut1, chairseatbolt1)",
+        "summary": "check the target that chairnut1 is screwed to chairseatbolt1",
+        "type_name": "target"
+      },
+      {
+        "children": [
+          {
+            "name": "precondition: hold(left_hand, parallelgripper)",
+            "summary": "injected blocking precondition",
+            "type_name": "precondition"
+          },
+          {
+            "children": [
+              {
+                "identifier": 4,
+                "name": "target: hold(left_hand, inwardgripper)",
+                "summary": "check the target that the left hand is holding the inwardgripper",
+                "type_name": "target"
+              },
+              {
+                "children": [
+                  {
+                    "identifier": 6,
+                    "name": "precondition: is_empty(clampgripper)",
+                    "summary": "check the precondition that the clampgripper is empty",
+                    "type_name": "precondition"
+                  },
+                  {
+                    "identifier": 7,
+                    "name": "precondition: hold(left_hand, clampgripper)",
+                    "summary": "check the precondition that the left hand is holding the clampgripper",
+                    "type_name": "precondition"
+                  },
+                  {
+                    "identifier": 8,
+                    "name": "action: change_tool(left_hand, clampgripper, inwardgripper)",
+                    "summary": "the action to change the tool in the left hand from clampgripper to inwardgripper",
+                    "type_name": "action"
+                  }
+                ],
+                "identifier": 5,
+                "name": "sequence: change_tool(left_hand, clampgripper, inwardgripper)",
+                "summary": "sequence to change the tool in the left hand from clampgripper to inwardgripper",
+                "type_name": "sequence"
+              }
+            ],
+            "identifier": 3,
+            "name": "selector: change_tool(left_hand, clampgripper, inwardgripper)",
+            "summary": "selector to change the tool in the left hand from clampgripper to inwardgripper",
+            "type_name": "selector"
+          },
+          {
+            "children": [
+              {
+                "identifier": 10,
+                "name": "target: hold(inwardgripper, chairnut1)",
+                "summary": "check the target that the inwardgripper is holding the chairnut1",
+                "type_name": "target"
+              },
+              {
+                "children": [
+                  {
+                    "identifier": 12,
+                    "name": "precondition: is_empty(inwardgripper)",
+                    "summary": "check the precondition that the inwardgripper is empty",
+                    "type_name": "precondition"
+                  },
+                  {
+                    "identifier": 13,
+                    "name": "precondition: hold(left_hand, inwardgripper)",
+                    "summary": "check the precondition that the left hand is holding the inwardgripper",
+                    "type_name": "precondition"
+                  },
+                  {
+                    "identifier": 14,
+                    "name": "action: pick_up(left_hand, inwardgripper, chairnut1)",
+                    "summary": "the action to pick_up the chairnut1 with the inwardgripper in the left hand",
+                    "type_name": "action"
+                  }
+                ],
+                "identifier": 11,
+                "name": "sequence: pick_up(left_hand, inwardgripper, chairnut1)",
+                "summary": "sequence to pick_up the chairnut1 with the inwardgripper in the left hand",
+                "type_name": "sequence"
+              }
+            ],
+            "identifier": 9,
+            "name": "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+            "summary": "selector to pick_up the chairnut1 with the inwardgripper in the left hand",
+            "type_name": "selector"
+          },
+          {
+            "identifier": 15,
+            "name": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+            "summary": "the action to screw the chairnut1 into the chairseatbolt1 with the inwardgripper in the left hand",
+            "type_name": "action"
+          }
+        ],
+        "identifier": 2,
+        "name": "sequence: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand)",
+        "summary": "sequence to screw the chairnut1 into the chairseatbolt1 with the inwardgripper in the left hand",
+        "type_name": "sequence"
+      }
+    ],
+    "identifier": 0,
+    "name": "selector: screw(chairnut1, chairseatbolt1, inwardgripper, left_hand)",
+    "summary": "selector to screw the chairnut1 into the chairseatbolt1 with the inwardgripper in the left hand",
+    "type_name": "selector"
+  },
+  "benchmark_id": "KIOS_REPAIRABLE_BT10_V1",
+  "class": "FAULT",
+  "goal": "target: is_screwed_to(chairnut1, chairseatbolt1)",
+  "initial_world_id": "S0_B",
+  "initial_world_sha256": "6b67dfe1f8fe71e3e321b4626e9d14e5fa93732c52e498aabd1799700e3788f7",
+  "initial_world_state": {
+    "constraints": [
+      {
+        "name": "can_manipulate",
+        "source": "clampgripper",
+        "target": "chairback"
+      },
+      {
+        "name": "can_manipulate",
+        "source": "inwardgripper",
+        "target": "chairnut1"
+      },
+      {
+        "name": "can_manipulate",
+        "source": "inwardgripper",
+        "target": "chairnut2"
+      },
+      {
+        "name": "can_manipulate",
+        "source": "defaultgripper",
+        "target": "chairleg1"
+      },
+      {
+        "name": "can_manipulate",
+        "source": "defaultgripper",
+        "target": "chairleg2"
+      },
+      {
+        "name": "can_manipulate",
+        "source": "defaultgripper",
+        "target": "chairseat"
+      },
+      {
+        "name": "can_screw_to",
+        "source": "chairnut1",
+        "target": "chairseatbolt1"
+      },
+      {
+        "name": "can_screw_to",
+        "source": "chairnut2",
+        "target": "chairseatbolt2"
+      },
+      {
+        "name": "can_insert_to",
+        "source": "chairback",
+        "target": "chairseatconnector"
+      },
+      {
+        "name": "can_screw_to",
+        "source": "chairleg1",
+        "target": "chairseatthread1"
+      },
+      {
+        "name": "can_screw_to",
+        "source": "chairleg2",
+        "target": "chairseatthread2"
+      }
+    ],
+    "objects": [
+      {
+        "name": "clampgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "parallelgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "inwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "outwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "defaultgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "chairnut1",
+        "properties": []
+      },
+      {
+        "name": "chairnut2",
+        "properties": []
+      },
+      {
+        "name": "chairseat",
+        "properties": []
+      },
+      {
+        "name": "chairseatbolt1",
+        "properties": []
+      },
+      {
+        "name": "chairseatbolt2",
+        "properties": []
+      },
+      {
+        "name": "chairseatconnector",
+        "properties": []
+      },
+      {
+        "name": "chairseatthread1",
+        "properties": []
+      },
+      {
+        "name": "chairseatthread2",
+        "properties": []
+      },
+      {
+        "name": "chairback",
+        "properties": []
+      },
+      {
+        "name": "chairleg1",
+        "properties": []
+      },
+      {
+        "name": "chairleg2",
+        "properties": []
+      },
+      {
+        "name": "left_hand",
+        "properties": []
+      }
+    ],
+    "relations": [
+      {
+        "name": "hold",
+        "source": "left_hand",
+        "target": "clampgripper"
+      }
+    ]
+  },
+  "parent_id": "BT02",
+  "runtime_fault_manifest": null,
+  "scenario_id": "BT06",
+  "tree_sha256": "2ed0db22dfa44ab5aeb917a66f686a499ba5826b045a594dc63930bc4ce7897a"
+}

@@ -1,0 +1,364 @@
+{
+  "semantic_capabilities": {
+    "level": "CONTRACT_AWARE",
+    "state_snapshots": true,
+    "behavior_contracts": true,
+    "tree_contracts": true,
+    "domain_catalogue": true,
+    "effect_commit_semantics": true,
+    "effect_commit_events": false,
+    "world_model": false,
+    "counterfactual_executor": false,
+    "consumed_by_hp": false
+  },
+  "contract_coverage": {
+    "behavior_count": 8,
+    "with_contract": 4,
+    "without_contract": 4,
+    "requires_count": 8,
+    "provides_count": 5,
+    "reads_count": 8,
+    "writes_count": 5,
+    "by_source": {
+      "DECLARED_DOMAIN_MODEL": 4
+    }
+  },
+  "behavior_contracts": [
+    {
+      "behavior_id": "precondition: is_empty(outwardgripper)",
+      "requires": [
+        {
+          "key": "is_empty(outwardgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          }
+        }
+      ],
+      "provides": [],
+      "reads": [
+        "is_empty(outwardgripper)"
+      ],
+      "writes": [],
+      "parameters": {
+        "arg0": "outwardgripper"
+      },
+      "source": "DECLARED_DOMAIN_MODEL",
+      "effect_commit_policy": "UNKNOWN",
+      "metadata": {
+        "adapter": "kios",
+        "kios_node_type": "precondition",
+        "predicate": "is_empty",
+        "role": "observation",
+        "semantic_role": "STATE_REQUIREMENT",
+        "provides_state": false
+      }
+    },
+    {
+      "behavior_id": "precondition: hold(left_hand, outwardgripper)",
+      "requires": [
+        {
+          "key": "hold(left_hand, outwardgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          }
+        }
+      ],
+      "provides": [],
+      "reads": [
+        "hold(left_hand, outwardgripper)"
+      ],
+      "writes": [],
+      "parameters": {
+        "arg0": "left_hand",
+        "arg1": "outwardgripper"
+      },
+      "source": "DECLARED_DOMAIN_MODEL",
+      "effect_commit_policy": "UNKNOWN",
+      "metadata": {
+        "adapter": "kios",
+        "kios_node_type": "precondition",
+        "predicate": "hold",
+        "role": "observation",
+        "semantic_role": "STATE_REQUIREMENT",
+        "provides_state": false
+      }
+    },
+    {
+      "behavior_id": "action: pick_up(left_hand, outwardgripper, lampshade)",
+      "requires": [
+        {
+          "key": "is_empty(outwardgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        },
+        {
+          "key": "hold(left_hand, outwardgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        },
+        {
+          "key": "can_manipulate(outwardgripper, lampshade)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      ],
+      "provides": [
+        {
+          "key": "hold(outwardgripper, lampshade)",
+          "value": true,
+          "polarity": "ADD",
+          "metadata": {}
+        },
+        {
+          "key": "is_empty(outwardgripper)",
+          "value": true,
+          "polarity": "DELETE",
+          "metadata": {}
+        }
+      ],
+      "reads": [
+        "is_empty(outwardgripper)",
+        "hold(left_hand, outwardgripper)",
+        "can_manipulate(outwardgripper, lampshade)"
+      ],
+      "writes": [
+        "hold(outwardgripper, lampshade)",
+        "is_empty(outwardgripper)"
+      ],
+      "parameters": {
+        "hand": "left_hand",
+        "tool": "outwardgripper",
+        "part": "lampshade"
+      },
+      "source": "DECLARED_DOMAIN_MODEL",
+      "effect_commit_policy": "DURING_EXECUTION",
+      "metadata": {
+        "adapter": "kios",
+        "kios_node_type": "action",
+        "predicate": "pick_up",
+        "schema_id": "pick_up",
+        "semantic_role": "MECHANISM",
+        "grounding": "ground_action",
+        "kios_sim_commit_attribute": "hasTakenEffect"
+      }
+    },
+    {
+      "behavior_id": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+      "requires": [
+        {
+          "key": "hold(left_hand, outwardgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        },
+        {
+          "key": "hold(outwardgripper, lampshade)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        },
+        {
+          "key": "can_place_to(lampshade, lampbulb)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      ],
+      "provides": [
+        {
+          "key": "hold(outwardgripper, lampshade)",
+          "value": true,
+          "polarity": "DELETE",
+          "metadata": {}
+        },
+        {
+          "key": "is_empty(outwardgripper)",
+          "value": true,
+          "polarity": "ADD",
+          "metadata": {}
+        },
+        {
+          "key": "is_placed_to(lampshade, lampbulb)",
+          "value": true,
+          "polarity": "ADD",
+          "metadata": {}
+        }
+      ],
+      "reads": [
+        "hold(left_hand, outwardgripper)",
+        "hold(outwardgripper, lampshade)",
+        "can_place_to(lampshade, lampbulb)"
+      ],
+      "writes": [
+        "hold(outwardgripper, lampshade)",
+        "is_empty(outwardgripper)",
+        "is_placed_to(lampshade, lampbulb)"
+      ],
+      "parameters": {
+        "hand": "left_hand",
+        "tool": "outwardgripper",
+        "part1": "lampshade",
+        "part2": "lampbulb"
+      },
+      "source": "DECLARED_DOMAIN_MODEL",
+      "effect_commit_policy": "DURING_EXECUTION",
+      "metadata": {
+        "adapter": "kios",
+        "kios_node_type": "action",
+        "predicate": "place",
+        "schema_id": "place",
+        "semantic_role": "MECHANISM",
+        "grounding": "ground_action",
+        "kios_sim_commit_attribute": "hasTakenEffect"
+      }
+    }
+  ],
+  "declared_vs_observed": [
+    {
+      "behavior_id": "selector: place(left_hand, outwardgripper, lampshade, lampbulb)",
+      "observed_reads": [
+        "place(left_hand, outwardgripper, lampshade, lampbulb)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [],
+      "declared_provides": [],
+      "declared_reads": [],
+      "declared_writes": [],
+      "has_contract": false
+    },
+    {
+      "behavior_id": "sequence: place(left_hand, outwardgripper, lampshade, lampbulb)",
+      "observed_reads": [
+        "place(left_hand, outwardgripper, lampshade, lampbulb)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [],
+      "declared_provides": [],
+      "declared_reads": [],
+      "declared_writes": [],
+      "has_contract": false
+    },
+    {
+      "behavior_id": "selector: pick_up(left_hand, outwardgripper, lampshade)",
+      "observed_reads": [
+        "pick_up(left_hand, outwardgripper, lampshade)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [],
+      "declared_provides": [],
+      "declared_reads": [],
+      "declared_writes": [],
+      "has_contract": false
+    },
+    {
+      "behavior_id": "sequence: pick_up(left_hand, outwardgripper, lampshade)",
+      "observed_reads": [
+        "pick_up(left_hand, outwardgripper, lampshade)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [],
+      "declared_provides": [],
+      "declared_reads": [],
+      "declared_writes": [],
+      "has_contract": false
+    },
+    {
+      "behavior_id": "precondition: is_empty(outwardgripper)",
+      "observed_reads": [
+        "is_empty(outwardgripper)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [
+        "is_empty(outwardgripper)"
+      ],
+      "declared_provides": [],
+      "declared_reads": [
+        "is_empty(outwardgripper)"
+      ],
+      "declared_writes": [],
+      "has_contract": true
+    },
+    {
+      "behavior_id": "precondition: hold(left_hand, outwardgripper)",
+      "observed_reads": [
+        "hold(left_hand, outwardgripper)"
+      ],
+      "observed_writes": [],
+      "declared_requires": [
+        "hold(left_hand, outwardgripper)"
+      ],
+      "declared_provides": [],
+      "declared_reads": [
+        "hold(left_hand, outwardgripper)"
+      ],
+      "declared_writes": [],
+      "has_contract": true
+    },
+    {
+      "behavior_id": "action: pick_up(left_hand, outwardgripper, lampshade)",
+      "observed_reads": [],
+      "observed_writes": [
+        "hold(outwardgripper, lampshade)",
+        "is_empty(outwardgripper)"
+      ],
+      "declared_requires": [
+        "is_empty(outwardgripper)",
+        "hold(left_hand, outwardgripper)",
+        "can_manipulate(outwardgripper, lampshade)"
+      ],
+      "declared_provides": [
+        "hold(outwardgripper, lampshade)",
+        "is_empty(outwardgripper)"
+      ],
+      "declared_reads": [
+        "is_empty(outwardgripper)",
+        "hold(left_hand, outwardgripper)",
+        "can_manipulate(outwardgripper, lampshade)"
+      ],
+      "declared_writes": [
+        "hold(outwardgripper, lampshade)",
+        "is_empty(outwardgripper)"
+      ],
+      "has_contract": true
+    },
+    {
+      "behavior_id": "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+      "observed_reads": [],
+      "observed_writes": [
+        "hold(outwardgripper, lampshade)",
+        "is_empty(outwardgripper)",
+        "is_placed_to(lampshade, lampbulb)"
+      ],
+      "declared_requires": [
+        "hold(left_hand, outwardgripper)",
+        "hold(outwardgripper, lampshade)",
+        "can_place_to(lampshade, lampbulb)"
+      ],
+      "declared_provides": [
+        "hold(outwardgripper, lampshade)",
+        "is_empty(outwardgripper)",
+        "is_placed_to(lampshade, lampbulb)"
+      ],
+      "declared_reads": [
+        "hold(left_hand, outwardgripper)",
+        "hold(outwardgripper, lampshade)",
+        "can_place_to(lampshade, lampbulb)"
+      ],
+      "declared_writes": [
+        "hold(outwardgripper, lampshade)",
+        "is_empty(outwardgripper)",
+        "is_placed_to(lampshade, lampbulb)"
+      ],
+      "has_contract": true
+    }
+  ],
+  "domain_catalogue_available": true,
+  "consumed_by_hp": false
+}

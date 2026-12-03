@@ -1,0 +1,629 @@
+{
+  "metadata": {
+    "bt_file": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/btrace/btcpp_final/TheRoboticsClub_colab-gsoc2020-Shreyas_Gokhale_docs__site_feed.xml",
+    "ticks": 60,
+    "generated_at_utc": "2026-05-11T02:23:47.653035+00:00"
+  },
+  "tree_structure": [
+    {
+      "name": "feed",
+      "parent": null,
+      "type": "Action",
+      "depth": 0,
+      "child_index": 0
+    }
+  ],
+  "frames": [
+    {
+      "tick": 0,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 1,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 2,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 3,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 4,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 5,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 6,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 7,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 8,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 9,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 10,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 11,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 12,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 13,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 14,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 15,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 16,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 17,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 18,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 19,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 20,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 21,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 22,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 23,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 24,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 25,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 26,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 27,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 28,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 29,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 30,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 31,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 32,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 33,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 34,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 35,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 36,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 37,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 38,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 39,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 40,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 41,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 42,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 43,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 44,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 45,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 46,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 47,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 48,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 49,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 50,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 51,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 52,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 53,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 54,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 55,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 56,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 57,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 58,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 59,
+      "nodes": {
+        "feed": "SUCCESS"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    }
+  ],
+  "root_cause": null,
+  "causal_chain": [],
+  "responsibility": {},
+  "merit_composite": 1.0,
+  "chain_ordering": {
+    "topological_order": [],
+    "propagation_depth": {},
+    "downstream_chain": {}
+  },
+  "frame_count": 60,
+  "max_tick": 59
+}

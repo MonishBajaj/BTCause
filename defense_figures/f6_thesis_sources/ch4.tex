@@ -1,0 +1,452 @@
+\chapter{METHODOLOGY}
+\label{ch:method}
+
+\section{System Overview}
+
+\btc{} takes three inputs: a faulted behavior tree, its initial world, and the trace of its failed execution. It
+produces a diagnosis package that a separate repair stage consumes (Figure~\ref{fig:arch}).
+
+After tick capture, two tracks run in parallel. The \emph{statistical track} mines temporal patterns, builds a
+causal graph over node statuses, runs a structural but-for test over failure nodes, and writes a mission timeline.
+Its but-for results are passed to the gap analysis, but the selected root never comes from this track. The
+\emph{semantic track} builds behavior contracts, causal gaps, a requirement graph, and typed hypotheses, and tests
+each hypothesis by symbolic counterfactual intervention; every cause \btc{} reports comes from it. The two tracks
+meet in an evidence ledger, causes checked only by contract simulation are confirmed by replay, and root selection
+chooses the cause to report. No language model is called anywhere in diagnosis. A separate repair stage then edits
+the tree and validates the edit, and every run ends with a run report for a person (Section~\ref{sec:xai}).
+
+\begin{figure}[ht]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  font=\scriptsize,
+  box/.style={draw, rounded corners=1.5pt, align=center, minimum height=8mm,
+              inner sep=2pt, text width=#1},
+  box/.default=1.9cm,
+  >={Latex[length=1.5mm]}, semithick,
+  node distance=3mm and 4mm]
+\node[box=2.0cm, fill=FAIL] (in) {faulted tree $\mathcal{T}$\\initial world $I$};
+\node[box=1.7cm, right=of in] (s1) {tick capture\\trace $\tau$};
+\node[box, fill=SEM, right=8mm of s1, yshift=8mm] (s8) {behavior\\contracts};
+\node[box, fill=SEM, right=of s8] (s9) {causal gaps};
+\node[box, fill=SEM, right=of s9] (s10) {requirement\\graph};
+\node[box, fill=SEM, right=of s10] (s11) {typed\\hypotheses};
+\node[box, fill=SEM, right=of s11] (s12) {symbolic\\counterfactuals};
+\node[box, fill=SEM, right=of s12] (s13) {AC1 / AC2 /\\AC3 test};
+\node[box, fill=STAT, right=8mm of s1, yshift=-8mm] (s2) {temporal\\patterns};
+\node[box, fill=STAT, right=of s2] (s3) {causal\\graph};
+\node[box, fill=STAT, right=of s3] (s4) {structural\\but-for test};
+\node[box, fill=STAT, right=of s4] (s56) {mission timeline,\\quality score};
+\node[box, draw=black!40, dashed, text=black!50, right=of s56] (s7) {replay viewer\\(disabled)};
+\node[box=2.1cm, right=8mm of s13, yshift=-8mm] (s14) {evidence ledger,\\replay confirmation,\\escalation notes};
+\node[box=2.0cm, right=of s14, line width=0.9pt] (s16) {root selection:\\primary, \textsc{Multiple},\\or \textsc{Unknown}};
+\draw[->] (in) -- (s1);
+\draw[->] (s1.east) -- ++(3mm,0) |- (s8.west);
+\draw[->] (s1.east) -- ++(3mm,0) |- (s2.west);
+\foreach \a/\b in {s8/s9, s9/s10, s10/s11, s11/s12, s12/s13, s2/s3, s3/s4, s4/s56}
+  \draw[->] (\a) -- (\b);
+\draw[->] (s13.east) -- ++(3mm,0) |- (s14.west);
+\draw[->] (s14) -- (s16);
+\node[font=\scriptsize\itshape, text=black!60, above=0.5mm of s10] {semantic track: supplies every accepted cause};
+\node[font=\scriptsize\itshape, text=black!60, below=0.5mm of s3, xshift=8mm] {statistical track: never the source of the selected root};
+\draw[->, densely dotted, black!70] (s4.north) -- ++(0,3.5mm) -| node[pos=0.25, above, font=\tiny, text=black!70]{but-for results} (s9.south);
+\node[box=2.0cm, fill=REP, below=14mm of s16] (sel) {repair selector\\(kind, role)};
+\node[box=2.3cm, fill=REP, left=of sel] (app) {typed applier\\or LLM proposal};
+\node[box=1.9cm, fill=REP, left=of app] (rep) {re-execute\\$\mathcal{T}'$ from $I$};
+\node[box=2.4cm, fill=REP, left=of rep] (v3) {fault-removal check\\$\mathrm{addr}(\mathcal{T}',\mu)$};
+\node[box=2.2cm, left=of v3, line width=0.9pt] (ok) {\textbf{validated}: stop;\\\textbf{sidestep}: stop\\and escalate};
+\node[box=2.5cm, below=6mm of rep, fill=FAIL] (rej) {rejected: checks fail\\or goal not reached};
+\draw[->] (s16) -- (sel);
+\foreach \a/\b in {sel/app, app/rep, rep/v3, v3/ok} \draw[->] (\a) -- (\b);
+\draw[->] (rep) -- (rej);
+\draw[->, dashed] (rej.west) -| node[pos=0.25, below, font=\scriptsize, align=center]{next attempt (loops only, max.\ 5): fixed-diagnosis loop restarts from $\mathcal{T}$;\\re-diagnosing loop carries the rejected proposal forward} (in.south);
+\end{tikzpicture}}
+\caption[The \btc{} pipeline.]{The \btc{} pipeline. Blue: semantic track. Gray: statistical track. Green: repair. The dotted arrow shows that the
+results of the structural but-for test are passed to the gap analysis; the root is always selected from the semantic
+ledger. A validated repair or a sidestep ends a run. Only a rejected attempt leads to another attempt, and only in the two
+repair loops, which allow up to five; the one-shot configuration makes one. The replay viewer and a second version of
+dependency tracing were disabled in every reported run.}
+\label{fig:arch}
+\end{figure}
+
+\section{Why Execution-Grounded Diagnosis}
+
+Each description of a failed execution supports a different kind of explanation. The failed node says where
+execution stopped; the trace says which nodes ran and how the world changed; the contracts say what each behavior
+needs and provides; and the requirement graph says which behavior should have provided what the failed node needed.
+Only their combination can distinguish a guard whose producer is missing from a guard that should not be in the tree
+at all.
+
+The diagnosis is \emph{execution-grounded} in two senses. Every hypothesis must be supported by what actually
+happened in the trace, the tree, or the state, and every accepted cause must be confirmed by running the tree again
+under an intervention. This is what distinguishes \btc{} from a language model reading the same evidence: the model
+produces a plausible explanation, whereas \btc{} produces one whose counterfactual consequence has been executed.
+
+\section{Tick Capture}
+
+Tick capture records, for every tick, the nodes visited, the status each returned, and the changes to the world
+state, which \btc{}'s symbolic runner stores as a predicate set on a blackboard. The trace also records the failed
+node and the tick at which the mission ended. All later steps read this trace rather than re-executing the
+original tree.
+
+\section{Statistical Track}
+
+The statistical track was developed first and is retained for inspection. It mines frequent sequential patterns of
+node statuses with PrefixSpan~\citep{pei2001prefixspan}, detects change points in status
+series~\citep{killick2012pelt, truong2020ruptures}, builds a directed graph over nodes and
+statuses~\citep{hagberg2008networkx}, and runs a structural but-for test that sets each failure node to
+\textsc{Success} and checks whether the mission outcome changes. It also writes the mission timeline that the run
+report reuses. Its results feed the gap analysis, but the reported root is never taken from it: it reasons about node
+statuses rather than the conditions the nodes check, and setting a failed guard to \textsc{Success} always makes the
+guard look causal, because the intervention is on the symptom.
+
+\section{Behavior Contracts and Causal Gaps}
+
+For every behavior in the tree, \btc{} collects a contract: the preconditions that must hold before the behavior runs
+and the effects that hold after it succeeds. Contracts come from the action schemas of the domain definition and
+from the condition nodes that the tree places in front of each action.
+
+\btc{} then replays the trace against these contracts and opens a \emph{causal gap} wherever a requirement is unmet,
+recording its type, the consumer behavior, the predicate, and the tick. Three gap types recur in the results:
+\begin{itemize}
+\item \emph{unsatisfied requirement}: a condition node checked a predicate that was false;
+\item \emph{unestablished required state}: a predicate needed by a consumer was never made true during the run;
+\item \emph{producer not executed}: a behavior that would produce the predicate exists in the domain but was not
+ticked.
+\end{itemize}
+In the running example DP009, all three open at \nd{precondition: hold(left\_hand, outwardgripper)} at tick 0.
+
+\section{Requirement Graph}
+
+The requirement graph has requirements and behaviors as nodes, and edges from each requirement to the behaviors that
+produce and consume it; it also links each gap to the requirement it concerns. It serves two purposes: it restricts
+the contingency search of the actual-cause test to variables related to a hypothesis, and it defines ancestry between
+causes, which root selection uses to separate upstream roots from intermediate causes.
+
+\section{Typed Hypotheses}
+
+Gaps and graph structure are turned into typed hypotheses. A hypothesis $h$ lifts a set of propositions
+$X_h = x_h$ that describe the suspected fault, for example \nd{Present(change\_tool)=FALSE} for a missing
+behavior or \nd{State(hold(left\_hand, parallelgripper))=FALSE} for an unmet state. Each hypothesis carries a
+counterfactual repair $x'_h$, such as \nd{Present(change\_tool)=TRUE}, and an intervention kind that would
+implement it as a tree or state edit. Seventeen intervention kinds are mapped, among them
+\nd{INSERT\_BEHAVIOR}, \nd{REMOVE\_NODE}, \nd{REPLACE\_BEHAVIOR}, \nd{ORDER\_REPAIR}, \nd{WRAP\_INVERTER},
+\nd{STATE\_INITIALIZATION\_REPAIR}, and \nd{UNSUPPORTED\_INTERVENTION}. Whether an edit can actually be built is
+decided later, by the repair stage.
+
+\section{Adapted Actual-Cause Test}
+\label{sec:ac}
+
+Each hypothesis is tested by intervention in \btc{}'s symbolic runner. Let $\mathrm{do}(X_h \leftarrow x'_h)$
+apply the counterfactual repair of $h$, and let $W$ be a contingency set of variables drawn from the semantic slice
+of $h$, that is, from the requirement graph, the gaps, the same objective, and the contract dependencies, held at
+their actual values $w$. The hypothesis is accepted as an actual cause if and only if
+\begin{align}
+&\text{AC1:}\quad \mathrm{out}(\mathcal{T}, I) = \textsc{Failure} \ \text{ and } \ (X_h = x_h)
+  \text{ is observed in } \tau, \mathcal{T}, \text{ or } I; \\
+&\text{AC2:}\quad \exists\, W \text{ with } |W| \le k \ \text{ such that } \notag\\
+&\qquad\quad \mathrm{out}\big(\mathcal{T}, I \mid \mathrm{do}(X_h \leftarrow x'_h,\ W \leftarrow w)\big) = \textsc{Success}; \\
+&\text{AC3:}\quad \nexists\, X' \subsetneq X_h \text{ that satisfies AC2.}
+\end{align}
+
+The bounds are $k = 2$ and at most 32 contingency tests per hypothesis, and the empty contingency is tried first.
+When the search reaches its bound first, the hypothesis is marked inconclusive because of the search limit, not
+recorded as ``not a cause'', and it does not enter the evidence ledger. An accepted cause receives the value
+$1/(1+|W|)$, where $|W|$ is the size of the contingency that established AC2.
+
+\subsection{Relation to the Halpern--Pearl Definition}
+
+The test follows the modified Halpern--Pearl definition~\citep{halpern2015, halpern2016actual} introduced in
+Section~\ref{sec:actualcausality}, which holds the contingency at its actual values and has no separate sufficiency
+clause. \btc{} implements its three conditions with the tree, its contracts, and the symbolic runner as the causal
+model, and with propositions about the tree and the world, such as \nd{Present(change\_tool)}, as variables. It
+differs from the definition in four ways, each visible in Algorithm~\ref{alg:btc}.
+\begin{enumerate}
+\item \textbf{Bounded search.} AC2 is searched with $|W| \le 2$ and at most 32 tests. A cause that needs a larger
+contingency is not found; it is marked inconclusive and stays out of the ledger.
+\item \textbf{A stricter outcome.} The definition requires only that the outcome change, here that the mission no
+longer fails. The test requires the intervened run to end in \textsc{Success}; \textsc{Running}, \textsc{Unknown},
+and unsupported interventions do not count, which is why stalled actions are often left undiagnosed.
+\item \textbf{Evidence for AC1.} A proposition must be observed in the trace, the tree, the world state, or a commit
+record; one that is only implied by the hypothesis label fails AC1.
+\item \textbf{Minimality for single variables.} AC3 is tested as subset minimality only for hypotheses that lift more
+than one variable. A single-variable hypothesis, the common case in the benchmark, satisfies it trivially.
+\end{enumerate}
+The value $1/(1+|W|)$ is reported as the implementation computes it and is not claimed to equal the formal degree of
+responsibility in the causality literature.
+
+\section{Evidence Ledger, Replay Confirmation, and Escalation Notes}
+
+After testing, \btc{} gathers the results in three records.
+
+\textbf{Evidence ledger.} The ledger $L$ collects every semantic hypothesis that passed AC1, AC2, and AC3. Every
+other hypothesis is kept in an inconclusive list together with the reason it could not be decided.
+
+\textbf{Replay confirmation.} Some ledger entries are validated by contract simulation, which checks the
+intervention against the contracts without running the tree. For these, \btc{} reruns the full edited tree, so that
+every accepted cause has also been checked by execution. In DP009, for example, the primary cause was validated by
+multi-step contract simulation and then confirmed by executable replay; both labels are recorded.
+
+\textbf{Escalation notes.} For each inconclusive hypothesis, \btc{} records why it could not be decided, for example
+because the contingency search reached its bound. These notes are kept for the run report and do not affect root
+selection.
+
+\section{Root Selection}
+\label{sec:selection}
+
+Root selection chooses the cause to report from the ledger in two steps.
+
+\textbf{Ancestry.} A cause that has an eligible ancestor in $L$, according to the requirement graph, is marked
+intermediate: it is explained by something further upstream. The remaining causes are root candidates.
+
+\textbf{Precedence rules.} The root candidates then pass through an ordered rule list, in which each rule can
+collapse, defer, or demote candidates. Appendix~\ref{app:methodtables} describes the rules that fired on the
+benchmark and how often each fired. The rules are stated over hypothesis types and the requirement graph, not over
+particular trees, so in form they apply to any behavior tree whose actions have preconditions and effects. They were,
+however, developed on this assembly domain and were not fixed before the benchmark was built, a limitation discussed
+in Chapter~\ref{ch:discussion}.
+
+If exactly one root remains, it is reported as the primary cause. If several remain, they are reported together
+as \textsc{Multiple}. If none exists, the output is \textsc{Unknown}. Algorithm~\ref{alg:btc} summarizes diagnosis
+and repair.
+
+\begin{algorithm}[ht]
+\caption{\btc{} diagnosis and repair}
+\label{alg:btc}
+\begin{algorithmic}[1]
+\Require faulted tree $\mathcal{T}$, initial world $I$, trace $\tau$
+\State $\mathcal{K} \gets \Call{Contracts}{\mathcal{T}, A}$
+\State $\Gamma \gets \Call{Gaps}{\tau, \mathcal{K}}$
+\State $\mathcal{G} \gets \Call{RequirementGraph}{\mathcal{T}, \mathcal{K}, \Gamma}$
+\State $H \gets \Call{Hypotheses}{\Gamma, \mathcal{G}}$
+\State $L \gets \emptyset$
+\For{$h \in H$}
+  \If{$\Call{AC1}{h} \wedge \Call{AC2}{h, k{=}2} \wedge \Call{AC3}{h}$}
+     \State $L \gets L \cup \{h\}$
+  \EndIf
+\EndFor
+\State $R \gets \{h \in L \mid \text{no ancestor of } h \text{ in } \mathcal{G} \text{ is in } L\}$
+\State $R \gets \Call{PrecedenceRules}{R}$
+\If{$|R| = 0$} \Return \textsc{Unknown} \EndIf
+\If{$|R| > 1$} \Return \textsc{Multiple}$(R)$ \EndIf
+\State $h^* \gets$ the unique element of $R$
+\State $e \gets \Call{TypedEdit}{h^*}$ \textbf{or} $\Call{LLMProposal}{h^*, \tau}$
+\State $\mathcal{T}' \gets e(\mathcal{T})$; \textbf{if} $\neg\,\mathrm{goal}(\mathcal{T}')$ \textbf{then} escalate
+\State $c \gets \textsc{Addressed}$ \textbf{if} $\mathrm{addr}(\mathcal{T}', \mu)$ \textbf{else} \textsc{Sidestep}
+\State \Return $(h^*, \mathcal{T}', c)$
+\end{algorithmic}
+\end{algorithm}
+
+\section{Running Example}
+\label{sec:dp009}
+
+Scenario DP009 deletes the tool-change branch from the clean tree of Figure~\ref{lst:gear}.
+Figure~\ref{fig:dp009} shows the faulted tree and the three causes that \btc{} accepts.
+
+\begin{figure}[ht]
+\centering
+\resizebox{0.95\textwidth}{!}{%
+\begin{tikzpicture}[
+  font=\small,
+  t/.style={draw, rounded corners=1pt, inner sep=2pt, anchor=west, fill=white},
+  miss/.style={draw=black!50, dashed, rounded corners=1pt, inner sep=2pt, anchor=west, text=black!55},
+  bad/.style={t, fill=FAIL, line width=0.9pt},
+  hyp/.style={font=\footnotesize, align=left, anchor=west, text width=5.0cm},
+  >={Latex[length=1.5mm]}]
+\def\dy{-6mm}
+\node[t] (r)  at (0,0)            {selector: insert(lh, ow, gear3, shaft3)};
+\node[t] (g)  at (0.4,1*\dy)      {target: is\_inserted\_to(gear3, shaft3)};
+\node[t] (s)  at (0.4,2*\dy)      {sequence: insert(\dots)};
+\node[miss] (ct) at (0.8,3*\dy)   {selector: change\_tool(lh, clamp, ow)};
+\node[t] (pk) at (0.8,4*\dy)      {selector: pick\_up(lh, ow, gear3)};
+\node[t] (pg) at (1.2,5*\dy)      {target: hold(ow, gear3)};
+\node[t] (ps) at (1.2,6*\dy)      {sequence: pick\_up(\dots)};
+\node[t] (c1) at (1.6,7*\dy)      {pre: is\_empty(ow)};
+\node[bad] (c2) at (1.6,8*\dy)    {pre: hold(lh, ow) \textbf{FAIL}};
+\node[t] (a1) at (1.6,9*\dy)      {action: pick\_up(lh, ow, gear3)};
+\node[t] (a2) at (0.8,10*\dy)     {action: insert(lh, ow, gear3, shaft3)};
+\foreach \p/\c in {r/g, r/s, s/ct, s/pk, pk/pg, pk/ps, ps/c1, ps/c2, ps/a1, s/a2}
+  \draw[black!50] ([xshift=1.5mm]\p.south west) |- (\c.west);
+\node[hyp] (h1) at (7.6,3*\dy) {\textbf{H1} missing behavior,\\\nd{Present(change\_tool)=FALSE}:\\
+  AC1--AC3 pass, no ancestor,\\replay confirms $\Rightarrow$ \textbf{primary root}};
+\node[hyp] (h7) at (7.6,6.8*\dy) {\textbf{H7} unmet state requirement\\\nd{hold(lh, ow)}: actual cause,\\
+  ancestor H1 $\Rightarrow$ intermediate};
+\node[hyp] (h8) at (7.6,10*\dy) {\textbf{H8} wrong initial state:\\actual cause, root candidate,\\
+  deferred to H1 (missing behavior)};
+\draw[->, black!60] (h1.west) -- (ct.east);
+\draw[->, black!60] (h7.west) -- (c2.east);
+\draw[->, black!60] ([xshift=-1cm]h1.south) -- node[right, font=\footnotesize]{ancestor} ([xshift=-1cm]h7.north);
+\end{tikzpicture}}
+\caption[Running example DP009 (gear line, base tree \nd{GEAR\_R05}).]{Running example DP009 (gear line, base tree \nd{GEAR\_R05}). The dashed branch is deleted by the planted
+fault; execution fails at the guard \nd{hold(lh, ow)}. Of eight hypotheses, three pass AC1 and AC2. Abbreviations:
+lh, left\_hand; ow, outwardgripper; clamp, clampgripper.}
+\label{fig:dp009}
+\end{figure}
+
+The robot starts holding \nd{defaultgripper}. Execution reaches the pick-up sequence and fails at the guard
+\nd{hold(left\_hand, outwardgripper)}, which is what a failed-node report returns. \btc{} opens three gaps at that
+guard and generates eight hypotheses. Three pass AC1 and AC2: the missing behavior H1, the unmet state requirement
+H7, and a wrong initial state H8, recorded as \nd{State(hold(left\_hand, defaultgripper))=TRUE}, which places the
+problem in the starting tool rather than in the tree.
+
+Ancestry demotes H7, because H1 produces the state that H7 requires. H8 has no eligible ancestor and is a root
+candidate, but the rule that defers a wrong-state explanation to a missing-behavior root establishing the same
+fact moves it to the alternatives. H1 remains. Its counterfactual, inserting \nd{change\_tool}, makes the
+mission succeed in multi-step contract simulation and in a full replay, and it is reported as the primary root
+with responsibility 1.0, matching the oracle subject
+\nd{selector: change\_tool(left\_hand, clampgripper, outwardgripper)}.
+
+The diagnosis does not decide whether the deleted branch can be rebuilt as an edit; that depends on the repair
+stage. Chapter~\ref{ch:results} shows that the first six edit types cannot rebuild it, and that the final system produces
+an edit that reaches the goal but is classified as a sidestep.
+
+\section{Typed Repair}
+\label{sec:repair}
+
+Repair reads the diagnosis package and does not rerun diagnosis unless a closed loop feeds a new tree back. For the
+primary cause, or for a possible candidate in some \textsc{Multiple} cases, the repair selector passes the
+intervention kind and the role of the cause to a \emph{typed applier}, the code that turns one kind of diagnosed
+fault into a concrete tree edit, such as removing a node or rebinding a parameter. An edit exists only if an applier
+implements that kind and the diagnosis supplies everything the edit needs.
+
+\textbf{Edit types of the final system.} Six edit types were present from the start: \nd{INSERT\_BEHAVIOR},
+\nd{REPLACE\_BEHAVIOR}, \nd{REMOVE\_NODE}, \nd{ORDER\_REPAIR}, \nd{WRAP\_INVERTER}, and \nd{UNWRAP\_INVERTER}. The
+final system adds \nd{REBIND\_PARAMETER}, \nd{SET\_SEQUENCE\_MEMORY}, \nd{MOVE\_NODE}, \nd{SET\_DECORATOR\_PARAMETER}
+(for timeouts, searching for the smallest value that lets the mission finish), \nd{REPLACE\_CONTROL\_NODE}, and
+\nd{STATE\_INITIALIZATION\_REPAIR}, an edit of the initial world. It also replays every surviving candidate edit before
+choosing one, inserts a missing producer together with its own unmet producers, and allows an edit on a possible
+candidate in some \textsc{Multiple} cases. Earlier versions of the repair stage, with six and with nine edit types, are
+reported in Chapter~\ref{ch:results} to show what the added edit types contribute; all versions use the same trees and
+the same diagnoses.
+
+When no edit can be built, the reason is recorded: the kind has no applier, the selector declines to edit on a cause
+whose role is only possible, the edit value is underdetermined, the payload is incomplete, or no candidate carries an
+intervention.
+
+\textbf{Model proposal.} In the model-assisted configurations, scenarios without a typed edit are sent to GPT-4o
+with the diagnosis and the tree, and the model proposes an edited tree; in the model-only configuration, every scenario
+is sent to the model. The model is set to return its most likely
+answer rather than a random sample, which is meant to make its proposals repeatable.
+
+\textbf{Repair loops.} A loop allows up to five attempts per scenario. The \emph{fixed-diagnosis loop}
+(policy A), used by the final system, always edits the original faulty tree; each retry keeps the first diagnosis and
+tells the model which earlier attempts were rejected. The \emph{re-diagnosing loop} (policy B), measured on an earlier
+version of the system, edits the tree produced by the previous attempt and diagnoses it again on its newest failure. A loop stops as a success when a repair is validated and as an
+escalation when a sidestep is detected, both decided by the fault-removal check of Section~\ref{sec:v3}. It also
+stops when the five attempts are used up, when a proposal does not change, when the same diagnosis and edit recur
+three times, or when the early checks fail twice; these no-progress stops do not use the answer key.
+
+\section{Validation and the Fault-Removal Check}
+\label{sec:v3}
+
+Every edited tree passes a series of checks. The first confirm that the edit applies, that the repaired tree builds,
+and that it can be ticked. The goal check then runs the repaired tree from the initial world, or from the edited world
+when the edit changes the initial state, and tests the goal predicate. The repaired tree is also replayed against the
+faulted scenario.
+
+If the goal is reached, the \emph{fault-removal check} decides whether the success came from removing the planted
+fault. It reads the record of the planted fault from the benchmark's answer key and checks whether that change is
+still in effect in the repaired tree; for an inserted node, for example, whether the node is still present. The rule
+is chosen by the operation that planted the fault. A substituted parameter counts as removed when the planted value is
+gone from the action's arguments; a deleted behavior, when it is present again; a reordering, when the producer again
+comes before the consumer; and an initial-state fault, when the edited world reverses the planted change. For runtime
+faults that block an action or null its effect, the repair counts when the repaired tree reaches the goal while the
+injected fault is still applied, that is, when the tree tolerates the fault. Appendix~\ref{app:v3} lists the rule for
+every fault type. A repair that reaches the goal and passes the check is \emph{validated}; one that reaches the goal
+but fails it is a \emph{sidestep}, and is escalated rather than accepted.
+
+The distinction exists because goal-reaching is easy to achieve without removing a fault. If a guard blocks the
+mission because it was wrongly inserted, the correct repair removes the guard, but wrapping it in an inverter also lets
+the mission proceed. Both edits reach the goal; only the first restores the intended tree.
+
+\textbf{The check is an evaluation instrument.} Because it reads the answer key, the fault-removal check is not
+available to a robot in deployment, where the planted fault is unknown. Two consequences follow. Every repair number in
+Chapter~\ref{ch:results} is measured with knowledge of the planted fault, and the repair loops use the check to decide
+when to stop. The model, however, does not see the answer key when it proposes an edit: in the fixed-diagnosis loop the
+history of rejected attempts can include rejection reasons, but a sidestep ends the loop before another prompt is
+built, so the fault-removal verdict never reaches the model. A deployed loop would still need a stopping rule that does
+not depend on the answer key.
+
+\section{Run Report}
+\label{sec:xai}
+
+Each run ends with a \emph{run report}: one human-readable document that tells a person what happened, what was
+diagnosed, what was changed, and whether the change removed the fault. It is assembled after repair and validation
+from records the pipeline has already written, it is deterministic, and no language model writes it.
+Figure~\ref{fig:xai} shows where its content comes from, and Appendix~\ref{app:methodtables} maps the questions a
+person may ask to the part of the report that answers each.
+
+\begin{figure}[ht]
+\centering
+\resizebox{0.92\textwidth}{!}{%
+\begin{tikzpicture}[
+  font=\small,
+  st/.style={draw, rounded corners=1.5pt, align=center, text width=4.6cm, minimum height=10mm, inner sep=3pt},
+  sec/.style={draw, align=left, text width=7.0cm, inner sep=4pt, fill=REP},
+  >={Latex[length=1.6mm]}, semithick]
+\node[sec] (p1) {\textbf{1. What happened}\\ticks that ran normally, the node that failed, and the tick at which it failed};
+\node[sec, below=4mm of p1] (p2) {\textbf{2. What was diagnosed}\\selected cause and why it matters, alternatives, or \textsc{Unknown} / \textsc{Multiple} with the reason};
+\node[sec, below=4mm of p2] (p3) {\textbf{3. What changed}\\edit type, edited node, tree difference, or why no edit could be built};
+\node[sec, below=4mm of p3] (p4) {\textbf{4. What it means}\\goal reached, fault removed or sidestepped; outcome: validated, escalated, or rejected};
+\node[st, fill=FAIL, left=14mm of p1] (run) {failed run: tick capture\\and mission timeline};
+\node[st, fill=SEM, left=14mm of p2] (diag) {diagnosis: semantic track,\\evidence ledger, root selection};
+\node[st, fill=REP, left=14mm of p3] (rep) {repair: typed edit\\or model proposal};
+\node[st, left=14mm of p4] (val) {validation: fresh run,\\fault-removal check};
+\foreach \a/\b in {run/diag, diag/rep, rep/val} \draw[->] (\a) -- (\b);
+\foreach \a/\b in {run/p1, diag/p2, rep/p3, val/p4} \draw[->, dashed] (\a) -- (\b);
+\node[draw, thick, rounded corners=2pt, inner sep=5pt, fit=(p1)(p2)(p3)(p4)] (box) {};
+\node[font=\small\bfseries, above=1mm of box] {Run report};
+\end{tikzpicture}}
+\caption[Content of the run report.]{Content of the run report. Each part is filled from the step of the pipeline on its left. The report is
+written once, at the end of the run, and is not read by any step of the pipeline.}
+\label{fig:xai}
+\end{figure}
+
+\textbf{What happened.} From the mission timeline: the ticks that executed normally, the node that returned
+\emph{FAILURE}, and the tick at which it failed. For ST017, for example, ticks 0--3 ran normally and
+\nd{precondition: hold(inwardgripper, chairnut2)} failed at tick 4.
+
+\textbf{What was diagnosed.} From root selection: the selected cause with its display string (for example
+\nd{Present(change\_tool)=FALSE}), its causal position (for example \textsc{Upstream} of the failed node), why it
+matters, its counterfactual, and how it was validated, together with the alternatives that passed the actual-cause test
+but were not selected. When no single root was selected, the report gives \textsc{Unknown} or \textsc{Multiple}, the
+reason from the selection trace, and any co-roots.
+
+\textbf{What changed.} From the repair stage: the edit type, the address of the edited node, and the difference
+between the faulty and the repaired tree, or the blocking reason when no edit could be built.
+
+\textbf{What it means.} From validation: whether the repaired tree reached the goal and in how many ticks, whether the
+fault-removal check passed, and the outcome: validated on the diagnosed cause, escalated, or rejected.
+
+\textbf{What happens next.} \btc{} does not resume a mission from the tick at which it stopped. Each repair attempt
+starts again from the faulty tree and the initial world, and a repaired tree is validated by a fresh run. What
+continues is decided by the outcome in the report: a validated tree is the tree to execute, while a sidestep or a
+rejected attempt is escalated to a person. The report does not name the currently active node or wait for approval
+before a repaired tree runs.
+
+\textbf{Scope.} A run report is produced for every run in Chapter~\ref{ch:results}. It describes results and does not
+change them, and it keeps the diagnosis confidence and the repair verdict as separate fields, because they come from
+different steps and can differ. No study has measured whether people understand it.
+
+\section{Baselines}
+\label{sec:baselines}
+
+\btc{} is compared with six diagnosis baselines. The selection rules of B1 and B2 were fixed before the benchmark was
+built; \btc{}'s own root-selection rules were not (Section~\ref{sec:selection}).
+\begin{description}
+\item[M0, failed node.] Reports the node that returned \emph{FAILURE}.
+\item[M1, trace-stage actual cause.] Reports the node with the highest responsibility among those that the structural
+but-for test of the statistical track marks as an actual cause, abstaining as \textsc{Unknown} when none is marked and
+as \textsc{Multiple} when several tie. It isolates what the trace-stage causality test contributes on its own.
+\item[M2, LLM diagnoser.] GPT-4o-mini, set to return its most likely answer, given the evidence bundle with a fixed
+prompt. It is run three times and the most frequent answer is kept.
+\item[B1, earliest gap.] Reports the earliest unsatisfied-requirement gap that belongs to the failed skill, breaks
+ties by child index, and abstains if a tie cannot be broken.
+\item[B2, parameter mismatch.] Reports a parameter if exactly one parameter of the failed action is mismatched, and
+abstains otherwise.
+\item[B1P, earliest gap with predicate.] Uses B1's gap selection but reports the unsatisfied predicate instead of the
+consumer node, abstaining whenever B1 does or the gap has no predicate. It was added after it became clear that B1's
+consumer is always the failed node, to test whether naming the predicate changes the score. It is reported beside B1
+and is not part of the five-baseline union.
+\end{description}
+All baselines are scored by the same scoring function as \btc{}.

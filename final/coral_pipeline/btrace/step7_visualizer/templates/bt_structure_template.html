@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BTrace — Behavior Tree Structure</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; overflow: hidden; font-family: system-ui, Segoe UI, sans-serif; }
+    body {
+      background: #1a1a2e;
+      color: #e0e0e0;
+      display: flex;
+      flex-direction: column;
+    }
+    .topbar {
+      flex-shrink: 0;
+      padding: 12px 20px;
+      background: #16213e;
+      border-bottom: 1px solid #333;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 12px 24px;
+    }
+    .topbar h1 { font-size: 1.15rem; font-weight: 600; color: #fff; }
+    .topbar .meta { font-size: 0.85rem; color: #aaa; }
+    .topbar .meta strong { color: #ddd; }
+    .main {
+      flex: 1;
+      display: flex;
+      min-height: 0;
+    }
+    .svg-wrap {
+      flex: 1;
+      position: relative;
+      min-width: 0;
+      cursor: grab;
+      padding-bottom: 72px;
+    }
+    .svg-wrap.panning { cursor: grabbing; }
+    .svg-wrap svg { width: 100%; height: 100%; display: block; background: #1a1a2e; }
+    aside.causal-panel {
+      width: 260px;
+      flex-shrink: 0;
+      background: #16213e;
+      border-left: 1px solid #333;
+      padding: 14px;
+      overflow-y: auto;
+      font-size: 0.82rem;
+    }
+    aside.causal-panel h2 {
+      font-size: 0.95rem;
+      color: #fff;
+      margin-bottom: 12px;
+      border-bottom: 1px solid #444;
+      padding-bottom: 8px;
+    }
+    aside.causal-panel h3 { font-size: 0.78rem; color: #888; text-transform: uppercase; margin: 10px 0 6px; }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.72rem;
+      margin: 2px;
+      background: #333;
+      color: #eee;
+    }
+    .badge.chain { background: #3a2a0a; border: 1px solid #FF9800; color: #ffb74d; }
+    .badge.root { background: #4a1010; border: 1px solid #F44336; color: #ffcdd2; }
+    .chain-flow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 8px 0; }
+    .chain-arrow { color: #FF9800; font-weight: bold; }
+    #chain-visit-note { margin-top: 6px; font-size: 0.72rem; color: #aaa; line-height: 1.35; }
+    .chain-node-badge.chain-visited-this-tick { font-weight: bold; color: #fff; box-shadow: 0 0 0 1px #64b5f6; }
+    .merit-row { margin: 8px 0; }
+    .merit-row label { display: block; color: #aaa; font-size: 0.75rem; margin-bottom: 2px; }
+    .merit-bar-wrap { height: 8px; background: #333; border-radius: 4px; overflow: hidden; }
+    .merit-bar { height: 100%; border-radius: 4px; transition: width 0.2s; }
+    .merit-bar.good { background: #4caf50; }
+    .merit-bar.mid { background: #ffeb3b; }
+    .merit-bar.bad { background: #f44336; }
+    .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+    .chip { background: #2a2a40; border: 1px solid #555; padding: 2px 8px; border-radius: 12px; font-size: 0.72rem; }
+    #node-float {
+      position: fixed;
+      display: none;
+      z-index: 1000;
+      background: #0f3460;
+      border: 1px solid #64b5f6;
+      border-radius: 8px;
+      padding: 12px 14px;
+      min-width: 220px;
+      max-width: 320px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+      font-size: 0.82rem;
+      pointer-events: none;
+    }
+    #node-float.visible { display: block; }
+    #node-float h4 { color: #fff; margin-bottom: 8px; font-size: 0.9rem; }
+    #node-float p { margin: 4px 0; color: #ccc; }
+    #node-float .tag { color: #81c784; }
+    .tick-controls-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 64px;
+      background: #0d0d1a;
+      border-top: 1px solid #333;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 0 24px;
+      z-index: 600;
+    }
+    .tick-controls-bar button {
+      background: #1a1a2e;
+      border: 1px solid #444;
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .tick-controls-bar button:hover:not(:disabled) { background: #252540; }
+    .tick-controls-bar button:disabled { opacity: 0.4; cursor: not-allowed; }
+    .tick-label {
+      font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+      color: #fff;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+    .scrubber-col {
+      width: 40%;
+      min-width: 140px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      justify-content: center;
+    }
+    .tick-timeline {
+      display: block;
+      width: 100%;
+      height: 16px;
+      vertical-align: top;
+    }
+    .tick-range { width: 100%; }
+    .tick-controls-bar label { font-size: 12px; color: #ccc; display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+    .tick-controls-bar select {
+      background: #1a1a2e;
+      border: 1px solid #444;
+      color: #fff;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+    }
+    .mission-chip {
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .mission-chip.success { background: #1b5e20; color: #c8e6c9; }
+    .mission-chip.failure { background: #b71c1c; color: #ffcdd2; }
+    #tick-no-data { color: #888; font-size: 12px; white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <script type="application/json" id="replay-data">__REPLAY_DATA_JSON__</script>
+  <div class="topbar">
+    <h1>BTrace — Behavior Tree Structure</h1>
+    <span class="meta" id="meta-line"></span>
+  </div>
+  <div class="main">
+    <div class="svg-wrap" id="svg-wrap">
+      <svg id="bt-svg" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arrow-causal" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+            <path d="M0,0 L0,6 L9,3 z" fill="#FF9800" />
+          </marker>
+          <filter id="root-glow" x="-50%" y="-50%" width="200%" height="200%">
+            <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#F44336" flood-opacity="0.9"/>
+          </filter>
+          <filter id="sel-glow" x="-50%" y="-50%" width="200%" height="200%">
+            <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#ffffff" flood-opacity="0.85"/>
+          </filter>
+        </defs>
+        <g id="viewport">
+          <g id="edges"></g>
+          <g id="nodes"></g>
+          <g id="legend"></g>
+        </g>
+      </svg>
+    </div>
+    <aside class="causal-panel" id="causal-panel">
+      <h2>Causal Analysis</h2>
+      <div id="panel-root"></div>
+      <h3>Chain</h3>
+      <div id="panel-chain"></div>
+      <h3>MERIT</h3>
+      <div id="panel-merit"></div>
+      <h3>Changepoint ticks</h3>
+      <div id="panel-changepoints"></div>
+    </aside>
+  </div>
+  <div id="node-float"></div>
+  <div class="tick-controls-bar" id="tick-controls-bar">
+    <button type="button" id="btn-tick-prev" aria-label="Previous tick">◀</button>
+    <button type="button" id="btn-tick-play" aria-label="Play or pause">▶ Play</button>
+    <button type="button" id="btn-tick-next" aria-label="Next tick">▶</button>
+    <span class="tick-label" id="tick-label">Tick 0 / 0</span>
+    <div class="scrubber-col" id="scrubber-col">
+      <canvas class="tick-timeline" id="tick-timeline" height="16" width="300"></canvas>
+      <input type="range" class="tick-range" id="tick-range" min="0" max="0" value="0" step="1" />
+    </div>
+    <label>Speed
+      <select id="tick-speed" aria-label="Playback speed">
+        <option value="2000">0.5×</option>
+        <option value="1000" selected>1×</option>
+        <option value="500">2×</option>
+        <option value="250">4×</option>
+      </select>
+    </label>
+    <label><input type="checkbox" id="active-path-only" /> Highlight active path only</label>
+    <div class="tick-bar-right" style="margin-left:auto;display:flex;align-items:center;gap:10px;">
+      <span class="mission-chip" id="tick-mission-chip" style="display:none;"></span>
+      <span id="tick-no-data" style="display:none;">No tick data</span>
+    </div>
+  </div>
+
+  <script>
+(function() {
+  const raw = document.getElementById('replay-data').textContent;
+  const data = JSON.parse(raw);
+  const treeList = data.tree_structure || [];
+  const ca = data.causal_annotations || {};
+  const causalPairs = ca.causal_chain || data.causal_chain || [];
+  const rootCauseTick = ca.root_cause_tick != null ? ca.root_cause_tick : data.root_cause_tick;
+  const expl = data.explanation || {};
+  var rcRaw = data.root_cause != null ? data.root_cause : expl.root_cause;
+  if (rcRaw && typeof rcRaw === 'object' && rcRaw.node_name) rcRaw = rcRaw.node_name;
+  const rootCauseName = (rcRaw != null ? String(rcRaw) : '').trim();
+
+  function slugify(name) {
+    return String(name).replace(/[^a-zA-Z0-9]/g, '_');
+  }
+
+  const frames = data.frames || [];
+  const totalTicks = frames.length || data.total_ticks || 0;
+  const meritComp = data.merit_composite != null ? data.merit_composite : (data.merit_breakdown && data.merit_breakdown.composite);
+  const missionOut = data.mission_outcome != null ? data.mission_outcome : '—';
+
+  function parseChangepointTicks(arr) {
+    if (!arr || !arr.length) return [];
+    return arr.map(function(x) {
+      if (typeof x === 'number' && !isNaN(x)) return x;
+      if (x && typeof x === 'object' && x.tick != null) return Number(x.tick);
+      var n = Number(x);
+      return isNaN(n) ? null : n;
+    }).filter(function(t) { return t != null && !isNaN(t); });
+  }
+  var changepointTicks = parseChangepointTicks(ca.changepoints || data.changepoints || []);
+
+  function buildRhoMap() {
+    const m = Object.assign({}, data.responsibility || {});
+    frames.forEach(function(f) {
+      (f.node_status || []).forEach(function(ns) {
+        const n = ns.name || ns.node;
+        const r = ns.rho != null ? ns.rho : (ns.responsibility != null ? ns.responsibility : 0);
+        if (n && typeof r === 'number' && r > (m[n] || 0)) m[n] = r;
+      });
+    });
+    const byNode = data.aggregate_annotations && data.aggregate_annotations.responsibility_by_node;
+    if (byNode && typeof byNode === 'object') {
+      Object.keys(byNode).forEach(function(k) {
+        const v = byNode[k];
+        if (typeof v === 'number' && v > (m[k] || 0)) m[k] = v;
+      });
+    }
+    const scores = expl.node_scores;
+    if (scores && typeof scores === 'object') {
+      Object.keys(scores).forEach(function(k) {
+        const s = scores[k];
+        const r = s && (s.rho != null ? s.rho : s.responsibility);
+        if (typeof r === 'number' && r > (m[k] || 0)) m[k] = r;
+      });
+    }
+    return m;
+  }
+  const rhoMap = buildRhoMap();
+
+  const causalNodeSet = new Set();
+  const causalEdgeSet = new Set();
+  (causalPairs || []).forEach(function(pair) {
+    if (Array.isArray(pair) && pair.length >= 2) {
+      const a = String(pair[0]);
+      const b = String(pair[1]);
+      causalNodeSet.add(a);
+      causalNodeSet.add(b);
+      causalEdgeSet.add(a + '\0' + b);
+    }
+  });
+
+  const TOP_PAD = 80;
+  const DEPTH_Y = 120;
+  const SIBLING_GAP = 160;
+  const LEAF_UNIT = 180;
+
+  function normType(t) {
+    const s = (t || '').toString().toLowerCase();
+    if (s.indexOf('sequence') >= 0) return 'sequence';
+    if (s.indexOf('selector') >= 0 || s.indexOf('fallback') >= 0) return 'selector';
+    if (s.indexOf('condition') >= 0) return 'condition';
+    if (s.indexOf('action') >= 0 || s.indexOf('decorator') >= 0) return 'action';
+    return 'unknown';
+  }
+
+  function nodeDims(nt) {
+    if (nt === 'sequence' || nt === 'selector') return { w: 140, h: 50 };
+    return { w: 130, h: 44 };
+  }
+
+  const byName = {};
+  const roots = [];
+  treeList.forEach(function(s) {
+    byName[s.name] = {
+      name: s.name,
+      parent: s.parent || null,
+      type: s.type,
+      depth: s.depth != null ? s.depth : 0,
+      child_index: s.child_index != null ? s.child_index : 0,
+      raw: s,
+      children: []
+    };
+  });
+  treeList.forEach(function(s) {
+    const n = byName[s.name];
+    if (s.parent && byName[s.parent]) {
+      byName[s.parent].children.push(n);
+    } else if (!s.parent) {
+      roots.push(n);
+    }
+  });
+  Object.keys(byName).forEach(function(k) {
+    byName[k].children.sort(function(a, b) { return a.child_index - b.child_index; });
+  });
+
+  function assignX(node, startX) {
+    if (!node.children.length) {
+      node.cx = startX + LEAF_UNIT / 2;
+      return startX + LEAF_UNIT;
+    }
+    var cur = startX;
+    node.children.forEach(function(c, i) {
+      cur = assignX(c, cur);
+      if (i < node.children.length - 1) cur += SIBLING_GAP;
+    });
+    node.cx = (node.children[0].cx + node.children[node.children.length - 1].cx) / 2;
+    return cur;
+  }
+
+  function subtreeRight(n) {
+    var d = nodeDims(normType(n.type));
+    var r = n.cx + d.w / 2;
+    n.children.forEach(function(c) { r = Math.max(r, subtreeRight(c)); });
+    return r;
+  }
+  var cursor = 40;
+  roots.forEach(function(root) {
+    assignX(root, cursor);
+    cursor = subtreeRight(root) + SIBLING_GAP;
+  });
+
+  function setDepthY(node, d) {
+    node.cy = TOP_PAD + d * DEPTH_Y;
+    node.depth = d;
+    node.children.forEach(function(c) { setDepthY(c, d + 1); });
+  }
+  roots.forEach(function(r) { setDepthY(r, 0); });
+
+  var minX = Infinity, maxX = -Infinity, maxY = 0;
+  function bbox(node) {
+    var d = nodeDims(normType(node.type));
+    minX = Math.min(minX, node.cx - d.w / 2);
+    maxX = Math.max(maxX, node.cx + d.w / 2);
+    maxY = Math.max(maxY, node.cy + d.h / 2);
+    node.children.forEach(bbox);
+  }
+  roots.forEach(bbox);
+  if (!isFinite(minX)) { minX = 0; maxX = 400; maxY = 200; }
+
+  var margin = 80;
+  var offsetX = margin - minX;
+  roots.forEach(function shift(n) {
+    n.cx += offsetX;
+    n.children.forEach(shift);
+  });
+  minX += offsetX;
+  maxX += offsetX;
+
+  var svgW = Math.max(maxX + margin, 600);
+  var svgH = Math.max(maxY + margin + 150, 430);
+  var svg = document.getElementById('bt-svg');
+  svg.setAttribute('viewBox', '0 0 ' + svgW + ' ' + svgH);
+
+  var edgesG = document.getElementById('edges');
+  var nodesG = document.getElementById('nodes');
+  var legendG = document.getElementById('legend');
+  var viewport = document.getElementById('viewport');
+
+  function bottomOf(n) {
+    var d = nodeDims(normType(n.type));
+    return { x: n.cx, y: n.cy + d.h / 2 };
+  }
+  function topOf(n) {
+    var d = nodeDims(normType(n.type));
+    return { x: n.cx, y: n.cy - d.h / 2 };
+  }
+
+  function drawEdges(parent) {
+    if (!parent) return;
+    parent.children.forEach(function(ch) {
+      var p = bottomOf(parent);
+      var c = topOf(ch);
+      var line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+      line.setAttribute('x1', p.x);
+      line.setAttribute('y1', p.y);
+      line.setAttribute('x2', c.x);
+      line.setAttribute('y2', c.y);
+      var isCausal = causalEdgeSet.has(parent.name + '\0' + ch.name);
+      if (isCausal) {
+        line.setAttribute('stroke', '#FF9800');
+        line.setAttribute('stroke-width', '3');
+        line.setAttribute('marker-end', 'url(#arrow-causal)');
+      } else {
+        line.setAttribute('stroke', '#555');
+        line.setAttribute('stroke-width', '2');
+      }
+      edgesG.appendChild(line);
+      drawEdges(ch);
+    });
+  }
+  roots.forEach(function(r) { drawEdges(r); });
+
+  var selectedGroup = null;
+
+  function drawNode(n) {
+    var nt = normType(n.type);
+    var d = nodeDims(nt);
+    var g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    g.setAttribute('class', 'bt-node');
+    g.setAttribute('data-name', n.name);
+    g.setAttribute('id', slugify(n.name));
+    g.setAttribute('transform', 'translate(' + (n.cx - d.w/2) + ',' + (n.cy - d.h/2) + ')');
+    g.style.cursor = 'pointer';
+
+    var rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+    rect.setAttribute('width', d.w);
+    rect.setAttribute('height', d.h);
+    if (nt === 'selector') {
+      rect.setAttribute('rx', '25');
+      rect.setAttribute('ry', '25');
+    } else if (nt === 'sequence') {
+      rect.setAttribute('rx', '0');
+      rect.setAttribute('ry', '0');
+    } else {
+      rect.setAttribute('rx', '8');
+      rect.setAttribute('ry', '8');
+    }
+
+    var stroke = '#777';
+    var fill = '#222';
+    if (nt === 'sequence') { stroke = '#64b5f6'; fill = '#1a2a3a'; }
+    else if (nt === 'selector') { stroke = '#ce93d8'; fill = '#2a1a3a'; }
+    else if (nt === 'action') { stroke = '#81c784'; fill = '#1a2e1a'; }
+    else if (nt === 'condition') { stroke = '#ffb74d'; fill = '#2e2a1a'; }
+
+    var isRootCause = rootCauseName && n.name === rootCauseName;
+    var inChain = causalNodeSet.has(n.name);
+    if (inChain && !isRootCause) {
+      fill = '#3a2a0a';
+      stroke = '#FF9800';
+    }
+    if (isRootCause) {
+      fill = '#4a1010';
+      stroke = '#F44336';
+    }
+
+    rect.setAttribute('fill', fill);
+    rect.setAttribute('stroke', stroke);
+    rect.setAttribute('stroke-width', '2');
+    if (isRootCause) {
+      rect.setAttribute('filter', 'url(#root-glow)');
+    }
+    g.appendChild(rect);
+
+    var sym = nt === 'sequence' ? '\u2192' : (nt === 'selector' ? '?' : '');
+    var t1 = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    t1.setAttribute('x', d.w / 2);
+    t1.setAttribute('y', 22);
+    t1.setAttribute('text-anchor', 'middle');
+    t1.setAttribute('fill', '#fff');
+    t1.setAttribute('font-size', '13');
+    t1.setAttribute('font-weight', 'bold');
+    t1.textContent = (sym ? sym + ' ' : '') + n.name;
+    g.appendChild(t1);
+
+    var t2 = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    t2.setAttribute('x', d.w / 2);
+    t2.setAttribute('y', 38);
+    t2.setAttribute('text-anchor', 'middle');
+    t2.setAttribute('fill', '#999');
+    t2.setAttribute('font-size', '10');
+    t2.textContent = '[' + (n.type || nt) + ']';
+    g.appendChild(t2);
+
+    var line3y = 52;
+    if (isRootCause) {
+      var t3 = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      t3.setAttribute('x', d.w / 2);
+      t3.setAttribute('y', line3y);
+      t3.setAttribute('text-anchor', 'middle');
+      t3.setAttribute('fill', '#F44336');
+      t3.setAttribute('font-size', '11');
+      t3.textContent = '\u26A0 ROOT CAUSE';
+      g.appendChild(t3);
+    } else if (inChain) {
+      var t3b = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      t3b.setAttribute('x', d.w / 2);
+      t3b.setAttribute('y', line3y);
+      t3b.setAttribute('text-anchor', 'middle');
+      t3b.setAttribute('fill', '#FF9800');
+      t3b.setAttribute('font-size', '11');
+      t3b.textContent = 'causal chain';
+      g.appendChild(t3b);
+    }
+    var rho = rhoMap[n.name];
+    if (rho != null && rho > 0) {
+      var tr = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      tr.setAttribute('x', d.w / 2);
+      tr.setAttribute('y', isRootCause || inChain ? line3y + 14 : line3y);
+      tr.setAttribute('text-anchor', 'middle');
+      tr.setAttribute('fill', '#fff');
+      tr.setAttribute('font-size', '10');
+      tr.textContent = '\u03C1 = ' + Number(rho).toFixed(3);
+      g.appendChild(tr);
+    }
+
+    var badge = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    badge.setAttribute('id', 'badge-' + slugify(n.name));
+    badge.setAttribute('cx', String(d.w - 8));
+    badge.setAttribute('cy', '8');
+    badge.setAttribute('r', '7');
+    badge.setAttribute('style', 'display: none; pointer-events: none;');
+    badge.setAttribute('stroke', '#1a1a2e');
+    badge.setAttribute('stroke-width', '1');
+    g.appendChild(badge);
+
+    var title = document.createElementNS('http://www.w3.org/2000/svg', 'title');
+    title.textContent = 'Name: ' + n.name + '\nType: ' + (n.type || nt) + '\nDepth: ' + n.depth + '\nResponsibility: ' + (rho != null ? rho : '—');
+    g.appendChild(title);
+
+    g.addEventListener('click', function(ev) {
+      ev.stopPropagation();
+      if (selectedGroup) {
+        var prev = selectedGroup.querySelector('rect');
+        if (prev) prev.removeAttribute('filter');
+      }
+      selectedGroup = g;
+      rect.setAttribute('filter', 'url(#sel-glow)');
+      showFloat(ev.clientX, ev.clientY, n, nt, rho, isRootCause, inChain);
+    });
+
+    nodesG.appendChild(g);
+    n.children.forEach(drawNode);
+  }
+  roots.forEach(drawNode);
+
+  function legendItem(x, y, w, h, stroke, fill, label, extra) {
+    var gg = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    gg.setAttribute('transform', 'translate(' + x + ',' + y + ')');
+    var r = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+    r.setAttribute('width', w);
+    r.setAttribute('height', h);
+    r.setAttribute('rx', extra && extra.rx != null ? extra.rx : 4);
+    r.setAttribute('fill', fill || '#333');
+    r.setAttribute('stroke', stroke || '#666');
+    r.setAttribute('stroke-width', extra && extra.swidth != null ? extra.swidth : 1);
+    if (extra && extra.filter) r.setAttribute('filter', extra.filter);
+    gg.appendChild(r);
+    var t = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    t.setAttribute('x', w + 10);
+    t.setAttribute('y', h / 2 + 4);
+    t.setAttribute('fill', '#ccc');
+    t.setAttribute('font-size', '11');
+    t.textContent = label;
+    gg.appendChild(t);
+    return gg;
+  }
+
+  var ly = svgH - 148;
+  var lx = 16;
+  legendG.appendChild(legendItem(lx, ly, 22, 14, '#64b5f6', '#1a2a3a', 'Sequence (\u2192)', { rx: 0 }));
+  legendG.appendChild(legendItem(lx, ly + 22, 22, 14, '#ce93d8', '#2a1a3a', 'Selector (?)', { rx: 7 }));
+  legendG.appendChild(legendItem(lx, ly + 44, 22, 12, '#81c784', '#1a2e1a', 'Action', {}));
+  legendG.appendChild(legendItem(lx, ly + 64, 22, 12, '#ffb74d', '#2e2a1a', 'Condition', {}));
+  legendG.appendChild(legendItem(lx, ly + 84, 22, 12, '#F44336', '#4a1010', 'Root Cause', { filter: 'url(#root-glow)', swidth: 2 }));
+  legendG.appendChild(legendItem(lx, ly + 106, 22, 12, '#FF9800', '#3a2a0a', 'Causal Chain', { swidth: 2 }));
+  legendG.appendChild(legendItem(lx, ly + 128, 22, 12, '#5c5c6e', '#2d2d38', 'Inactive this tick (no execution event)', { swidth: 1 }));
+
+  var edgeLeg = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+  edgeLeg.setAttribute('transform', 'translate(' + (lx + 200) + ',' + (ly + 90) + ')');
+  var ln = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+  ln.setAttribute('x1', '0');
+  ln.setAttribute('y1', '8');
+  ln.setAttribute('x2', '40');
+  ln.setAttribute('y2', '8');
+  ln.setAttribute('stroke', '#FF9800');
+  ln.setAttribute('stroke-width', '3');
+  ln.setAttribute('marker-end', 'url(#arrow-causal)');
+  edgeLeg.appendChild(ln);
+  var lt = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+  lt.setAttribute('x', '48');
+  lt.setAttribute('y', '12');
+  lt.setAttribute('fill', '#ccc');
+  lt.setAttribute('font-size', '11');
+  lt.textContent = 'Causal Edge';
+  edgeLeg.appendChild(lt);
+  legendG.appendChild(edgeLeg);
+
+  document.getElementById('meta-line').innerHTML =
+    '<strong>Total ticks:</strong> ' + totalTicks +
+    ' &nbsp;|&nbsp; <strong>Nodes:</strong> ' + treeList.length +
+    ' &nbsp;|&nbsp; <strong>Mission:</strong> ' + escapeHtml(String(missionOut)) +
+    ' &nbsp;|&nbsp; <strong>MERIT:</strong> ' + (meritComp != null ? Number(meritComp).toFixed(4) : '—');
+
+  function escapeHtml(s) {
+    return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  }
+
+  var panelRoot = document.getElementById('panel-root');
+  var tickStr = rootCauseTick != null ? String(rootCauseTick) : '—';
+  var rhoRC = rhoMap[rootCauseName] != null ? Number(rhoMap[rootCauseName]).toFixed(3) : '—';
+  panelRoot.innerHTML = '<h3>Root cause</h3><p><span class="badge root">' + escapeHtml(rootCauseName || '—') + '</span></p>' +
+    '<p>Tick: <strong>' + tickStr + '</strong></p><p>Responsibility: <strong>' + rhoRC + '</strong></p>';
+
+  function orderedChainNodes(pairs) {
+    if (!pairs || !pairs.length) return [];
+    var out = [];
+    pairs.forEach(function(pair, i) {
+      if (!Array.isArray(pair) || pair.length < 2) return;
+      var a = String(pair[0]);
+      var b = String(pair[1]);
+      if (i === 0) out.push(a, b);
+      else if (out.length && out[out.length - 1] === a) out.push(b);
+      else { out.push(a, b); }
+    });
+    return out;
+  }
+  var chainEl = document.getElementById('panel-chain');
+  chainEl.innerHTML = '';
+  var ordered = orderedChainNodes(causalPairs);
+  if (ordered.length) {
+    var flow = document.createElement('div');
+    flow.className = 'chain-flow';
+    ordered.forEach(function(name, i) {
+      if (i) {
+        var ar = document.createElement('span');
+        ar.className = 'chain-arrow';
+        ar.textContent = '\u2192';
+        flow.appendChild(ar);
+      }
+      var b = document.createElement('span');
+      b.className = 'badge chain chain-node-badge';
+      b.setAttribute('data-chain-node', name);
+      b.textContent = name;
+      flow.appendChild(b);
+    });
+    chainEl.appendChild(flow);
+    var note = document.createElement('div');
+    note.id = 'chain-visit-note';
+    chainEl.appendChild(note);
+  } else {
+    chainEl.innerHTML = '<p style="color:#888">No chain edges.</p>';
+  }
+
+  function meritClass(v) {
+    if (v == null || isNaN(v)) return 'bad';
+    if (v >= 0.95) return 'good';
+    if (v >= 0.8) return 'mid';
+    return 'bad';
+  }
+
+  var mb = data.merit_breakdown || {};
+  var mTemp = mb.temporal_accuracy;
+  var mCau = mb.causal_consistency;
+  var mComp = mb.composite != null ? mb.composite : meritComp;
+  var meritHtml = '';
+  function row(label, val) {
+    var v = val != null && !isNaN(val) ? Number(val) : null;
+    var pct = v != null ? Math.min(100, Math.max(0, v * 100)) : 0;
+    var cls = meritClass(v);
+    return '<div class="merit-row"><label>' + label + '</label><div>' + (v != null ? v.toFixed(4) : '—') +
+      '</div><div class="merit-bar-wrap"><div class="merit-bar ' + cls + '" style="width:' + pct + '%"></div></div></div>';
+  }
+  meritHtml += row('Temporal accuracy', mTemp);
+  meritHtml += row('Causal consistency', mCau);
+  meritHtml += row('Composite', mComp);
+  document.getElementById('panel-merit').innerHTML = meritHtml;
+
+  var cps = data.changepoints || [];
+  var chips = document.getElementById('panel-changepoints');
+  if (!cps.length) {
+    chips.innerHTML = '<p style="color:#888">None</p>';
+  } else {
+    chips.innerHTML = '<div class="chips">' + cps.map(function(t) {
+      return '<span class="chip">' + escapeHtml(String(t)) + '</span>';
+    }).join('') + '</div>';
+  }
+
+  var floatEl = document.getElementById('node-float');
+  function showFloat(px, py, n, nt, rho, isRC, inCh) {
+    floatEl.className = 'visible';
+    floatEl.style.left = Math.min(px + 12, window.innerWidth - 240) + 'px';
+    floatEl.style.top = Math.min(py + 12, window.innerHeight - 200) + 'px';
+    floatEl.innerHTML = '<h4>' + escapeHtml(n.name) + '</h4>' +
+      '<p><span class="tag">Type:</span> ' + escapeHtml(n.type || nt) + '</p>' +
+      '<p><span class="tag">Depth:</span> ' + n.depth + '</p>' +
+      '<p><span class="tag">Responsibility:</span> ' + (rho != null ? Number(rho).toFixed(4) : '—') + '</p>' +
+      '<p><span class="tag">Root cause:</span> ' + (isRC ? 'yes' : 'no') + '</p>' +
+      '<p><span class="tag">Causal chain:</span> ' + (inCh ? 'yes' : 'no') + '</p>';
+  }
+
+  document.body.addEventListener('click', function() {
+    floatEl.className = '';
+    if (selectedGroup) {
+      var prev = selectedGroup.querySelector('rect');
+      var nm = selectedGroup.getAttribute('data-name');
+      var isRC = rootCauseName && nm === rootCauseName;
+      if (prev) {
+        if (isRC) prev.setAttribute('filter', 'url(#root-glow)');
+        else prev.removeAttribute('filter');
+      }
+      selectedGroup = null;
+    }
+  });
+
+  var scale = 1;
+  var tx = 0, ty = 0;
+  var wrap = document.getElementById('svg-wrap');
+
+  function applyViewTransform() {
+    viewport.setAttribute('transform', 'translate(' + tx + ',' + ty + ') scale(' + scale + ')');
+  }
+  applyViewTransform();
+
+  wrap.addEventListener('wheel', function(ev) {
+    ev.preventDefault();
+    var ds = ev.deltaY > 0 ? -0.1 : 0.1;
+    var ns = Math.min(3, Math.max(0.5, scale + ds));
+    var srect = svg.getBoundingClientRect();
+    var mx = ev.clientX - srect.left;
+    var my = ev.clientY - srect.top;
+    var svgX = (mx - tx) / scale;
+    var svgY = (my - ty) / scale;
+    scale = ns;
+    tx = mx - svgX * scale;
+    ty = my - svgY * scale;
+    applyViewTransform();
+  }, { passive: false });
+
+  var panning = false;
+  var lastX = 0, lastY = 0;
+  wrap.addEventListener('mousedown', function(ev) {
+    if (ev.button !== 0) return;
+    var t = ev.target;
+    if (t && t.closest && t.closest('.bt-node')) return;
+    panning = true;
+    wrap.classList.add('panning');
+    lastX = ev.clientX;
+    lastY = ev.clientY;
+  });
+  window.addEventListener('mousemove', function(ev) {
+    if (!panning) return;
+    tx += ev.clientX - lastX;
+    ty += ev.clientY - lastY;
+    lastX = ev.clientX;
+    lastY = ev.clientY;
+    applyViewTransform();
+  });
+  window.addEventListener('mouseup', function() {
+    panning = false;
+    wrap.classList.remove('panning');
+  });
+
+  /* ---- Tick replay layer ---- */
+  function lookupStatus(frameNodes, nodeName) {
+    if (!frameNodes || nodeName == null) return null;
+    var target = String(nodeName).toLowerCase();
+    var keys = Object.keys(frameNodes);
+    for (var i = 0; i < keys.length; i++) {
+      if (keys[i].toLowerCase() === target) {
+        return String(frameNodes[keys[i]]).toUpperCase();
+      }
+    }
+    return null;
+  }
+
+  function tickStyleForStatus(st) {
+    if (st === 'SUCCESS') return { fill: '#1a3a1a', stroke: '#4CAF50', sw: '3' };
+    if (st === 'FAILURE') return { fill: '#3a1010', stroke: '#F44336', sw: '3' };
+    if (st === 'RUNNING') return { fill: '#0d2040', stroke: '#2196F3', sw: '3' };
+    if (st === 'INVALID') return { fill: '#1a1a1a', stroke: '#555', sw: '1' };
+    return null;
+  }
+
+  function badgeFillForStatus(st) {
+    if (st === 'SUCCESS') return '#4CAF50';
+    if (st === 'FAILURE') return '#F44336';
+    if (st === 'RUNNING') return '#2196F3';
+    if (st === 'INVALID') return '#555';
+    return '#888';
+  }
+
+  function isMeaningfulExecutionStatus(st) {
+    return st === 'SUCCESS' || st === 'FAILURE' || st === 'RUNNING';
+  }
+
+  var INACTIVE_TICK_STYLE = { fill: '#2d2d38', stroke: '#5c5c6e', sw: '1' };
+
+  function applyInactivePresentation(g, rectEl, badge, activeOnly) {
+    rectEl.setAttribute('fill', INACTIVE_TICK_STYLE.fill);
+    rectEl.setAttribute('stroke', INACTIVE_TICK_STYLE.stroke);
+    rectEl.setAttribute('stroke-width', INACTIVE_TICK_STYLE.sw);
+    rectEl.removeAttribute('filter');
+    g.style.opacity = activeOnly ? '0.18' : '0.62';
+    if (badge) {
+      badge.setAttribute('style', 'display: none; pointer-events: none;');
+      var bt = badge.querySelector('title');
+      if (bt) badge.removeChild(bt);
+    }
+  }
+
+  var tickRange = document.getElementById('tick-range');
+  var tickLabel = document.getElementById('tick-label');
+  var btnPrev = document.getElementById('btn-tick-prev');
+  var btnNext = document.getElementById('btn-tick-next');
+  var btnPlay = document.getElementById('btn-tick-play');
+  var tickSpeed = document.getElementById('tick-speed');
+  var activePathOnlyEl = document.getElementById('active-path-only');
+  var tickMissionChip = document.getElementById('tick-mission-chip');
+  var tickNoData = document.getElementById('tick-no-data');
+  var tickTimeline = document.getElementById('tick-timeline');
+  var scrubberCol = document.getElementById('scrubber-col');
+
+  var frameIndex = 0;
+  var playTimer = null;
+  var maxFrameIdx = Math.max(0, frames.length - 1);
+
+  function frameTickNumber(idx) {
+    var f = frames[idx];
+    if (!f) return idx;
+    return f.tick != null ? Number(f.tick) : idx;
+  }
+
+  function rootNodeNameForMission() {
+    if (roots.length) return roots[0].name;
+    var r = treeList.filter(function(s) { return !s.parent; })[0];
+    return r ? r.name : null;
+  }
+
+  function drawMiniTimeline(idx) {
+    if (!tickTimeline || !frames.length) return;
+    var rect = scrubberCol.getBoundingClientRect();
+    var w = Math.max(100, Math.floor(rect.width));
+    var h = 16;
+    var dpr = window.devicePixelRatio || 1;
+    tickTimeline.width = w * dpr;
+    tickTimeline.height = h * dpr;
+    tickTimeline.style.width = w + 'px';
+    tickTimeline.style.height = h + 'px';
+    var ctx = tickTimeline.getContext('2d');
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.fillStyle = '#2a2a40';
+    ctx.fillRect(0, 0, w, h);
+    var tickVals = frames.map(function(f) { return f.tick != null ? Number(f.tick) : null; });
+    var valid = tickVals.filter(function(t) { return t != null && !isNaN(t); });
+    var tMin = valid.length ? Math.min.apply(null, valid) : 0;
+    var tMax = valid.length ? Math.max.apply(null, valid) : Math.max(1, frames.length - 1);
+    function tickToX(tv) {
+      if (tMax === tMin) return w / 2;
+      return ((tv - tMin) / (tMax - tMin)) * (w - 2) + 1;
+    }
+    changepointTicks.forEach(function(cp) {
+      var x = tickToX(Number(cp));
+      ctx.strokeStyle = '#FFD700';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(x, 0);
+      ctx.lineTo(x, h);
+      ctx.stroke();
+    });
+    var curTick = frameTickNumber(idx);
+    var px = tickToX(curTick);
+    ctx.strokeStyle = '#F44336';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(px, 0);
+    ctx.lineTo(px, h);
+    ctx.stroke();
+  }
+
+  function applyTickFrame(idx) {
+    if (!frames.length) return;
+    frameIndex = Math.max(0, Math.min(maxFrameIdx, idx));
+    var frame = frames[frameIndex] || {};
+    var nodeMap = frame.nodes || {};
+    var activeOnly = activePathOnlyEl && activePathOnlyEl.checked;
+    var displayTick = frameTickNumber(frameIndex);
+
+    tickRange.value = String(frameIndex);
+    tickLabel.textContent = 'Tick ' + (frameIndex + 1) + ' / ' + frames.length;
+
+    var rootNm = rootNodeNameForMission();
+    var rootSt = rootNm ? lookupStatus(nodeMap, rootNm) : null;
+    tickMissionChip.style.display = 'none';
+    tickMissionChip.className = 'mission-chip';
+    if (rootSt === 'SUCCESS') {
+      tickMissionChip.textContent = 'SUCCESS';
+      tickMissionChip.classList.add('success');
+      tickMissionChip.style.display = 'inline-block';
+    } else if (rootSt === 'FAILURE') {
+      tickMissionChip.textContent = 'FAILURE';
+      tickMissionChip.classList.add('failure');
+      tickMissionChip.style.display = 'inline-block';
+    }
+
+    treeList.forEach(function(s) {
+      var name = s.name;
+      var g = document.getElementById(slugify(name));
+      if (!g) return;
+      var rectEl = g.querySelector('rect');
+      var badge = document.getElementById('badge-' + slugify(name));
+      if (!rectEl) return;
+      var st = lookupStatus(nodeMap, name);
+      var isRC = rootCauseName && name === rootCauseName;
+
+      g.style.opacity = '1';
+
+      if (!isMeaningfulExecutionStatus(st)) {
+        applyInactivePresentation(g, rectEl, badge, activeOnly);
+        return;
+      }
+
+      var ts = tickStyleForStatus(st);
+      if (ts) {
+        rectEl.setAttribute('fill', ts.fill);
+        rectEl.setAttribute('stroke', ts.stroke);
+        rectEl.setAttribute('stroke-width', ts.sw);
+      }
+      if (isRC && st === 'FAILURE') {
+        rectEl.setAttribute('filter', 'url(#root-glow)');
+      } else {
+        rectEl.removeAttribute('filter');
+      }
+
+      if (badge) {
+        var bf = tickStyleForStatus(st) ? badgeFillForStatus(st) : '#888';
+        badge.setAttribute('fill', bf);
+        badge.setAttribute('style', 'display: block; pointer-events: none;');
+        var oldT = badge.querySelector('title');
+        if (oldT) badge.removeChild(oldT);
+        var tEl = document.createElementNS('http://www.w3.org/2000/svg', 'title');
+        tEl.textContent = 'Status at tick ' + displayTick + ' (frame ' + (frameIndex + 1) + '): ' + st;
+        badge.appendChild(tEl);
+      }
+    });
+
+    var visitNote = document.getElementById('chain-visit-note');
+    if (visitNote && ordered.length) {
+      var visited = ordered.filter(function(nm) {
+        return isMeaningfulExecutionStatus(lookupStatus(nodeMap, nm));
+      });
+      visitNote.innerHTML = visited.length
+        ? '<strong>This tick:</strong> chain nodes with execution data — ' + escapeHtml(visited.join(', '))
+        : '<strong>This tick:</strong> no causal chain nodes with execution data in frame.';
+    }
+    document.querySelectorAll('.chain-node-badge').forEach(function(el) {
+      var nm = el.getAttribute('data-chain-node');
+      el.classList.toggle('chain-visited-this-tick', nm && isMeaningfulExecutionStatus(lookupStatus(nodeMap, nm)));
+    });
+
+    if (selectedGroup) {
+      var sr = selectedGroup.querySelector('rect');
+      if (sr) sr.setAttribute('filter', 'url(#sel-glow)');
+    }
+
+    drawMiniTimeline(frameIndex);
+  }
+
+  function setControlsEnabled(hasData) {
+    var dis = !hasData;
+    btnPrev.disabled = dis;
+    btnNext.disabled = dis;
+    btnPlay.disabled = dis;
+    tickRange.disabled = dis;
+    tickSpeed.disabled = dis;
+    if (activePathOnlyEl) activePathOnlyEl.disabled = dis;
+    tickNoData.style.display = hasData ? 'none' : 'inline';
+  }
+
+  function stopPlay() {
+    if (playTimer) {
+      clearInterval(playTimer);
+      playTimer = null;
+    }
+    btnPlay.textContent = '\u25B6 Play';
+  }
+
+  function togglePlay() {
+    if (!frames.length) return;
+    if (playTimer) {
+      stopPlay();
+      return;
+    }
+    btnPlay.textContent = '\u23F8 Pause';
+    var ms = parseInt(tickSpeed.value, 10) || 1000;
+    playTimer = setInterval(function() {
+      if (frameIndex >= maxFrameIdx) {
+        stopPlay();
+        return;
+      }
+      applyTickFrame(frameIndex + 1);
+    }, ms);
+  }
+
+  tickRange.max = String(Math.max(0, maxFrameIdx));
+  setControlsEnabled(frames.length > 0);
+
+  btnPrev.addEventListener('click', function() {
+    stopPlay();
+    applyTickFrame(frameIndex - 1);
+  });
+  btnNext.addEventListener('click', function() {
+    stopPlay();
+    applyTickFrame(frameIndex + 1);
+  });
+  btnPlay.addEventListener('click', togglePlay);
+  tickRange.addEventListener('input', function(e) {
+    stopPlay();
+    applyTickFrame(parseInt(e.target.value, 10) || 0);
+  });
+  tickSpeed.addEventListener('change', function() {
+    if (playTimer) {
+      stopPlay();
+      togglePlay();
+    }
+  });
+  if (activePathOnlyEl) {
+    activePathOnlyEl.addEventListener('change', function() {
+      applyTickFrame(frameIndex);
+    });
+  }
+
+  document.addEventListener('keydown', function(ev) {
+    if (!frames.length) return;
+    var tag = (ev.target && ev.target.tagName) || '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || tag === 'BUTTON') return;
+    if (ev.key === 'ArrowLeft') {
+      ev.preventDefault();
+      stopPlay();
+      applyTickFrame(frameIndex - 1);
+    } else if (ev.key === 'ArrowRight') {
+      ev.preventDefault();
+      stopPlay();
+      applyTickFrame(frameIndex + 1);
+    } else if (ev.key === ' ' || ev.key === 'Spacebar') {
+      ev.preventDefault();
+      togglePlay();
+    } else if (ev.key === 'Home') {
+      ev.preventDefault();
+      stopPlay();
+      applyTickFrame(0);
+    } else if (ev.key === 'End') {
+      ev.preventDefault();
+      stopPlay();
+      applyTickFrame(maxFrameIdx);
+    }
+  });
+
+  window.addEventListener('resize', function() {
+    if (frames.length) drawMiniTimeline(frameIndex);
+  });
+
+  if (frames.length) {
+    applyTickFrame(0);
+    requestAnimationFrame(function() {
+      drawMiniTimeline(frameIndex);
+    });
+    setTimeout(function() { drawMiniTimeline(frameIndex); }, 150);
+  } else {
+    tickLabel.textContent = 'Tick — / —';
+  }
+})();
+  </script>
+</body>
+</html>

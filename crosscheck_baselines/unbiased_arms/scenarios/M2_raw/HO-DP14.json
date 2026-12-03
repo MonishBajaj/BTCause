@@ -1,0 +1,200 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+      "metadata": {
+        "subject": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+        "subject_required": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)"
+      }
+    },
+    "primary_root_cause_v2": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+    "primary_root_cause_v2_display": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)"
+  },
+  "identity": {
+    "loose_bucket": "WRONG",
+    "loose_reason": "no text match",
+    "mapping": "norm(reported)='screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)' vs norm(planted)='change_tool(left_hand, outwardgripper, inwardgripper)'",
+    "named_a_cause": true,
+    "planted": "selector: change_tool(left_hand, outwardgripper, inwardgripper)",
+    "reported": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "WRONG",
+    "strict_reason": "no identity match"
+  },
+  "method": "M2_raw",
+  "primary_root_cause": {
+    "display": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+    "metadata": {
+      "subject": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+      "subject_required": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)"
+    },
+    "node_id": "bt:/1/1",
+    "node_name": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)"
+  },
+  "primary_root_cause_v2": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+  "primary_root_cause_v2_display": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+  "scenario_id": "HO-DP14",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "not identified as absent",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "not identified as absent",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_detail": {
+    "aggregation": {
+      "abstention_count": 1,
+      "aggregated_abstain": false,
+      "aggregated_label": "RESOLVED",
+      "consistency_class": "MIXED_WITH_ABSTENTION",
+      "modal_prediction": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+      "repetition_predictions": [
+        "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+        null,
+        "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)"
+      ],
+      "unique_mode_exists": true,
+      "unique_semantic_predictions": [
+        "screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)"
+      ]
+    },
+    "n_gaps": null,
+    "trials": [
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.6902454089999992
+        ],
+        "confidence": 0.7,
+        "elapsed_s": 1.7732,
+        "error": null,
+        "evidence_hash": "7076c9b3104ff5447e73852b57822e3f31aa1b8d8e81558d143b1516c92c5cd5",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": 0.7,
+          "predicted_causal_subject": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 1,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-DP14",
+        "system_fingerprints": [
+          "fp_46509ebbc5"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": true,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.2126627329998882
+        ],
+        "confidence": null,
+        "elapsed_s": 1.2372,
+        "error": null,
+        "evidence_hash": "7076c9b3104ff5447e73852b57822e3f31aa1b8d8e81558d143b1516c92c5cd5",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": true,
+          "confidence": null,
+          "predicted_causal_subject": null,
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": null,
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 2,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-DP14",
+        "system_fingerprints": [
+          "fp_3a3c79652c"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      },
+      {
+        "abstain": false,
+        "arm": "M2_raw",
+        "attempt_elapsed_s": [
+          1.451062496999839
+        ],
+        "confidence": 0.7,
+        "elapsed_s": 1.4694,
+        "error": null,
+        "evidence_hash": "7076c9b3104ff5447e73852b57822e3f31aa1b8d8e81558d143b1516c92c5cd5",
+        "model": "gpt-4o-mini",
+        "parse_success": true,
+        "parsed_response": {
+          "abstain": false,
+          "confidence": 0.7,
+          "predicted_causal_subject": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+          "predicted_causal_variable": null,
+          "predicted_fault_type": "UNKNOWN"
+        },
+        "predicted_causal_variable": null,
+        "predicted_fault_type": "UNKNOWN",
+        "predicted_subject": "action: screw(left_hand, inwardgripper, chairnut2, chairseatbolt2)",
+        "prompt_hash": "f9cac5d94ea4ac0a1f4b12f086f9ca63a340aa7c174376e2286b935377cc11c1",
+        "prompt_version": "PAPER-LLM-DX-v1-raw",
+        "repetition": 3,
+        "response_models": [
+          "gpt-4o-mini-2024-07-18"
+        ],
+        "resumed": false,
+        "retry_count": 0,
+        "scenario_id": "HO-DP14",
+        "system_fingerprints": [
+          "fp_65ae270b29"
+        ],
+        "temperature": 0.0,
+        "trial_status": "COMPLETED"
+      }
+    ]
+  },
+  "selection_rule": "PAPER-LLM-DX-v1-raw / gpt-4o-mini / temp 0.0 / 3 reps / modal",
+  "timing": {
+    "diagnose_if_3way_parallel_s": 1.7732,
+    "diagnose_s": 4.4798,
+    "execution_s": 0.00067,
+    "n_llm_calls": 3,
+    "per_trial_s": [
+      1.7732,
+      1.2372,
+      1.4694
+    ],
+    "total_s": 4.48047
+  }
+}

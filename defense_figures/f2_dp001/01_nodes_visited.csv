@@ -1,0 +1,5 @@
+tick,node_name,bt_path,status,node_type
+0,"precondition: hold(left_hand, defaultgripper)","[1, 0, 1, 0]",SUCCESS,Condition
+0,precondition: is_empty(defaultgripper),"[1, 0, 1, 1]",SUCCESS,Condition
+0,precondition: is_empty(clampgripper),"[1, 1, 1, 0]",SUCCESS,Condition
+0,"precondition: hold(left_hand, clampgripper)","[1, 1, 1, 1]",FAILURE,Condition

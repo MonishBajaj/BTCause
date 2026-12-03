@@ -1,0 +1,13 @@
+{
+  "claims": {
+    "C-E2E-1": "Both healthy controls (BT01/S0_A, BT02/S0_B) completed successfully and triggered neither BTRACE nor KIOS repair.",
+    "C-E2E-2": "BTRACE represented the injected causal mechanism in 5/8 independent fault scenarios (2 confirmed, 3 possible/unconfirmed), with 0/8 wrong resolved causes.",
+    "C-E2E-3": "All 8/8 BTRACE packages passed the frozen downstream eligibility interface; 5/8 contained true-compatible guidance.",
+    "C-E2E-4": "Among 15 KIOS trials supplied with true-compatible BTRACE causal guidance, 5/15 (33.3%) produced oracle-aligned edits.",
+    "C-E2E-5": "All 5/5 oracle-aligned candidates in the true-compatible subset were structurally valid; 0/5 achieved mission success under frozen re-execution.",
+    "C-E2E-6": "One mission-successful repair (BT03_R2) occurred without oracle causal alignment; it is not a strict end-to-end causal success.",
+    "C-E2E-7": "KIOS independently produced oracle-correct static repairs in 6/9 trials where BTRACE missed the evaluator true cause (BT07 3/3, BT10 3/3).",
+    "C-E2E-8": "Strict BTRACE-guided causal end-to-end success was 0/24."
+  },
+  "descriptive_only": true
+}

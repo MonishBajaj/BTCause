@@ -1,0 +1,62 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "precondition: hold(inwardgripper, chairnut1)",
+      "metadata": {
+        "subject": "precondition: hold(inwardgripper, chairnut1)",
+        "subject_required": "precondition: hold(inwardgripper, chairnut1)"
+      }
+    },
+    "primary_root_cause_v2": "precondition: hold(inwardgripper, chairnut1)",
+    "primary_root_cause_v2_display": "precondition: hold(inwardgripper, chairnut1)"
+  },
+  "identity": {
+    "loose_bucket": "WRONG",
+    "loose_reason": "no text match",
+    "mapping": "norm(reported)='hold(inwardgripper, chairnut1)' vs norm(planted)='not_yet_chairnut1'",
+    "named_a_cause": true,
+    "planted": "inverter: not_yet_chairnut1",
+    "reported": "precondition: hold(inwardgripper, chairnut1)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "WRONG",
+    "strict_reason": "no identity match"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "precondition: hold(inwardgripper, chairnut1)",
+    "metadata": {
+      "subject": "precondition: hold(inwardgripper, chairnut1)",
+      "subject_required": "precondition: hold(inwardgripper, chairnut1)"
+    },
+    "node_id": "bt:/1/1/1/1",
+    "node_name": "precondition: hold(inwardgripper, chairnut1)"
+  },
+  "primary_root_cause_v2": "precondition: hold(inwardgripper, chairnut1)",
+  "primary_root_cause_v2_display": "precondition: hold(inwardgripper, chairnut1)",
+  "scenario_id": "HO-DM09",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no decorator-removed match",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no decorator-removed match",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 1e-06,
+    "execution_s": 0.002534,
+    "n_llm_calls": 0,
+    "total_s": 0.002534
+  }
+}

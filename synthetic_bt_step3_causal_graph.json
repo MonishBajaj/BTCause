@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-03T16:36:19.958649+00:00",
+    "scenario": "synthetic_sequence_with_blocked_sibling",
+    "ticks": 30,
+    "llm_enabled": false
+  },
+  "failure_nodes": [
+    {
+      "node_name": "PlanPath",
+      "tick": 10,
+      "node_type": "Action",
+      "depth": 1,
+      "child_index": 1,
+      "sibling_count": 3,
+      "parent_name": "root_sequence",
+      "parent_type": "SequenceNode",
+      "blackboard_reads": [
+        "agent_at_goal"
+      ],
+      "blackboard_writes": [
+        "waypoints"
+      ]
+    },
+    {
+      "node_name": "FollowPath",
+      "tick": 30,
+      "node_type": "Action",
+      "depth": 1,
+      "child_index": 2,
+      "sibling_count": 3,
+      "parent_name": "root_sequence",
+      "parent_type": "SequenceNode",
+      "blackboard_reads": [
+        "waypoints"
+      ],
+      "blackboard_writes": [
+        "arrived"
+      ]
+    }
+  ],
+  "graph_nodes": [
+    "PlanPath",
+    "FollowPath"
+  ],
+  "graph_edges": [
+    [
+      "PlanPath",
+      "FollowPath"
+    ]
+  ],
+  "edge_evidence": {
+    "('PlanPath', 'FollowPath')": {
+      "criterion1_temporal": true,
+      "criterion2": {
+        "structural_block": true,
+        "key_overlap": true
+      },
+      "criterion3": {
+        "key_overlap": true,
+        "structural_block": true
+      },
+      "temporal_gap": 20,
+      "path_type": "structural_block",
+      "counterfactual_type": "key_overlap",
+      "shared_keys": [
+        "waypoints"
+      ],
+      "provenance": false
+    }
+  }
+}

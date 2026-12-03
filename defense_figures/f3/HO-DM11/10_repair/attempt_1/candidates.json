@@ -1,0 +1,10 @@
+[
+  {
+    "hypothesis_id": "H2:DECORATOR_PARAMETER",
+    "hypothesis_type": "DECORATOR_PARAMETER",
+    "kind": "SET_DECORATOR_PARAMETER",
+    "node_id": "bt:/1/1/1",
+    "repairability": "DIRECTLY_REPAIRABLE",
+    "subject": "timeout: pick_bound_shaft1"
+  }
+]

@@ -1,0 +1,287 @@
+{
+  "bootstrap": {
+    "accuracy": {
+      "ci95": [
+        0.6822,
+        0.8279
+      ],
+      "point": 0.7583
+    },
+    "cluster_sizes": {
+      "2": 8,
+      "3": 8,
+      "6": 3,
+      "7": 2,
+      "8": 6
+    },
+    "clusters": 27,
+    "interval": "percentile 2.5 / 97.5",
+    "mapping_file": "heldout_paper/step8/SCENARIO_TO_BASE_TREE.json",
+    "per_cluster": {
+      "CHAIR_IR0": {
+        "committed": 8,
+        "correct": 8,
+        "n": 8
+      },
+      "CHAIR_R00": {
+        "committed": 6,
+        "correct": 6,
+        "n": 7
+      },
+      "CHAIR_R01": {
+        "committed": 7,
+        "correct": 7,
+        "n": 7
+      },
+      "CHAIR_R02": {
+        "committed": 4,
+        "correct": 4,
+        "n": 6
+      },
+      "CHAIR_R03": {
+        "committed": 3,
+        "correct": 3,
+        "n": 6
+      },
+      "CHAIR_R04": {
+        "committed": 5,
+        "correct": 5,
+        "n": 6
+      },
+      "GEAR_IR0": {
+        "committed": 3,
+        "correct": 3,
+        "n": 3
+      },
+      "GEAR_R00": {
+        "committed": 3,
+        "correct": 3,
+        "n": 3
+      },
+      "GEAR_R01": {
+        "committed": 2,
+        "correct": 2,
+        "n": 3
+      },
+      "GEAR_R02": {
+        "committed": 3,
+        "correct": 3,
+        "n": 3
+      },
+      "GEAR_R03": {
+        "committed": 2,
+        "correct": 2,
+        "n": 3
+      },
+      "GEAR_R04": {
+        "committed": 1,
+        "correct": 1,
+        "n": 3
+      },
+      "GEAR_R05": {
+        "committed": 2,
+        "correct": 2,
+        "n": 3
+      },
+      "GEAR_R06": {
+        "committed": 1,
+        "correct": 1,
+        "n": 3
+      },
+      "GEAR_R07": {
+        "committed": 1,
+        "correct": 1,
+        "n": 2
+      },
+      "GEAR_R09": {
+        "committed": 1,
+        "correct": 1,
+        "n": 2
+      },
+      "GEAR_R10": {
+        "committed": 2,
+        "correct": 2,
+        "n": 2
+      },
+      "GEAR_R11": {
+        "committed": 1,
+        "correct": 1,
+        "n": 2
+      },
+      "GEAR_R12": {
+        "committed": 2,
+        "correct": 2,
+        "n": 2
+      },
+      "GEAR_R13": {
+        "committed": 2,
+        "correct": 2,
+        "n": 2
+      },
+      "GEAR_R16": {
+        "committed": 1,
+        "correct": 1,
+        "n": 2
+      },
+      "GEAR_R17": {
+        "committed": 1,
+        "correct": 1,
+        "n": 2
+      },
+      "LAMP_R00": {
+        "committed": 7,
+        "correct": 6,
+        "n": 8
+      },
+      "LAMP_R01": {
+        "committed": 6,
+        "correct": 6,
+        "n": 8
+      },
+      "LAMP_R02": {
+        "committed": 5,
+        "correct": 5,
+        "n": 8
+      },
+      "LAMP_R04": {
+        "committed": 6,
+        "correct": 6,
+        "n": 8
+      },
+      "LAMP_R05": {
+        "committed": 7,
+        "correct": 7,
+        "n": 8
+      }
+    },
+    "precision": {
+      "ci95": [
+        0.9659,
+        1.0
+      ],
+      "point": 0.9891
+    },
+    "resamples": 10000,
+    "rng": "numpy.random.default_rng",
+    "seed": 20261102
+  },
+  "repeat": {
+    "every_outcome_repeats": true,
+    "first": "heldout120/v1_2_18flag/diagnosis/ho18/raw_btrace",
+    "outcome_differences": [],
+    "outcome_fields_compared": [
+      "strict_bucket",
+      "loose_bucket",
+      "promoted_cause",
+      "diagnosed_address",
+      "deciding_rule"
+    ],
+    "second": "heldout_paper/raw/diag_second/diagnosis/ho18_second/raw_btrace",
+    "step_files_differing": [],
+    "step_files_equal_up_to_list_order": 0,
+    "step_files_exact": 2040
+  },
+  "text_based_matcher": {
+    "BTCause": {
+      "scenarios_where_they_differ": 14,
+      "strict": {
+        "accuracy": 0.7583,
+        "buckets": {
+          "CORRECT": 91,
+          "MULTIPLE": 11,
+          "UNKNOWN": 17,
+          "WRONG": 1
+        },
+        "committed": 92,
+        "correct": 91,
+        "precision": 0.9891
+      },
+      "text_based_loose": {
+        "accuracy": 0.6417,
+        "buckets": {
+          "CORRECT": 77,
+          "MULTIPLE": 11,
+          "UNKNOWN": 17,
+          "WRONG": 15
+        },
+        "committed": 92,
+        "correct": 77,
+        "precision": 0.837
+      }
+    },
+    "LLM diagnoser": {
+      "scenarios_where_they_differ": 15,
+      "strict": {
+        "accuracy": 0.1167,
+        "buckets": {
+          "CORRECT": 14,
+          "MULTIPLE": 0,
+          "UNKNOWN": 0,
+          "WRONG": 106
+        },
+        "committed": 120,
+        "correct": 14,
+        "precision": 0.1167
+      },
+      "text_based_loose": {
+        "accuracy": 0.2417,
+        "buckets": {
+          "CORRECT": 29,
+          "MULTIPLE": 0,
+          "UNKNOWN": 0,
+          "WRONG": 91
+        },
+        "committed": 120,
+        "correct": 29,
+        "precision": 0.2417
+      }
+    },
+    "failed node": {
+      "scenarios_where_they_differ": 15,
+      "strict": {
+        "accuracy": 0.1167,
+        "buckets": {
+          "CORRECT": 14,
+          "MULTIPLE": 0,
+          "UNKNOWN": 0,
+          "WRONG": 106
+        },
+        "committed": 120,
+        "correct": 14,
+        "precision": 0.1167
+      },
+      "text_based_loose": {
+        "accuracy": 0.2417,
+        "buckets": {
+          "CORRECT": 29,
+          "MULTIPLE": 0,
+          "UNKNOWN": 0,
+          "WRONG": 91
+        },
+        "committed": 120,
+        "correct": 29,
+        "precision": 0.2417
+      }
+    }
+  },
+  "wall_time": {
+    "first (HO-120 v1.2)": {
+      "log": "btrace_outputs/heldout120/v1_2_18flag/logs/diag_ho.log",
+      "scenarios": 120,
+      "wall_s": 345
+    },
+    "hardware": {
+      "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+      "cpus": "24",
+      "note": "single process, sequential over the 120 scenarios; other jobs shared the machine",
+      "os": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+      "python": "3.12.3",
+      "ram_gb": "30"
+    },
+    "second (this experiment)": {
+      "log": "heldout_paper/raw/logs/diag_second.log",
+      "scenarios": 120,
+      "wall_s": 1015
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "scenario_id": "DP009",
+  "fault_family": "MISSING_PREREQUISITE_SUBTREE",
+  "raw_fault_family": "MISSING_PREREQUISITE_SUBTREE",
+  "report_family": "DEPENDENCY",
+  "fault_type": "missing_prerequisite_subtree",
+  "fault_subtype": "delete_prerequisite_subtree_change_tool",
+  "role": "causal_positive",
+  "oracle_causal_subject": "selector: change_tool(left_hand, clampgripper, outwardgripper)",
+  "expected_causal_subject": "selector: change_tool(left_hand, clampgripper, outwardgripper)",
+  "oracle_causal_variable": "Present(selector: change_tool(left_hand, clampgripper, outwardgripper))=false",
+  "expected_causal_variable": "Present(selector: change_tool(left_hand, clampgripper, outwardgripper))=false",
+  "planted_causes": [
+    "selector: change_tool(left_hand, clampgripper, outwardgripper)"
+  ],
+  "base_tree_id": "GEAR_R05",
+  "topology": "GEAR",
+  "note": "the whole change_tool prerequisite branch is missing from the mission sequence"
+}

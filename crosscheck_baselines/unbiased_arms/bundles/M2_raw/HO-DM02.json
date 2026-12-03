@@ -1,0 +1,231 @@
+{
+  "behavior_tree": {
+    "children": [
+      {
+        "name": "target: is_inserted_to(gear2, shaft2)",
+        "summary": "the target is to make the gear2 be inserted into the shaft2"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "name": "target: hold(left_hand, outwardgripper)",
+                "summary": "the target is to make left_hand hold outwardgripper"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: hold(left_hand, clampgripper)",
+                    "summary": "a precondition is left_hand is holding clampgripper"
+                  },
+                  {
+                    "children": [
+                      {
+                        "name": "target: is_empty(clampgripper)",
+                        "summary": "the target is to make the clampgripper empty"
+                      },
+                      {
+                        "children": [
+                          {
+                            "name": "precondition: hold(left_hand, clampgripper)",
+                            "summary": "a precondition is the left_hand is holding clampgripper"
+                          },
+                          {
+                            "name": "precondition: hold(clampgripper, shaft1)",
+                            "summary": "a precondition is the clampgripper is holding shaft1"
+                          },
+                          {
+                            "name": "action: put_down(left_hand, clampgripper, shaft1)",
+                            "summary": "the action to put down the shaft1 held by the clampgripper in the left_hand"
+                          }
+                        ],
+                        "name": "sequence: put_down(left_hand, clampgripper, shaft1)",
+                        "summary": "sequence to put down the shaft1 held by the clampgripper in the left_hand"
+                      }
+                    ],
+                    "name": "selector: put_down(left_hand, clampgripper, shaft1)",
+                    "summary": "selector to put down the shaft1 held by the clampgripper in the left_hand"
+                  },
+                  {
+                    "name": "action: change_tool(left_hand, clampgripper, outwardgripper)",
+                    "summary": "the action to change tool in left_hand from clampgripper to outwardgripper"
+                  }
+                ],
+                "name": "sequence: change_tool(left_hand, clampgripper, outwardgripper)",
+                "summary": "sequence to change tool in left_hand from clampgripper to outwardgripper"
+              }
+            ],
+            "name": "selector: change_tool(left_hand, clampgripper, outwardgripper)",
+            "summary": "selector to change tool in left_hand from clampgripper to outwardgripper"
+          },
+          {
+            "children": [
+              {
+                "name": "target: hold(outwardgripper, gear2)",
+                "summary": "the target is to make the outwardgripper hold the gear2"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: is_empty(outwardgripper)",
+                    "summary": "a precondition is the outwardgripper is empty"
+                  },
+                  {
+                    "children": [
+                      {
+                        "name": "precondition: hold(left_hand, outwardgripper)",
+                        "summary": "a precondition is the left_hand is holding outwardgripper"
+                      }
+                    ],
+                    "name": "inverter: flip_hold(left_hand, outwardgripper)",
+                    "summary": "inserted inverter"
+                  },
+                  {
+                    "name": "action: pick_up(left_hand, outwardgripper, gear2)",
+                    "summary": "the action to pick up the gear2 with the outwardgripper in the left_hand"
+                  }
+                ],
+                "name": "sequence: pick_up(left_hand, outwardgripper, gear2)",
+                "summary": "sequence to pick up the gear2 with the outwardgripper in the left_hand"
+              }
+            ],
+            "name": "selector: pick_up(left_hand, outwardgripper, gear2)",
+            "summary": "selector to pick up the gear2 with the outwardgripper in the left_hand"
+          },
+          {
+            "name": "action: insert(left_hand, outwardgripper, gear2, shaft2)",
+            "summary": "the action to insert the gear2 into the shaft2 with the outwardgripper in the left_hand"
+          }
+        ],
+        "name": "sequence: insert(left_hand, outwardgripper, gear2, shaft2)",
+        "summary": "sequence to insert the gear2 into the shaft2 with the outwardgripper in the left_hand"
+      }
+    ],
+    "name": "selector: insert(left_hand, outwardgripper, gear2, shaft2)",
+    "summary": "selector to insert the gear2 into the shaft2 with the outwardgripper in the left_hand"
+  },
+  "execution_result": "failure",
+  "tick_trace_summary": [
+    {
+      "events": [],
+      "tick": 0
+    },
+    {
+      "events": [],
+      "tick": 1
+    },
+    {
+      "events": [],
+      "tick": 2
+    },
+    {
+      "events": [],
+      "tick": 3
+    },
+    {
+      "events": [],
+      "tick": 4
+    },
+    {
+      "events": [],
+      "tick": 5
+    },
+    {
+      "events": [],
+      "tick": 6
+    },
+    {
+      "events": [],
+      "tick": 7
+    },
+    {
+      "events": [],
+      "tick": 8
+    }
+  ],
+  "world_state_snapshot": {
+    "objects": [
+      {
+        "name": "clampgripper",
+        "properties": []
+      },
+      {
+        "name": "parallelgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "inwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "outwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "defaultgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "gear1",
+        "properties": []
+      },
+      {
+        "name": "gear2",
+        "properties": []
+      },
+      {
+        "name": "gear3",
+        "properties": []
+      },
+      {
+        "name": "shaft1",
+        "properties": []
+      },
+      {
+        "name": "shaft2",
+        "properties": []
+      },
+      {
+        "name": "shaft3",
+        "properties": []
+      },
+      {
+        "name": "gearbase",
+        "properties": []
+      },
+      {
+        "name": "gearbase_hole1",
+        "properties": []
+      },
+      {
+        "name": "gearbase_hole3",
+        "properties": []
+      },
+      {
+        "name": "left_hand",
+        "properties": []
+      }
+    ],
+    "relations": [
+      {
+        "name": "hold",
+        "source": "clampgripper",
+        "target": "shaft1"
+      },
+      {
+        "name": "hold",
+        "source": "left_hand",
+        "target": "clampgripper"
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "target: hold(defaultgripper, chairleg1)",
+      "metadata": {
+        "subject": "target: hold(defaultgripper, chairleg1)",
+        "subject_required": "target: hold(defaultgripper, chairleg1)"
+      }
+    },
+    "primary_root_cause_v2": "target: hold(defaultgripper, chairleg1)",
+    "primary_root_cause_v2_display": "target: hold(defaultgripper, chairleg1)"
+  },
+  "identity": {
+    "loose_bucket": "WRONG",
+    "loose_reason": "no text match",
+    "mapping": "norm(reported)='hold(defaultgripper, chairleg1)' vs norm(planted)='pick_up(left_hand, defaultgripper, chairleg1)'",
+    "named_a_cause": true,
+    "planted": "selector: pick_up(left_hand, defaultgripper, chairleg1)",
+    "reported": "target: hold(defaultgripper, chairleg1)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "WRONG",
+    "strict_reason": "no identity match"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "target: hold(defaultgripper, chairleg1)",
+    "metadata": {
+      "subject": "target: hold(defaultgripper, chairleg1)",
+      "subject_required": "target: hold(defaultgripper, chairleg1)"
+    },
+    "node_id": "bt:/1/1/0",
+    "node_name": "target: hold(defaultgripper, chairleg1)"
+  },
+  "primary_root_cause_v2": "target: hold(defaultgripper, chairleg1)",
+  "primary_root_cause_v2_display": "target: hold(defaultgripper, chairleg1)",
+  "scenario_id": "HO-ST12",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no control-flow match",
+      "outcome": "WRONG_RESOLVED"
+    },
+    "strict": {
+      "bucket": "WRONG",
+      "matched": false,
+      "matcher_rule": "no control-flow match",
+      "outcome": "WRONG_RESOLVED"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 1e-06,
+    "execution_s": 0.002576,
+    "n_llm_calls": 0,
+    "total_s": 0.002577
+  }
+}

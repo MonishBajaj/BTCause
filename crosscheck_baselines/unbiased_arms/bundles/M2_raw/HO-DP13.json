@@ -1,0 +1,146 @@
+{
+  "behavior_tree": {
+    "children": [
+      {
+        "name": "target: is_screwed_to(chairnut1, chairseatbolt1)",
+        "summary": "the target is to make the chairnut1 be screwed into the chairseatbolt1"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "name": "target: hold(inwardgripper, chairnut1)",
+                "summary": "the target is to make the inwardgripper hold the chairnut1"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: is_empty(inwardgripper)",
+                    "summary": "a precondition is the inwardgripper is empty"
+                  },
+                  {
+                    "name": "precondition: hold(left_hand, inwardgripper)",
+                    "summary": "a precondition is the left_hand is holding inwardgripper"
+                  },
+                  {
+                    "name": "action: pick_up(left_hand, inwardgripper, chairnut1)",
+                    "summary": "the action to pick up the chairnut1 with the inwardgripper in the left_hand"
+                  }
+                ],
+                "name": "sequence: pick_up(left_hand, inwardgripper, chairnut1)",
+                "summary": "sequence to pick up the chairnut1 with the inwardgripper in the left_hand"
+              }
+            ],
+            "name": "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+            "summary": "selector to pick up the chairnut1 with the inwardgripper in the left_hand"
+          },
+          {
+            "name": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+            "summary": "the action to screw the chairnut1 into the chairseatbolt1 with the inwardgripper in the left_hand"
+          }
+        ],
+        "name": "sequence: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "summary": "sequence to screw the chairnut1 into the chairseatbolt1 with the inwardgripper in the left_hand"
+      }
+    ],
+    "name": "selector: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+    "summary": "selector to screw the chairnut1 into the chairseatbolt1 with the inwardgripper in the left_hand"
+  },
+  "execution_result": "failure",
+  "tick_trace_summary": [
+    {
+      "events": [],
+      "tick": 0
+    }
+  ],
+  "world_state_snapshot": {
+    "objects": [
+      {
+        "name": "clampgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "parallelgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "inwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "outwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "defaultgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "chairnut1",
+        "properties": []
+      },
+      {
+        "name": "chairnut2",
+        "properties": []
+      },
+      {
+        "name": "chairseat",
+        "properties": []
+      },
+      {
+        "name": "chairseatbolt1",
+        "properties": []
+      },
+      {
+        "name": "chairseatbolt2",
+        "properties": []
+      },
+      {
+        "name": "chairseatconnector",
+        "properties": []
+      },
+      {
+        "name": "chairseatthread1",
+        "properties": []
+      },
+      {
+        "name": "chairseatthread2",
+        "properties": []
+      },
+      {
+        "name": "chairback",
+        "properties": []
+      },
+      {
+        "name": "chairleg1",
+        "properties": []
+      },
+      {
+        "name": "chairleg2",
+        "properties": []
+      },
+      {
+        "name": "left_hand",
+        "properties": []
+      }
+    ],
+    "relations": [
+      {
+        "name": "hold",
+        "source": "left_hand",
+        "target": "clampgripper"
+      }
+    ]
+  }
+}

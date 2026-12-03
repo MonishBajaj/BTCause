@@ -1,0 +1,10 @@
+{
+  "evidence": "stored M2 evidence bundles (X3 confirmed canonical-identical)",
+  "formula": "120 HO-120 + 18 controls × 3",
+  "hard_cap": 414,
+  "model": "gpt-4o",
+  "planned_calls": 414,
+  "prompt_id": "PAPER-LLM-DX-v1",
+  "reps": 3,
+  "temperature": 0.0
+}

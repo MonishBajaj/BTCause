@@ -1,0 +1,20 @@
+{
+  "holdout_id": "HO07",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "mutation_operator": "delete_subtree",
+  "mutation_args": {
+    "match_name_contains": "change_tool(left_hand, inwardgripper, outwardgripper)"
+  },
+  "mutation_meta": {
+    "operator": "delete_subtree",
+    "removed_name": "selector: change_tool(left_hand, inwardgripper, outwardgripper)",
+    "parent_name": "sequence: place(left_hand, outwardgripper, lampshade, lampbulb)",
+    "path": [
+      1,
+      0
+    ]
+  },
+  "runtime_faults": {},
+  "fault_mutation": "delete_subtree:{\"match_name_contains\": \"change_tool(left_hand, inwardgripper, outwardgripper)\"}",
+  "oracle_reversal": "Restore change_tool subtree from clean tree"
+}

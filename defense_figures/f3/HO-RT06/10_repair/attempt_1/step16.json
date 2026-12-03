@@ -1,0 +1,10 @@
+{
+  "primary_root_cause_v2": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+  "primary_root_cause_v2_display": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+  "validation_class": "MULTI_STEP_SYMBOLIC_VALIDATED",
+  "diagnosis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+  "diagnosed_node": "bt:/1/0/1/2",
+  "hypothesis_type": "BEHAVIOR_EXECUTION_FAILURE",
+  "strict_bucket": "WRONG",
+  "recomputed": false
+}

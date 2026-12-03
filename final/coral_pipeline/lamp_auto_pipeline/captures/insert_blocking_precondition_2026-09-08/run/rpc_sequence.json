@@ -1,0 +1,894 @@
+[
+  {
+    "method": "stop_task",
+    "request": {
+      "raise_exception": false,
+      "recover": false,
+      "empty_queue": false
+    }
+  },
+  {
+    "method": "stop_task",
+    "request": {
+      "raise_exception": false,
+      "recover": false,
+      "empty_queue": false
+    }
+  },
+  {
+    "method": "change_tool",
+    "request": {
+      "EE_T_TCP": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "EE_finger_width_max": 0.08,
+      "EE_finger_width_min": 0.01,
+      "tool_mass": 0.0
+    }
+  },
+  {
+    "method": "start_task",
+    "request": {
+      "task": "GenericTask",
+      "parameters": {
+        "parameters": {
+          "skill_names": [
+            "load_tool"
+          ],
+          "skill_types": [
+            "KiosLoadTool"
+          ],
+          "as_queue": false
+        },
+        "skills": {
+          "load_tool": {
+            "skill": {
+              "objects": {
+                "Tool": "clampgripper"
+              },
+              "MoveAbove": {
+                "dX_d": [
+                  0.5,
+                  1.2
+                ],
+                "ddX_d": [
+                  0.3,
+                  1
+                ],
+                "DeltaX": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "K_x": [
+                  1500,
+                  1500,
+                  1500,
+                  600,
+                  600,
+                  600
+                ]
+              },
+              "MoveIn": {
+                "dX_d": [
+                  0.2,
+                  0.4
+                ],
+                "ddX_d": [
+                  0.1,
+                  0.1
+                ],
+                "DeltaX": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "K_x": [
+                  1500,
+                  1500,
+                  1500,
+                  600,
+                  600,
+                  600
+                ]
+              },
+              "GripperMove": {
+                "width": 0.04,
+                "speed": 0.1,
+                "force": 70,
+                "K_x": [
+                  1500,
+                  1500,
+                  1500,
+                  100,
+                  100,
+                  100
+                ],
+                "eps_in": 0.05,
+                "eps_out": 0.05
+              },
+              "Retreat": {
+                "dX_d": [
+                  0.4,
+                  0.4
+                ],
+                "ddX_d": [
+                  0.1,
+                  0.1
+                ],
+                "DeltaX": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "K_x": [
+                  1500,
+                  1500,
+                  1500,
+                  600,
+                  600,
+                  600
+                ]
+              }
+            },
+            "control": {
+              "control_mode": 0
+            }
+          }
+        }
+      },
+      "queue": true
+    }
+  },
+  {
+    "method": "wait_for_task",
+    "request": {
+      "task_uuid": "pybullet-task-0001"
+    }
+  },
+  {
+    "method": "change_tool",
+    "request": {
+      "EE_T_TCP": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.085,
+        1.0
+      ],
+      "EE_finger_width_max": 0.04,
+      "EE_finger_width_min": 0.01,
+      "tool_mass": 0.5
+    }
+  },
+  {
+    "method": "stop_task",
+    "request": {
+      "raise_exception": false,
+      "recover": false,
+      "empty_queue": false
+    }
+  },
+  {
+    "method": "stop_task",
+    "request": {
+      "raise_exception": false,
+      "recover": false,
+      "empty_queue": false
+    }
+  },
+  {
+    "method": "start_task",
+    "request": {
+      "task": "GenericTask",
+      "parameters": {
+        "parameters": {
+          "skill_names": [
+            "cartesian_move"
+          ],
+          "skill_types": [
+            "KiosCartesianMove"
+          ],
+          "as_queue": false
+        },
+        "skills": {
+          "cartesian_move": {
+            "skill": {
+              "p0": {
+                "dX_d": [
+                  0.5,
+                  1
+                ],
+                "ddX_d": [
+                  0.3,
+                  1
+                ],
+                "K_x": [
+                  1500,
+                  1500,
+                  1500,
+                  150,
+                  150,
+                  150
+                ],
+                "T_T_EE_g": [
+                  0.6693656531274602,
+                  0.7428706093837956,
+                  -0.008580619336939682,
+                  0.0,
+                  0.7429010068767224,
+                  -0.6693866880946819,
+                  0.0005501676047767354,
+                  0.0,
+                  -0.005335151734134956,
+                  -0.006742943865703702,
+                  -0.9999630337487471,
+                  0.0,
+                  0.4509811181044872,
+                  -0.20295108652071348,
+                  0.4633093443406885,
+                  1.0
+                ]
+              }
+            },
+            "control": {
+              "control_mode": 0
+            }
+          }
+        }
+      },
+      "queue": true
+    }
+  },
+  {
+    "method": "wait_for_task",
+    "request": {
+      "task_uuid": "pybullet-task-0001"
+    }
+  },
+  {
+    "method": "start_task",
+    "request": {
+      "task": "GenericTask",
+      "parameters": {
+        "parameters": {
+          "skill_names": [
+            "cartesian_move"
+          ],
+          "skill_types": [
+            "KiosCartesianMove"
+          ],
+          "as_queue": false
+        },
+        "skills": {
+          "cartesian_move": {
+            "skill": {
+              "p0": {
+                "dX_d": [
+                  0.5,
+                  1
+                ],
+                "ddX_d": [
+                  0.3,
+                  1
+                ],
+                "K_x": [
+                  1500,
+                  1500,
+                  1500,
+                  150,
+                  150,
+                  150
+                ],
+                "T_T_EE_g": [
+                  0.6693656531274602,
+                  0.7428706093837956,
+                  -0.008580619336939682,
+                  0.0,
+                  0.7429010068767224,
+                  -0.6693866880946819,
+                  0.0005501676047767354,
+                  0.0,
+                  -0.005335151734134956,
+                  -0.006742943865703702,
+                  -0.9999630337487471,
+                  0.0,
+                  0.450180845344367,
+                  -0.20396252810056903,
+                  0.3133148892783764,
+                  1.0
+                ]
+              }
+            },
+            "control": {
+              "control_mode": 0
+            }
+          }
+        }
+      },
+      "queue": true
+    }
+  },
+  {
+    "method": "wait_for_task",
+    "request": {
+      "task_uuid": "pybullet-task-0001"
+    }
+  },
+  {
+    "method": "grasp",
+    "request": {
+      "width": 0.01,
+      "speed": 0.2,
+      "force": 50,
+      "epsilon_inner": 0.05,
+      "epsilon_outer": 0.05
+    }
+  },
+  {
+    "method": "start_task",
+    "request": {
+      "task": "GenericTask",
+      "parameters": {
+        "parameters": {
+          "skill_names": [
+            "cartesian_move"
+          ],
+          "skill_types": [
+            "KiosCartesianMove"
+          ],
+          "as_queue": false
+        },
+        "skills": {
+          "cartesian_move": {
+            "skill": {
+              "p0": {
+                "dX_d": [
+                  0.5,
+                  1
+                ],
+                "ddX_d": [
+                  0.3,
+                  1
+                ],
+                "K_x": [
+                  1500,
+                  1500,
+                  1500,
+                  150,
+                  150,
+                  150
+                ],
+                "T_T_EE_g": [
+                  0.6693656531274602,
+                  0.7428706093837956,
+                  -0.008580619336939682,
+                  0.0,
+                  0.7429010068767224,
+                  -0.6693866880946819,
+                  0.0005501676047767354,
+                  0.0,
+                  -0.005335151734134956,
+                  -0.006742943865703702,
+                  -0.9999630337487471,
+                  0.0,
+                  0.4509811181044872,
+                  -0.20295108652071348,
+                  0.4633093443406885,
+                  1.0
+                ]
+              }
+            },
+            "control": {
+              "control_mode": 0
+            }
+          }
+        }
+      },
+      "queue": true
+    }
+  },
+  {
+    "method": "wait_for_task",
+    "request": {
+      "task_uuid": "pybullet-task-0001"
+    }
+  },
+  {
+    "method": "teach_object",
+    "request": {
+      "object": "lampbulb"
+    }
+  },
+  {
+    "method": "stop_task",
+    "request": {
+      "raise_exception": false,
+      "recover": false,
+      "empty_queue": false
+    }
+  },
+  {
+    "method": "stop_task",
+    "request": {
+      "raise_exception": false,
+      "recover": false,
+      "empty_queue": false
+    }
+  },
+  {
+    "method": "start_task",
+    "request": {
+      "task": "GenericTask",
+      "parameters": {
+        "parameters": {
+          "skill_names": [
+            "cartesian_move"
+          ],
+          "skill_types": [
+            "KiosCartesianMove"
+          ],
+          "as_queue": false
+        },
+        "skills": {
+          "cartesian_move": {
+            "skill": {
+              "p0": {
+                "dX_d": [
+                  0.5,
+                  1
+                ],
+                "ddX_d": [
+                  0.3,
+                  1
+                ],
+                "K_x": [
+                  1500,
+                  1500,
+                  1500,
+                  150,
+                  150,
+                  150
+                ],
+                "T_T_EE_g": [
+                  -0.021928291022070147,
+                  0.999279612263734,
+                  0.030661922120130438,
+                  0.0,
+                  0.999723498529271,
+                  0.02169443686738099,
+                  0.007938815945123415,
+                  0.0,
+                  0.007268043718172169,
+                  0.03082812225686747,
+                  -0.9994982753454988,
+                  0.0,
+                  0.45665693465107854,
+                  0.14019189187529088,
+                  0.4721537112747699,
+                  1.0
+                ]
+              }
+            },
+            "control": {
+              "control_mode": 0
+            }
+          }
+        }
+      },
+      "queue": true
+    }
+  },
+  {
+    "method": "wait_for_task",
+    "request": {
+      "task_uuid": "pybullet-task-0001"
+    }
+  },
+  {
+    "method": "start_task",
+    "request": {
+      "task": "GenericTask",
+      "parameters": {
+        "parameters": {
+          "skill_names": [
+            "insert"
+          ],
+          "skill_types": [
+            "KiosInsertion"
+          ],
+          "as_queue": false
+        },
+        "skills": {
+          "insert": {
+            "skill": {
+              "objects": {},
+              "time_max": 60,
+              "p0": {
+                "O_T_TCP": [
+                  -0.021928291022070147,
+                  0.999279612263734,
+                  0.030661922120130438,
+                  0.0,
+                  0.999723498529271,
+                  0.02169443686738099,
+                  0.007938815945123415,
+                  0.0,
+                  0.007268043718172169,
+                  0.03082812225686747,
+                  -0.9994982753454988,
+                  0.0,
+                  0.4577471412088044,
+                  0.14481611021382101,
+                  0.3222289699729451,
+                  1.0
+                ],
+                "dX_d": [
+                  0.15,
+                  0.5
+                ],
+                "ddX_d": [
+                  0.5,
+                  1
+                ],
+                "DeltaX": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "K_x": [
+                  1500,
+                  1500,
+                  1500,
+                  600,
+                  600,
+                  600
+                ]
+              },
+              "p1": {
+                "dX_d": [
+                  0.05,
+                  0.5
+                ],
+                "ddX_d": [
+                  0.1,
+                  0.05
+                ],
+                "K_x": [
+                  1500,
+                  1500,
+                  500,
+                  800,
+                  800,
+                  800
+                ]
+              },
+              "p2": {
+                "search_a": [
+                  10,
+                  10,
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "search_f": [
+                  1,
+                  1,
+                  1,
+                  1.5,
+                  1.5,
+                  0
+                ],
+                "search_phi": [
+                  0,
+                  1.5707963267948966,
+                  0,
+                  1.5707963267948966,
+                  0,
+                  0
+                ],
+                "K_x": [
+                  300,
+                  300,
+                  500,
+                  500,
+                  500,
+                  800
+                ],
+                "D_x": [
+                  0.7,
+                  0.7,
+                  0.7,
+                  0.7,
+                  0.7,
+                  0.7
+                ],
+                "f_push": [
+                  0,
+                  0,
+                  5,
+                  0,
+                  0,
+                  0
+                ],
+                "dX_d": [
+                  0.03,
+                  0.3
+                ],
+                "ddX_d": [
+                  0.3,
+                  1
+                ]
+              },
+              "p3": {
+                "dX_d": [
+                  0.1,
+                  0.5
+                ],
+                "ddX_d": [
+                  0.5,
+                  1
+                ],
+                "f_push": 7,
+                "K_x": [
+                  500,
+                  500,
+                  0,
+                  800,
+                  800,
+                  800
+                ]
+              }
+            },
+            "control": {
+              "control_mode": 0
+            },
+            "user": {
+              "env_X": [
+                0.01,
+                0.01,
+                0.002,
+                0.05,
+                0.05,
+                0.05
+              ],
+              "env_dX": [
+                0.001,
+                0.001,
+                0.001,
+                0.005,
+                0.005,
+                0.005
+              ],
+              "F_ext_contact": [
+                13.0,
+                2.0
+              ]
+            }
+          }
+        }
+      },
+      "queue": true
+    }
+  },
+  {
+    "method": "wait_for_task",
+    "request": {
+      "task_uuid": "pybullet-task-0001"
+    }
+  },
+  {
+    "method": "start_task",
+    "request": {
+      "task": "GenericTask",
+      "parameters": {
+        "parameters": {
+          "skill_names": [
+            "drivein"
+          ],
+          "skill_types": [
+            "KiosDriveIn"
+          ],
+          "as_queue": false
+        },
+        "skills": {
+          "drivein": {
+            "skill": {
+              "objects": {},
+              "p0": {
+                "K_x": [
+                  1500,
+                  1500,
+                  1500,
+                  600,
+                  600,
+                  600
+                ],
+                "dq_max": 1.5,
+                "ddq_max": 1.5,
+                "tighten_torque": 1.5,
+                "f_push": [
+                  0,
+                  0,
+                  8,
+                  0,
+                  0,
+                  0
+                ],
+                "max_rounds": 4
+              },
+              "p1": {
+                "K_x": [
+                  3000,
+                  3000,
+                  3000,
+                  1200,
+                  1200,
+                  1200
+                ]
+              },
+              "p2": {
+                "K_x": [
+                  3000,
+                  3000,
+                  3000,
+                  1200,
+                  1200,
+                  1200
+                ],
+                "dq_max": 1.5,
+                "ddq_max": 1.5
+              },
+              "p3": {
+                "grasp_force": 50,
+                "K_x": [
+                  3000,
+                  3000,
+                  3000,
+                  800,
+                  800,
+                  800
+                ]
+              }
+            },
+            "control": {
+              "control_mode": 1
+            }
+          }
+        }
+      },
+      "queue": true
+    }
+  },
+  {
+    "method": "wait_for_task",
+    "request": {
+      "task_uuid": "pybullet-task-0001"
+    }
+  },
+  {
+    "method": "teach_object_TCP",
+    "request": {
+      "object": "lampbulb"
+    }
+  },
+  {
+    "method": "update_memory_environment",
+    "request": {}
+  },
+  {
+    "method": "move_gripper",
+    "request": {
+      "width": 0.08,
+      "speed": 0.2
+    }
+  },
+  {
+    "method": "start_task",
+    "request": {
+      "task": "GenericTask",
+      "parameters": {
+        "parameters": {
+          "skill_names": [
+            "cartesian_move"
+          ],
+          "skill_types": [
+            "KiosCartesianMove"
+          ],
+          "as_queue": false
+        },
+        "skills": {
+          "cartesian_move": {
+            "skill": {
+              "p0": {
+                "dX_d": [
+                  0.5,
+                  1
+                ],
+                "ddX_d": [
+                  0.3,
+                  1
+                ],
+                "K_x": [
+                  1500,
+                  1500,
+                  1500,
+                  150,
+                  150,
+                  150
+                ],
+                "T_T_EE_g": [
+                  -0.021928291022070147,
+                  0.999279612263734,
+                  0.030661922120130438,
+                  0.0,
+                  0.999723498529271,
+                  0.02169443686738099,
+                  0.007938815945123415,
+                  0.0,
+                  0.007268043718172169,
+                  0.03082812225686747,
+                  -0.9994982753454988,
+                  0.0,
+                  0.45665693465107854,
+                  0.14019189187529088,
+                  0.4721537112747699,
+                  1.0
+                ]
+              }
+            },
+            "control": {
+              "control_mode": 0
+            }
+          }
+        }
+      },
+      "queue": true
+    }
+  },
+  {
+    "method": "wait_for_task",
+    "request": {
+      "task_uuid": "pybullet-task-0001"
+    }
+  }
+]

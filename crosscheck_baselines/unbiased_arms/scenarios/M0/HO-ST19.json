@@ -1,0 +1,62 @@
+{
+  "abstain": false,
+  "diagnosis_scored": {
+    "cause_type": null,
+    "primary_root_cause": {
+      "counterfactual_repair": null,
+      "display": "precondition: hold(outwardgripper, lampshade)",
+      "metadata": {
+        "subject": "precondition: hold(outwardgripper, lampshade)",
+        "subject_required": "precondition: hold(outwardgripper, lampshade)"
+      }
+    },
+    "primary_root_cause_v2": "precondition: hold(outwardgripper, lampshade)",
+    "primary_root_cause_v2_display": "precondition: hold(outwardgripper, lampshade)"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "equal",
+    "mapping": "norm(reported)='hold(outwardgripper, lampshade)' vs norm(planted)='hold(outwardgripper, lampshade)'",
+    "named_a_cause": true,
+    "planted": "precondition: hold(outwardgripper, lampshade)",
+    "reported": "precondition: hold(outwardgripper, lampshade)",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "equal"
+  },
+  "method": "M0",
+  "primary_root_cause": {
+    "display": "precondition: hold(outwardgripper, lampshade)",
+    "metadata": {
+      "subject": "precondition: hold(outwardgripper, lampshade)",
+      "subject_required": "precondition: hold(outwardgripper, lampshade)"
+    },
+    "node_id": "bt:/1/1/1/2",
+    "node_name": "precondition: hold(outwardgripper, lampshade)"
+  },
+  "primary_root_cause_v2": "precondition: hold(outwardgripper, lampshade)",
+  "primary_root_cause_v2_display": "precondition: hold(outwardgripper, lampshade)",
+  "scenario_id": "HO-ST19",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "blocking subject",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "blocking subject",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "failed-node reporting: TreeResult.final_node['name']",
+  "timing": {
+    "diagnose_s": 4e-06,
+    "execution_s": 0.010484,
+    "n_llm_calls": 0,
+    "total_s": 0.010488
+  }
+}

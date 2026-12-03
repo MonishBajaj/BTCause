@@ -1,0 +1,13 @@
+{
+  "BTRACE_MODIFIED": false,
+  "KIOS_PROMPTS_CHANGED_AFTER_RESULTS": false,
+  "ORACLE_LEAKAGE_A_B_C": false,
+  "SCENARIOS_MODIFIED": false,
+  "frozen_at_utc": "2026-08-31T03:29:04.716852+00:00",
+  "pre_execution_hash": "d26245c5c42b21cdc0416913db516b2c2ec578ca4f78eb97a50077dde639415d",
+  "report_hash": "28a8a3206175aa04c883598dba93495be01ed7ecb9c5542dda2ad076db29bdef",
+  "scenario_pool_hash": "58e16183cfec3202a8f72340eefc397014ae31d1046ab99b2167db78cce0556c",
+  "summary_hash": "8d6436baed7bfb163fd5b4018ce27030fa0af11a160cff9da1826873cda001ce",
+  "trial_count": 216,
+  "verdict": "FINAL_RQ4_KIOS_REPAIR_EVALUATION_FROZEN"
+}

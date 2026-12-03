@@ -1,0 +1,80 @@
+{
+  "alignment": {
+    "addressed_candidate_ids": [
+      "H2:REACHABILITY_CANDIDATE",
+      "H3:MISSING_BEHAVIOR_CANDIDATE",
+      "H4:MISSING_BEHAVIOR_CANDIDATE",
+      "H5:MISSING_BEHAVIOR_CANDIDATE"
+    ],
+    "alignment": "DIRECTLY_ADDRESSES_POSSIBLE_CAUSE",
+    "arm": "BTRACE_ASSISTED_KIOS",
+    "edit_metrics": {
+      "actions_changed": true,
+      "actions_original": [
+        "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "action: pick_up(left_hand, parallelgripper, lampbulb)",
+        "action: screw(left_hand, clampgripper, lampbulb, lampbase)"
+      ],
+      "actions_repaired": [
+        "action: change_tool(left_hand, parallelgripper, clampgripper)",
+        "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "action: screw(left_hand, clampgripper, lampbulb, lampbase)"
+      ],
+      "n_added": 9,
+      "n_removed": 9,
+      "nodes_added": [
+        "action: change_tool(left_hand, parallelgripper, clampgripper)",
+        "action: pick_up(left_hand, clampgripper, lampbulb)",
+        "precondition: hold(left_hand, clampgripper)",
+        "precondition: is_empty(clampgripper)",
+        "selector: change_tool(left_hand, parallelgripper, clampgripper)",
+        "selector: pick_up(left_hand, clampgripper, lampbulb)",
+        "sequence: change_tool(left_hand, parallelgripper, clampgripper)",
+        "sequence: pick_up(left_hand, clampgripper, lampbulb)",
+        "target: hold(clampgripper, lampbulb)"
+      ],
+      "nodes_removed": [
+        "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "action: pick_up(left_hand, parallelgripper, lampbulb)",
+        "precondition: hold(left_hand, defaultgripper)",
+        "precondition: is_empty(defaultgripper)",
+        "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+        "selector: pick_up(left_hand, parallelgripper, lampbulb)",
+        "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+        "sequence: pick_up(left_hand, parallelgripper, lampbulb)",
+        "target: hold(parallelgripper, lampbulb)"
+      ],
+      "original_fingerprint": "89d636fe29f9c33a29641864b2db1da4106da2e00d83915879a31f9ecb554711",
+      "repaired_fingerprint": "48ea7add327c85aaae2048a80a85991a2819918fe75cfc925934c2242651e65d",
+      "total_structural_edit_count": 18
+    },
+    "failed_node_override": false,
+    "out_of_btrace_guidance": false,
+    "status_inflation": false
+  },
+  "arm": "BTRACE_ASSISTED_KIOS",
+  "attempt_index": 1,
+  "candidate_ids_supplied": [
+    "H2:REACHABILITY_CANDIDATE",
+    "H3:MISSING_BEHAVIOR_CANDIDATE",
+    "H4:MISSING_BEHAVIOR_CANDIDATE",
+    "H5:MISSING_BEHAVIOR_CANDIDATE"
+  ],
+  "diagnosis_id": "k1:wrong_gripper_param",
+  "error": null,
+  "error_kind": null,
+  "execution_result": null,
+  "failed_node_name": "precondition: hold(left_hand, parallelgripper)",
+  "goal_ok": false,
+  "guidance_status": "POSSIBLE",
+  "input_tree_fingerprint": "89d636fe29f9c33a29641864b2db1da4106da2e00d83915879a31f9ecb554711",
+  "latency_execution_ms": 0.0,
+  "latency_repair_ms": 9429.787794000049,
+  "model_response_fingerprint": "e35e34ecc171546072ded89bb867b2c401180736d4821dd62a2edea8e0f4f669",
+  "outcome": "INVALID_TREE",
+  "output_tree_fingerprint": "48ea7add327c85aaae2048a80a85991a2819918fe75cfc925934c2242651e65d",
+  "prompt_fingerprint": "893be56ec0c3e5d7c248764187510138e5181539a6cf0d2fc572c4a46125fef0",
+  "raw_thought": "The last behavior tree failed because the left hand is holding the parallelgripper instead of the clampgripper, which is required to pick up the lampbulb. To resolve this, I need to first change the tool in the left hand from the parallelgripper to the clampgripper. After that, I can pick up the lampbulb with the clampgripper and then screw it into the lampbase.",
+  "repetition": 1,
+  "scenario_id": "wrong_gripper_param"
+}

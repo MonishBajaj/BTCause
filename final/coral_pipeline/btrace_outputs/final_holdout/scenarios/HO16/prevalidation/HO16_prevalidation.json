@@ -1,0 +1,31 @@
+{
+  "P1_clean_success": true,
+  "P2_faulty_failure": true,
+  "P3_single_fault_integrity": true,
+  "P4_oracle_reversal_success": true,
+  "P5_taxonomy_match": true,
+  "P6_failed_node_frozen": "precondition: hold(left_hand, inwardgripper)",
+  "P7_oracle_causal_subject": "action: change_tool(left_hand, inwardgripper, outwardgripper, lampshade, lampbulb)",
+  "P8_oracle_causal_variable": "BehaviorSelection(place)=change_tool",
+  "P9_ambiguity_frozen": "IDENTIFIABLE",
+  "P10_replayability_frozen": "EXECUTABLE_INTERVENTION_EXPECTED",
+  "P11_no_production_leakage": true,
+  "P12_hashes_frozen": true,
+  "deterministic_faulty": true,
+  "clean_results": [
+    "success",
+    "success",
+    "success"
+  ],
+  "faulty_results": [
+    "failure",
+    "failure",
+    "failure"
+  ],
+  "reversal_results": [
+    "success",
+    "success",
+    "success"
+  ],
+  "acceptance": "PREVALIDATED_AND_FROZEN"
+}

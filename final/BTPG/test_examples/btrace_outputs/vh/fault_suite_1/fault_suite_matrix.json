@@ -1,0 +1,312 @@
+{
+  "phase": "4c_lite",
+  "generated_utc": "2026-05-16T23:59:37.857504+00:00",
+  "baseline_subprocess": {
+    "exit_code": 0,
+    "row": {
+      "scenario_name": "vh_symbolic_default",
+      "fault_type": "none",
+      "mission_outcome": "SUCCESS",
+      "tick_count": 12,
+      "unique_node_count": 11,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 0.9166666666666666,
+      "causal_edge_count": 0,
+      "provenance_edge_count": 11,
+      "changepoint_count": 2,
+      "temporal_signal_detected": true,
+      "merit_score": 1.0,
+      "root_cause": null,
+      "expected_root_cause": null,
+      "root_cause_match": null,
+      "explanation_summary": "outcome=SUCCESS; chain_len=0",
+      "run_metadata": {
+        "generated_at_utc": "2026-05-16T23:59:33.665240+00:00",
+        "scenario": "btpg_virtualhome_symbolic",
+        "goal_str": "IsSwitchedOn_tv & IsSwitchedOn_computer & IsIn_cutlets_microwave & IsClose_microwave ",
+        "btml_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/tree.btml",
+        "tick_records_count": 12,
+        "llm_enabled": false,
+        "headless": true,
+        "structure_map_event_coverage": {
+          "matched_node_events": 11,
+          "total_node_events": 12,
+          "ratio": 0.9166666666666666,
+          "unique_missing_names": 1
+        }
+      }
+    }
+  },
+  "fault_runs": [
+    {
+      "config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_open_fridge.json",
+      "config_name": "vh_block_open_fridge.json",
+      "exit_code": 0,
+      "run_succeeded": true,
+      "fault_row": {
+        "scenario_name": "vh_block_open_microwave",
+        "fault_type": "block_action",
+        "mission_outcome": "SUCCESS",
+        "tick_count": 2,
+        "unique_node_count": 2,
+        "structure_map_node_count": 33,
+        "structure_map_coverage": 1.0,
+        "causal_edge_count": 0,
+        "provenance_edge_count": 0,
+        "changepoint_count": 0,
+        "temporal_signal_detected": false,
+        "merit_score": 1.0,
+        "root_cause": null,
+        "expected_root_cause": "Open(microwave)",
+        "root_cause_match": false,
+        "explanation_summary": "outcome=SUCCESS; chain_len=0",
+        "run_metadata": {
+          "fault_config": {
+            "fault_type": "block_action",
+            "action": "Open(microwave)",
+            "scenario_name": "vh_block_open_microwave"
+          },
+          "fault_application": {
+            "fault_applied": true,
+            "fault_application_tick": 1,
+            "fault_effect": "blocked_action_abort",
+            "fault_message": "Blocked action 'Open(microwave)' at transition 1; state reverted and symbolic run aborted as failure."
+          }
+        },
+        "injected_fault": {
+          "fault_type": "block_action",
+          "action": "Open(microwave)",
+          "scenario_name": "vh_block_open_microwave"
+        },
+        "actual_root_cause": null,
+        "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_open_fridge.json",
+        "fault_applied": true,
+        "fault_application_tick": 1,
+        "fault_effect": "blocked_action_abort",
+        "fault_message": "Blocked action 'Open(microwave)' at transition 1; state reverted and symbolic run aborted as failure.",
+        "fault_effectiveness_warning": null
+      },
+      "observability_comparison": {
+        "graph_shift_detected": false,
+        "temporal_signal_detected": true,
+        "explanation_changed": false,
+        "signature_changed": false,
+        "detectable_causal_signal": true,
+        "baseline_scenario": "vh_symbolic_default",
+        "experiment_scenario": "vh_block_open_microwave",
+        "delta": {
+          "causal_edge_count": 0,
+          "provenance_edge_count": -11,
+          "tick_count": -10,
+          "changepoint_count": -2
+        }
+      }
+    },
+    {
+      "config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isopen_fridge.json",
+      "config_name": "vh_remove_isopen_fridge.json",
+      "exit_code": 0,
+      "run_succeeded": true,
+      "fault_row": {
+        "scenario_name": "vh_remove_isopen_fridge",
+        "fault_type": "remove_predicate",
+        "mission_outcome": "SUCCESS",
+        "tick_count": 12,
+        "unique_node_count": 11,
+        "structure_map_node_count": 33,
+        "structure_map_coverage": 0.9166666666666666,
+        "causal_edge_count": 0,
+        "provenance_edge_count": 11,
+        "changepoint_count": 2,
+        "temporal_signal_detected": true,
+        "merit_score": 1.0,
+        "root_cause": null,
+        "expected_root_cause": "IsOpen(fridge)",
+        "root_cause_match": false,
+        "explanation_summary": "outcome=SUCCESS; chain_len=0",
+        "run_metadata": {
+          "fault_config": {
+            "fault_type": "remove_predicate",
+            "tick": 3,
+            "predicate": "IsOpen(fridge)",
+            "scenario_name": "vh_remove_isopen_fridge"
+          },
+          "fault_application": {
+            "fault_applied": false,
+            "fault_application_tick": 3,
+            "fault_effect": "no_op_missing_predicate",
+            "fault_message": "Predicate 'IsOpen(fridge)' not present in symbolic state after transition 3; remove_predicate had no effect."
+          }
+        },
+        "injected_fault": {
+          "fault_type": "remove_predicate",
+          "tick": 3,
+          "predicate": "IsOpen(fridge)",
+          "scenario_name": "vh_remove_isopen_fridge"
+        },
+        "actual_root_cause": null,
+        "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isopen_fridge.json",
+        "fault_applied": false,
+        "fault_application_tick": 3,
+        "fault_effect": "no_op_missing_predicate",
+        "fault_message": "Predicate 'IsOpen(fridge)' not present in symbolic state after transition 3; remove_predicate had no effect.",
+        "fault_effectiveness_warning": "Fault was configured but did not affect execution."
+      },
+      "observability_comparison": {
+        "graph_shift_detected": false,
+        "temporal_signal_detected": false,
+        "explanation_changed": false,
+        "signature_changed": false,
+        "detectable_causal_signal": false,
+        "baseline_scenario": "vh_symbolic_default",
+        "experiment_scenario": "vh_remove_isopen_fridge",
+        "delta": {
+          "causal_edge_count": 0,
+          "provenance_edge_count": 0,
+          "tick_count": 0,
+          "changepoint_count": 0
+        },
+        "fault_effectiveness_warning": "Fault was configured but did not affect execution."
+      }
+    }
+  ],
+  "suite_matrix_rows": [
+    {
+      "scenario_name": "vh_symbolic_default",
+      "fault_type": "none",
+      "mission_outcome": "SUCCESS",
+      "tick_count": 12,
+      "unique_node_count": 11,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 0.9166666666666666,
+      "causal_edge_count": 0,
+      "provenance_edge_count": 11,
+      "changepoint_count": 2,
+      "temporal_signal_detected": true,
+      "merit_score": 1.0,
+      "root_cause": null,
+      "expected_root_cause": null,
+      "root_cause_match": null,
+      "explanation_summary": "outcome=SUCCESS; chain_len=0",
+      "run_metadata": {
+        "generated_at_utc": "2026-05-16T23:59:33.665240+00:00",
+        "scenario": "btpg_virtualhome_symbolic",
+        "goal_str": "IsSwitchedOn_tv & IsSwitchedOn_computer & IsIn_cutlets_microwave & IsClose_microwave ",
+        "btml_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/tree.btml",
+        "tick_records_count": 12,
+        "llm_enabled": false,
+        "headless": true,
+        "structure_map_event_coverage": {
+          "matched_node_events": 11,
+          "total_node_events": 12,
+          "ratio": 0.9166666666666666,
+          "unique_missing_names": 1
+        }
+      },
+      "suite_entry_type": "baseline",
+      "suite_detectable_causal_signal": null,
+      "suite_comparison_present": false
+    },
+    {
+      "scenario_name": "vh_block_open_microwave",
+      "fault_type": "block_action",
+      "mission_outcome": "SUCCESS",
+      "tick_count": 2,
+      "unique_node_count": 2,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 1.0,
+      "causal_edge_count": 0,
+      "provenance_edge_count": 0,
+      "changepoint_count": 0,
+      "temporal_signal_detected": false,
+      "merit_score": 1.0,
+      "root_cause": null,
+      "expected_root_cause": "Open(microwave)",
+      "root_cause_match": false,
+      "explanation_summary": "outcome=SUCCESS; chain_len=0",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "block_action",
+          "action": "Open(microwave)",
+          "scenario_name": "vh_block_open_microwave"
+        },
+        "fault_application": {
+          "fault_applied": true,
+          "fault_application_tick": 1,
+          "fault_effect": "blocked_action_abort",
+          "fault_message": "Blocked action 'Open(microwave)' at transition 1; state reverted and symbolic run aborted as failure."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "block_action",
+        "action": "Open(microwave)",
+        "scenario_name": "vh_block_open_microwave"
+      },
+      "actual_root_cause": null,
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_block_open_fridge.json",
+      "fault_applied": true,
+      "fault_application_tick": 1,
+      "fault_effect": "blocked_action_abort",
+      "fault_message": "Blocked action 'Open(microwave)' at transition 1; state reverted and symbolic run aborted as failure.",
+      "fault_effectiveness_warning": null,
+      "suite_entry_type": "fault",
+      "suite_comparison_present": true,
+      "suite_detectable_causal_signal": true,
+      "suite_delta_tick_count": -10,
+      "suite_delta_causal_edge_count": 0,
+      "suite_delta_changepoint_count": -2
+    },
+    {
+      "scenario_name": "vh_remove_isopen_fridge",
+      "fault_type": "remove_predicate",
+      "mission_outcome": "SUCCESS",
+      "tick_count": 12,
+      "unique_node_count": 11,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 0.9166666666666666,
+      "causal_edge_count": 0,
+      "provenance_edge_count": 11,
+      "changepoint_count": 2,
+      "temporal_signal_detected": true,
+      "merit_score": 1.0,
+      "root_cause": null,
+      "expected_root_cause": "IsOpen(fridge)",
+      "root_cause_match": false,
+      "explanation_summary": "outcome=SUCCESS; chain_len=0",
+      "run_metadata": {
+        "fault_config": {
+          "fault_type": "remove_predicate",
+          "tick": 3,
+          "predicate": "IsOpen(fridge)",
+          "scenario_name": "vh_remove_isopen_fridge"
+        },
+        "fault_application": {
+          "fault_applied": false,
+          "fault_application_tick": 3,
+          "fault_effect": "no_op_missing_predicate",
+          "fault_message": "Predicate 'IsOpen(fridge)' not present in symbolic state after transition 3; remove_predicate had no effect."
+        }
+      },
+      "injected_fault": {
+        "fault_type": "remove_predicate",
+        "tick": 3,
+        "predicate": "IsOpen(fridge)",
+        "scenario_name": "vh_remove_isopen_fridge"
+      },
+      "actual_root_cause": null,
+      "fault_config_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/fault_configs/vh_remove_isopen_fridge.json",
+      "fault_applied": false,
+      "fault_application_tick": 3,
+      "fault_effect": "no_op_missing_predicate",
+      "fault_message": "Predicate 'IsOpen(fridge)' not present in symbolic state after transition 3; remove_predicate had no effect.",
+      "fault_effectiveness_warning": "Fault was configured but did not affect execution.",
+      "suite_entry_type": "fault",
+      "suite_comparison_present": true,
+      "suite_detectable_causal_signal": false,
+      "suite_delta_tick_count": 0,
+      "suite_delta_causal_edge_count": 0,
+      "suite_delta_changepoint_count": 0,
+      "suite_fault_effectiveness_warning": "Fault was configured but did not affect execution."
+    }
+  ]
+}

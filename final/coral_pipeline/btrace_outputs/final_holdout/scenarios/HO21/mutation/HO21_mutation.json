@@ -1,0 +1,20 @@
+{
+  "holdout_id": "HO21",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "mutation_operator": "wrong_initial_hold",
+  "mutation_args": {
+    "hand": "left_hand",
+    "from_tool": "defaultgripper",
+    "to_tool": "clampgripper"
+  },
+  "mutation_meta": {
+    "operator": "wrong_initial_hold",
+    "hand": "left_hand",
+    "from_tool": "defaultgripper",
+    "to_tool": "clampgripper",
+    "tree_unchanged": true
+  },
+  "runtime_faults": {},
+  "fault_mutation": "wrong_initial_hold:{\"from_tool\": \"defaultgripper\", \"hand\": \"left_hand\", \"to_tool\": \"clampgripper\"}",
+  "oracle_reversal": "Restore defaultgripper initial hold"
+}

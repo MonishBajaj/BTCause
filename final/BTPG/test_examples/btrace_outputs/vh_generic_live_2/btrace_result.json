@@ -1,0 +1,578 @@
+{
+  "mission_outcome": "SUCCESS",
+  "root_cause": null,
+  "explanation": {
+    "mission_outcome": "SUCCESS",
+    "root_cause": null,
+    "causal_chain": [],
+    "node_summaries": [
+      {
+        "node_name": "Close(microwave)",
+        "node_type": "Action",
+        "success_count": 1,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsClose(microwave)",
+        "node_type": "Action",
+        "success_count": 495,
+        "failure_count": 5,
+        "running_count": 0,
+        "total_ticks_active": 500,
+        "first_failure_tick": 1,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsIn(cutlets,microwave)",
+        "node_type": "Action",
+        "success_count": 494,
+        "failure_count": 4,
+        "running_count": 0,
+        "total_ticks_active": 498,
+        "first_failure_tick": 0,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsLeftHandEmpty(self)",
+        "node_type": "Action",
+        "success_count": 9,
+        "failure_count": 2,
+        "running_count": 0,
+        "total_ticks_active": 11,
+        "first_failure_tick": 3,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsLeftHolding(self,cutlets)",
+        "node_type": "Action",
+        "success_count": 2,
+        "failure_count": 4,
+        "running_count": 0,
+        "total_ticks_active": 6,
+        "first_failure_tick": 0,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsNear(self,computer)",
+        "node_type": "Action",
+        "success_count": 2,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 2,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsNear(self,cutlets)",
+        "node_type": "Action",
+        "success_count": 2,
+        "failure_count": 2,
+        "running_count": 0,
+        "total_ticks_active": 4,
+        "first_failure_tick": 0,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsNear(self,microwave)",
+        "node_type": "Action",
+        "success_count": 5,
+        "failure_count": 4,
+        "running_count": 0,
+        "total_ticks_active": 9,
+        "first_failure_tick": 2,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsNear(self,tv)",
+        "node_type": "Action",
+        "success_count": 2,
+        "failure_count": 7,
+        "running_count": 0,
+        "total_ticks_active": 9,
+        "first_failure_tick": 0,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsOpen(microwave)",
+        "node_type": "Action",
+        "success_count": 5,
+        "failure_count": 2,
+        "running_count": 0,
+        "total_ticks_active": 7,
+        "first_failure_tick": 0,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsRightHandEmpty(self)",
+        "node_type": "Action",
+        "success_count": 3,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 3,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsRightHolding(self,cutlets)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 2,
+        "running_count": 0,
+        "total_ticks_active": 2,
+        "first_failure_tick": 1,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsStanding(self)",
+        "node_type": "Action",
+        "success_count": 10,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 10,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsSwitchedOff(computer)",
+        "node_type": "Action",
+        "success_count": 10,
+        "failure_count": 1,
+        "running_count": 0,
+        "total_ticks_active": 11,
+        "first_failure_tick": 10,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsSwitchedOff(tv)",
+        "node_type": "Action",
+        "success_count": 8,
+        "failure_count": 1,
+        "running_count": 0,
+        "total_ticks_active": 9,
+        "first_failure_tick": 8,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsSwitchedOn(computer)",
+        "node_type": "Action",
+        "success_count": 490,
+        "failure_count": 9,
+        "running_count": 0,
+        "total_ticks_active": 499,
+        "first_failure_tick": 0,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsSwitchedOn(microwave)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 5,
+        "running_count": 0,
+        "total_ticks_active": 5,
+        "first_failure_tick": 1,
+        "status_at_end": "FAILURE",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "IsSwitchedOn(tv)",
+        "node_type": "Action",
+        "success_count": 492,
+        "failure_count": 8,
+        "running_count": 0,
+        "total_ticks_active": 500,
+        "first_failure_tick": 0,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "LeftGrab(cutlets)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 1,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "RUNNING",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "LeftPutIn(cutlets,microwave)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 1,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "RUNNING",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "Open(microwave)",
+        "node_type": "Action",
+        "success_count": 1,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "RightGrab(cutlets)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "RightPutIn(cutlets,microwave)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "SwitchOff(computer)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "SwitchOff(microwave)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "SwitchOff(tv)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "SwitchOn(computer)",
+        "node_type": "Action",
+        "success_count": 1,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "SwitchOn(microwave)",
+        "node_type": "Action",
+        "success_count": 0,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 0,
+        "first_failure_tick": null,
+        "status_at_end": null,
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "SwitchOn(tv)",
+        "node_type": "Action",
+        "success_count": 1,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "Walk(computer)",
+        "node_type": "Action",
+        "success_count": 1,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "Walk(cutlets)",
+        "node_type": "Action",
+        "success_count": 1,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "Walk(microwave)",
+        "node_type": "Action",
+        "success_count": 2,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 2,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      },
+      {
+        "node_name": "Walk(tv)",
+        "node_type": "Action",
+        "success_count": 1,
+        "failure_count": 0,
+        "running_count": 0,
+        "total_ticks_active": 1,
+        "first_failure_tick": null,
+        "status_at_end": "SUCCESS",
+        "is_root_cause": false,
+        "is_in_causal_chain": false
+      }
+    ],
+    "timeline": [
+      {
+        "tick": 0,
+        "failures": [
+          "IsSwitchedOn(computer)",
+          "IsSwitchedOn(tv)",
+          "IsNear(self,tv)",
+          "IsIn(cutlets,microwave)",
+          "IsOpen(microwave)",
+          "IsLeftHolding(self,cutlets)",
+          "IsNear(self,cutlets)"
+        ],
+        "summary": "Tick 0: failed nodes ['IsSwitchedOn(computer)', 'IsSwitchedOn(tv)', 'IsNear(self,tv)', 'IsIn(cutlets,microwave)', 'IsOpen(microwave)', 'IsLeftHolding(self,cutlets)', 'IsNear(self,cutlets)'].",
+        "significance": "first_failure"
+      },
+      {
+        "tick": 1,
+        "failures": [
+          "IsClose(microwave)",
+          "IsSwitchedOn(computer)",
+          "IsSwitchedOn(tv)",
+          "IsSwitchedOn(microwave)",
+          "IsNear(self,tv)",
+          "IsIn(cutlets,microwave)",
+          "IsLeftHolding(self,cutlets)",
+          "IsRightHolding(self,cutlets)",
+          "IsNear(self,cutlets)"
+        ],
+        "summary": "Tick 1: failed nodes ['IsClose(microwave)', 'IsSwitchedOn(computer)', 'IsSwitchedOn(tv)', 'IsSwitchedOn(microwave)', 'IsNear(self,tv)', 'IsIn(cutlets,microwave)', 'IsLeftHolding(self,cutlets)', 'IsRightHolding(self,cutlets)', 'IsNear(self,cutlets)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 2,
+        "failures": [
+          "IsClose(microwave)",
+          "IsSwitchedOn(tv)",
+          "IsNear(self,microwave)",
+          "IsSwitchedOn(microwave)",
+          "IsNear(self,tv)",
+          "IsIn(cutlets,microwave)",
+          "IsSwitchedOn(computer)",
+          "IsLeftHolding(self,cutlets)",
+          "IsRightHolding(self,cutlets)"
+        ],
+        "summary": "Tick 2: failed nodes ['IsClose(microwave)', 'IsSwitchedOn(tv)', 'IsNear(self,microwave)', 'IsSwitchedOn(microwave)', 'IsNear(self,tv)', 'IsIn(cutlets,microwave)', 'IsSwitchedOn(computer)', 'IsLeftHolding(self,cutlets)', 'IsRightHolding(self,cutlets)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 3,
+        "failures": [
+          "IsClose(microwave)",
+          "IsSwitchedOn(tv)",
+          "IsNear(self,microwave)",
+          "IsNear(self,tv)",
+          "IsSwitchedOn(computer)",
+          "IsLeftHandEmpty(self)",
+          "IsIn(cutlets,microwave)"
+        ],
+        "summary": "Tick 3: failed nodes ['IsClose(microwave)', 'IsSwitchedOn(tv)', 'IsNear(self,microwave)', 'IsNear(self,tv)', 'IsSwitchedOn(computer)', 'IsLeftHandEmpty(self)', 'IsIn(cutlets,microwave)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 4,
+        "failures": [
+          "IsClose(microwave)",
+          "IsSwitchedOn(tv)",
+          "IsNear(self,tv)",
+          "IsSwitchedOn(computer)",
+          "IsLeftHandEmpty(self)"
+        ],
+        "summary": "Tick 4: failed nodes ['IsClose(microwave)', 'IsSwitchedOn(tv)', 'IsNear(self,tv)', 'IsSwitchedOn(computer)', 'IsLeftHandEmpty(self)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 5,
+        "failures": [
+          "IsClose(microwave)",
+          "IsSwitchedOn(tv)",
+          "IsSwitchedOn(microwave)",
+          "IsNear(self,tv)",
+          "IsSwitchedOn(computer)",
+          "IsLeftHolding(self,cutlets)"
+        ],
+        "summary": "Tick 5: failed nodes ['IsClose(microwave)', 'IsSwitchedOn(tv)', 'IsSwitchedOn(microwave)', 'IsNear(self,tv)', 'IsSwitchedOn(computer)', 'IsLeftHolding(self,cutlets)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 6,
+        "failures": [
+          "IsSwitchedOn(tv)",
+          "IsSwitchedOn(microwave)",
+          "IsNear(self,tv)",
+          "IsOpen(microwave)"
+        ],
+        "summary": "Tick 6: failed nodes ['IsSwitchedOn(tv)', 'IsSwitchedOn(microwave)', 'IsNear(self,tv)', 'IsOpen(microwave)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 7,
+        "failures": [
+          "IsSwitchedOn(computer)",
+          "IsSwitchedOn(tv)",
+          "IsNear(self,microwave)",
+          "IsSwitchedOn(microwave)"
+        ],
+        "summary": "Tick 7: failed nodes ['IsSwitchedOn(computer)', 'IsSwitchedOn(tv)', 'IsNear(self,microwave)', 'IsSwitchedOn(microwave)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 8,
+        "failures": [
+          "IsSwitchedOn(computer)",
+          "IsNear(self,microwave)",
+          "IsSwitchedOff(tv)"
+        ],
+        "summary": "Tick 8: failed nodes ['IsSwitchedOn(computer)', 'IsNear(self,microwave)', 'IsSwitchedOff(tv)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 9,
+        "failures": [
+          "IsSwitchedOn(computer)"
+        ],
+        "summary": "Tick 9: failed nodes ['IsSwitchedOn(computer)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick": 10,
+        "failures": [
+          "IsSwitchedOff(computer)"
+        ],
+        "summary": "Tick 10: failed nodes ['IsSwitchedOff(computer)'].",
+        "significance": "cascade"
+      },
+      {
+        "tick_range": [
+          11,
+          499
+        ],
+        "summary": "Ticks 11-499: normal execution.",
+        "significance": "normal"
+      }
+    ],
+    "temporal_context": {
+      "recurring_patterns": [],
+      "phase_transition": [
+        {
+          "tick": 5,
+          "magnitude": 0.33333333333333304,
+          "before_mean": 2.3333333333333335,
+          "after_mean": 2.6666666666666665
+        },
+        {
+          "tick": 10,
+          "magnitude": 1.3333333333333335,
+          "before_mean": 2.0,
+          "after_mean": 0.6666666666666666
+        },
+        {
+          "tick": 15,
+          "magnitude": 0.0,
+          "before_mean": 0.0,
+          "after_mean": 0.0
+        }
+      ],
+      "failure_classification": "sudden"
+    },
+    "blackboard_narrative": []
+  },
+  "patterns_count": 0,
+  "changepoints_count": 3,
+  "merit_composite": 1.0
+}

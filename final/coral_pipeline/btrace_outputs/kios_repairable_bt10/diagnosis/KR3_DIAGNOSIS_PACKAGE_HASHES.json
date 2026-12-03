@@ -1,0 +1,61 @@
+{
+  "date": "2026-08-29T15:19:02.371308+00:00",
+  "packages": [
+    {
+      "creation_timestamp": "2026-08-29T14:47:47.838672+00:00",
+      "oracle_loaded_after_seal": true,
+      "package_path": "diagnosis/packages/BT03",
+      "scenario_id": "BT03",
+      "sha256": "5ebcde3c20f7c58b5955421f7b880defcaa993b1f019466872f105f93ff1af4a"
+    },
+    {
+      "creation_timestamp": "2026-08-29T14:47:48.245989+00:00",
+      "oracle_loaded_after_seal": true,
+      "package_path": "diagnosis/packages/BT04",
+      "scenario_id": "BT04",
+      "sha256": "08a1658270356ce9ac92984a179f4b5a6f18e2051121f1f60fec1ace8979abaa"
+    },
+    {
+      "creation_timestamp": "2026-08-29T14:47:48.326065+00:00",
+      "oracle_loaded_after_seal": true,
+      "package_path": "diagnosis/packages/BT05",
+      "scenario_id": "BT05",
+      "sha256": "3cf39befd00ebf75b35aa19fb5e609cfe2993d7879e755a6675e21a3c51202b1"
+    },
+    {
+      "creation_timestamp": "2026-08-29T14:47:48.375325+00:00",
+      "oracle_loaded_after_seal": true,
+      "package_path": "diagnosis/packages/BT06",
+      "scenario_id": "BT06",
+      "sha256": "ab89e7093f875f63761394b340207b816d53b818089a226295120d0725cfc6af"
+    },
+    {
+      "creation_timestamp": "2026-08-29T14:47:48.420432+00:00",
+      "oracle_loaded_after_seal": true,
+      "package_path": "diagnosis/packages/BT07",
+      "scenario_id": "BT07",
+      "sha256": "4330ed19f0ef376531c04495a5ec32a6fd50ade2450c6bc1e5f47c08a0095550"
+    },
+    {
+      "creation_timestamp": "2026-08-29T14:47:48.469114+00:00",
+      "oracle_loaded_after_seal": true,
+      "package_path": "diagnosis/packages/BT08",
+      "scenario_id": "BT08",
+      "sha256": "daa01a1862df8d72eda9e2d29580a6a6796f10f9b04c3f0a66769d8038924b0a"
+    },
+    {
+      "creation_timestamp": "2026-08-29T14:47:48.507094+00:00",
+      "oracle_loaded_after_seal": true,
+      "package_path": "diagnosis/packages/BT09",
+      "scenario_id": "BT09",
+      "sha256": "d03a20ae0f8714bc2b42bc7c00d084993910a4945eeb2542919532ee7bf345f5"
+    },
+    {
+      "creation_timestamp": "2026-08-29T15:19:02.371005+00:00",
+      "oracle_loaded_after_seal": true,
+      "package_path": "diagnosis/packages/BT10",
+      "scenario_id": "BT10",
+      "sha256": "a10dd54b253a370059eba7a15429c0d3420dd9345fdfd1dad9efc0cd95ce1ecd"
+    }
+  ]
+}

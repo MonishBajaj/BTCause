@@ -1,0 +1,36 @@
+# Packages imported by the traced paper entry points.
+# Versions are the ones in the interpreters that produced the paper numbers
+# (Python 3.12.3). PyBullet and the mesh libraries are from the physics
+# interpreter; the rest are from the diagnosis interpreter.
+annotated-types==0.7.0
+anyio==4.14.0
+click==8.4.1
+distro==1.9.0
+extratools==0.8.2.1
+httpx==0.28.1
+idna==3.18
+manifold3d==3.5.4
+matplotlib==3.11.0
+networkx==3.6.1
+numpy==1.26.4
+openai==1.109.1
+pillow==12.2.0
+prefixspan==0.5.2
+py-trees==2.2.3
+pybullet==3.2.7
+pydantic==2.13.4
+pydantic_core==2.46.4
+pydot==1.4.1
+Pygments==2.20.0
+pyparsing==3.3.2
+pytest==9.1.1
+PyYAML==6.0.3
+ruptures==1.1.10
+scipy==1.17.1
+shapely==2.1.2
+sniffio==1.3.1
+tiktoken==0.6.0
+toolz==1.1.0
+trimesh==5.1.0
+typing-inspection==0.4.2
+typing_extensions==4.15.0

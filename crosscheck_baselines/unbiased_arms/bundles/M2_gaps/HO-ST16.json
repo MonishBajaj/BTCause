@@ -1,0 +1,883 @@
+{
+  "behavior_tree": {
+    "children": [
+      {
+        "name": "target: is_screwed_to(chairnut1, chairseatbolt1)",
+        "summary": "the target is to make the chairnut1 be screwed into the chairseatbolt1"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "name": "target: hold(left_hand, inwardgripper)",
+                "summary": "the target is to make left_hand hold inwardgripper"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: hold(left_hand, defaultgripper)",
+                    "summary": "a precondition is left_hand is holding defaultgripper"
+                  },
+                  {
+                    "children": [
+                      {
+                        "name": "target: is_empty(defaultgripper)",
+                        "summary": "the target is to make the defaultgripper empty"
+                      },
+                      {
+                        "children": [
+                          {
+                            "name": "precondition: hold(left_hand, defaultgripper)",
+                            "summary": "a precondition is the left_hand is holding defaultgripper"
+                          },
+                          {
+                            "name": "precondition: hold(defaultgripper, chairleg1)",
+                            "summary": "a precondition is the defaultgripper is holding chairleg1"
+                          },
+                          {
+                            "name": "action: put_down(left_hand, defaultgripper, chairleg1)",
+                            "summary": "the action to put down the chairleg1 held by the defaultgripper in the left_hand"
+                          }
+                        ],
+                        "name": "sequence: put_down(left_hand, defaultgripper, chairleg1)",
+                        "summary": "sequence to put down the chairleg1 held by the defaultgripper in the left_hand"
+                      }
+                    ],
+                    "name": "selector: put_down(left_hand, defaultgripper, chairleg1)",
+                    "summary": "selector to put down the chairleg1 held by the defaultgripper in the left_hand"
+                  },
+                  {
+                    "name": "action: change_tool(left_hand, defaultgripper, inwardgripper)",
+                    "summary": "the action to change tool in left_hand from defaultgripper to inwardgripper"
+                  }
+                ],
+                "name": "sequence: change_tool(left_hand, defaultgripper, inwardgripper)",
+                "summary": "sequence to change tool in left_hand from defaultgripper to inwardgripper"
+              }
+            ],
+            "name": "selector: change_tool(left_hand, defaultgripper, inwardgripper)",
+            "summary": "selector to change tool in left_hand from defaultgripper to inwardgripper"
+          },
+          {
+            "name": "action: put_down(left_hand, inwardgripper, chairnut1)",
+            "summary": "inserted put_down"
+          },
+          {
+            "children": [
+              {
+                "name": "target: hold(inwardgripper, chairnut1)",
+                "summary": "the target is to make the inwardgripper hold the chairnut1"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: is_empty(inwardgripper)",
+                    "summary": "a precondition is the inwardgripper is empty"
+                  },
+                  {
+                    "name": "precondition: hold(left_hand, inwardgripper)",
+                    "summary": "a precondition is the left_hand is holding inwardgripper"
+                  },
+                  {
+                    "name": "action: pick_up(left_hand, inwardgripper, chairnut1)",
+                    "summary": "the action to pick up the chairnut1 with the inwardgripper in the left_hand"
+                  }
+                ],
+                "name": "sequence: pick_up(left_hand, inwardgripper, chairnut1)",
+                "summary": "sequence to pick up the chairnut1 with the inwardgripper in the left_hand"
+              }
+            ],
+            "name": "selector: pick_up(left_hand, inwardgripper, chairnut1)",
+            "summary": "selector to pick up the chairnut1 with the inwardgripper in the left_hand"
+          },
+          {
+            "name": "action: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+            "summary": "the action to screw the chairnut1 into the chairseatbolt1 with the inwardgripper in the left_hand"
+          }
+        ],
+        "name": "sequence: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+        "summary": "sequence to screw the chairnut1 into the chairseatbolt1 with the inwardgripper in the left_hand"
+      }
+    ],
+    "name": "selector: screw(left_hand, inwardgripper, chairnut1, chairseatbolt1)",
+    "summary": "selector to screw the chairnut1 into the chairseatbolt1 with the inwardgripper in the left_hand"
+  },
+  "execution_result": "failure",
+  "tick_trace_summary": [
+    {
+      "events": [],
+      "tick": 31
+    },
+    {
+      "events": [],
+      "tick": 32
+    },
+    {
+      "events": [],
+      "tick": 33
+    },
+    {
+      "events": [],
+      "tick": 34
+    },
+    {
+      "events": [],
+      "tick": 35
+    },
+    {
+      "events": [],
+      "tick": 36
+    },
+    {
+      "events": [],
+      "tick": 37
+    },
+    {
+      "events": [],
+      "tick": 38
+    },
+    {
+      "events": [],
+      "tick": 39
+    },
+    {
+      "events": [],
+      "tick": 40
+    },
+    {
+      "events": [],
+      "tick": 41
+    },
+    {
+      "events": [],
+      "tick": 42
+    },
+    {
+      "events": [],
+      "tick": 43
+    },
+    {
+      "events": [],
+      "tick": 44
+    },
+    {
+      "events": [],
+      "tick": 45
+    },
+    {
+      "events": [],
+      "tick": 46
+    },
+    {
+      "events": [],
+      "tick": 47
+    },
+    {
+      "events": [],
+      "tick": 48
+    },
+    {
+      "events": [],
+      "tick": 49
+    },
+    {
+      "events": [],
+      "tick": 50
+    },
+    {
+      "events": [],
+      "tick": 51
+    },
+    {
+      "events": [],
+      "tick": 52
+    },
+    {
+      "events": [],
+      "tick": 53
+    },
+    {
+      "events": [],
+      "tick": 54
+    },
+    {
+      "events": [],
+      "tick": 55
+    },
+    {
+      "events": [],
+      "tick": 56
+    },
+    {
+      "events": [],
+      "tick": 57
+    },
+    {
+      "events": [],
+      "tick": 58
+    },
+    {
+      "events": [],
+      "tick": 59
+    },
+    {
+      "events": [],
+      "tick": 60
+    },
+    {
+      "events": [],
+      "tick": 61
+    },
+    {
+      "events": [],
+      "tick": 62
+    },
+    {
+      "events": [],
+      "tick": 63
+    },
+    {
+      "events": [],
+      "tick": 64
+    },
+    {
+      "events": [],
+      "tick": 65
+    },
+    {
+      "events": [],
+      "tick": 66
+    },
+    {
+      "events": [],
+      "tick": 67
+    },
+    {
+      "events": [],
+      "tick": 68
+    },
+    {
+      "events": [],
+      "tick": 69
+    },
+    {
+      "events": [],
+      "tick": 70
+    },
+    {
+      "events": [],
+      "tick": 71
+    },
+    {
+      "events": [],
+      "tick": 72
+    },
+    {
+      "events": [],
+      "tick": 73
+    },
+    {
+      "events": [],
+      "tick": 74
+    },
+    {
+      "events": [],
+      "tick": 75
+    },
+    {
+      "events": [],
+      "tick": 76
+    },
+    {
+      "events": [],
+      "tick": 77
+    },
+    {
+      "events": [],
+      "tick": 78
+    },
+    {
+      "events": [],
+      "tick": 79
+    },
+    {
+      "events": [],
+      "tick": 80
+    }
+  ],
+  "unsatisfied_requirement_gaps": [
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 8
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 9
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 10
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 11
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 12
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 13
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 14
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 15
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 16
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 17
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 18
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 19
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 20
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 21
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 22
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 23
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 24
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 25
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 26
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 27
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 28
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 29
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 30
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 31
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 32
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 33
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 34
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 35
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 36
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 37
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 38
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 39
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 40
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 41
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 42
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 43
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 44
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 45
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 46
+    },
+    {
+      "consumer_behavior": "action: put_down(left_hand, inwardgripper, chairnut1)",
+      "expected": true,
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "observed": false,
+      "predicate_key": "hold(inwardgripper, chairnut1)",
+      "predicate_negated": false,
+      "predicate_value": true,
+      "producer_behavior": null,
+      "producer_candidates": [],
+      "tick": 47
+    }
+  ],
+  "world_state_snapshot": {
+    "objects": [
+      {
+        "name": "clampgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "parallelgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "inwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "outwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "defaultgripper",
+        "properties": []
+      },
+      {
+        "name": "chairnut1",
+        "properties": []
+      },
+      {
+        "name": "chairnut2",
+        "properties": []
+      },
+      {
+        "name": "chairseat",
+        "properties": []
+      },
+      {
+        "name": "chairseatbolt1",
+        "properties": []
+      },
+      {
+        "name": "chairseatbolt2",
+        "properties": []
+      },
+      {
+        "name": "chairseatconnection",
+        "properties": []
+      },
+      {
+        "name": "chairseatthread1",
+        "properties": []
+      },
+      {
+        "name": "chairseatthread2",
+        "properties": []
+      },
+      {
+        "name": "chairback",
+        "properties": []
+      },
+      {
+        "name": "chairleg1",
+        "properties": []
+      },
+      {
+        "name": "chairleg2",
+        "properties": []
+      },
+      {
+        "name": "left_hand",
+        "properties": []
+      }
+    ],
+    "relations": [
+      {
+        "name": "hold",
+        "source": "left_hand",
+        "target": "defaultgripper"
+      },
+      {
+        "name": "hold",
+        "source": "defaultgripper",
+        "target": "chairleg1"
+      }
+    ]
+  }
+}

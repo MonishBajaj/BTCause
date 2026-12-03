@@ -1,0 +1,303 @@
+{
+  "behavior_tree": {
+    "summary": "selector to insert the compoundgear into the cylindershaft with the outwardgripper in the left_hand",
+    "name": "selector: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+    "children": [
+      {
+        "summary": "the target is to make the compoundgear be inserted into the cylindershaft",
+        "name": "target: is_inserted_to(compoundgear, cylindershaft)"
+      },
+      {
+        "summary": "sequence to insert the compoundgear into the cylindershaft with the outwardgripper in the left_hand",
+        "name": "sequence: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+        "children": [
+          {
+            "summary": "a precondition is the left_hand is holding outwardgripper",
+            "name": "precondition: hold(left_hand, outwardgripper)"
+          },
+          {
+            "summary": "selector to pick up the compoundgear with the outwardgripper in the left_hand",
+            "name": "selector: pick_up(left_hand, outwardgripper, compoundgear)",
+            "children": [
+              {
+                "summary": "the target is to make the outwardgripper hold the compoundgear",
+                "name": "target: hold(outwardgripper, compoundgear)"
+              },
+              {
+                "summary": "sequence to pick up the compoundgear with the outwardgripper in the left_hand",
+                "name": "sequence: pick_up(left_hand, outwardgripper, compoundgear)",
+                "children": [
+                  {
+                    "summary": "a precondition is the outwardgripper is empty",
+                    "name": "precondition: is_empty(outwardgripper)"
+                  },
+                  {
+                    "summary": "a precondition is the left_hand is holding outwardgripper",
+                    "name": "precondition: hold(left_hand, outwardgripper)"
+                  },
+                  {
+                    "summary": "the action to pick up the compoundgear with the outwardgripper in the left_hand",
+                    "name": "action: pick_up(left_hand, outwardgripper, compoundgear)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "summary": "the action to insert the compoundgear into the cylindershaft with the outwardgripper in the left_hand",
+            "name": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)"
+          }
+        ],
+        "memory": false
+      }
+    ]
+  },
+  "tick_trace_summary": [
+    {
+      "tick": 0,
+      "events": []
+    },
+    {
+      "tick": 1,
+      "events": []
+    },
+    {
+      "tick": 2,
+      "events": []
+    },
+    {
+      "tick": 3,
+      "events": []
+    },
+    {
+      "tick": 4,
+      "events": []
+    },
+    {
+      "tick": 5,
+      "events": []
+    },
+    {
+      "tick": 6,
+      "events": []
+    },
+    {
+      "tick": 7,
+      "events": []
+    },
+    {
+      "tick": 8,
+      "events": []
+    }
+  ],
+  "observed_failed_node": null,
+  "execution_result": "success",
+  "behavior_contracts": {
+    "requires": [
+      {
+        "behavior": "precondition: hold(left_hand, outwardgripper)",
+        "requirement": {
+          "key": "hold(left_hand, outwardgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          }
+        }
+      },
+      {
+        "behavior": "precondition: is_empty(outwardgripper)",
+        "requirement": {
+          "key": "is_empty(outwardgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          }
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, outwardgripper, compoundgear)",
+        "requirement": {
+          "key": "is_empty(outwardgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, outwardgripper, compoundgear)",
+        "requirement": {
+          "key": "hold(left_hand, outwardgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, outwardgripper, compoundgear)",
+        "requirement": {
+          "key": "can_manipulate(outwardgripper, compoundgear)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+        "requirement": {
+          "key": "hold(left_hand, outwardgripper)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+        "requirement": {
+          "key": "hold(outwardgripper, compoundgear)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+        "requirement": {
+          "key": "can_insert_to(compoundgear, cylindershaft)",
+          "value": true,
+          "negated": false,
+          "metadata": {}
+        }
+      }
+    ],
+    "provides": [
+      {
+        "behavior": "action: pick_up(left_hand, outwardgripper, compoundgear)",
+        "provision": {
+          "key": "hold(outwardgripper, compoundgear)",
+          "value": true,
+          "polarity": "ADD",
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, outwardgripper, compoundgear)",
+        "provision": {
+          "key": "is_empty(outwardgripper)",
+          "value": true,
+          "polarity": "DELETE",
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+        "provision": {
+          "key": "hold(outwardgripper, compoundgear)",
+          "value": true,
+          "polarity": "DELETE",
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+        "provision": {
+          "key": "is_empty(outwardgripper)",
+          "value": true,
+          "polarity": "ADD",
+          "metadata": {}
+        }
+      },
+      {
+        "behavior": "action: insert(left_hand, outwardgripper, compoundgear, cylindershaft)",
+        "provision": {
+          "key": "is_inserted_to(compoundgear, cylindershaft)",
+          "value": true,
+          "polarity": "ADD",
+          "metadata": {}
+        }
+      }
+    ]
+  },
+  "world_state_snapshot": {
+    "relations": [
+      {
+        "source": "left_hand",
+        "name": "hold",
+        "target": "outwardgripper"
+      }
+    ],
+    "objects": [
+      {
+        "name": "clampgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "parallelgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "inwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "outwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "defaultgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "smallgear",
+        "properties": []
+      },
+      {
+        "name": "compoundgear",
+        "properties": []
+      },
+      {
+        "name": "largegear",
+        "properties": []
+      },
+      {
+        "name": "smallshaft",
+        "properties": []
+      },
+      {
+        "name": "cylindershaft",
+        "properties": []
+      },
+      {
+        "name": "largeshaft",
+        "properties": []
+      },
+      {
+        "name": "gearbase",
+        "properties": []
+      },
+      {
+        "name": "gearbase_hole1",
+        "properties": []
+      },
+      {
+        "name": "gearbase_hole3",
+        "properties": []
+      },
+      {
+        "name": "left_hand",
+        "properties": []
+      }
+    ]
+  }
+}

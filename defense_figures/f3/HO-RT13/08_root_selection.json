@@ -1,0 +1,1062 @@
+{
+  "analysis_available": true,
+  "primary_root_cause": {
+    "cause_id": "MULTIPLE",
+    "display": "MULTIPLE",
+    "cause_type": "MULTIPLE"
+  },
+  "primary_root_cause_v2": "MULTIPLE",
+  "primary_root_cause_v2_display": "MULTIPLE",
+  "co_root_causes": [
+    {
+      "cause_id": "semantic:H1:MID_RUN_STATE_LOSS",
+      "display": "State(hold(left_hand, outwardgripper))=FALSE",
+      "cause_type": "STATE",
+      "actual_proposition": "State(hold(left_hand, outwardgripper))=FALSE",
+      "counterfactual_repair": "State(hold(left_hand, outwardgripper))=TRUE",
+      "why_it_matters": "Required state was false and carried the failure between upstream mechanism and proximate event.",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "execution_validation": "NOT_ATTEMPTED",
+      "validation_class": "UNRESOLVED",
+      "confidence": "INCONCLUSIVE",
+      "minimality": "singleton",
+      "responsibility": 1.0,
+      "causal_position": "UPSTREAM",
+      "selection_eligibility": "ELIGIBLE",
+      "member_cause_ids": [
+        "semantic:H1:MID_RUN_STATE_LOSS"
+      ],
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "ancestry": [],
+      "descendants": [],
+      "metadata": {
+        "legacy_source": false,
+        "semantic_source": true,
+        "subject": "hold(left_hand, outwardgripper)",
+        "hypothesis_id": "H1:MID_RUN_STATE_LOSS",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "subject_observed": "hold(left_hand, outwardgripper)",
+        "node_id": "bt:/1/1/1/1",
+        "bt_path": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "causal_disambiguation": {
+          "hypothesis_id": "H1:MID_RUN_STATE_LOSS",
+          "cause_id": "semantic:H1:MID_RUN_STATE_LOSS",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "causal_correspondence": "INDIRECT",
+          "intervention_target_correspondence": "DIRECT",
+          "self_abnormality_removed": null,
+          "peer_abnormality_persists": false,
+          "stronger_peer_persists": false,
+          "root_authority": "NONE",
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "trace_evidence": [
+            "causal_gap=ESTABLISHED_STATE_LOST:hold(left_hand, outwardgripper):12->13",
+            "provenance=OBSERVED_STATE",
+            "provenance=TRACE"
+          ],
+          "replay_evidence": {
+            "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+            "replay_outcome": "SUCCESS",
+            "intervention_kind": "MAINTAIN_STATE_OVER_INTERVAL"
+          },
+          "projection_relationship": "INDEPENDENT",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "cause_id": "semantic:H2:MID_RUN_STATE_LOSS",
+      "display": "State(hold(outwardgripper, gear3))=FALSE",
+      "cause_type": "STATE",
+      "actual_proposition": "State(hold(outwardgripper, gear3))=FALSE",
+      "counterfactual_repair": "State(hold(outwardgripper, gear3))=TRUE",
+      "why_it_matters": "Required state was false and carried the failure between upstream mechanism and proximate event.",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "execution_validation": "NOT_ATTEMPTED",
+      "validation_class": "UNRESOLVED",
+      "confidence": "INCONCLUSIVE",
+      "minimality": "singleton",
+      "responsibility": 1.0,
+      "causal_position": "UPSTREAM",
+      "selection_eligibility": "ELIGIBLE",
+      "member_cause_ids": [
+        "semantic:H2:MID_RUN_STATE_LOSS"
+      ],
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "ancestry": [],
+      "descendants": [],
+      "metadata": {
+        "legacy_source": false,
+        "semantic_source": true,
+        "subject": "hold(outwardgripper, gear3)",
+        "hypothesis_id": "H2:MID_RUN_STATE_LOSS",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "subject_observed": "hold(outwardgripper, gear3)",
+        "node_id": "bt:/1/2",
+        "bt_path": [
+          1,
+          2
+        ],
+        "causal_disambiguation": {
+          "hypothesis_id": "H2:MID_RUN_STATE_LOSS",
+          "cause_id": "semantic:H2:MID_RUN_STATE_LOSS",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "causal_correspondence": "INDIRECT",
+          "intervention_target_correspondence": "DIRECT",
+          "self_abnormality_removed": null,
+          "peer_abnormality_persists": false,
+          "stronger_peer_persists": false,
+          "root_authority": "NONE",
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "trace_evidence": [
+            "causal_gap=ESTABLISHED_STATE_LOST:hold(outwardgripper, gear3):12->13",
+            "provenance=OBSERVED_STATE",
+            "provenance=TRACE"
+          ],
+          "replay_evidence": {
+            "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+            "replay_outcome": "SUCCESS",
+            "intervention_kind": "MAINTAIN_STATE_OVER_INTERVAL"
+          },
+          "projection_relationship": "INDEPENDENT",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "cause_id": "semantic:H9:STATE_REQUIREMENT_FAILURE",
+      "display": "State(hold(left_hand, defaultgripper))=FALSE",
+      "cause_type": "STATE",
+      "actual_proposition": "State(hold(left_hand, defaultgripper))=FALSE",
+      "counterfactual_repair": "State(hold(left_hand, defaultgripper))=TRUE",
+      "why_it_matters": "Required state was false and carried the failure between upstream mechanism and proximate event.",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "execution_validation": "NOT_ATTEMPTED",
+      "validation_class": "UNRESOLVED",
+      "confidence": "INCONCLUSIVE",
+      "minimality": "singleton",
+      "responsibility": 1.0,
+      "causal_position": "UPSTREAM",
+      "selection_eligibility": "ELIGIBLE",
+      "member_cause_ids": [
+        "semantic:H9:STATE_REQUIREMENT_FAILURE"
+      ],
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "ancestry": [],
+      "descendants": [],
+      "metadata": {
+        "legacy_source": false,
+        "semantic_source": true,
+        "subject": "hold(left_hand, defaultgripper)",
+        "hypothesis_id": "H9:STATE_REQUIREMENT_FAILURE",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "subject_observed": "hold(left_hand, defaultgripper)",
+        "causal_disambiguation": {
+          "hypothesis_id": "H9:STATE_REQUIREMENT_FAILURE",
+          "cause_id": "semantic:H9:STATE_REQUIREMENT_FAILURE",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "causal_correspondence": "INDIRECT",
+          "intervention_target_correspondence": "DIRECT",
+          "self_abnormality_removed": null,
+          "peer_abnormality_persists": false,
+          "stronger_peer_persists": false,
+          "root_authority": "NONE",
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "trace_evidence": [
+            "causal_gap=UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):14",
+            "provenance=OBSERVED_STATE"
+          ],
+          "replay_evidence": {
+            "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+            "replay_outcome": "SUCCESS",
+            "intervention_kind": "STATE_INITIALIZATION_REPAIR"
+          },
+          "projection_relationship": "INDEPENDENT",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "cause_id": "semantic:H11:MEMORY_RECHECK_CANDIDATE",
+      "display": "Memory(sequence: change_tool(left_hand, defaultgripper, clampgripper); action: change_tool(left_hand, defaultgripper, clampgripper))=FALSE",
+      "cause_type": "UNKNOWN",
+      "actual_proposition": "Memory(sequence: change_tool(left_hand, defaultgripper, clampgripper); action: change_tool(left_hand, defaultgripper, clampgripper))=FALSE",
+      "counterfactual_repair": "Memory(sequence: change_tool(left_hand, defaultgripper, clampgripper); action: change_tool(left_hand, defaultgripper, clampgripper))=TRUE",
+      "why_it_matters": "Validated admissible actual cause under the current evidence ledger.",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "execution_validation": "NOT_ATTEMPTED",
+      "validation_class": "UNRESOLVED",
+      "confidence": "INCONCLUSIVE",
+      "minimality": "singleton",
+      "responsibility": 1.0,
+      "causal_position": "UPSTREAM",
+      "selection_eligibility": "ELIGIBLE",
+      "member_cause_ids": [
+        "semantic:H11:MEMORY_RECHECK_CANDIDATE"
+      ],
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "ancestry": [],
+      "descendants": [],
+      "metadata": {
+        "legacy_source": false,
+        "semantic_source": true,
+        "subject": "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+        "hypothesis_id": "H11:MEMORY_RECHECK_CANDIDATE",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "subject_observed": "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+        "node_id": "bt:/1/0/1/0/1",
+        "bt_path": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "causal_disambiguation": {
+          "hypothesis_id": "H11:MEMORY_RECHECK_CANDIDATE",
+          "cause_id": "semantic:H11:MEMORY_RECHECK_CANDIDATE",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "causal_correspondence": "NONE",
+          "intervention_target_correspondence": "DIRECT",
+          "self_abnormality_removed": null,
+          "peer_abnormality_persists": false,
+          "stronger_peer_persists": false,
+          "root_authority": "NONE",
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "trace_evidence": [
+            "provenance=TRACE"
+          ],
+          "replay_evidence": {
+            "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+            "replay_outcome": "SUCCESS",
+            "intervention_kind": "SET_SEQUENCE_MEMORY"
+          },
+          "projection_relationship": "INDEPENDENT",
+          "metadata": {}
+        }
+      }
+    }
+  ],
+  "upstream_causes": [
+    {
+      "cause_id": "semantic:H1:MID_RUN_STATE_LOSS",
+      "display": "State(hold(left_hand, outwardgripper))=FALSE",
+      "cause_type": "STATE",
+      "actual_proposition": "State(hold(left_hand, outwardgripper))=FALSE",
+      "counterfactual_repair": "State(hold(left_hand, outwardgripper))=TRUE",
+      "why_it_matters": "Required state was false and carried the failure between upstream mechanism and proximate event.",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "execution_validation": "NOT_ATTEMPTED",
+      "validation_class": "UNRESOLVED",
+      "confidence": "INCONCLUSIVE",
+      "minimality": "singleton",
+      "responsibility": 1.0,
+      "causal_position": "UPSTREAM",
+      "selection_eligibility": "ELIGIBLE",
+      "member_cause_ids": [
+        "semantic:H1:MID_RUN_STATE_LOSS"
+      ],
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "ancestry": [],
+      "descendants": [],
+      "metadata": {
+        "legacy_source": false,
+        "semantic_source": true,
+        "subject": "hold(left_hand, outwardgripper)",
+        "hypothesis_id": "H1:MID_RUN_STATE_LOSS",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "subject_observed": "hold(left_hand, outwardgripper)",
+        "node_id": "bt:/1/1/1/1",
+        "bt_path": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "causal_disambiguation": {
+          "hypothesis_id": "H1:MID_RUN_STATE_LOSS",
+          "cause_id": "semantic:H1:MID_RUN_STATE_LOSS",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "causal_correspondence": "INDIRECT",
+          "intervention_target_correspondence": "DIRECT",
+          "self_abnormality_removed": null,
+          "peer_abnormality_persists": false,
+          "stronger_peer_persists": false,
+          "root_authority": "NONE",
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "trace_evidence": [
+            "causal_gap=ESTABLISHED_STATE_LOST:hold(left_hand, outwardgripper):12->13",
+            "provenance=OBSERVED_STATE",
+            "provenance=TRACE"
+          ],
+          "replay_evidence": {
+            "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+            "replay_outcome": "SUCCESS",
+            "intervention_kind": "MAINTAIN_STATE_OVER_INTERVAL"
+          },
+          "projection_relationship": "INDEPENDENT",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "cause_id": "semantic:H2:MID_RUN_STATE_LOSS",
+      "display": "State(hold(outwardgripper, gear3))=FALSE",
+      "cause_type": "STATE",
+      "actual_proposition": "State(hold(outwardgripper, gear3))=FALSE",
+      "counterfactual_repair": "State(hold(outwardgripper, gear3))=TRUE",
+      "why_it_matters": "Required state was false and carried the failure between upstream mechanism and proximate event.",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "execution_validation": "NOT_ATTEMPTED",
+      "validation_class": "UNRESOLVED",
+      "confidence": "INCONCLUSIVE",
+      "minimality": "singleton",
+      "responsibility": 1.0,
+      "causal_position": "UPSTREAM",
+      "selection_eligibility": "ELIGIBLE",
+      "member_cause_ids": [
+        "semantic:H2:MID_RUN_STATE_LOSS"
+      ],
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "ancestry": [],
+      "descendants": [],
+      "metadata": {
+        "legacy_source": false,
+        "semantic_source": true,
+        "subject": "hold(outwardgripper, gear3)",
+        "hypothesis_id": "H2:MID_RUN_STATE_LOSS",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "subject_observed": "hold(outwardgripper, gear3)",
+        "node_id": "bt:/1/2",
+        "bt_path": [
+          1,
+          2
+        ],
+        "causal_disambiguation": {
+          "hypothesis_id": "H2:MID_RUN_STATE_LOSS",
+          "cause_id": "semantic:H2:MID_RUN_STATE_LOSS",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "causal_correspondence": "INDIRECT",
+          "intervention_target_correspondence": "DIRECT",
+          "self_abnormality_removed": null,
+          "peer_abnormality_persists": false,
+          "stronger_peer_persists": false,
+          "root_authority": "NONE",
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "trace_evidence": [
+            "causal_gap=ESTABLISHED_STATE_LOST:hold(outwardgripper, gear3):12->13",
+            "provenance=OBSERVED_STATE",
+            "provenance=TRACE"
+          ],
+          "replay_evidence": {
+            "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+            "replay_outcome": "SUCCESS",
+            "intervention_kind": "MAINTAIN_STATE_OVER_INTERVAL"
+          },
+          "projection_relationship": "INDEPENDENT",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "cause_id": "semantic:H9:STATE_REQUIREMENT_FAILURE",
+      "display": "State(hold(left_hand, defaultgripper))=FALSE",
+      "cause_type": "STATE",
+      "actual_proposition": "State(hold(left_hand, defaultgripper))=FALSE",
+      "counterfactual_repair": "State(hold(left_hand, defaultgripper))=TRUE",
+      "why_it_matters": "Required state was false and carried the failure between upstream mechanism and proximate event.",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "execution_validation": "NOT_ATTEMPTED",
+      "validation_class": "UNRESOLVED",
+      "confidence": "INCONCLUSIVE",
+      "minimality": "singleton",
+      "responsibility": 1.0,
+      "causal_position": "UPSTREAM",
+      "selection_eligibility": "ELIGIBLE",
+      "member_cause_ids": [
+        "semantic:H9:STATE_REQUIREMENT_FAILURE"
+      ],
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "ancestry": [],
+      "descendants": [],
+      "metadata": {
+        "legacy_source": false,
+        "semantic_source": true,
+        "subject": "hold(left_hand, defaultgripper)",
+        "hypothesis_id": "H9:STATE_REQUIREMENT_FAILURE",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "subject_observed": "hold(left_hand, defaultgripper)",
+        "causal_disambiguation": {
+          "hypothesis_id": "H9:STATE_REQUIREMENT_FAILURE",
+          "cause_id": "semantic:H9:STATE_REQUIREMENT_FAILURE",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "causal_correspondence": "INDIRECT",
+          "intervention_target_correspondence": "DIRECT",
+          "self_abnormality_removed": null,
+          "peer_abnormality_persists": false,
+          "stronger_peer_persists": false,
+          "root_authority": "NONE",
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "trace_evidence": [
+            "causal_gap=UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):14",
+            "provenance=OBSERVED_STATE"
+          ],
+          "replay_evidence": {
+            "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+            "replay_outcome": "SUCCESS",
+            "intervention_kind": "STATE_INITIALIZATION_REPAIR"
+          },
+          "projection_relationship": "INDEPENDENT",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "cause_id": "semantic:H11:MEMORY_RECHECK_CANDIDATE",
+      "display": "Memory(sequence: change_tool(left_hand, defaultgripper, clampgripper); action: change_tool(left_hand, defaultgripper, clampgripper))=FALSE",
+      "cause_type": "UNKNOWN",
+      "actual_proposition": "Memory(sequence: change_tool(left_hand, defaultgripper, clampgripper); action: change_tool(left_hand, defaultgripper, clampgripper))=FALSE",
+      "counterfactual_repair": "Memory(sequence: change_tool(left_hand, defaultgripper, clampgripper); action: change_tool(left_hand, defaultgripper, clampgripper))=TRUE",
+      "why_it_matters": "Validated admissible actual cause under the current evidence ledger.",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "replay_status": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+      "execution_validation": "NOT_ATTEMPTED",
+      "validation_class": "UNRESOLVED",
+      "confidence": "INCONCLUSIVE",
+      "minimality": "singleton",
+      "responsibility": 1.0,
+      "causal_position": "UPSTREAM",
+      "selection_eligibility": "ELIGIBLE",
+      "member_cause_ids": [
+        "semantic:H11:MEMORY_RECHECK_CANDIDATE"
+      ],
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "ancestry": [],
+      "descendants": [],
+      "metadata": {
+        "legacy_source": false,
+        "semantic_source": true,
+        "subject": "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+        "hypothesis_id": "H11:MEMORY_RECHECK_CANDIDATE",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "subject_observed": "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+        "node_id": "bt:/1/0/1/0/1",
+        "bt_path": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "causal_disambiguation": {
+          "hypothesis_id": "H11:MEMORY_RECHECK_CANDIDATE",
+          "cause_id": "semantic:H11:MEMORY_RECHECK_CANDIDATE",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "causal_correspondence": "NONE",
+          "intervention_target_correspondence": "DIRECT",
+          "self_abnormality_removed": null,
+          "peer_abnormality_persists": false,
+          "stronger_peer_persists": false,
+          "root_authority": "NONE",
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "trace_evidence": [
+            "provenance=TRACE"
+          ],
+          "replay_evidence": {
+            "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+            "replay_outcome": "SUCCESS",
+            "intervention_kind": "SET_SEQUENCE_MEMORY"
+          },
+          "projection_relationship": "INDEPENDENT",
+          "metadata": {}
+        }
+      }
+    }
+  ],
+  "intermediate_causes": [],
+  "proximate_causes": [],
+  "alternative_actual_causes": [],
+  "explanandum_excluded": [],
+  "excluded_causes": [],
+  "replay_contradicted": [],
+  "inconclusive_causes": [
+    {
+      "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H7:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+      "causal_status": "NOT_ACTUAL_CAUSE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H8:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": false,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H10:UNMODELED_CAUSE",
+      "hypothesis_type": "UNMODELED_CAUSE",
+      "causal_status": "INELIGIBLE",
+      "actual_cause": false,
+      "ac1": false,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "not_eligible_inadmissible",
+      "evidence_method": "UNSUPPORTED"
+    },
+    {
+      "cause_id": "hypothesis:H3:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "detach",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+      "cause_id": "hypothesis:H4:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "load_tool",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+      "cause_id": "hypothesis:H5:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "pull",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+      "cause_id": "hypothesis:H6:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "unscrew",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+      "cause_id": "hypothesis:H7:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_id": "H7:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+      "cause_id": "hypothesis:H8:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_id": "H8:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+      "subject": "pick_up",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+      "cause_id": "hypothesis:H10:UNMODELED_CAUSE",
+      "hypothesis_id": "H10:UNMODELED_CAUSE",
+      "hypothesis_type": "UNMODELED_CAUSE",
+      "subject": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    }
+  ],
+  "latent_faults": [],
+  "inconclusive": [
+    {
+      "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H7:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+      "causal_status": "NOT_ACTUAL_CAUSE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H8:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": false,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "CONTRACT_SIMULATION"
+    },
+    {
+      "hypothesis_id": "H10:UNMODELED_CAUSE",
+      "hypothesis_type": "UNMODELED_CAUSE",
+      "causal_status": "INELIGIBLE",
+      "actual_cause": false,
+      "ac1": false,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "not_eligible_inadmissible",
+      "evidence_method": "UNSUPPORTED"
+    },
+    {
+      "cause_id": "hypothesis:H3:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_id": "H3:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "detach",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+      "cause_id": "hypothesis:H4:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_id": "H4:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "load_tool",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+      "cause_id": "hypothesis:H5:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "pull",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+      "cause_id": "hypothesis:H6:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+      "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+      "subject": "unscrew",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+      "cause_id": "hypothesis:H7:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_id": "H7:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+      "cause_id": "hypothesis:H8:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_id": "H8:PARAMETER_GROUNDING_MISMATCH",
+      "hypothesis_type": "PARAMETER_GROUNDING_MISMATCH",
+      "subject": "pick_up",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    },
+    {
+      "cause_id": "hypothesis:H10:UNMODELED_CAUSE",
+      "hypothesis_id": "H10:UNMODELED_CAUSE",
+      "hypothesis_type": "UNMODELED_CAUSE",
+      "subject": "action: insert(left_hand, outwardgripper, gear3, shaft3)",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    }
+  ],
+  "causal_chain": [
+    {
+      "cause_id": "semantic:H1:MID_RUN_STATE_LOSS",
+      "display": "State(hold(left_hand, outwardgripper))=FALSE",
+      "cause_type": "STATE",
+      "causal_position": "UPSTREAM"
+    },
+    {
+      "link": "CAUSES",
+      "from": "semantic:H1:MID_RUN_STATE_LOSS",
+      "to": "MissionFailure"
+    },
+    {
+      "cause_id": "MissionFailure",
+      "display": "MissionFailure",
+      "cause_type": "OUTCOME"
+    }
+  ],
+  "evidence_summary": {
+    "eligible_logical_causes": 4,
+    "root_candidates": 4,
+    "explanandum_excluded": 0,
+    "replay_contradicted": 0,
+    "co_roots": 4,
+    "policy": "topology_first_with_causal_disambiguation",
+    "evidence_order_for_equivalence_only": [
+      "EXECUTABLE_REPLAY",
+      "STRUCTURAL_COUNTERFACTUAL",
+      "DIRECT_SYMBOLIC_STATE/DIRECT_EFFECT_REPAIR",
+      "CONTRACT_SIMULATION",
+      "MULTI_STEP_CONTRACT_SIMULATION",
+      "TRACE_ONLY"
+    ],
+    "causal_disambiguation": {
+      "semantic:H1:MID_RUN_STATE_LOSS": {
+        "hypothesis_id": "H1:MID_RUN_STATE_LOSS",
+        "cause_id": "semantic:H1:MID_RUN_STATE_LOSS",
+        "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+        "causal_correspondence": "INDIRECT",
+        "intervention_target_correspondence": "DIRECT",
+        "self_abnormality_removed": null,
+        "peer_abnormality_persists": false,
+        "stronger_peer_persists": false,
+        "root_authority": "NONE",
+        "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+        "trace_evidence": [
+          "causal_gap=ESTABLISHED_STATE_LOST:hold(left_hand, outwardgripper):12->13",
+          "provenance=OBSERVED_STATE",
+          "provenance=TRACE"
+        ],
+        "replay_evidence": {
+          "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+          "replay_outcome": "SUCCESS",
+          "intervention_kind": "MAINTAIN_STATE_OVER_INTERVAL"
+        },
+        "projection_relationship": "INDEPENDENT",
+        "metadata": {}
+      },
+      "semantic:H2:MID_RUN_STATE_LOSS": {
+        "hypothesis_id": "H2:MID_RUN_STATE_LOSS",
+        "cause_id": "semantic:H2:MID_RUN_STATE_LOSS",
+        "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+        "causal_correspondence": "INDIRECT",
+        "intervention_target_correspondence": "DIRECT",
+        "self_abnormality_removed": null,
+        "peer_abnormality_persists": false,
+        "stronger_peer_persists": false,
+        "root_authority": "NONE",
+        "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+        "trace_evidence": [
+          "causal_gap=ESTABLISHED_STATE_LOST:hold(outwardgripper, gear3):12->13",
+          "provenance=OBSERVED_STATE",
+          "provenance=TRACE"
+        ],
+        "replay_evidence": {
+          "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+          "replay_outcome": "SUCCESS",
+          "intervention_kind": "MAINTAIN_STATE_OVER_INTERVAL"
+        },
+        "projection_relationship": "INDEPENDENT",
+        "metadata": {}
+      },
+      "semantic:H9:STATE_REQUIREMENT_FAILURE": {
+        "hypothesis_id": "H9:STATE_REQUIREMENT_FAILURE",
+        "cause_id": "semantic:H9:STATE_REQUIREMENT_FAILURE",
+        "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+        "causal_correspondence": "INDIRECT",
+        "intervention_target_correspondence": "DIRECT",
+        "self_abnormality_removed": null,
+        "peer_abnormality_persists": false,
+        "stronger_peer_persists": false,
+        "root_authority": "NONE",
+        "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+        "trace_evidence": [
+          "causal_gap=UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, defaultgripper):hold(left_hand, defaultgripper):14",
+          "provenance=OBSERVED_STATE"
+        ],
+        "replay_evidence": {
+          "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+          "replay_outcome": "SUCCESS",
+          "intervention_kind": "STATE_INITIALIZATION_REPAIR"
+        },
+        "projection_relationship": "INDEPENDENT",
+        "metadata": {}
+      },
+      "semantic:H11:MEMORY_RECHECK_CANDIDATE": {
+        "hypothesis_id": "H11:MEMORY_RECHECK_CANDIDATE",
+        "cause_id": "semantic:H11:MEMORY_RECHECK_CANDIDATE",
+        "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+        "causal_correspondence": "NONE",
+        "intervention_target_correspondence": "DIRECT",
+        "self_abnormality_removed": null,
+        "peer_abnormality_persists": false,
+        "stronger_peer_persists": false,
+        "root_authority": "NONE",
+        "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+        "trace_evidence": [
+          "provenance=TRACE"
+        ],
+        "replay_evidence": {
+          "replay_validation": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+          "replay_outcome": "SUCCESS",
+          "intervention_kind": "SET_SEQUENCE_MEMORY"
+        },
+        "projection_relationship": "INDEPENDENT",
+        "metadata": {}
+      }
+    }
+  },
+  "selection_trace": [
+    {
+      "cause_id": "semantic:H1:MID_RUN_STATE_LOSS",
+      "decision": "root_candidate",
+      "reason": "eligible actual cause; admissible; no eligible ancestor",
+      "details": {
+        "replay": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+        "execution_validation": "NOT_ATTEMPTED",
+        "position": "UPSTREAM"
+      }
+    },
+    {
+      "cause_id": "semantic:H2:MID_RUN_STATE_LOSS",
+      "decision": "root_candidate",
+      "reason": "eligible actual cause; admissible; no eligible ancestor",
+      "details": {
+        "replay": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+        "execution_validation": "NOT_ATTEMPTED",
+        "position": "UPSTREAM"
+      }
+    },
+    {
+      "cause_id": "semantic:H9:STATE_REQUIREMENT_FAILURE",
+      "decision": "root_candidate",
+      "reason": "eligible actual cause; admissible; no eligible ancestor",
+      "details": {
+        "replay": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+        "execution_validation": "NOT_ATTEMPTED",
+        "position": "UPSTREAM"
+      }
+    },
+    {
+      "cause_id": "semantic:H11:MEMORY_RECHECK_CANDIDATE",
+      "decision": "root_candidate",
+      "reason": "eligible actual cause; admissible; no eligible ancestor",
+      "details": {
+        "replay": "REPLAY_RESOLVED_SYMBOLIC_UNKNOWN",
+        "execution_validation": "NOT_ATTEMPTED",
+        "position": "UPSTREAM"
+      }
+    },
+    {
+      "cause_id": "MULTIPLE",
+      "decision": "a6_specificity_tiebreak",
+      "reason": "deferred_to_l3_cross_kind",
+      "details": {
+        "a6_applied": false,
+        "reason": "deferred_to_l3_cross_kind",
+        "subject_kinds": {
+          "semantic:H1:MID_RUN_STATE_LOSS": "world_predicate",
+          "semantic:H2:MID_RUN_STATE_LOSS": "world_predicate",
+          "semantic:H9:STATE_REQUIREMENT_FAILURE": "world_predicate",
+          "semantic:H11:MEMORY_RECHECK_CANDIDATE": "tree_node"
+        }
+      }
+    },
+    {
+      "cause_id": "MULTIPLE",
+      "decision": "l3_cross_kind_precedence",
+      "reason": "no_explanatory_relation",
+      "details": {
+        "l3_applied": false,
+        "reason": "no_explanatory_relation",
+        "subject_kinds": {
+          "semantic:H1:MID_RUN_STATE_LOSS": "world_predicate",
+          "semantic:H2:MID_RUN_STATE_LOSS": "world_predicate",
+          "semantic:H9:STATE_REQUIREMENT_FAILURE": "world_predicate",
+          "semantic:H11:MEMORY_RECHECK_CANDIDATE": "tree_node"
+        },
+        "named_conditions": {
+          "semantic:H1:MID_RUN_STATE_LOSS": "hold(left_hand, outwardgripper)",
+          "semantic:H2:MID_RUN_STATE_LOSS": "hold(outwardgripper, gear3)",
+          "semantic:H9:STATE_REQUIREMENT_FAILURE": "hold(left_hand, defaultgripper)",
+          "semantic:H11:MEMORY_RECHECK_CANDIDATE": "hold(left_hand, defaultgripper)"
+        },
+        "fault_behaviors": {
+          "semantic:H1:MID_RUN_STATE_LOSS": null,
+          "semantic:H2:MID_RUN_STATE_LOSS": null,
+          "semantic:H9:STATE_REQUIREMENT_FAILURE": null,
+          "semantic:H11:MEMORY_RECHECK_CANDIDATE": null
+        },
+        "edges": [],
+        "definition": "implies(X,Y) := grounded contract provides of X's blamed action falsify (DELETE) the state/guard predicate key that Y's evidence names; unique source with an out-edge and no in-edge wins; else MULTIPLE"
+      }
+    },
+    {
+      "cause_id": "MULTIPLE",
+      "decision": "l3s_same_kind_structural_precedence",
+      "reason": "no_explanatory_relation",
+      "details": {
+        "l3s_applied": false,
+        "reason": "no_explanatory_relation",
+        "hypothesis_types": {
+          "semantic:H1:MID_RUN_STATE_LOSS": "MID_RUN_STATE_LOSS",
+          "semantic:H2:MID_RUN_STATE_LOSS": "MID_RUN_STATE_LOSS",
+          "semantic:H9:STATE_REQUIREMENT_FAILURE": "STATE_REQUIREMENT_FAILURE",
+          "semantic:H11:MEMORY_RECHECK_CANDIDATE": "MEMORY_RECHECK_CANDIDATE"
+        },
+        "edges": [],
+        "definition": "implies(ORDERING, MISPLACEMENT) := shared dependency_predicate from the requirement graph, ORDERING.producer == MISPLACEMENT.moved_action, ORDERING.parent == MISPLACEMENT.to_parent, and ORDERING.behavior_a_path matches the foreign nest; when contracts are present the producer ADD-provides that predicate; unique source with an out-edge and no in-edge wins; else MULTIPLE; implies(MISPLACEMENT, ORDERING) := ORDERING.parent == MISPLACEMENT.from_parent and a recorded ordering pair member lies in the moved subtree (moved_behavior, moved_action, or a bt_path under the moved node)"
+      }
+    },
+    {
+      "cause_id": "MULTIPLE",
+      "decision": "primary",
+      "reason": "multiple independent eligible root candidates; retained as co-roots",
+      "details": {
+        "co_root_ids": [
+          "semantic:H1:MID_RUN_STATE_LOSS",
+          "semantic:H2:MID_RUN_STATE_LOSS",
+          "semantic:H9:STATE_REQUIREMENT_FAILURE",
+          "semantic:H11:MEMORY_RECHECK_CANDIDATE"
+        ]
+      }
+    }
+  ],
+  "validation_class": "UNRESOLVED",
+  "cause_type": "MULTIPLE",
+  "note": "Final causal diagnosis synthesizes Phase-12 ledger + Phase-13 replay. Does not overwrite MissionExplanation.root_cause or HP truth values.",
+  "consumed_by_legacy_root": false
+}

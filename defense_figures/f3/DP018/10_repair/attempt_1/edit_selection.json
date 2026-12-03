@@ -1,0 +1,118 @@
+{
+  "selector_status": "selected",
+  "n_candidates": 3,
+  "n_qualifying": 2,
+  "applicable_edit_exists": true,
+  "chosen": {
+    "kind": "REMOVE_NODE",
+    "node_id": "bt:/1/0",
+    "role": "confirmed",
+    "hypothesis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+    "rank": 1,
+    "world_direct": false
+  },
+  "blocking_reason": null,
+  "other_blocking_reasons": [],
+  "candidates": [
+    {
+      "rank": 1,
+      "role": "confirmed",
+      "hypothesis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "hypothesis_type": "UNEXPECTED_STRUCTURE_CANDIDATE",
+      "subject": "precondition: hold(left_hand, parallelgripper)",
+      "kind": "REMOVE_NODE",
+      "repairability": "DIRECTLY_REPAIRABLE",
+      "node_id": "bt:/1/0",
+      "bt_path": [
+        1,
+        0
+      ],
+      "world_direct": false,
+      "applier_in_CHECKS": true,
+      "applier_reachable_by_selector": true,
+      "payload_fields_present": [
+        "bt_path",
+        "causal_status",
+        "hypothesis_id",
+        "intervention_kind",
+        "node_id",
+        "node_name",
+        "provenance",
+        "schema_version",
+        "structural_target",
+        "subject"
+      ],
+      "payload_fields_missing": [],
+      "qualifies": true,
+      "selector_reason": null,
+      "blocking_reasons": [],
+      "primary_blocking_reason": null
+    },
+    {
+      "rank": 2,
+      "role": "possible",
+      "hypothesis_id": "H6:REACHABILITY_CANDIDATE",
+      "hypothesis_type": "REACHABILITY_CANDIDATE",
+      "subject": "pick_up",
+      "kind": "REACHABILITY_REPAIR",
+      "repairability": "REPAIR_HINT_ONLY",
+      "node_id": null,
+      "bt_path": null,
+      "world_direct": false,
+      "applier_in_CHECKS": false,
+      "applier_reachable_by_selector": false,
+      "payload_fields_present": [
+        "binding",
+        "causal_status",
+        "hypothesis_id",
+        "intervention_kind",
+        "provenance",
+        "schema_version",
+        "subject"
+      ],
+      "payload_fields_missing": [],
+      "qualifies": false,
+      "selector_reason": "repairability=REPAIR_HINT_ONLY",
+      "blocking_reasons": [
+        "kind_has_no_applier"
+      ],
+      "primary_blocking_reason": "kind_has_no_applier"
+    },
+    {
+      "rank": 3,
+      "role": "possible",
+      "hypothesis_id": "H8:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "hypothesis_type": "UNEXPECTED_STRUCTURE_CANDIDATE",
+      "subject": "precondition: hold(left_hand, parallelgripper)",
+      "kind": "REMOVE_NODE",
+      "repairability": "DIRECTLY_REPAIRABLE",
+      "node_id": "bt:/1/0",
+      "bt_path": [
+        1,
+        0
+      ],
+      "world_direct": false,
+      "applier_in_CHECKS": true,
+      "applier_reachable_by_selector": true,
+      "payload_fields_present": [
+        "bt_path",
+        "causal_status",
+        "hypothesis_id",
+        "intervention_kind",
+        "node_id",
+        "node_name",
+        "provenance",
+        "schema_version",
+        "structural_target",
+        "subject"
+      ],
+      "payload_fields_missing": [],
+      "qualifies": true,
+      "selector_reason": null,
+      "blocking_reasons": [],
+      "primary_blocking_reason": null
+    }
+  ],
+  "direct_edit_applied": true,
+  "direct_edit_status": "selected"
+}

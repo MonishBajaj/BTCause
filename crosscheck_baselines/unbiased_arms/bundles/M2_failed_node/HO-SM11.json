@@ -1,0 +1,548 @@
+{
+  "behavior_contracts": {
+    "provides": [
+      {
+        "behavior": "action: change_tool(left_hand, inwardgripper, defaultgripper)",
+        "provision": {
+          "key": "hold(left_hand, defaultgripper)",
+          "metadata": {},
+          "polarity": "ADD",
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: change_tool(left_hand, inwardgripper, defaultgripper)",
+        "provision": {
+          "key": "hold(left_hand, inwardgripper)",
+          "metadata": {},
+          "polarity": "DELETE",
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, parallelgripper, shaft3)",
+        "provision": {
+          "key": "hold(parallelgripper, shaft3)",
+          "metadata": {},
+          "polarity": "ADD",
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, parallelgripper, shaft3)",
+        "provision": {
+          "key": "is_empty(parallelgripper)",
+          "metadata": {},
+          "polarity": "DELETE",
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: insert(left_hand, defaultgripper, shaft3, gearbase_hole3)",
+        "provision": {
+          "key": "hold(defaultgripper, shaft3)",
+          "metadata": {},
+          "polarity": "DELETE",
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: insert(left_hand, defaultgripper, shaft3, gearbase_hole3)",
+        "provision": {
+          "key": "is_empty(defaultgripper)",
+          "metadata": {},
+          "polarity": "ADD",
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: insert(left_hand, defaultgripper, shaft3, gearbase_hole3)",
+        "provision": {
+          "key": "is_inserted_to(shaft3, gearbase_hole3)",
+          "metadata": {},
+          "polarity": "ADD",
+          "value": true
+        }
+      }
+    ],
+    "requires": [
+      {
+        "behavior": "precondition: hold(left_hand, inwardgripper)",
+        "requirement": {
+          "key": "hold(left_hand, inwardgripper)",
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          },
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "precondition: is_empty(inwardgripper)",
+        "requirement": {
+          "key": "is_empty(inwardgripper)",
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          },
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: change_tool(left_hand, inwardgripper, defaultgripper)",
+        "requirement": {
+          "key": "hold(left_hand, inwardgripper)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: change_tool(left_hand, inwardgripper, defaultgripper)",
+        "requirement": {
+          "key": "is_empty(inwardgripper)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "precondition: is_empty(defaultgripper)",
+        "requirement": {
+          "key": "is_empty(defaultgripper)",
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          },
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "precondition: hold(left_hand, defaultgripper)",
+        "requirement": {
+          "key": "hold(left_hand, defaultgripper)",
+          "metadata": {
+            "semantic_role": "STATE_REQUIREMENT"
+          },
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, parallelgripper, shaft3)",
+        "requirement": {
+          "key": "is_empty(parallelgripper)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, parallelgripper, shaft3)",
+        "requirement": {
+          "key": "hold(left_hand, parallelgripper)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: pick_up(left_hand, parallelgripper, shaft3)",
+        "requirement": {
+          "key": "can_manipulate(parallelgripper, shaft3)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: insert(left_hand, defaultgripper, shaft3, gearbase_hole3)",
+        "requirement": {
+          "key": "hold(left_hand, defaultgripper)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: insert(left_hand, defaultgripper, shaft3, gearbase_hole3)",
+        "requirement": {
+          "key": "hold(defaultgripper, shaft3)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      },
+      {
+        "behavior": "action: insert(left_hand, defaultgripper, shaft3, gearbase_hole3)",
+        "requirement": {
+          "key": "can_insert_to(shaft3, gearbase_hole3)",
+          "metadata": {},
+          "negated": false,
+          "value": true
+        }
+      }
+    ]
+  },
+  "behavior_tree": {
+    "children": [
+      {
+        "name": "target: is_inserted_to(shaft3, gearbase_hole3)",
+        "summary": "the target is to make the shaft3 be inserted into the gearbase_hole3"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "name": "target: hold(left_hand, defaultgripper)",
+                "summary": "the target is to make left_hand hold defaultgripper"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: hold(left_hand, inwardgripper)",
+                    "summary": "a precondition is left_hand is holding inwardgripper"
+                  },
+                  {
+                    "name": "precondition: is_empty(inwardgripper)",
+                    "summary": "a precondition is inwardgripper is empty"
+                  },
+                  {
+                    "name": "action: change_tool(left_hand, inwardgripper, defaultgripper)",
+                    "summary": "the action to change tool in left_hand from inwardgripper to defaultgripper"
+                  }
+                ],
+                "name": "sequence: change_tool(left_hand, inwardgripper, defaultgripper)",
+                "summary": "sequence to change tool in left_hand from inwardgripper to defaultgripper"
+              }
+            ],
+            "name": "selector: change_tool(left_hand, inwardgripper, defaultgripper)",
+            "summary": "selector to change tool in left_hand from inwardgripper to defaultgripper"
+          },
+          {
+            "children": [
+              {
+                "name": "target: hold(defaultgripper, shaft3)",
+                "summary": "the target is to make the defaultgripper hold the shaft3"
+              },
+              {
+                "children": [
+                  {
+                    "name": "precondition: is_empty(defaultgripper)",
+                    "summary": "a precondition is the defaultgripper is empty"
+                  },
+                  {
+                    "name": "precondition: hold(left_hand, defaultgripper)",
+                    "summary": "a precondition is the left_hand is holding defaultgripper"
+                  },
+                  {
+                    "name": "action: pick_up(left_hand, parallelgripper, shaft3)",
+                    "summary": "the action to pick up the shaft3 with the defaultgripper in the left_hand"
+                  }
+                ],
+                "name": "sequence: pick_up(left_hand, defaultgripper, shaft3)",
+                "summary": "sequence to pick up the shaft3 with the defaultgripper in the left_hand"
+              }
+            ],
+            "name": "selector: pick_up(left_hand, defaultgripper, shaft3)",
+            "summary": "selector to pick up the shaft3 with the defaultgripper in the left_hand"
+          },
+          {
+            "name": "action: insert(left_hand, defaultgripper, shaft3, gearbase_hole3)",
+            "summary": "the action to insert the shaft3 into the gearbase_hole3 with the defaultgripper in the left_hand"
+          }
+        ],
+        "name": "sequence: insert(left_hand, defaultgripper, shaft3, gearbase_hole3)",
+        "summary": "sequence to insert the shaft3 into the gearbase_hole3 with the defaultgripper in the left_hand"
+      }
+    ],
+    "name": "selector: insert(left_hand, defaultgripper, shaft3, gearbase_hole3)",
+    "summary": "selector to insert the shaft3 into the gearbase_hole3 with the defaultgripper in the left_hand"
+  },
+  "execution_result": "failure",
+  "observed_failed_node": "action: pick_up(left_hand, parallelgripper, shaft3)",
+  "tick_trace_summary": [
+    {
+      "events": [],
+      "tick": 31
+    },
+    {
+      "events": [],
+      "tick": 32
+    },
+    {
+      "events": [],
+      "tick": 33
+    },
+    {
+      "events": [],
+      "tick": 34
+    },
+    {
+      "events": [],
+      "tick": 35
+    },
+    {
+      "events": [],
+      "tick": 36
+    },
+    {
+      "events": [],
+      "tick": 37
+    },
+    {
+      "events": [],
+      "tick": 38
+    },
+    {
+      "events": [],
+      "tick": 39
+    },
+    {
+      "events": [],
+      "tick": 40
+    },
+    {
+      "events": [],
+      "tick": 41
+    },
+    {
+      "events": [],
+      "tick": 42
+    },
+    {
+      "events": [],
+      "tick": 43
+    },
+    {
+      "events": [],
+      "tick": 44
+    },
+    {
+      "events": [],
+      "tick": 45
+    },
+    {
+      "events": [],
+      "tick": 46
+    },
+    {
+      "events": [],
+      "tick": 47
+    },
+    {
+      "events": [],
+      "tick": 48
+    },
+    {
+      "events": [],
+      "tick": 49
+    },
+    {
+      "events": [],
+      "tick": 50
+    },
+    {
+      "events": [],
+      "tick": 51
+    },
+    {
+      "events": [],
+      "tick": 52
+    },
+    {
+      "events": [],
+      "tick": 53
+    },
+    {
+      "events": [],
+      "tick": 54
+    },
+    {
+      "events": [],
+      "tick": 55
+    },
+    {
+      "events": [],
+      "tick": 56
+    },
+    {
+      "events": [],
+      "tick": 57
+    },
+    {
+      "events": [],
+      "tick": 58
+    },
+    {
+      "events": [],
+      "tick": 59
+    },
+    {
+      "events": [],
+      "tick": 60
+    },
+    {
+      "events": [],
+      "tick": 61
+    },
+    {
+      "events": [],
+      "tick": 62
+    },
+    {
+      "events": [],
+      "tick": 63
+    },
+    {
+      "events": [],
+      "tick": 64
+    },
+    {
+      "events": [],
+      "tick": 65
+    },
+    {
+      "events": [],
+      "tick": 66
+    },
+    {
+      "events": [],
+      "tick": 67
+    },
+    {
+      "events": [],
+      "tick": 68
+    },
+    {
+      "events": [],
+      "tick": 69
+    },
+    {
+      "events": [],
+      "tick": 70
+    },
+    {
+      "events": [],
+      "tick": 71
+    },
+    {
+      "events": [],
+      "tick": 72
+    },
+    {
+      "events": [],
+      "tick": 73
+    },
+    {
+      "events": [],
+      "tick": 74
+    },
+    {
+      "events": [],
+      "tick": 75
+    },
+    {
+      "events": [],
+      "tick": 76
+    },
+    {
+      "events": [],
+      "tick": 77
+    },
+    {
+      "events": [],
+      "tick": 78
+    },
+    {
+      "events": [],
+      "tick": 79
+    },
+    {
+      "events": [],
+      "tick": 80
+    }
+  ],
+  "world_state_snapshot": {
+    "objects": [
+      {
+        "name": "clampgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "parallelgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "inwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "outwardgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "defaultgripper",
+        "properties": [
+          "is_empty"
+        ]
+      },
+      {
+        "name": "gear1",
+        "properties": []
+      },
+      {
+        "name": "gear2",
+        "properties": []
+      },
+      {
+        "name": "gear3",
+        "properties": []
+      },
+      {
+        "name": "shaft1",
+        "properties": []
+      },
+      {
+        "name": "shaft2",
+        "properties": []
+      },
+      {
+        "name": "shaft3",
+        "properties": []
+      },
+      {
+        "name": "gearbase",
+        "properties": []
+      },
+      {
+        "name": "gearbase_hole1",
+        "properties": []
+      },
+      {
+        "name": "gearbase_hole3",
+        "properties": []
+      },
+      {
+        "name": "left_hand",
+        "properties": []
+      }
+    ],
+    "relations": [
+      {
+        "name": "hold",
+        "source": "left_hand",
+        "target": "inwardgripper"
+      }
+    ]
+  }
+}

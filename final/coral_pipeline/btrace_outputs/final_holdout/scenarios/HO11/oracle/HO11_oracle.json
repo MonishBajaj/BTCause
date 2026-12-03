@@ -1,0 +1,43 @@
+{
+  "holdout_id": "HO11",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "benchmark_version": "final_untouched_holdout_v1",
+  "source_tree_id": "G2_TREE_GEARSET",
+  "topology_label": "gear_insert_shaft",
+  "taxonomy_family": "RUNTIME_BEHAVIOR",
+  "fault_type": "EXECUTION_FAILURE",
+  "fault_subtype": "block_action",
+  "mutation_operator": "identity",
+  "mutation_args": {},
+  "mutation_meta": {
+    "operator": "identity"
+  },
+  "runtime_faults": {
+    "block_actions": [
+      {
+        "action": "change_tool"
+      }
+    ]
+  },
+  "oracle_causal_subject": "action: change_tool(left_hand, outwardgripper, clampgripper)",
+  "oracle_causal_variable": "BehaviorOutcome(change_tool)=FAILURE",
+  "observed_failed_node": "action: change_tool(left_hand, outwardgripper, clampgripper)",
+  "failed_node_equals_cause": true,
+  "structural_distance_category": "0",
+  "structural_parent_chain_distance": 0,
+  "dependency_distance": 0,
+  "ambiguity": "IDENTIFIABLE",
+  "replayability_class": "NON_EXECUTABLE_OR_PARTIAL_INTERVENTION_EXPECTED",
+  "compensatory_structure": null,
+  "ambiguity_detail": null,
+  "rationale": "Runtime execution block on gear change_tool.",
+  "human_name": "gear_block_change_tool_execution",
+  "oracle_reversal_note": "Run clean tree without block_actions",
+  "identifiability_note": "Failed action equals blocked change_tool.",
+  "btrace_not_run": true,
+  "clean_tree_hash": "b6da969b86ec317713658d22f2f1a82df0dc9390d764a90e03170155ff27fc5b",
+  "faulty_tree_hash": "b6da969b86ec317713658d22f2f1a82df0dc9390d764a90e03170155ff27fc5b",
+  "clean_tree_path": "btrace_outputs/final_holdout/scenarios/HO11/clean/HO11_clean.json",
+  "faulty_tree_path": "btrace_outputs/final_holdout/scenarios/HO11/faulty/HO11_faulty.json",
+  "oracle_hash": "c58b0a4d67a704a05977b34e9f8ab501fa0d6a31cc9dc518d1b05ebe05c9959b"
+}

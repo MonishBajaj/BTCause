@@ -1,0 +1,160 @@
+{
+  "scenario": "peg_slot_three_pair",
+  "provenance": "Authoring for Fault #1 repaired-tree PyBullet load test; placeholder geometry; collision disabled (gear002 pattern) so multi-pair contact does not fight kinematic insert.",
+  "initial_tool": "clampgripper",
+  "objects": [
+    {
+      "name": "slot_red",
+      "pose": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.45, -0.12, 0.28, 1],
+      "mass": 0.0,
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.018,
+        "length": 0.06,
+        "color": [0.75, 0.2, 0.2, 1.0],
+        "collision": false
+      }
+    },
+    {
+      "name": "slot_blue",
+      "pose": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.45, 0.0, 0.28, 1],
+      "mass": 0.0,
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.018,
+        "length": 0.06,
+        "color": [0.2, 0.35, 0.8, 1.0],
+        "collision": false
+      }
+    },
+    {
+      "name": "slot_green",
+      "pose": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.45, 0.12, 0.28, 1],
+      "mass": 0.0,
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.018,
+        "length": 0.06,
+        "color": [0.2, 0.65, 0.3, 1.0],
+        "collision": false
+      }
+    },
+    {
+      "name": "peg_red",
+      "pose": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.55, -0.12, 0.32, 1],
+      "mass": 0.03,
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.012,
+        "length": 0.05,
+        "color": [0.9, 0.25, 0.25, 1.0],
+        "collision": false
+      }
+    },
+    {
+      "name": "peg_blue",
+      "pose": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.55, 0.0, 0.32, 1],
+      "mass": 0.03,
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.012,
+        "length": 0.05,
+        "color": [0.25, 0.45, 0.95, 1.0],
+        "collision": false
+      }
+    },
+    {
+      "name": "peg_green",
+      "pose": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.55, 0.12, 0.32, 1],
+      "mass": 0.03,
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.012,
+        "length": 0.05,
+        "color": [0.25, 0.8, 0.35, 1.0],
+        "collision": false
+      }
+    }
+  ],
+  "tools": [
+    {
+      "name": "defaultgripper",
+      "comment": "Required by KIOS MiosTaskFactory.generate_unload_tool_skill (always updates to defaultgripper mid change_tool).",
+      "EE_T_TCP": [
+        [1.0, 0.0, 0.0, 0.0],
+        [0.0, 1.0, 0.0, 0.0],
+        [0.0, 0.0, 1.0, 0.1],
+        [0.0, 0.0, 0.0, 1.0]
+      ],
+      "finger_width_max": 0.08,
+      "finger_width_min": 0.0,
+      "mass": 0.0,
+      "geometry": {
+        "type": "box",
+        "half_extents": [0.03, 0.02, 0.05],
+        "color": [0.4, 0.4, 0.45, 1.0],
+        "collision": true
+      }
+    },
+    {
+      "name": "clampgripper",
+      "EE_T_TCP": [
+        [1.0, 0.0, 0.0, 0.0],
+        [0.0, 1.0, 0.0, 0.0],
+        [0.0, 0.0, 1.0, 0.125],
+        [0.0, 0.0, 0.0, 1.0]
+      ],
+      "finger_width_max": 0.04,
+      "finger_width_min": 0.01,
+      "mass": 0.0,
+      "geometry": {
+        "type": "box",
+        "half_extents": [0.035, 0.025, 0.0625],
+        "color": [0.55, 0.55, 0.55, 1.0],
+        "collision": true
+      }
+    },
+    {
+      "name": "peggripper",
+      "EE_T_TCP": [
+        [1.0, 0.0, 0.0, 0.0],
+        [0.0, 1.0, 0.0, 0.0],
+        [0.0, 0.0, 1.0, 0.125],
+        [0.0, 0.0, 0.0, 1.0]
+      ],
+      "finger_width_max": 0.035,
+      "finger_width_min": 0.008,
+      "mass": 0.0,
+      "geometry": {
+        "type": "box",
+        "half_extents": [0.03, 0.02, 0.0625],
+        "color": [0.72, 0.24, 0.18, 1.0],
+        "collision": true
+      }
+    }
+  ],
+  "goal": {
+    "predicate": "is_inserted_to(peg_green, slot_green)",
+    "insertable": "peg_green",
+    "container": "slot_green",
+    "distance_tolerance": 0.02,
+    "all_pairs": [
+      ["peg_red", "slot_red"],
+      ["peg_blue", "slot_blue"],
+      ["peg_green", "slot_green"]
+    ]
+  },
+  "gravity": [0.0, 0.0, 0.0],
+  "robot_rest_pose": [0.0, -0.35, 0.0, -2.15, 0.0, 1.8, 0.75],
+  "camera": {
+    "distance": 1.35,
+    "yaw": 45,
+    "pitch": -35,
+    "target": [0.5, 0.0, 0.3]
+  },
+  "motion": {
+    "fps": 40,
+    "arm_seconds": 0.6,
+    "gripper_seconds": 0.25
+  }
+}

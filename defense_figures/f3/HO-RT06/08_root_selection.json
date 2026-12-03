@@ -1,0 +1,272 @@
+{
+  "analysis_available": true,
+  "primary_root_cause": {
+    "cause_id": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+    "display": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+    "cause_type": "BEHAVIOR_EXECUTION",
+    "actual_proposition": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+    "counterfactual_repair": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=SUCCESS",
+    "why_it_matters": "Behavior execution failure is a validated mechanism on the path to mission failure.",
+    "validation_method": "MULTI_STEP_CONTRACT_SIMULATION",
+    "replay_status": "UNSUPPORTED",
+    "execution_validation": "UNSUPPORTED",
+    "validation_class": "MULTI_STEP_SYMBOLIC_VALIDATED",
+    "confidence": "MULTI_STEP_SYMBOLIC_VALIDATED",
+    "minimality": "singleton",
+    "responsibility": 0.5,
+    "causal_position": "PROXIMATE",
+    "selection_eligibility": "ELIGIBLE",
+    "member_cause_ids": [
+      "semantic:H2:BEHAVIOR_EXECUTION_FAILURE"
+    ],
+    "provenance": [
+      "SEMANTIC_HP",
+      "PHASE11",
+      "MULTI_STEP_CONTRACT_SIMULATION"
+    ],
+    "ancestry": [],
+    "descendants": [],
+    "metadata": {
+      "legacy_source": false,
+      "semantic_source": true,
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+      "node_name": null,
+      "replay_outcome": null,
+      "subject_observed": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "node_id": "bt:/1/0/1/2",
+      "bt_path": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "causal_disambiguation": {
+        "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+        "cause_id": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+        "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+        "causal_correspondence": "NONE",
+        "intervention_target_correspondence": "DIRECT",
+        "self_abnormality_removed": null,
+        "peer_abnormality_persists": false,
+        "stronger_peer_persists": false,
+        "root_authority": "NONE",
+        "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+        "trace_evidence": [
+          "provenance=TRACE",
+          "provenance=OBSERVED_STATE"
+        ],
+        "replay_evidence": {
+          "replay_validation": "UNSUPPORTED",
+          "replay_outcome": null,
+          "intervention_kind": "REMOVE_EXECUTION_FAULT"
+        },
+        "projection_relationship": "INDEPENDENT",
+        "metadata": {}
+      }
+    }
+  },
+  "primary_root_cause_v2": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+  "primary_root_cause_v2_display": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+  "co_root_causes": [],
+  "upstream_causes": [],
+  "intermediate_causes": [],
+  "proximate_causes": [
+    {
+      "cause_id": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+      "display": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+      "cause_type": "BEHAVIOR_EXECUTION",
+      "actual_proposition": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+      "counterfactual_repair": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=SUCCESS",
+      "why_it_matters": "Behavior execution failure is a validated mechanism on the path to mission failure.",
+      "validation_method": "MULTI_STEP_CONTRACT_SIMULATION",
+      "replay_status": "UNSUPPORTED",
+      "execution_validation": "UNSUPPORTED",
+      "validation_class": "MULTI_STEP_SYMBOLIC_VALIDATED",
+      "confidence": "MULTI_STEP_SYMBOLIC_VALIDATED",
+      "minimality": "singleton",
+      "responsibility": 0.5,
+      "causal_position": "PROXIMATE",
+      "selection_eligibility": "ELIGIBLE",
+      "member_cause_ids": [
+        "semantic:H2:BEHAVIOR_EXECUTION_FAILURE"
+      ],
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "MULTI_STEP_CONTRACT_SIMULATION"
+      ],
+      "ancestry": [],
+      "descendants": [],
+      "metadata": {
+        "legacy_source": false,
+        "semantic_source": true,
+        "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+        "node_name": null,
+        "replay_outcome": null,
+        "subject_observed": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+        "node_id": "bt:/1/0/1/2",
+        "bt_path": [
+          1,
+          0,
+          1,
+          2
+        ],
+        "causal_disambiguation": {
+          "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+          "cause_id": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+          "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+          "causal_correspondence": "NONE",
+          "intervention_target_correspondence": "DIRECT",
+          "self_abnormality_removed": null,
+          "peer_abnormality_persists": false,
+          "stronger_peer_persists": false,
+          "root_authority": "NONE",
+          "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+          "trace_evidence": [
+            "provenance=TRACE",
+            "provenance=OBSERVED_STATE"
+          ],
+          "replay_evidence": {
+            "replay_validation": "UNSUPPORTED",
+            "replay_outcome": null,
+            "intervention_kind": "REMOVE_EXECUTION_FAULT"
+          },
+          "projection_relationship": "INDEPENDENT",
+          "metadata": {}
+        }
+      }
+    }
+  ],
+  "alternative_actual_causes": [],
+  "explanandum_excluded": [],
+  "excluded_causes": [],
+  "replay_contradicted": [],
+  "inconclusive_causes": [
+    {
+      "hypothesis_id": "H1:BEHAVIOR_EFFECT_FAILURE",
+      "hypothesis_type": "BEHAVIOR_EFFECT_FAILURE",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "MULTI_STEP_CONTRACT_SIMULATION"
+    },
+    {
+      "cause_id": "hypothesis:H1:BEHAVIOR_EFFECT_FAILURE",
+      "hypothesis_id": "H1:BEHAVIOR_EFFECT_FAILURE",
+      "hypothesis_type": "BEHAVIOR_EFFECT_FAILURE",
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    }
+  ],
+  "latent_faults": [],
+  "inconclusive": [
+    {
+      "hypothesis_id": "H1:BEHAVIOR_EFFECT_FAILURE",
+      "hypothesis_type": "BEHAVIOR_EFFECT_FAILURE",
+      "causal_status": "INCONCLUSIVE",
+      "actual_cause": false,
+      "ac1": true,
+      "ac2": false,
+      "ac3": false,
+      "eligibility": "search_inconclusive",
+      "evidence_method": "MULTI_STEP_CONTRACT_SIMULATION"
+    },
+    {
+      "cause_id": "hypothesis:H1:BEHAVIOR_EFFECT_FAILURE",
+      "hypothesis_id": "H1:BEHAVIOR_EFFECT_FAILURE",
+      "hypothesis_type": "BEHAVIOR_EFFECT_FAILURE",
+      "subject": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "causal_status": "UNTESTED",
+      "note": "Hypothesis retained; not promoted to final root"
+    }
+  ],
+  "causal_chain": [
+    {
+      "cause_id": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+      "display": "BehaviorOutcome(action: change_tool(left_hand, defaultgripper, clampgripper))=FAILURE",
+      "cause_type": "BEHAVIOR_EXECUTION",
+      "causal_position": "PROXIMATE"
+    },
+    {
+      "link": "CAUSES",
+      "from": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+      "to": "MissionFailure"
+    },
+    {
+      "cause_id": "MissionFailure",
+      "display": "MissionFailure",
+      "cause_type": "OUTCOME"
+    }
+  ],
+  "evidence_summary": {
+    "eligible_logical_causes": 1,
+    "root_candidates": 1,
+    "explanandum_excluded": 0,
+    "replay_contradicted": 0,
+    "co_roots": 0,
+    "policy": "topology_first_with_causal_disambiguation",
+    "evidence_order_for_equivalence_only": [
+      "EXECUTABLE_REPLAY",
+      "STRUCTURAL_COUNTERFACTUAL",
+      "DIRECT_SYMBOLIC_STATE/DIRECT_EFFECT_REPAIR",
+      "CONTRACT_SIMULATION",
+      "MULTI_STEP_CONTRACT_SIMULATION",
+      "TRACE_ONLY"
+    ],
+    "causal_disambiguation": {
+      "semantic:H2:BEHAVIOR_EXECUTION_FAILURE": {
+        "hypothesis_id": "H2:BEHAVIOR_EXECUTION_FAILURE",
+        "cause_id": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+        "intervention_class": "DISAMBIGUATION_NOT_APPLICABLE",
+        "causal_correspondence": "NONE",
+        "intervention_target_correspondence": "DIRECT",
+        "self_abnormality_removed": null,
+        "peer_abnormality_persists": false,
+        "stronger_peer_persists": false,
+        "root_authority": "NONE",
+        "authority_reason": "replay_not_confirmed_disambiguation_not_applicable",
+        "trace_evidence": [
+          "provenance=TRACE",
+          "provenance=OBSERVED_STATE"
+        ],
+        "replay_evidence": {
+          "replay_validation": "UNSUPPORTED",
+          "replay_outcome": null,
+          "intervention_kind": "REMOVE_EXECUTION_FAULT"
+        },
+        "projection_relationship": "INDEPENDENT",
+        "metadata": {}
+      }
+    }
+  },
+  "selection_trace": [
+    {
+      "cause_id": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+      "decision": "root_candidate",
+      "reason": "eligible actual cause; admissible; no eligible ancestor",
+      "details": {
+        "replay": "UNSUPPORTED",
+        "execution_validation": "UNSUPPORTED",
+        "position": "PROXIMATE"
+      }
+    },
+    {
+      "cause_id": "semantic:H2:BEHAVIOR_EXECUTION_FAILURE",
+      "decision": "primary",
+      "reason": "unique root candidate",
+      "details": {
+        "validation_class": "MULTI_STEP_SYMBOLIC_VALIDATED"
+      }
+    }
+  ],
+  "validation_class": "MULTI_STEP_SYMBOLIC_VALIDATED",
+  "cause_type": "BEHAVIOR_EXECUTION",
+  "note": "Final causal diagnosis synthesizes Phase-12 ledger + Phase-13 replay. Does not overwrite MissionExplanation.root_cause or HP truth values.",
+  "consumed_by_legacy_root": false
+}

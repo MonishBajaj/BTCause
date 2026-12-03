@@ -1,0 +1,10 @@
+{
+  "formula": "120 HO-120 + 18 controls × 3 reps",
+  "hard_cap": 414,
+  "max_json_retries": 2,
+  "model": "gpt-4o-mini",
+  "note": "every HTTP completion counts; a retry that would pass the cap stops",
+  "planned_calls": 414,
+  "prompt_id": "PAPER-LLM-DX-v1",
+  "temperature": 0.0
+}

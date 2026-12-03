@@ -1,0 +1,35 @@
+{
+  "scenario": "arbitrary_bt_test",
+  "output_dir": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/arbitrary_bt_test",
+  "inference_mode": "goal_free",
+  "inferred_outcome": "SUCCESS",
+  "inferred_outcome_confidence": 0.9,
+  "btrace_mission_outcome": "SUCCESS",
+  "tick_records_count": 11,
+  "achievement_timeline_count": 32,
+  "goal_candidates_count": 12,
+  "outputs": {
+    "tick_records_json": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/arbitrary_bt_test/tick_records.json",
+    "tick_records_raw_json": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/arbitrary_bt_test/tick_records_raw.json",
+    "structure_map_json": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/arbitrary_bt_test/structure_map.json",
+    "generic_semantics_json": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/arbitrary_bt_test/generic_semantics.json",
+    "inferred_outcome_json": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/arbitrary_bt_test/inferred_outcome.json",
+    "achievement_timeline_json": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/arbitrary_bt_test/achievement_timeline.json",
+    "btrace_result_json": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/arbitrary_bt_test/btrace_result.json",
+    "runtime_aware_report_md": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/arbitrary_bt_test/runtime_aware_report.md",
+    "pipeline_index_json": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/arbitrary_bt_test/pipeline_index.json"
+  },
+  "metadata": {
+    "generated_at_utc": "2026-05-17T03:15:40.591919+00:00",
+    "scenario": "arbitrary_bt_test",
+    "btml_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/tree.btml",
+    "inference_mode": "goal_free",
+    "max_steps": 500,
+    "headless": false,
+    "execution_backend": "replay_json",
+    "tick_records_source": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/btrace_outputs/vh_runtime/tick_records.json",
+    "tick_records_count": 11,
+    "llm_enabled": false,
+    "btrace_reported_outcome": "SUCCESS"
+  }
+}

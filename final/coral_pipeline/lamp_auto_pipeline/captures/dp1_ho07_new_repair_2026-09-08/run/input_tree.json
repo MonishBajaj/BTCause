@@ -1,0 +1,48 @@
+{
+  "summary": "selector to place the lampshade into the lampbulb with the outwardgripper in the left_hand",
+  "name": "selector: place(left_hand, outwardgripper, lampshade, lampbulb)",
+  "children": [
+    {
+      "summary": "the target is to make the lampshade be placed into the lampbulb",
+      "name": "target: is_placed_to(lampshade, lampbulb)"
+    },
+    {
+      "summary": "sequence to place the lampshade into the lampbulb with the outwardgripper in the left_hand",
+      "name": "sequence: place(left_hand, outwardgripper, lampshade, lampbulb)",
+      "children": [
+        {
+          "summary": "selector to pick up the lampshade with the outwardgripper in the left_hand",
+          "name": "selector: pick_up(left_hand, outwardgripper, lampshade)",
+          "children": [
+            {
+              "summary": "the target is to make the outwardgripper hold the lampshade",
+              "name": "target: hold(outwardgripper, lampshade)"
+            },
+            {
+              "summary": "sequence to pick up the lampshade with the outwardgripper in the left_hand",
+              "name": "sequence: pick_up(left_hand, outwardgripper, lampshade)",
+              "children": [
+                {
+                  "summary": "a precondition is the outwardgripper is empty",
+                  "name": "precondition: is_empty(outwardgripper)"
+                },
+                {
+                  "summary": "a precondition is the left_hand is holding outwardgripper",
+                  "name": "precondition: hold(left_hand, outwardgripper)"
+                },
+                {
+                  "summary": "the action to pick up the lampshade with the outwardgripper in the left_hand",
+                  "name": "action: pick_up(left_hand, outwardgripper, lampshade)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "summary": "the action to place the lampshade into the lampbulb with the outwardgripper in the left_hand",
+          "name": "action: place(left_hand, outwardgripper, lampshade, lampbulb)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "threshold": 0.6,
+  "registered_bt_id": "cdee6063764941f9",
+  "rows": [
+    {
+      "case": "close_variant",
+      "registered_goal": "IsIn_condimentshaker_kitchencabinet & IsClose_kitchencabinet & IsOn_book_desk",
+      "query_goal": "IsIn_condimentshaker_kitchencabinet & IsClose_kitchencabinet",
+      "registered_predicates": [
+        "IsClose(kitchencabinet)",
+        "IsIn(condimentshaker,kitchencabinet)",
+        "IsOn(book,desk)"
+      ],
+      "query_predicates": [
+        "IsClose(kitchencabinet)",
+        "IsIn(condimentshaker,kitchencabinet)"
+      ],
+      "intersection": [
+        "IsClose(kitchencabinet)",
+        "IsIn(condimentshaker,kitchencabinet)"
+      ],
+      "union_size": 3,
+      "jaccard_score": 0.6666666666666666,
+      "threshold": 0.6,
+      "decision": "HIT",
+      "expected_intuition": "HIT (2 of 3 shared)"
+    },
+    {
+      "case": "loose_variant",
+      "registered_goal": "IsIn_condimentshaker_kitchencabinet & IsClose_kitchencabinet & IsOn_book_desk",
+      "query_goal": "IsClose_kitchencabinet & IsSwitchedOn_tv & IsSwitchedOn_computer & IsIn_cutlets_microwave",
+      "registered_predicates": [
+        "IsClose(kitchencabinet)",
+        "IsIn(condimentshaker,kitchencabinet)",
+        "IsOn(book,desk)"
+      ],
+      "query_predicates": [
+        "IsClose(kitchencabinet)",
+        "IsIn(cutlets,microwave)",
+        "IsSwitchedOn(computer)",
+        "IsSwitchedOn(tv)"
+      ],
+      "intersection": [
+        "IsClose(kitchencabinet)"
+      ],
+      "union_size": 6,
+      "jaccard_score": 0.16666666666666666,
+      "threshold": 0.6,
+      "decision": "MISS",
+      "expected_intuition": "MISS (1 shared among 4+ total)"
+    }
+  ],
+  "calibration_flags": [
+    "threshold=0.6 looks consistent with intuition on these cases (close hits, loose misses)."
+  ],
+  "summary_table": [
+    {
+      "case": "close_variant",
+      "jaccard_score": 0.666667,
+      "decision_at_0_6": "HIT",
+      "expected_intuition": "HIT (2 of 3 shared)"
+    },
+    {
+      "case": "loose_variant",
+      "jaccard_score": 0.166667,
+      "decision_at_0_6": "MISS",
+      "expected_intuition": "MISS (1 shared among 4+ total)"
+    }
+  ]
+}

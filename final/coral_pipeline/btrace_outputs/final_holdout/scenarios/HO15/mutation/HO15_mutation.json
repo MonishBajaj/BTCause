@@ -1,0 +1,28 @@
+{
+  "holdout_id": "HO15",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "mutation_operator": "substitute_param",
+  "mutation_args": {
+    "find": "clampgripper",
+    "replace": "inwardgripper",
+    "subtree_name_contains": "pick_up(left_hand, clampgripper, shaft1)",
+    "first_only": false
+  },
+  "mutation_meta": {
+    "operator": "substitute_param",
+    "find": "clampgripper",
+    "replace": "inwardgripper",
+    "subtree_name_contains": "pick_up(left_hand, clampgripper, shaft1)",
+    "changed_names": [
+      "selector: pick_up(left_hand, inwardgripper, shaft1)",
+      "target: hold(inwardgripper, shaft1)",
+      "sequence: pick_up(left_hand, inwardgripper, shaft1)",
+      "precondition: is_empty(inwardgripper)",
+      "precondition: hold(left_hand, inwardgripper)",
+      "action: pick_up(left_hand, inwardgripper, shaft1)"
+    ]
+  },
+  "runtime_faults": {},
+  "fault_mutation": "substitute_param:{\"find\": \"clampgripper\", \"first_only\": false, \"replace\": \"inwardgripper\", \"subtree_name_contains\": \"pick_up(left_hand, clampgripper, shaft1)\"}",
+  "oracle_reversal": "Restore clampgripper on pick_up subtree"
+}

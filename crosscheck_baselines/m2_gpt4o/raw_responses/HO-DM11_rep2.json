@@ -1,0 +1,36 @@
+{
+  "parsed_response": {
+    "abstain": false,
+    "confidence": 0.9,
+    "predicted_causal_subject": "timeout: pick_bound_shaft1",
+    "predicted_causal_variable": "can_manipulate(clampgripper, shaft1)",
+    "predicted_fault_type": "TIMEOUT"
+  },
+  "raw_response": "{\n  \"predicted_causal_subject\": \"timeout: pick_bound_shaft1\",\n  \"predicted_causal_variable\": \"can_manipulate(clampgripper, shaft1)\",\n  \"predicted_fault_type\": \"TIMEOUT\",\n  \"abstain\": false,\n  \"confidence\": 0.9\n}",
+  "timestamp_utc": "2026-11-08T20:15:52.680792+00:00",
+  "trial": {
+    "abstain": false,
+    "confidence": 0.9,
+    "error": null,
+    "evidence_hash": "8048046aaaffd93a1b5841fbadc019da5605a31f99c3ed33f91f2c0a89936e66",
+    "model": "gpt-4o",
+    "parse_success": true,
+    "predicted_causal_variable": "can_manipulate(clampgripper, shaft1)",
+    "predicted_fault_type": "TIMEOUT",
+    "predicted_subject": "timeout: pick_bound_shaft1",
+    "prompt_hash": "935f927ff269af3e74262b7dfe979932d9187c2f2051ff8d0e4006dcaca0875d",
+    "prompt_version": "PAPER-LLM-DX-v1",
+    "raw_response": "{\n  \"predicted_causal_subject\": \"timeout: pick_bound_shaft1\",\n  \"predicted_causal_variable\": \"can_manipulate(clampgripper, shaft1)\",\n  \"predicted_fault_type\": \"TIMEOUT\",\n  \"abstain\": false,\n  \"confidence\": 0.9\n}",
+    "repetition": 2,
+    "response_models": [
+      "gpt-4o-2024-08-06"
+    ],
+    "retry_count": 0,
+    "scenario_id": "HO-DM11",
+    "system_fingerprints": [
+      "fp_936db6157f"
+    ],
+    "temperature": 0.0,
+    "trial_status": "COMPLETED"
+  }
+}

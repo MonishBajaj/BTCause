@@ -1,0 +1,96 @@
+{
+  "phase": "1_baseline_pre_fix",
+  "query_predicates": [
+    "IsClose(kitchencabinet)",
+    "IsIn(condimentshaker,kitchencabinet)",
+    "IsOn(book,desk)"
+  ],
+  "score_table": [
+    {
+      "bt_id": "tree_x_high",
+      "goal_predicates": [
+        "IsClose(kitchencabinet)",
+        "IsIn(condimentshaker,kitchencabinet)",
+        "IsOn(book,desk)"
+      ],
+      "jaccard": 1.0,
+      "success_rate": 0.8,
+      "history_len": 5,
+      "key_objects": [
+        "condimentshaker",
+        "kitchencabinet",
+        "book",
+        "desk"
+      ]
+    },
+    {
+      "bt_id": "tree_y_low",
+      "goal_predicates": [
+        "IsClose(kitchencabinet)",
+        "IsIn(condimentshaker,kitchencabinet)",
+        "IsSwitchedOn(tv)"
+      ],
+      "jaccard": 0.5,
+      "success_rate": 0.2,
+      "history_len": 5,
+      "key_objects": [
+        "condimentshaker",
+        "kitchencabinet",
+        "book",
+        "desk",
+        "tv"
+      ]
+    },
+    {
+      "bt_id": "tree_z_mid",
+      "goal_predicates": [
+        "IsClose(kitchencabinet)",
+        "IsIn(condimentshaker,kitchencabinet)",
+        "IsOn(book,desk)"
+      ],
+      "jaccard": 1.0,
+      "success_rate": 0.4,
+      "history_len": 5,
+      "key_objects": [
+        "condimentshaker",
+        "kitchencabinet",
+        "book",
+        "desk"
+      ]
+    }
+  ],
+  "n_trials": 24,
+  "winners_by_trial": [
+    "tree_x_high",
+    "tree_z_mid",
+    "tree_x_high",
+    "tree_z_mid",
+    "tree_x_high",
+    "tree_z_mid",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_z_mid",
+    "tree_z_mid",
+    "tree_x_high",
+    "tree_z_mid",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_z_mid",
+    "tree_x_high",
+    "tree_z_mid",
+    "tree_x_high",
+    "tree_x_high",
+    "tree_z_mid",
+    "tree_z_mid"
+  ],
+  "unique_winners": [
+    "tree_x_high",
+    "tree_z_mid"
+  ],
+  "order_dependent": true,
+  "history_blind": true,
+  "observation": "X and Z both have Jaccard=1.0; baseline uses strict '>' so the first of {X,Z} in list order wins. Y (Jaccard=0.5) is below threshold or loses. Success rates (X=0.8, Z=0.4) are ignored."
+}

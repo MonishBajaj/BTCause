@@ -1,0 +1,153 @@
+{
+  "benchmark_id": "INDEPENDENT_E2E_BT10_V1",
+  "btrace": {
+    "confirmed_correct": "2/8",
+    "confirmed_correct_scenarios": [
+      "BT03",
+      "BT06"
+    ],
+    "package_unknown": "6/8",
+    "possible_unconfirmed_correct": "3/8",
+    "repair_eligible": "8/8",
+    "true_cause_hypothesis_coverage": "5/8",
+    "true_compatible_guidance": "5/8",
+    "unknown_true_cause_absent": [
+      "BT07",
+      "BT08",
+      "BT10"
+    ],
+    "unknown_true_cause_present": [
+      "BT04",
+      "BT05",
+      "BT09"
+    ],
+    "wrong_resolved": "0/8"
+  },
+  "btrace_true_cause_absent_subset": {
+    "N_scenarios": 3,
+    "N_trials": 9,
+    "by_scenario": {
+      "BT07": "3/3",
+      "BT08": "0/3",
+      "BT10": "3/3"
+    },
+    "independently_oracle_aligned": "6/9",
+    "note": "Never counts toward BTRACE-guided strict E2E",
+    "scenarios": [
+      "BT07",
+      "BT08",
+      "BT10"
+    ]
+  },
+  "date": "2026-08-28T22:07:03.990934+00:00",
+  "fault_reproduction": {
+    "N": 8,
+    "expected_failures_reproduced": "8/8"
+  },
+  "funnels": {
+    "scenario": {
+      "S1": 8,
+      "S2": 5,
+      "S3": 5,
+      "S4": 2,
+      "S4_scenarios": [
+        "BT04",
+        "BT05"
+      ],
+      "S5": 2,
+      "S5_scenarios": [
+        "BT04",
+        "BT05"
+      ],
+      "S6": 0,
+      "S6_scenarios": []
+    },
+    "slot": {
+      "P1": 24,
+      "P2": 15,
+      "P3": 15,
+      "P4": 5,
+      "P4_slots": [
+        "BT04_R1",
+        "BT04_R2",
+        "BT05_R1",
+        "BT05_R2",
+        "BT05_R3"
+      ],
+      "P5": 5,
+      "P5_slots": [
+        "BT04_R1",
+        "BT04_R2",
+        "BT05_R1",
+        "BT05_R2",
+        "BT05_R3"
+      ],
+      "P6": 0,
+      "P6_slots": []
+    }
+  },
+  "healthy_controls": {
+    "N": 2,
+    "execution_success": "2/2",
+    "unnecessary_btrace": "0/2",
+    "unnecessary_kios_repair": "0/2"
+  },
+  "heuristic_only_historical_e4": {
+    "heuristic_tree_diff_alignment": "18/24",
+    "note": "NOT causal alignment; preserved for audit trail only"
+  },
+  "kios_formal_trials": {
+    "N": 24,
+    "generated_candidates": "21/24",
+    "mission_success": "1/24",
+    "structurally_valid": "21/24"
+  },
+  "mission_scenario_recovery": {
+    "count": "1/8",
+    "scenarios": [
+      "BT03"
+    ]
+  },
+  "oracle_aware_e42": {
+    "correct_concept_wrong_location": "3/24",
+    "exact_causal_alignment": "11/24",
+    "no_candidate": "3/24",
+    "non_causal_heuristic_match": "3/24",
+    "oracle_causal_alignment": "11/24",
+    "partial_causal_alignment": "1/24"
+  },
+  "protocol_disclosures": {
+    "formal_trials": 24,
+    "scoring_correction": "E4.2 read-only oracle rescoring; no algorithm retuning",
+    "smoke_test": "EXTRA_ENGINEERING_SMOKE_NO_RETUNING",
+    "total_live_kios_invocations": 25
+  },
+  "strict_e2e": "0/24",
+  "strict_scenario_recovery": {
+    "count": "0/8",
+    "scenarios": []
+  },
+  "translation_specific": {
+    "description": "BTRACE true-compatible guidance \u2192 oracle KIOS alignment",
+    "must_not_conflate_with": "11/24 overall oracle KIOS alignment",
+    "numerator_denominator": "5/15"
+  },
+  "true_compatible_btrace_subset": {
+    "N_scenarios": 5,
+    "N_trials": 15,
+    "mission_successes_among_oracle_aligned_valid": "0/5",
+    "mission_successes_overall": "1/15",
+    "oracle_aligned": "5/15",
+    "oracle_aligned_valid": "5/15",
+    "oracle_aligned_valid_mission": "0/15",
+    "scenarios": [
+      "BT03",
+      "BT04",
+      "BT05",
+      "BT06",
+      "BT09"
+    ],
+    "strict_e2e": "0/15",
+    "strict_rescored": "0/15"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "frozen_at_utc": "2026-08-27T00:59:58.952021+00:00",
+  "pre_g3_freeze_ref": "g3_freeze_manifest.json",
+  "records": [
+    {
+      "diagnosis_fingerprint": "ef3d2fc38461618c97ad020a1e20d960412e5c311bd18ac06a28e5ad36e3081f",
+      "oracle_accessed_during_diagnosis": false,
+      "run_id": "g2_chair_01"
+    },
+    {
+      "diagnosis_fingerprint": "d7b1af8b648dbf8cdab76af4389432a6e9c6f066bf418d3cb3b298a0f66b7574",
+      "oracle_accessed_during_diagnosis": false,
+      "run_id": "g2_chair_02"
+    },
+    {
+      "diagnosis_fingerprint": "5152892e481b85eb476e99c567875d6c6acf156fef40bd12d4818072689ce2c1",
+      "oracle_accessed_during_diagnosis": false,
+      "run_id": "g2_chair_03"
+    },
+    {
+      "diagnosis_fingerprint": "4502d3334a69bea95be7132cb2b3d01f02d4d1ecab6233713d9333af47963900",
+      "oracle_accessed_during_diagnosis": false,
+      "run_id": "g2_chair_04"
+    },
+    {
+      "diagnosis_fingerprint": "d62c4558e839e74f836650170c4377401d87b3706a08aa82eace95b0f2693a52",
+      "oracle_accessed_during_diagnosis": false,
+      "run_id": "g2_gear_01"
+    },
+    {
+      "diagnosis_fingerprint": "f13f96d1f48209a6a3db100a3b8a91e261587c7f8649e73378210750f6fe61cb",
+      "oracle_accessed_during_diagnosis": false,
+      "run_id": "g2_gear_02"
+    },
+    {
+      "diagnosis_fingerprint": "408706a81756884443be5a39b7307e19591e82d54269774750ce6a793ee0f0cd",
+      "oracle_accessed_during_diagnosis": false,
+      "run_id": "g2_gear_03"
+    },
+    {
+      "diagnosis_fingerprint": "7c2cf95e87f8b7bc44a3c4143c4bceaac54a5c5b7486448c0e2d911e62cabed3",
+      "oracle_accessed_during_diagnosis": false,
+      "run_id": "g2_gear_04"
+    },
+    {
+      "diagnosis_fingerprint": "fab58803c72ec5955ab68c7ff8403c58112fb46d12b4100aa47cc62b03c3757b",
+      "oracle_accessed_during_diagnosis": false,
+      "run_id": "g2_place_01"
+    },
+    {
+      "diagnosis_fingerprint": "1fedfe05ce5522b782be622d2d7b21a4b33107c8ae47f2b12aa2e54c4cac245a",
+      "oracle_accessed_during_diagnosis": false,
+      "run_id": "g2_place_02"
+    },
+    {
+      "diagnosis_fingerprint": "9d98bd9618017de818cc342a6645e7d4dfbffa9d81f1b3c21d3ce1a848f5052a",
+      "oracle_accessed_during_diagnosis": false,
+      "run_id": "g2_place_03"
+    },
+    {
+      "diagnosis_fingerprint": "cb22221d4317585403417aeb7822672d5e9791d5e368913b35b98b53e90eb71d",
+      "oracle_accessed_during_diagnosis": false,
+      "run_id": "g2_place_04"
+    }
+  ]
+}

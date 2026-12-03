@@ -1,0 +1,2298 @@
+{
+  "nodes": [
+    {
+      "node_id": "r1",
+      "node_type": "REQUIREMENT",
+      "label": "hold(left_hand, outwardgripper)",
+      "predicate": {
+        "key": "hold(left_hand, outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {
+          "semantic_role": "STATE_REQUIREMENT"
+        }
+      },
+      "observed_value": false,
+      "satisfaction_status": "UNSATISFIED_OBSERVED",
+      "state_role": "UNKNOWN",
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0"
+      ],
+      "structural_unknown": [],
+      "evidence": {
+        "observed_available": true
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "b2",
+      "node_type": "BEHAVIOR",
+      "label": "pick_up{'tool': 'left_hand', 'part': 'outwardgripper'}",
+      "predicate": {
+        "key": "hold(left_hand, outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {
+          "semantic_role": "STATE_REQUIREMENT"
+        }
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": "pick_up",
+      "binding": {
+        "tool": "left_hand",
+        "part": "outwardgripper"
+      },
+      "unbound_parameters": [
+        "hand"
+      ],
+      "grounding_status": "PARTIALLY_GROUNDED",
+      "qualification": "PARTIAL_GROUNDING",
+      "feasibility_status": "REQUIRES_ADDITIONAL_STATE",
+      "binding_status": "PARTIAL",
+      "in_domain_catalogue": true,
+      "in_current_tree": true,
+      "executed_in_trace": false,
+      "membership": "TREE_NOT_EXECUTED",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "surviving_bindings": [
+        {
+          "tool": "left_hand",
+          "part": "outwardgripper"
+        }
+      ],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "phase7_qualification": "PARTIAL_GROUNDING",
+        "binding_derivation": {
+          "allowed": {},
+          "constraints": [
+            {
+              "requirement": "hold(?hand, left_hand)",
+              "candidates": []
+            }
+          ]
+        },
+        "note": "hypothesis_not_actual_cause"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "r3",
+      "node_type": "REQUIREMENT",
+      "label": "is_empty(left_hand)",
+      "predicate": {
+        "key": "is_empty(left_hand)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": false,
+      "satisfaction_status": "UNSATISFIED_OBSERVED",
+      "state_role": "UNKNOWN",
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "observed_available": true
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "b4",
+      "node_type": "BEHAVIOR",
+      "label": "put_down{'tool': 'left_hand', 'part': 'inwardgripper'}",
+      "predicate": {
+        "key": "is_empty(left_hand)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": "put_down",
+      "binding": {
+        "tool": "left_hand",
+        "part": "inwardgripper"
+      },
+      "unbound_parameters": [
+        "hand"
+      ],
+      "grounding_status": "PARTIALLY_GROUNDED",
+      "qualification": "PARTIAL_GROUNDING",
+      "feasibility_status": "UNKNOWN_FEASIBILITY",
+      "binding_status": "PARTIAL",
+      "in_domain_catalogue": true,
+      "in_current_tree": false,
+      "executed_in_trace": false,
+      "membership": "DOMAIN_ONLY",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "surviving_bindings": [
+        {
+          "tool": "left_hand",
+          "part": "inwardgripper"
+        }
+      ],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "phase7_qualification": "PARTIAL_GROUNDING",
+        "binding_derivation": {
+          "allowed": {
+            "part": [
+              "inwardgripper"
+            ]
+          },
+          "constraints": [
+            {
+              "requirement": "hold(left_hand, ?part)",
+              "candidates": [
+                {
+                  "part": "inwardgripper"
+                }
+              ]
+            },
+            {
+              "requirement": "hold(?hand, left_hand)",
+              "candidates": []
+            }
+          ]
+        },
+        "note": "hypothesis_not_actual_cause"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "r5",
+      "node_type": "REQUIREMENT",
+      "label": "hold(left_hand, inwardgripper)",
+      "predicate": {
+        "key": "hold(left_hand, inwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": true,
+      "satisfaction_status": "SATISFIED_OBSERVED",
+      "state_role": "UNKNOWN",
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "observed_available": true
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "o6",
+      "node_type": "OBSERVED_STATE",
+      "label": "observed:hold(left_hand, inwardgripper)",
+      "predicate": {
+        "key": "hold(left_hand, inwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": true,
+      "satisfaction_status": "SATISFIED_OBSERVED",
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {},
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "u7",
+      "node_type": "UNRESOLVED_PARAMETER",
+      "label": "unbound:hold(?hand, left_hand)",
+      "predicate": {
+        "key": "hold(?hand, left_hand)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [
+        "hand"
+      ],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "behavior_schema": "put_down"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "b8",
+      "node_type": "BEHAVIOR",
+      "label": "place{'tool': 'left_hand'}",
+      "predicate": {
+        "key": "is_empty(left_hand)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": "place",
+      "binding": {
+        "tool": "left_hand"
+      },
+      "unbound_parameters": [
+        "hand",
+        "part1",
+        "part2"
+      ],
+      "grounding_status": "PARTIALLY_GROUNDED",
+      "qualification": "PARTIAL_GROUNDING",
+      "feasibility_status": "UNKNOWN_FEASIBILITY",
+      "binding_status": "UNSATISFIABLE",
+      "in_domain_catalogue": true,
+      "in_current_tree": true,
+      "executed_in_trace": false,
+      "membership": "TREE_NOT_EXECUTED",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "surviving_bindings": [
+        {
+          "tool": "left_hand"
+        }
+      ],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "phase7_qualification": "PARTIAL_GROUNDING",
+        "binding_derivation": {
+          "allowed": {
+            "part1": [],
+            "part2": [
+              "lampbulb"
+            ]
+          },
+          "constraints": [
+            {
+              "requirement": "hold(?hand, left_hand)",
+              "candidates": []
+            },
+            {
+              "requirement": "hold(left_hand, ?part1)",
+              "candidates": [
+                {
+                  "part1": "inwardgripper"
+                }
+              ]
+            },
+            {
+              "requirement": "can_place_to(?part1, ?part2)",
+              "candidates": [
+                {
+                  "part1": "lampshade",
+                  "part2": "lampbulb"
+                }
+              ]
+            }
+          ]
+        },
+        "note": "hypothesis_not_actual_cause"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "x9",
+      "node_type": "DEAD_END",
+      "label": "UNSATISFIABLE",
+      "predicate": null,
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "binding_status": "UNSATISFIABLE",
+        "note": "not_causally_irrelevant"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "b10",
+      "node_type": "BEHAVIOR",
+      "label": "insert{'tool': 'left_hand', 'part1': 'inwardgripper'}",
+      "predicate": {
+        "key": "is_empty(left_hand)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": "insert",
+      "binding": {
+        "tool": "left_hand",
+        "part1": "inwardgripper"
+      },
+      "unbound_parameters": [
+        "hand",
+        "part2"
+      ],
+      "grounding_status": "PARTIALLY_GROUNDED",
+      "qualification": "PARTIAL_GROUNDING",
+      "feasibility_status": "UNKNOWN_FEASIBILITY",
+      "binding_status": "PARTIAL",
+      "in_domain_catalogue": true,
+      "in_current_tree": false,
+      "executed_in_trace": false,
+      "membership": "DOMAIN_ONLY",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "surviving_bindings": [
+        {
+          "tool": "left_hand",
+          "part1": "inwardgripper"
+        }
+      ],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "phase7_qualification": "PARTIAL_GROUNDING",
+        "binding_derivation": {
+          "allowed": {
+            "part1": [
+              "inwardgripper"
+            ]
+          },
+          "constraints": [
+            {
+              "requirement": "hold(?hand, left_hand)",
+              "candidates": []
+            },
+            {
+              "requirement": "hold(left_hand, ?part1)",
+              "candidates": [
+                {
+                  "part1": "inwardgripper"
+                }
+              ]
+            },
+            {
+              "requirement": "can_insert_to(?part1, ?part2)",
+              "candidates": []
+            }
+          ]
+        },
+        "note": "hypothesis_not_actual_cause"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "u11",
+      "node_type": "UNRESOLVED_PARAMETER",
+      "label": "unbound:hold(?hand, left_hand)",
+      "predicate": {
+        "key": "hold(?hand, left_hand)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [
+        "hand"
+      ],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "behavior_schema": "insert"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "u12",
+      "node_type": "UNRESOLVED_PARAMETER",
+      "label": "unbound:can_insert_to(inwardgripper, ?part2)",
+      "predicate": {
+        "key": "can_insert_to(inwardgripper, ?part2)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [
+        "part2"
+      ],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "behavior_schema": "insert"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "b13",
+      "node_type": "BEHAVIOR",
+      "label": "screw{'tool': 'left_hand'}",
+      "predicate": {
+        "key": "is_empty(left_hand)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": "screw",
+      "binding": {
+        "tool": "left_hand"
+      },
+      "unbound_parameters": [
+        "hand",
+        "part1",
+        "part2"
+      ],
+      "grounding_status": "PARTIALLY_GROUNDED",
+      "qualification": "PARTIAL_GROUNDING",
+      "feasibility_status": "UNKNOWN_FEASIBILITY",
+      "binding_status": "UNSATISFIABLE",
+      "in_domain_catalogue": true,
+      "in_current_tree": false,
+      "executed_in_trace": false,
+      "membership": "DOMAIN_ONLY",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "surviving_bindings": [
+        {
+          "tool": "left_hand"
+        }
+      ],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "phase7_qualification": "PARTIAL_GROUNDING",
+        "binding_derivation": {
+          "allowed": {
+            "part1": [],
+            "part2": [
+              "lampbase"
+            ]
+          },
+          "constraints": [
+            {
+              "requirement": "hold(?hand, left_hand)",
+              "candidates": []
+            },
+            {
+              "requirement": "hold(left_hand, ?part1)",
+              "candidates": [
+                {
+                  "part1": "inwardgripper"
+                }
+              ]
+            },
+            {
+              "requirement": "can_screw_to(?part1, ?part2)",
+              "candidates": [
+                {
+                  "part1": "lampbulb",
+                  "part2": "lampbase"
+                }
+              ]
+            }
+          ]
+        },
+        "note": "hypothesis_not_actual_cause"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "x14",
+      "node_type": "DEAD_END",
+      "label": "UNSATISFIABLE",
+      "predicate": null,
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "binding_status": "UNSATISFIABLE",
+        "note": "not_causally_irrelevant"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "b15",
+      "node_type": "BEHAVIOR",
+      "label": "unload_tool{'hand': 'left_hand', 'tool': 'inwardgripper'}",
+      "predicate": {
+        "key": "is_empty(left_hand)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": "unload_tool",
+      "binding": {
+        "hand": "left_hand",
+        "tool": "inwardgripper"
+      },
+      "unbound_parameters": [],
+      "grounding_status": "FULLY_GROUNDED",
+      "qualification": "PARTIAL_GROUNDING",
+      "feasibility_status": "UNKNOWN_FEASIBILITY",
+      "binding_status": "GROUNDED",
+      "in_domain_catalogue": true,
+      "in_current_tree": false,
+      "executed_in_trace": false,
+      "membership": "DOMAIN_ONLY",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "surviving_bindings": [
+        {
+          "hand": "left_hand",
+          "tool": "inwardgripper"
+        }
+      ],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "phase7_qualification": "PARTIAL_GROUNDING",
+        "binding_derivation": {
+          "allowed": {
+            "tool": [
+              "inwardgripper"
+            ]
+          },
+          "constraints": [
+            {
+              "requirement": "hold(left_hand, ?tool)",
+              "candidates": [
+                {
+                  "tool": "inwardgripper"
+                }
+              ]
+            },
+            {
+              "requirement": "is_empty(?tool)",
+              "candidates": [
+                {
+                  "tool": "clampgripper"
+                },
+                {
+                  "tool": "parallelgripper"
+                },
+                {
+                  "tool": "inwardgripper"
+                },
+                {
+                  "tool": "outwardgripper"
+                },
+                {
+                  "tool": "defaultgripper"
+                }
+              ]
+            }
+          ]
+        },
+        "note": "hypothesis_not_actual_cause"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "r16",
+      "node_type": "REQUIREMENT",
+      "label": "is_empty(inwardgripper)",
+      "predicate": {
+        "key": "is_empty(inwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": true,
+      "satisfaction_status": "SATISFIED_OBSERVED",
+      "state_role": "UNKNOWN",
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "observed_available": true
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "o17",
+      "node_type": "OBSERVED_STATE",
+      "label": "observed:is_empty(inwardgripper)",
+      "predicate": {
+        "key": "is_empty(inwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": true,
+      "satisfaction_status": "SATISFIED_OBSERVED",
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {},
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "u18",
+      "node_type": "UNRESOLVED_PARAMETER",
+      "label": "unbound:hold(?hand, left_hand)",
+      "predicate": {
+        "key": "hold(?hand, left_hand)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [
+        "hand"
+      ],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "behavior_schema": "pick_up"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "r19",
+      "node_type": "REQUIREMENT",
+      "label": "can_manipulate(left_hand, outwardgripper)",
+      "predicate": {
+        "key": "can_manipulate(left_hand, outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": false,
+      "satisfaction_status": "UNSATISFIED_OBSERVED",
+      "state_role": "UNKNOWN",
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "observed_available": true
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "x20",
+      "node_type": "DEAD_END",
+      "label": "DEAD_END",
+      "predicate": {
+        "key": "can_manipulate(left_hand, outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "note": "no_known_producer"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "b21",
+      "node_type": "BEHAVIOR",
+      "label": "detach{'tool': 'left_hand', 'part1': 'outwardgripper'}",
+      "predicate": {
+        "key": "hold(left_hand, outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {
+          "semantic_role": "STATE_REQUIREMENT"
+        }
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": "detach",
+      "binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "unbound_parameters": [
+        "hand",
+        "part2"
+      ],
+      "grounding_status": "PARTIALLY_GROUNDED",
+      "qualification": "PARTIAL_GROUNDING",
+      "feasibility_status": "REQUIRES_ADDITIONAL_STATE",
+      "binding_status": "PARTIAL",
+      "in_domain_catalogue": true,
+      "in_current_tree": false,
+      "executed_in_trace": false,
+      "membership": "DOMAIN_ONLY",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "surviving_bindings": [
+        {
+          "tool": "left_hand",
+          "part1": "outwardgripper"
+        }
+      ],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "phase7_qualification": "PARTIAL_GROUNDING",
+        "binding_derivation": {
+          "allowed": {},
+          "constraints": [
+            {
+              "requirement": "hold(?hand, left_hand)",
+              "candidates": []
+            },
+            {
+              "requirement": "is_placed_to(outwardgripper, ?part2)",
+              "candidates": []
+            }
+          ]
+        },
+        "note": "hypothesis_not_actual_cause"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "u22",
+      "node_type": "UNRESOLVED_PARAMETER",
+      "label": "unbound:hold(?hand, left_hand)",
+      "predicate": {
+        "key": "hold(?hand, left_hand)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [
+        "hand"
+      ],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "behavior_schema": "detach"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "u23",
+      "node_type": "UNRESOLVED_PARAMETER",
+      "label": "unbound:is_placed_to(outwardgripper, ?part2)",
+      "predicate": {
+        "key": "is_placed_to(outwardgripper, ?part2)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [
+        "part2"
+      ],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "behavior_schema": "detach"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "b24",
+      "node_type": "BEHAVIOR",
+      "label": "pull{'tool': 'left_hand', 'part1': 'outwardgripper'}",
+      "predicate": {
+        "key": "hold(left_hand, outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {
+          "semantic_role": "STATE_REQUIREMENT"
+        }
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": "pull",
+      "binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "unbound_parameters": [
+        "hand",
+        "part2"
+      ],
+      "grounding_status": "PARTIALLY_GROUNDED",
+      "qualification": "PARTIAL_GROUNDING",
+      "feasibility_status": "REQUIRES_ADDITIONAL_STATE",
+      "binding_status": "PARTIAL",
+      "in_domain_catalogue": true,
+      "in_current_tree": false,
+      "executed_in_trace": false,
+      "membership": "DOMAIN_ONLY",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "surviving_bindings": [
+        {
+          "tool": "left_hand",
+          "part1": "outwardgripper"
+        }
+      ],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "phase7_qualification": "PARTIAL_GROUNDING",
+        "binding_derivation": {
+          "allowed": {},
+          "constraints": [
+            {
+              "requirement": "hold(?hand, left_hand)",
+              "candidates": []
+            },
+            {
+              "requirement": "is_inserted_to(outwardgripper, ?part2)",
+              "candidates": []
+            }
+          ]
+        },
+        "note": "hypothesis_not_actual_cause"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "u25",
+      "node_type": "UNRESOLVED_PARAMETER",
+      "label": "unbound:hold(?hand, left_hand)",
+      "predicate": {
+        "key": "hold(?hand, left_hand)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [
+        "hand"
+      ],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "behavior_schema": "pull"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "u26",
+      "node_type": "UNRESOLVED_PARAMETER",
+      "label": "unbound:is_inserted_to(outwardgripper, ?part2)",
+      "predicate": {
+        "key": "is_inserted_to(outwardgripper, ?part2)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [
+        "part2"
+      ],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "behavior_schema": "pull"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "b27",
+      "node_type": "BEHAVIOR",
+      "label": "unscrew{'tool': 'left_hand', 'part1': 'outwardgripper'}",
+      "predicate": {
+        "key": "hold(left_hand, outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {
+          "semantic_role": "STATE_REQUIREMENT"
+        }
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": "unscrew",
+      "binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "unbound_parameters": [
+        "hand",
+        "part2"
+      ],
+      "grounding_status": "PARTIALLY_GROUNDED",
+      "qualification": "PARTIAL_GROUNDING",
+      "feasibility_status": "REQUIRES_ADDITIONAL_STATE",
+      "binding_status": "PARTIAL",
+      "in_domain_catalogue": true,
+      "in_current_tree": false,
+      "executed_in_trace": false,
+      "membership": "DOMAIN_ONLY",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "surviving_bindings": [
+        {
+          "tool": "left_hand",
+          "part1": "outwardgripper"
+        }
+      ],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "phase7_qualification": "PARTIAL_GROUNDING",
+        "binding_derivation": {
+          "allowed": {},
+          "constraints": [
+            {
+              "requirement": "hold(?hand, left_hand)",
+              "candidates": []
+            },
+            {
+              "requirement": "is_screwed_to(outwardgripper, ?part2)",
+              "candidates": []
+            }
+          ]
+        },
+        "note": "hypothesis_not_actual_cause"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "u28",
+      "node_type": "UNRESOLVED_PARAMETER",
+      "label": "unbound:hold(?hand, left_hand)",
+      "predicate": {
+        "key": "hold(?hand, left_hand)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [
+        "hand"
+      ],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "behavior_schema": "unscrew"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "u29",
+      "node_type": "UNRESOLVED_PARAMETER",
+      "label": "unbound:is_screwed_to(outwardgripper, ?part2)",
+      "predicate": {
+        "key": "is_screwed_to(outwardgripper, ?part2)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [
+        "part2"
+      ],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "behavior_schema": "unscrew"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "b30",
+      "node_type": "BEHAVIOR",
+      "label": "load_tool{'hand': 'left_hand', 'tool': 'outwardgripper'}",
+      "predicate": {
+        "key": "hold(left_hand, outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {
+          "semantic_role": "STATE_REQUIREMENT"
+        }
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": "load_tool",
+      "binding": {
+        "hand": "left_hand",
+        "tool": "outwardgripper"
+      },
+      "unbound_parameters": [],
+      "grounding_status": "FULLY_GROUNDED",
+      "qualification": "REQUIRES_ADDITIONAL_STATE",
+      "feasibility_status": "REQUIRES_ADDITIONAL_STATE",
+      "binding_status": "GROUNDED",
+      "in_domain_catalogue": true,
+      "in_current_tree": false,
+      "executed_in_trace": false,
+      "membership": "DOMAIN_ONLY",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "surviving_bindings": [
+        {
+          "hand": "left_hand",
+          "tool": "outwardgripper"
+        }
+      ],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "phase7_qualification": "REQUIRES_ADDITIONAL_STATE",
+        "binding_derivation": {
+          "allowed": {},
+          "constraints": []
+        },
+        "note": "hypothesis_not_actual_cause"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "r31",
+      "node_type": "REQUIREMENT",
+      "label": "is_equippable(outwardgripper)",
+      "predicate": {
+        "key": "is_equippable(outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": false,
+      "satisfaction_status": "UNSATISFIED_OBSERVED",
+      "state_role": "UNKNOWN",
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "observed_available": true
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "b32",
+      "node_type": "BEHAVIOR",
+      "label": "unload_tool{'tool': 'outwardgripper'}",
+      "predicate": {
+        "key": "is_equippable(outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": "unload_tool",
+      "binding": {
+        "tool": "outwardgripper"
+      },
+      "unbound_parameters": [
+        "hand"
+      ],
+      "grounding_status": "PARTIALLY_GROUNDED",
+      "qualification": "PARTIAL_GROUNDING",
+      "feasibility_status": "UNKNOWN_FEASIBILITY",
+      "binding_status": "PARTIAL",
+      "in_domain_catalogue": true,
+      "in_current_tree": false,
+      "executed_in_trace": false,
+      "membership": "DOMAIN_ONLY",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "surviving_bindings": [
+        {
+          "tool": "outwardgripper"
+        }
+      ],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "phase7_qualification": "PARTIAL_GROUNDING",
+        "binding_derivation": {
+          "allowed": {},
+          "constraints": [
+            {
+              "requirement": "hold(?hand, outwardgripper)",
+              "candidates": []
+            }
+          ]
+        },
+        "note": "hypothesis_not_actual_cause"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "u33",
+      "node_type": "UNRESOLVED_PARAMETER",
+      "label": "unbound:hold(?hand, outwardgripper)",
+      "predicate": {
+        "key": "hold(?hand, outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [
+        "hand"
+      ],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "behavior_schema": "unload_tool"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "r34",
+      "node_type": "REQUIREMENT",
+      "label": "is_empty(outwardgripper)",
+      "predicate": {
+        "key": "is_empty(outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": true,
+      "satisfaction_status": "SATISFIED_OBSERVED",
+      "state_role": "UNKNOWN",
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "observed_available": true
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "o35",
+      "node_type": "OBSERVED_STATE",
+      "label": "observed:is_empty(outwardgripper)",
+      "predicate": {
+        "key": "is_empty(outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {}
+      },
+      "observed_value": true,
+      "satisfaction_status": "SATISFIED_OBSERVED",
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": null,
+      "binding": {},
+      "unbound_parameters": [],
+      "grounding_status": null,
+      "qualification": null,
+      "feasibility_status": null,
+      "binding_status": null,
+      "in_domain_catalogue": null,
+      "in_current_tree": null,
+      "executed_in_trace": null,
+      "membership": null,
+      "contract_source": null,
+      "surviving_bindings": [],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {},
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    },
+    {
+      "node_id": "b36",
+      "node_type": "BEHAVIOR",
+      "label": "change_tool{'hand': 'left_hand', 'tool2': 'outwardgripper', 'tool1': 'inwardgripper'}",
+      "predicate": {
+        "key": "hold(left_hand, outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {
+          "semantic_role": "STATE_REQUIREMENT"
+        }
+      },
+      "observed_value": null,
+      "satisfaction_status": null,
+      "state_role": null,
+      "tick": 0,
+      "behavior_schema": "change_tool",
+      "binding": {
+        "hand": "left_hand",
+        "tool2": "outwardgripper",
+        "tool1": "inwardgripper"
+      },
+      "unbound_parameters": [],
+      "grounding_status": "FULLY_GROUNDED",
+      "qualification": "PARTIAL_GROUNDING",
+      "feasibility_status": "UNKNOWN_FEASIBILITY",
+      "binding_status": "GROUNDED",
+      "in_domain_catalogue": true,
+      "in_current_tree": false,
+      "executed_in_trace": false,
+      "membership": "DOMAIN_ONLY",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "surviving_bindings": [
+        {
+          "hand": "left_hand",
+          "tool2": "outwardgripper",
+          "tool1": "inwardgripper"
+        }
+      ],
+      "linked_gap_ids": [],
+      "structural_unknown": [],
+      "evidence": {
+        "phase7_qualification": "PARTIAL_GROUNDING",
+        "binding_derivation": {
+          "allowed": {
+            "tool1": [
+              "inwardgripper"
+            ]
+          },
+          "constraints": [
+            {
+              "requirement": "hold(left_hand, ?tool1)",
+              "candidates": [
+                {
+                  "tool1": "inwardgripper"
+                }
+              ]
+            },
+            {
+              "requirement": "is_empty(?tool1)",
+              "candidates": [
+                {
+                  "tool1": "clampgripper"
+                },
+                {
+                  "tool1": "parallelgripper"
+                },
+                {
+                  "tool1": "inwardgripper"
+                },
+                {
+                  "tool1": "outwardgripper"
+                },
+                {
+                  "tool1": "defaultgripper"
+                }
+              ]
+            }
+          ]
+        },
+        "note": "hypothesis_not_actual_cause"
+      },
+      "truncated": false,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "r5",
+      "target": "o6",
+      "edge_type": "OBSERVED",
+      "semantics": "OBSERVED",
+      "metadata": {}
+    },
+    {
+      "source": "b4",
+      "target": "r5",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "b4",
+      "target": "u7",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "UNRESOLVED_PARAMETER",
+      "metadata": {}
+    },
+    {
+      "source": "r3",
+      "target": "b4",
+      "edge_type": "OR_PRODUCER",
+      "semantics": "OR_PRODUCER",
+      "metadata": {}
+    },
+    {
+      "source": "b8",
+      "target": "x9",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "UNSATISFIABLE",
+      "metadata": {}
+    },
+    {
+      "source": "r3",
+      "target": "b8",
+      "edge_type": "OR_PRODUCER",
+      "semantics": "OR_PRODUCER",
+      "metadata": {}
+    },
+    {
+      "source": "b10",
+      "target": "u11",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "UNRESOLVED_PARAMETER",
+      "metadata": {}
+    },
+    {
+      "source": "b10",
+      "target": "r5",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "b10",
+      "target": "u12",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "UNRESOLVED_PARAMETER",
+      "metadata": {}
+    },
+    {
+      "source": "r3",
+      "target": "b10",
+      "edge_type": "OR_PRODUCER",
+      "semantics": "OR_PRODUCER",
+      "metadata": {}
+    },
+    {
+      "source": "b13",
+      "target": "x14",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "UNSATISFIABLE",
+      "metadata": {}
+    },
+    {
+      "source": "r3",
+      "target": "b13",
+      "edge_type": "OR_PRODUCER",
+      "semantics": "OR_PRODUCER",
+      "metadata": {}
+    },
+    {
+      "source": "b15",
+      "target": "r5",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "r16",
+      "target": "o17",
+      "edge_type": "OBSERVED",
+      "semantics": "OBSERVED",
+      "metadata": {}
+    },
+    {
+      "source": "b15",
+      "target": "r16",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "r3",
+      "target": "b15",
+      "edge_type": "OR_PRODUCER",
+      "semantics": "OR_PRODUCER",
+      "metadata": {}
+    },
+    {
+      "source": "b2",
+      "target": "r3",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "b2",
+      "target": "u18",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "UNRESOLVED_PARAMETER",
+      "metadata": {}
+    },
+    {
+      "source": "r19",
+      "target": "x20",
+      "edge_type": "OR_PRODUCER",
+      "semantics": "DEAD_END",
+      "metadata": {}
+    },
+    {
+      "source": "b2",
+      "target": "r19",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "r1",
+      "target": "b2",
+      "edge_type": "OR_PRODUCER",
+      "semantics": "OR_PRODUCER",
+      "metadata": {}
+    },
+    {
+      "source": "b21",
+      "target": "u22",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "UNRESOLVED_PARAMETER",
+      "metadata": {}
+    },
+    {
+      "source": "b21",
+      "target": "r3",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "b21",
+      "target": "r19",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "b21",
+      "target": "u23",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "UNRESOLVED_PARAMETER",
+      "metadata": {}
+    },
+    {
+      "source": "r1",
+      "target": "b21",
+      "edge_type": "OR_PRODUCER",
+      "semantics": "OR_PRODUCER",
+      "metadata": {}
+    },
+    {
+      "source": "b24",
+      "target": "u25",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "UNRESOLVED_PARAMETER",
+      "metadata": {}
+    },
+    {
+      "source": "b24",
+      "target": "r3",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "b24",
+      "target": "u26",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "UNRESOLVED_PARAMETER",
+      "metadata": {}
+    },
+    {
+      "source": "b24",
+      "target": "r19",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "r1",
+      "target": "b24",
+      "edge_type": "OR_PRODUCER",
+      "semantics": "OR_PRODUCER",
+      "metadata": {}
+    },
+    {
+      "source": "b27",
+      "target": "u28",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "UNRESOLVED_PARAMETER",
+      "metadata": {}
+    },
+    {
+      "source": "b27",
+      "target": "r3",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "b27",
+      "target": "u29",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "UNRESOLVED_PARAMETER",
+      "metadata": {}
+    },
+    {
+      "source": "b27",
+      "target": "r19",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "r1",
+      "target": "b27",
+      "edge_type": "OR_PRODUCER",
+      "semantics": "OR_PRODUCER",
+      "metadata": {}
+    },
+    {
+      "source": "b32",
+      "target": "u33",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "UNRESOLVED_PARAMETER",
+      "metadata": {}
+    },
+    {
+      "source": "r34",
+      "target": "o35",
+      "edge_type": "OBSERVED",
+      "semantics": "OBSERVED",
+      "metadata": {}
+    },
+    {
+      "source": "b32",
+      "target": "r34",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "r31",
+      "target": "b32",
+      "edge_type": "OR_PRODUCER",
+      "semantics": "OR_PRODUCER",
+      "metadata": {}
+    },
+    {
+      "source": "b30",
+      "target": "r31",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "b30",
+      "target": "r3",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "r1",
+      "target": "b30",
+      "edge_type": "OR_PRODUCER",
+      "semantics": "OR_PRODUCER",
+      "metadata": {}
+    },
+    {
+      "source": "b36",
+      "target": "r5",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "b36",
+      "target": "r16",
+      "edge_type": "AND_REQUIREMENT",
+      "semantics": "AND_REQUIREMENT",
+      "metadata": {}
+    },
+    {
+      "source": "r1",
+      "target": "b36",
+      "edge_type": "OR_PRODUCER",
+      "semantics": "OR_PRODUCER",
+      "metadata": {}
+    }
+  ],
+  "root_ids": [
+    "r1"
+  ],
+  "root_gaps": [
+    {
+      "gap_id": "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "node_id": "r1",
+      "expansion": "backward",
+      "semantic_role": "STATE_REQUIREMENT"
+    },
+    {
+      "gap_id": "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+      "gap_type": "UNESTABLISHED_REQUIRED_STATE",
+      "node_id": "r1",
+      "expansion": "backward",
+      "semantic_role": "STATE_REQUIREMENT"
+    }
+  ],
+  "bindings": {
+    "b2": {
+      "tool": "left_hand",
+      "part": "outwardgripper"
+    },
+    "b4": {
+      "tool": "left_hand",
+      "part": "inwardgripper"
+    },
+    "b8": {
+      "tool": "left_hand"
+    },
+    "b10": {
+      "tool": "left_hand",
+      "part1": "inwardgripper"
+    },
+    "b13": {
+      "tool": "left_hand"
+    },
+    "b15": {
+      "hand": "left_hand",
+      "tool": "inwardgripper"
+    },
+    "b21": {
+      "tool": "left_hand",
+      "part1": "outwardgripper"
+    },
+    "b24": {
+      "tool": "left_hand",
+      "part1": "outwardgripper"
+    },
+    "b27": {
+      "tool": "left_hand",
+      "part1": "outwardgripper"
+    },
+    "b30": {
+      "hand": "left_hand",
+      "tool": "outwardgripper"
+    },
+    "b32": {
+      "tool": "outwardgripper"
+    },
+    "b36": {
+      "hand": "left_hand",
+      "tool2": "outwardgripper",
+      "tool1": "inwardgripper"
+    }
+  },
+  "statuses": {
+    "r1": "UNSATISFIED_OBSERVED",
+    "b2": "PARTIAL",
+    "r3": "UNSATISFIED_OBSERVED",
+    "b4": "PARTIAL",
+    "r5": "SATISFIED_OBSERVED",
+    "o6": "SATISFIED_OBSERVED",
+    "u7": null,
+    "b8": "UNSATISFIABLE",
+    "x9": null,
+    "b10": "PARTIAL",
+    "u11": null,
+    "u12": null,
+    "b13": "UNSATISFIABLE",
+    "x14": null,
+    "b15": "GROUNDED",
+    "r16": "SATISFIED_OBSERVED",
+    "o17": "SATISFIED_OBSERVED",
+    "u18": null,
+    "r19": "UNSATISFIED_OBSERVED",
+    "x20": null,
+    "b21": "PARTIAL",
+    "u22": null,
+    "u23": null,
+    "b24": "PARTIAL",
+    "u25": null,
+    "u26": null,
+    "b27": "PARTIAL",
+    "u28": null,
+    "u29": null,
+    "b30": "GROUNDED",
+    "r31": "UNSATISFIED_OBSERVED",
+    "b32": "PARTIAL",
+    "u33": null,
+    "r34": "SATISFIED_OBSERVED",
+    "o35": "SATISFIED_OBSERVED",
+    "b36": "GROUNDED"
+  },
+  "branch_descriptors": [
+    {
+      "root_requirement": "r1",
+      "behavior_schema": "pick_up",
+      "behavior_node": "b2",
+      "binding": {
+        "tool": "left_hand",
+        "part": "outwardgripper"
+      },
+      "binding_status": "PARTIAL",
+      "membership": "TREE_NOT_EXECUTED",
+      "qualification": "PARTIAL_GROUNDING",
+      "requirements_total": 4,
+      "requirements_observed_satisfied": 2,
+      "requirements_unsatisfied": 2,
+      "requirements_unknown": 0,
+      "additional_behavior_depth": 4,
+      "off_tree_behavior_count": 4,
+      "in_tree_unexecuted_count": 2,
+      "executed_behavior_count": 0,
+      "unbound_parameter_count": 10,
+      "ambiguous_binding_count": 0,
+      "cycle_count": 0,
+      "dead_end_count": 3
+    },
+    {
+      "root_requirement": "r1",
+      "behavior_schema": "detach",
+      "behavior_node": "b21",
+      "binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "binding_status": "PARTIAL",
+      "membership": "DOMAIN_ONLY",
+      "qualification": "PARTIAL_GROUNDING",
+      "requirements_total": 4,
+      "requirements_observed_satisfied": 2,
+      "requirements_unsatisfied": 2,
+      "requirements_unknown": 0,
+      "additional_behavior_depth": 4,
+      "off_tree_behavior_count": 5,
+      "in_tree_unexecuted_count": 1,
+      "executed_behavior_count": 0,
+      "unbound_parameter_count": 11,
+      "ambiguous_binding_count": 0,
+      "cycle_count": 0,
+      "dead_end_count": 3
+    },
+    {
+      "root_requirement": "r1",
+      "behavior_schema": "pull",
+      "behavior_node": "b24",
+      "binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "binding_status": "PARTIAL",
+      "membership": "DOMAIN_ONLY",
+      "qualification": "PARTIAL_GROUNDING",
+      "requirements_total": 4,
+      "requirements_observed_satisfied": 2,
+      "requirements_unsatisfied": 2,
+      "requirements_unknown": 0,
+      "additional_behavior_depth": 4,
+      "off_tree_behavior_count": 5,
+      "in_tree_unexecuted_count": 1,
+      "executed_behavior_count": 0,
+      "unbound_parameter_count": 11,
+      "ambiguous_binding_count": 0,
+      "cycle_count": 0,
+      "dead_end_count": 3
+    },
+    {
+      "root_requirement": "r1",
+      "behavior_schema": "unscrew",
+      "behavior_node": "b27",
+      "binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "binding_status": "PARTIAL",
+      "membership": "DOMAIN_ONLY",
+      "qualification": "PARTIAL_GROUNDING",
+      "requirements_total": 4,
+      "requirements_observed_satisfied": 2,
+      "requirements_unsatisfied": 2,
+      "requirements_unknown": 0,
+      "additional_behavior_depth": 4,
+      "off_tree_behavior_count": 5,
+      "in_tree_unexecuted_count": 1,
+      "executed_behavior_count": 0,
+      "unbound_parameter_count": 11,
+      "ambiguous_binding_count": 0,
+      "cycle_count": 0,
+      "dead_end_count": 3
+    },
+    {
+      "root_requirement": "r1",
+      "behavior_schema": "load_tool",
+      "behavior_node": "b30",
+      "binding": {
+        "hand": "left_hand",
+        "tool": "outwardgripper"
+      },
+      "binding_status": "GROUNDED",
+      "membership": "DOMAIN_ONLY",
+      "qualification": "REQUIRES_ADDITIONAL_STATE",
+      "requirements_total": 5,
+      "requirements_observed_satisfied": 3,
+      "requirements_unsatisfied": 2,
+      "requirements_unknown": 0,
+      "additional_behavior_depth": 4,
+      "off_tree_behavior_count": 6,
+      "in_tree_unexecuted_count": 1,
+      "executed_behavior_count": 0,
+      "unbound_parameter_count": 10,
+      "ambiguous_binding_count": 0,
+      "cycle_count": 0,
+      "dead_end_count": 2
+    },
+    {
+      "root_requirement": "r1",
+      "behavior_schema": "change_tool",
+      "behavior_node": "b36",
+      "binding": {
+        "hand": "left_hand",
+        "tool2": "outwardgripper",
+        "tool1": "inwardgripper"
+      },
+      "binding_status": "GROUNDED",
+      "membership": "DOMAIN_ONLY",
+      "qualification": "PARTIAL_GROUNDING",
+      "requirements_total": 2,
+      "requirements_observed_satisfied": 2,
+      "requirements_unsatisfied": 0,
+      "requirements_unknown": 0,
+      "additional_behavior_depth": 2,
+      "off_tree_behavior_count": 1,
+      "in_tree_unexecuted_count": 0,
+      "executed_behavior_count": 0,
+      "unbound_parameter_count": 0,
+      "ambiguous_binding_count": 0,
+      "cycle_count": 0,
+      "dead_end_count": 0
+    }
+  ],
+  "metrics": {
+    "graph_count": 1,
+    "node_count": 36,
+    "edge_count": 46,
+    "requirement_nodes": 7,
+    "behavior_nodes": 12,
+    "satisfied_leaf_count": 3,
+    "unknown_leaf_count": 0,
+    "environmental_leaf_count": 0,
+    "dead_end_count": 3,
+    "cycle_count": 0,
+    "truncated_count": 0,
+    "max_depth": 5,
+    "average_branching": 2.2857142857142856,
+    "fully_grounded_behavior_nodes": 3,
+    "partial_grounded_behavior_nodes": 9,
+    "ambiguous_groundings": 0,
+    "unresolved_parameter_nodes": 11,
+    "no_requirement_gap": false
+  },
+  "no_requirement_gap": false,
+  "truncated": false,
+  "consumed_by_hp": false,
+  "actual_cause": "UNTESTED",
+  "note": "Requirement Graph paths are hypotheses, not actual causes. Not consumed by HP."
+}

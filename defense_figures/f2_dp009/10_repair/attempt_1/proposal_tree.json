@@ -1,0 +1,92 @@
+{
+  "summary": "selector to insert the gear3 into the shaft3 with the outwardgripper in the left_hand",
+  "name": "selector: insert(left_hand, outwardgripper, gear3, shaft3)",
+  "children": [
+    {
+      "summary": "the target is to make the gear3 be inserted into the shaft3",
+      "name": "target: is_inserted_to(gear3, shaft3)"
+    },
+    {
+      "summary": "sequence to insert the gear3 into the shaft3 with the outwardgripper in the left_hand",
+      "name": "sequence: insert(left_hand, outwardgripper, gear3, shaft3)",
+      "children": [
+        {
+          "summary": "selector to pick up the gear3 with the outwardgripper in the left_hand",
+          "name": "selector: pick_up(left_hand, outwardgripper, gear3)",
+          "children": [
+            {
+              "summary": "the target is to make the outwardgripper hold the gear3",
+              "name": "target: hold(outwardgripper, gear3)"
+            },
+            {
+              "summary": "sequence to pick up the gear3 with the outwardgripper in the left_hand",
+              "name": "sequence: pick_up(left_hand, outwardgripper, gear3)",
+              "children": [
+                {
+                  "summary": "a precondition is the outwardgripper is empty",
+                  "name": "precondition: is_empty(outwardgripper)"
+                },
+                {
+                  "summary": "inferred selector change_tool(left_hand, defaultgripper, outwardgripper) from BTRACE hypothesis (not planted restore)",
+                  "name": "selector: change_tool(left_hand, defaultgripper, outwardgripper)",
+                  "type_name": "selector",
+                  "children": [
+                    {
+                      "summary": "inferred target hold(left_hand, outwardgripper)",
+                      "name": "target: hold(left_hand, outwardgripper)",
+                      "type_name": "target"
+                    },
+                    {
+                      "summary": "inferred sequence change_tool(left_hand, defaultgripper, outwardgripper)",
+                      "name": "sequence: change_tool(left_hand, defaultgripper, outwardgripper)",
+                      "type_name": "sequence",
+                      "children": [
+                        {
+                          "summary": "inferred precondition hold(left_hand, defaultgripper)",
+                          "name": "precondition: hold(left_hand, defaultgripper)",
+                          "type_name": "precondition"
+                        },
+                        {
+                          "summary": "inferred precondition is_empty(defaultgripper)",
+                          "name": "precondition: is_empty(defaultgripper)",
+                          "type_name": "precondition"
+                        },
+                        {
+                          "summary": "inferred action change_tool(left_hand, defaultgripper, outwardgripper)",
+                          "name": "action: change_tool(left_hand, defaultgripper, outwardgripper)",
+                          "type_name": "action"
+                        }
+                      ]
+                    }
+                  ],
+                  "metadata": {
+                    "constructed_from": "INFERRED_HYPOTHESIS",
+                    "materialization_source": "EXISTING_INFERRED",
+                    "not_planted_reference_restore": true,
+                    "binding": {
+                      "hand": "left_hand",
+                      "tool2": "outwardgripper",
+                      "tool1": "defaultgripper"
+                    }
+                  }
+                },
+                {
+                  "summary": "a precondition is the left_hand is holding outwardgripper",
+                  "name": "precondition: hold(left_hand, outwardgripper)"
+                },
+                {
+                  "summary": "the action to pick up the gear3 with the outwardgripper in the left_hand",
+                  "name": "action: pick_up(left_hand, outwardgripper, gear3)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "summary": "the action to insert the gear3 into the shaft3 with the outwardgripper in the left_hand",
+          "name": "action: insert(left_hand, outwardgripper, gear3, shaft3)"
+        }
+      ]
+    }
+  ]
+}

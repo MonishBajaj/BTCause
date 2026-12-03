@@ -1,0 +1,135 @@
+[
+  {
+    "scenario_id": "g2_chair_01",
+    "fault_family": "MISSING_BEHAVIOR",
+    "hypothesis_types": [
+      "MISSING_BEHAVIOR_CANDIDATE",
+      "REACHABILITY_CANDIDATE",
+      "STATE_REQUIREMENT_FAILURE"
+    ],
+    "outcome": "CORRECT_CONFIRMED",
+    "final": "Present(put_down)=FALSE"
+  },
+  {
+    "scenario_id": "g2_chair_02",
+    "fault_family": "UNEXPECTED_BLOCKING_CONDITION",
+    "hypothesis_types": [
+      "MISSING_BEHAVIOR_CANDIDATE",
+      "REACHABILITY_CANDIDATE",
+      "STATE_REQUIREMENT_FAILURE",
+      "UNEXPECTED_STRUCTURE_CANDIDATE"
+    ],
+    "outcome": "CORRECT_CONFIRMED",
+    "final": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE"
+  },
+  {
+    "scenario_id": "g2_chair_03",
+    "fault_family": "ACTION_EXECUTION_BLOCK",
+    "hypothesis_types": [
+      "BEHAVIOR_EXECUTION_FAILURE",
+      "UNMODELED_CAUSE"
+    ],
+    "outcome": "CORRECT_CONFIRMED",
+    "final": "BehaviorOutcome(action: pick_up(left_hand, inwardgripper, chairnut1))=FAILURE"
+  },
+  {
+    "scenario_id": "g2_chair_04",
+    "fault_family": "REORDERING",
+    "hypothesis_types": [
+      "MISSING_BEHAVIOR_CANDIDATE",
+      "REACHABILITY_CANDIDATE",
+      "STATE_REQUIREMENT_FAILURE"
+    ],
+    "outcome": "WRONG_AVAILABLE",
+    "final": "State(is_empty(defaultgripper))=FALSE"
+  },
+  {
+    "scenario_id": "g2_gear_01",
+    "fault_family": "NULL_EFFECT",
+    "hypothesis_types": [
+      "BEHAVIOR_EFFECT_FAILURE",
+      "BEHAVIOR_EXECUTION_FAILURE"
+    ],
+    "outcome": "CORRECT_CONFIRMED",
+    "final": "EffectRealized(action: insert(left_hand, clampgripper, shaft1, gearbase_hole1),is_empty(clampgripper))=FALSE"
+  },
+  {
+    "scenario_id": "g2_gear_02",
+    "fault_family": "MISSING_BEHAVIOR",
+    "hypothesis_types": [
+      "MISSING_BEHAVIOR_CANDIDATE",
+      "REACHABILITY_CANDIDATE",
+      "STATE_REQUIREMENT_FAILURE"
+    ],
+    "outcome": "CORRECT_CONFIRMED",
+    "final": "Present(put_down)=FALSE"
+  },
+  {
+    "scenario_id": "g2_gear_03",
+    "fault_family": "WRONG_BEHAVIOR_SUBSTITUTION",
+    "hypothesis_types": [
+      "MISSING_BEHAVIOR_CANDIDATE",
+      "PARAMETER_GROUNDING_MISMATCH",
+      "STATE_REQUIREMENT_FAILURE"
+    ],
+    "outcome": "HEALTHY_UNKNOWN",
+    "final": "UNKNOWN"
+  },
+  {
+    "scenario_id": "g2_gear_04",
+    "fault_family": "MID_RUN_STATE_LOSS",
+    "hypothesis_types": [
+      "MID_RUN_STATE_LOSS",
+      "MISSING_BEHAVIOR_CANDIDATE",
+      "PARAMETER_GROUNDING_MISMATCH",
+      "STATE_REQUIREMENT_FAILURE",
+      "UNMODELED_CAUSE"
+    ],
+    "outcome": "HEALTHY_UNKNOWN",
+    "final": "UNKNOWN"
+  },
+  {
+    "scenario_id": "g2_place_01",
+    "fault_family": "WRONG_BEHAVIOR_SUBSTITUTION",
+    "hypothesis_types": [
+      "MISSING_BEHAVIOR_CANDIDATE",
+      "PARAMETER_GROUNDING_MISMATCH",
+      "STATE_REQUIREMENT_FAILURE"
+    ],
+    "outcome": "HEALTHY_UNKNOWN",
+    "final": "UNKNOWN"
+  },
+  {
+    "scenario_id": "g2_place_02",
+    "fault_family": "WRONG_PARAMETER_BINDING",
+    "hypothesis_types": [
+      "MISSING_BEHAVIOR_CANDIDATE",
+      "PARAMETER_GROUNDING_MISMATCH",
+      "REACHABILITY_CANDIDATE",
+      "STATE_REQUIREMENT_FAILURE"
+    ],
+    "outcome": "HEALTHY_UNKNOWN",
+    "final": "UNKNOWN"
+  },
+  {
+    "scenario_id": "g2_place_03",
+    "fault_family": "NULL_EFFECT",
+    "hypothesis_types": [
+      "BEHAVIOR_EFFECT_FAILURE",
+      "BEHAVIOR_EXECUTION_FAILURE"
+    ],
+    "outcome": "CORRECT_CONFIRMED",
+    "final": "EffectRealized(action: place(left_hand, outwardgripper, lampshade, lampbulb),is_empty(outwardgripper))=FALSE"
+  },
+  {
+    "scenario_id": "g2_place_04",
+    "fault_family": "INITIAL_STATE_REMOVAL",
+    "hypothesis_types": [
+      "MISSING_BEHAVIOR_CANDIDATE",
+      "REACHABILITY_CANDIDATE",
+      "STATE_REQUIREMENT_FAILURE"
+    ],
+    "outcome": "CORRECT_CONFIRMED",
+    "final": "State(hold(left_hand, inwardgripper))=FALSE"
+  }
+]

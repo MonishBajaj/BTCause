@@ -1,0 +1,156 @@
+{
+  "abstain": false,
+  "diagnosis_id": "H9:GUARD_POLARITY_CANDIDATE",
+  "diagnosis_scored": {
+    "cause_type": "UNKNOWN",
+    "primary_root_cause": {
+      "actual_proposition": "GuardPolarity(precondition: hold(clampgripper, lampbulb); action: pick_up(left_hand, clampgripper, lampbulb))=BARE",
+      "ancestry": [],
+      "causal_position": "UPSTREAM",
+      "cause_id": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+      "cause_type": "UNKNOWN",
+      "confidence": "REPLAY_CONFIRMED",
+      "counterfactual_repair": "GuardPolarity(precondition: hold(clampgripper, lampbulb); action: pick_up(left_hand, clampgripper, lampbulb))=INSERT_INVERTER",
+      "descendants": [],
+      "display": "GuardPolarity(precondition: hold(clampgripper, lampbulb); action: pick_up(left_hand, clampgripper, lampbulb))=BARE",
+      "execution_validation": "CONFIRMED",
+      "member_cause_ids": [
+        "semantic:H9:GUARD_POLARITY_CANDIDATE"
+      ],
+      "metadata": {
+        "bt_path": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "causal_disambiguation": {
+          "authority_reason": "insufficient_original_trace_correspondence",
+          "causal_correspondence": "NONE",
+          "cause_id": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+          "hypothesis_id": "H9:GUARD_POLARITY_CANDIDATE",
+          "intervention_class": "UNRELATED_INTERVENTION",
+          "intervention_target_correspondence": "DIRECT",
+          "metadata": {},
+          "peer_abnormality_persists": false,
+          "projection_relationship": "INDEPENDENT",
+          "replay_evidence": {
+            "intervention_kind": "WRAP_INVERTER",
+            "replay_outcome": "SUCCESS",
+            "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE"
+          },
+          "root_authority": "NONE",
+          "self_abnormality_removed": null,
+          "stronger_peer_persists": false,
+          "trace_evidence": [
+            "provenance=TRACE"
+          ]
+        },
+        "hypothesis_id": "H9:GUARD_POLARITY_CANDIDATE",
+        "legacy_source": false,
+        "node_id": "bt:/1/1/1/2",
+        "node_name": null,
+        "replay_outcome": "SUCCESS",
+        "semantic_source": true,
+        "subject": "precondition: hold(clampgripper, lampbulb)",
+        "subject_observed": "precondition: hold(clampgripper, lampbulb)"
+      },
+      "minimality": "singleton",
+      "provenance": [
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN"
+      ],
+      "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+      "responsibility": 1.0,
+      "selection_eligibility": "ELIGIBLE",
+      "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+      "validation_method": "EXECUTABLE_REPLAY_RESOLVED_UNKNOWN",
+      "why_it_matters": "Validated admissible actual cause under the current evidence ledger."
+    },
+    "primary_root_cause_v2": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+    "primary_root_cause_v2_display": "GuardPolarity(precondition: hold(clampgripper, lampbulb); action: pick_up(left_hand, clampgripper, lampbulb))=BARE"
+  },
+  "identity": {
+    "loose_bucket": "WRONG",
+    "loose_reason": "no text match",
+    "mapping": "norm(reported)='guardpolarity(precondition: hold(clampgripper, lampbulb); action: pick_up(left_hand, clampgripper, lampbulb))=bare' vs norm(planted)='not_yet_lampbulb'",
+    "named_a_cause": true,
+    "planted": "inverter: not_yet_lampbulb",
+    "reported": "GuardPolarity(precondition: hold(clampgripper, lampbulb); action: pick_up(left_hand, clampgripper, lampbulb))=BARE",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "WRONG",
+    "strict_reason": "no identity match"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "GuardPolarity(precondition: hold(clampgripper, lampbulb); action: pick_up(left_hand, clampgripper, lampbulb))=BARE",
+    "metadata": {
+      "bt_path": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "causal_disambiguation": {
+        "authority_reason": "insufficient_original_trace_correspondence",
+        "causal_correspondence": "NONE",
+        "cause_id": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+        "hypothesis_id": "H9:GUARD_POLARITY_CANDIDATE",
+        "intervention_class": "UNRELATED_INTERVENTION",
+        "intervention_target_correspondence": "DIRECT",
+        "metadata": {},
+        "peer_abnormality_persists": false,
+        "projection_relationship": "INDEPENDENT",
+        "replay_evidence": {
+          "intervention_kind": "WRAP_INVERTER",
+          "replay_outcome": "SUCCESS",
+          "replay_validation": "CONFIRMS_SYMBOLIC_CAUSE"
+        },
+        "root_authority": "NONE",
+        "self_abnormality_removed": null,
+        "stronger_peer_persists": false,
+        "trace_evidence": [
+          "provenance=TRACE"
+        ]
+      },
+      "hypothesis_id": "H9:GUARD_POLARITY_CANDIDATE",
+      "legacy_source": false,
+      "node_id": "bt:/1/1/1/2",
+      "node_name": null,
+      "replay_outcome": "SUCCESS",
+      "semantic_source": true,
+      "subject": "precondition: hold(clampgripper, lampbulb)",
+      "subject_observed": "precondition: hold(clampgripper, lampbulb)"
+    },
+    "node_id": "bt:/1/1/1/2",
+    "node_name": "GuardPolarity(precondition: hold(clampgripper, lampbulb); action: pick_up(left_hand, clampgripper, lampbulb))=BARE"
+  },
+  "primary_root_cause_v2": "semantic:H9:GUARD_POLARITY_CANDIDATE",
+  "primary_root_cause_v2_display": "GuardPolarity(precondition: hold(clampgripper, lampbulb); action: pick_up(left_hand, clampgripper, lampbulb))=BARE",
+  "scenario_id": "HO-DM07",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "guard polarity insert",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "guard polarity insert",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 0.437733,
+    "execution_s": 0.003878,
+    "load_s": 0.000592,
+    "n_llm_calls": 0,
+    "total_s": 0.442202
+  }
+}

@@ -1,0 +1,987 @@
+{
+  "analysis_available": true,
+  "reason": null,
+  "gaps": [
+    {
+      "gap_id": "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+      "gap_type": "UNSATISFIED_REQUIREMENT",
+      "consumer_behavior": "precondition: hold(left_hand, outwardgripper)",
+      "producer_behavior": null,
+      "state_predicate": {
+        "key": "hold(left_hand, outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {
+          "semantic_role": "STATE_REQUIREMENT"
+        }
+      },
+      "expected": true,
+      "observed": false,
+      "observed_available": true,
+      "producer_candidates": [],
+      "evidence": {
+        "requirement_source": "DECLARED_DOMAIN_MODEL",
+        "observed_state_source": "TickRecord.blackboard_state",
+        "producer_source": "BehaviorContractProvider",
+        "temporal_resolution": "TICK_LEVEL",
+        "state_tick": 0,
+        "execution_tick": 0,
+        "structural_unknown_candidate": "precondition: hold(left_hand, outwardgripper)"
+      },
+      "tick": 0,
+      "confidence": 0.9,
+      "status": "CONFIRMED_OBSERVATION",
+      "gap_detected": true,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false,
+      "state_role": "UNKNOWN",
+      "semantic_role": "STATE_REQUIREMENT",
+      "linked_gap_ids": [],
+      "temporal_resolution": "TICK_LEVEL"
+    },
+    {
+      "gap_id": "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+      "gap_type": "UNESTABLISHED_REQUIRED_STATE",
+      "consumer_behavior": "precondition: hold(left_hand, outwardgripper)",
+      "producer_behavior": null,
+      "state_predicate": {
+        "key": "hold(left_hand, outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {
+          "semantic_role": "STATE_REQUIREMENT"
+        }
+      },
+      "expected": true,
+      "observed": null,
+      "observed_available": true,
+      "producer_candidates": [
+        "pick_up",
+        "detach",
+        "pull",
+        "unscrew",
+        "load_tool",
+        "change_tool"
+      ],
+      "evidence": {
+        "producer_knowledge": "CATALOGUE",
+        "observed_state_source": "TickRecord.blackboard_state",
+        "producer_source": "DomainBehaviorCatalogue",
+        "temporal_resolution": "TICK_LEVEL",
+        "in_tree_candidates": [
+          "pick_up"
+        ],
+        "off_tree_candidates": [
+          "detach",
+          "pull",
+          "unscrew",
+          "load_tool",
+          "change_tool"
+        ],
+        "off_tree_producer_candidate": "detach",
+        "producer_candidate_records": [
+          {
+            "behavior": "pick_up",
+            "schema_id": "pick_up",
+            "contract_source": "DECLARED_DOMAIN_MODEL",
+            "in_domain_catalogue": true,
+            "in_current_tree": true,
+            "executed_in_trace": false,
+            "parameter_grounding_status": "PARTIALLY_GROUNDED",
+            "parameter_binding": {
+              "tool": "left_hand",
+              "part": "outwardgripper"
+            },
+            "unbound_parameters": [
+              "hand"
+            ],
+            "populations": [
+              "DOMAIN_BEHAVIORS",
+              "TREE_BEHAVIORS"
+            ]
+          },
+          {
+            "behavior": "detach",
+            "schema_id": "detach",
+            "contract_source": "DECLARED_DOMAIN_MODEL",
+            "in_domain_catalogue": true,
+            "in_current_tree": false,
+            "executed_in_trace": false,
+            "parameter_grounding_status": "PARTIALLY_GROUNDED",
+            "parameter_binding": {
+              "tool": "left_hand",
+              "part1": "outwardgripper"
+            },
+            "unbound_parameters": [
+              "hand",
+              "part2"
+            ],
+            "populations": [
+              "DOMAIN_BEHAVIORS"
+            ]
+          },
+          {
+            "behavior": "pull",
+            "schema_id": "pull",
+            "contract_source": "DECLARED_DOMAIN_MODEL",
+            "in_domain_catalogue": true,
+            "in_current_tree": false,
+            "executed_in_trace": false,
+            "parameter_grounding_status": "PARTIALLY_GROUNDED",
+            "parameter_binding": {
+              "tool": "left_hand",
+              "part1": "outwardgripper"
+            },
+            "unbound_parameters": [
+              "hand",
+              "part2"
+            ],
+            "populations": [
+              "DOMAIN_BEHAVIORS"
+            ]
+          },
+          {
+            "behavior": "unscrew",
+            "schema_id": "unscrew",
+            "contract_source": "DECLARED_DOMAIN_MODEL",
+            "in_domain_catalogue": true,
+            "in_current_tree": false,
+            "executed_in_trace": false,
+            "parameter_grounding_status": "PARTIALLY_GROUNDED",
+            "parameter_binding": {
+              "tool": "left_hand",
+              "part1": "outwardgripper"
+            },
+            "unbound_parameters": [
+              "hand",
+              "part2"
+            ],
+            "populations": [
+              "DOMAIN_BEHAVIORS"
+            ]
+          },
+          {
+            "behavior": "load_tool",
+            "schema_id": "load_tool",
+            "contract_source": "DECLARED_DOMAIN_MODEL",
+            "in_domain_catalogue": true,
+            "in_current_tree": false,
+            "executed_in_trace": false,
+            "parameter_grounding_status": "GROUNDED",
+            "parameter_binding": {
+              "hand": "left_hand",
+              "tool": "outwardgripper"
+            },
+            "unbound_parameters": [],
+            "populations": [
+              "DOMAIN_BEHAVIORS"
+            ]
+          },
+          {
+            "behavior": "change_tool",
+            "schema_id": "change_tool",
+            "contract_source": "DECLARED_DOMAIN_MODEL",
+            "in_domain_catalogue": true,
+            "in_current_tree": false,
+            "executed_in_trace": false,
+            "parameter_grounding_status": "PARTIALLY_GROUNDED",
+            "parameter_binding": {
+              "hand": "left_hand",
+              "tool2": "outwardgripper"
+            },
+            "unbound_parameters": [
+              "tool1"
+            ],
+            "populations": [
+              "DOMAIN_BEHAVIORS"
+            ]
+          }
+        ],
+        "qualified_domain_producers": [
+          {
+            "behavior_schema": "pick_up",
+            "required_predicate": {
+              "key": "hold(left_hand, outwardgripper)",
+              "value": true,
+              "negated": false,
+              "metadata": {
+                "semantic_role": "STATE_REQUIREMENT"
+              }
+            },
+            "binding": {
+              "tool": "left_hand",
+              "part": "outwardgripper"
+            },
+            "unbound_parameters": [
+              "hand"
+            ],
+            "predicate_match": "MATCH",
+            "type_status": "TYPE_UNKNOWN",
+            "role_status": "ROLE_UNKNOWN",
+            "grounding_status": "PARTIALLY_GROUNDED",
+            "feasibility_status": "REQUIRES_ADDITIONAL_STATE",
+            "qualification": "PARTIAL_GROUNDING",
+            "in_domain_catalogue": true,
+            "in_current_tree": true,
+            "executed_in_trace": false,
+            "evidence": {
+              "type_checks": [
+                {
+                  "parameter": "tool",
+                  "symbol": "left_hand",
+                  "declared_type": null,
+                  "observed_type": null,
+                  "status": "TYPE_UNKNOWN"
+                },
+                {
+                  "parameter": "part",
+                  "symbol": "outwardgripper",
+                  "declared_type": null,
+                  "observed_type": null,
+                  "status": "TYPE_UNKNOWN"
+                }
+              ],
+              "role_checks": [
+                {
+                  "parameter": "tool",
+                  "parameter_role": "tool",
+                  "status": "ROLE_VALID"
+                },
+                {
+                  "parameter": "part",
+                  "parameter_role": "part",
+                  "status": "ROLE_VALID"
+                }
+              ],
+              "feasibility": {
+                "requirements_checked": 2,
+                "unsatisfied": [
+                  "is_empty(left_hand)",
+                  "can_manipulate(left_hand, outwardgripper)"
+                ],
+                "unknown_observations": [],
+                "ungrounded_requirements": [
+                  "hold(?hand, left_hand)"
+                ]
+              },
+              "effect_key": "hold(?tool, ?part)",
+              "bindings_from": [
+                "required_predicate",
+                "effect_unification",
+                "schema_constants"
+              ]
+            },
+            "actual_cause": "UNTESTED",
+            "is_actual_cause": false,
+            "raw_grounding_status": "PARTIALLY_GROUNDED"
+          },
+          {
+            "behavior_schema": "detach",
+            "required_predicate": {
+              "key": "hold(left_hand, outwardgripper)",
+              "value": true,
+              "negated": false,
+              "metadata": {
+                "semantic_role": "STATE_REQUIREMENT"
+              }
+            },
+            "binding": {
+              "tool": "left_hand",
+              "part1": "outwardgripper"
+            },
+            "unbound_parameters": [
+              "hand",
+              "part2"
+            ],
+            "predicate_match": "MATCH",
+            "type_status": "TYPE_UNKNOWN",
+            "role_status": "ROLE_UNKNOWN",
+            "grounding_status": "PARTIALLY_GROUNDED",
+            "feasibility_status": "REQUIRES_ADDITIONAL_STATE",
+            "qualification": "PARTIAL_GROUNDING",
+            "in_domain_catalogue": true,
+            "in_current_tree": false,
+            "executed_in_trace": false,
+            "evidence": {
+              "type_checks": [
+                {
+                  "parameter": "tool",
+                  "symbol": "left_hand",
+                  "declared_type": null,
+                  "observed_type": null,
+                  "status": "TYPE_UNKNOWN"
+                },
+                {
+                  "parameter": "part1",
+                  "symbol": "outwardgripper",
+                  "declared_type": null,
+                  "observed_type": null,
+                  "status": "TYPE_UNKNOWN"
+                }
+              ],
+              "role_checks": [
+                {
+                  "parameter": "tool",
+                  "parameter_role": "tool",
+                  "status": "ROLE_VALID"
+                },
+                {
+                  "parameter": "part1",
+                  "parameter_role": "part1",
+                  "status": "ROLE_VALID"
+                }
+              ],
+              "feasibility": {
+                "requirements_checked": 2,
+                "unsatisfied": [
+                  "is_empty(left_hand)",
+                  "can_manipulate(left_hand, outwardgripper)"
+                ],
+                "unknown_observations": [],
+                "ungrounded_requirements": [
+                  "hold(?hand, left_hand)",
+                  "is_placed_to(outwardgripper, ?part2)"
+                ]
+              },
+              "effect_key": "hold(?tool, ?part1)",
+              "bindings_from": [
+                "required_predicate",
+                "effect_unification",
+                "schema_constants"
+              ]
+            },
+            "actual_cause": "UNTESTED",
+            "is_actual_cause": false,
+            "raw_grounding_status": "PARTIALLY_GROUNDED"
+          },
+          {
+            "behavior_schema": "pull",
+            "required_predicate": {
+              "key": "hold(left_hand, outwardgripper)",
+              "value": true,
+              "negated": false,
+              "metadata": {
+                "semantic_role": "STATE_REQUIREMENT"
+              }
+            },
+            "binding": {
+              "tool": "left_hand",
+              "part1": "outwardgripper"
+            },
+            "unbound_parameters": [
+              "hand",
+              "part2"
+            ],
+            "predicate_match": "MATCH",
+            "type_status": "TYPE_UNKNOWN",
+            "role_status": "ROLE_UNKNOWN",
+            "grounding_status": "PARTIALLY_GROUNDED",
+            "feasibility_status": "REQUIRES_ADDITIONAL_STATE",
+            "qualification": "PARTIAL_GROUNDING",
+            "in_domain_catalogue": true,
+            "in_current_tree": false,
+            "executed_in_trace": false,
+            "evidence": {
+              "type_checks": [
+                {
+                  "parameter": "tool",
+                  "symbol": "left_hand",
+                  "declared_type": null,
+                  "observed_type": null,
+                  "status": "TYPE_UNKNOWN"
+                },
+                {
+                  "parameter": "part1",
+                  "symbol": "outwardgripper",
+                  "declared_type": null,
+                  "observed_type": null,
+                  "status": "TYPE_UNKNOWN"
+                }
+              ],
+              "role_checks": [
+                {
+                  "parameter": "tool",
+                  "parameter_role": "tool",
+                  "status": "ROLE_VALID"
+                },
+                {
+                  "parameter": "part1",
+                  "parameter_role": "part1",
+                  "status": "ROLE_VALID"
+                }
+              ],
+              "feasibility": {
+                "requirements_checked": 2,
+                "unsatisfied": [
+                  "is_empty(left_hand)",
+                  "can_manipulate(left_hand, outwardgripper)"
+                ],
+                "unknown_observations": [],
+                "ungrounded_requirements": [
+                  "hold(?hand, left_hand)",
+                  "is_inserted_to(outwardgripper, ?part2)"
+                ]
+              },
+              "effect_key": "hold(?tool, ?part1)",
+              "bindings_from": [
+                "required_predicate",
+                "effect_unification",
+                "schema_constants"
+              ]
+            },
+            "actual_cause": "UNTESTED",
+            "is_actual_cause": false,
+            "raw_grounding_status": "PARTIALLY_GROUNDED"
+          },
+          {
+            "behavior_schema": "unscrew",
+            "required_predicate": {
+              "key": "hold(left_hand, outwardgripper)",
+              "value": true,
+              "negated": false,
+              "metadata": {
+                "semantic_role": "STATE_REQUIREMENT"
+              }
+            },
+            "binding": {
+              "tool": "left_hand",
+              "part1": "outwardgripper"
+            },
+            "unbound_parameters": [
+              "hand",
+              "part2"
+            ],
+            "predicate_match": "MATCH",
+            "type_status": "TYPE_UNKNOWN",
+            "role_status": "ROLE_UNKNOWN",
+            "grounding_status": "PARTIALLY_GROUNDED",
+            "feasibility_status": "REQUIRES_ADDITIONAL_STATE",
+            "qualification": "PARTIAL_GROUNDING",
+            "in_domain_catalogue": true,
+            "in_current_tree": false,
+            "executed_in_trace": false,
+            "evidence": {
+              "type_checks": [
+                {
+                  "parameter": "tool",
+                  "symbol": "left_hand",
+                  "declared_type": null,
+                  "observed_type": null,
+                  "status": "TYPE_UNKNOWN"
+                },
+                {
+                  "parameter": "part1",
+                  "symbol": "outwardgripper",
+                  "declared_type": null,
+                  "observed_type": null,
+                  "status": "TYPE_UNKNOWN"
+                }
+              ],
+              "role_checks": [
+                {
+                  "parameter": "tool",
+                  "parameter_role": "tool",
+                  "status": "ROLE_VALID"
+                },
+                {
+                  "parameter": "part1",
+                  "parameter_role": "part1",
+                  "status": "ROLE_VALID"
+                }
+              ],
+              "feasibility": {
+                "requirements_checked": 2,
+                "unsatisfied": [
+                  "is_empty(left_hand)",
+                  "can_manipulate(left_hand, outwardgripper)"
+                ],
+                "unknown_observations": [],
+                "ungrounded_requirements": [
+                  "hold(?hand, left_hand)",
+                  "is_screwed_to(outwardgripper, ?part2)"
+                ]
+              },
+              "effect_key": "hold(?tool, ?part1)",
+              "bindings_from": [
+                "required_predicate",
+                "effect_unification",
+                "schema_constants"
+              ]
+            },
+            "actual_cause": "UNTESTED",
+            "is_actual_cause": false,
+            "raw_grounding_status": "PARTIALLY_GROUNDED"
+          },
+          {
+            "behavior_schema": "load_tool",
+            "required_predicate": {
+              "key": "hold(left_hand, outwardgripper)",
+              "value": true,
+              "negated": false,
+              "metadata": {
+                "semantic_role": "STATE_REQUIREMENT"
+              }
+            },
+            "binding": {
+              "hand": "left_hand",
+              "tool": "outwardgripper"
+            },
+            "unbound_parameters": [],
+            "predicate_match": "MATCH",
+            "type_status": "TYPE_UNKNOWN",
+            "role_status": "ROLE_UNKNOWN",
+            "grounding_status": "FULLY_GROUNDED",
+            "feasibility_status": "REQUIRES_ADDITIONAL_STATE",
+            "qualification": "REQUIRES_ADDITIONAL_STATE",
+            "in_domain_catalogue": true,
+            "in_current_tree": false,
+            "executed_in_trace": false,
+            "evidence": {
+              "type_checks": [
+                {
+                  "parameter": "hand",
+                  "symbol": "left_hand",
+                  "declared_type": null,
+                  "observed_type": null,
+                  "status": "TYPE_UNKNOWN"
+                },
+                {
+                  "parameter": "tool",
+                  "symbol": "outwardgripper",
+                  "declared_type": null,
+                  "observed_type": null,
+                  "status": "TYPE_UNKNOWN"
+                }
+              ],
+              "role_checks": [
+                {
+                  "parameter": "hand",
+                  "parameter_role": "hand",
+                  "status": "ROLE_VALID"
+                },
+                {
+                  "parameter": "tool",
+                  "parameter_role": "tool",
+                  "status": "ROLE_VALID"
+                }
+              ],
+              "feasibility": {
+                "requirements_checked": 2,
+                "unsatisfied": [
+                  "is_equippable(outwardgripper)",
+                  "is_empty(left_hand)"
+                ],
+                "unknown_observations": [],
+                "ungrounded_requirements": []
+              },
+              "effect_key": "hold(?hand, ?tool)",
+              "bindings_from": [
+                "required_predicate",
+                "effect_unification",
+                "schema_constants"
+              ]
+            },
+            "actual_cause": "UNTESTED",
+            "is_actual_cause": false,
+            "raw_grounding_status": "GROUNDED"
+          },
+          {
+            "behavior_schema": "change_tool",
+            "required_predicate": {
+              "key": "hold(left_hand, outwardgripper)",
+              "value": true,
+              "negated": false,
+              "metadata": {
+                "semantic_role": "STATE_REQUIREMENT"
+              }
+            },
+            "binding": {
+              "hand": "left_hand",
+              "tool2": "outwardgripper"
+            },
+            "unbound_parameters": [
+              "tool1"
+            ],
+            "predicate_match": "MATCH",
+            "type_status": "TYPE_UNKNOWN",
+            "role_status": "ROLE_UNKNOWN",
+            "grounding_status": "PARTIALLY_GROUNDED",
+            "feasibility_status": "UNKNOWN_FEASIBILITY",
+            "qualification": "PARTIAL_GROUNDING",
+            "in_domain_catalogue": true,
+            "in_current_tree": false,
+            "executed_in_trace": false,
+            "evidence": {
+              "type_checks": [
+                {
+                  "parameter": "hand",
+                  "symbol": "left_hand",
+                  "declared_type": null,
+                  "observed_type": null,
+                  "status": "TYPE_UNKNOWN"
+                },
+                {
+                  "parameter": "tool2",
+                  "symbol": "outwardgripper",
+                  "declared_type": null,
+                  "observed_type": null,
+                  "status": "TYPE_UNKNOWN"
+                }
+              ],
+              "role_checks": [
+                {
+                  "parameter": "hand",
+                  "parameter_role": "hand",
+                  "status": "ROLE_VALID"
+                },
+                {
+                  "parameter": "tool2",
+                  "parameter_role": "tool2",
+                  "status": "ROLE_VALID"
+                }
+              ],
+              "feasibility": {
+                "requirements_checked": 0,
+                "unsatisfied": [],
+                "unknown_observations": [],
+                "ungrounded_requirements": [
+                  "hold(left_hand, ?tool1)",
+                  "is_empty(?tool1)"
+                ]
+              },
+              "effect_key": "hold(?hand, ?tool2)",
+              "bindings_from": [
+                "required_predicate",
+                "effect_unification",
+                "schema_constants"
+              ]
+            },
+            "actual_cause": "UNTESTED",
+            "is_actual_cause": false,
+            "raw_grounding_status": "PARTIALLY_GROUNDED"
+          }
+        ],
+        "rejected_producers": [],
+        "note": "not_MISSING_BEHAVIOR",
+        "structural_unknown_candidate": "precondition: hold(left_hand, outwardgripper)"
+      },
+      "tick": 0,
+      "confidence": 0.75,
+      "status": "MODEL_SUPPORTED",
+      "gap_detected": true,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false,
+      "state_role": "UNKNOWN",
+      "semantic_role": "STATE_REQUIREMENT",
+      "linked_gap_ids": [],
+      "temporal_resolution": "TICK_LEVEL"
+    },
+    {
+      "gap_id": "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, outwardgripper):pick_up:hold(left_hand, outwardgripper):0",
+      "gap_type": "PRODUCER_NOT_EXECUTED",
+      "consumer_behavior": "precondition: hold(left_hand, outwardgripper)",
+      "producer_behavior": "pick_up",
+      "state_predicate": {
+        "key": "hold(left_hand, outwardgripper)",
+        "value": true,
+        "negated": false,
+        "metadata": {
+          "semantic_role": "STATE_REQUIREMENT"
+        }
+      },
+      "expected": true,
+      "observed": null,
+      "observed_available": true,
+      "producer_candidates": [
+        "pick_up"
+      ],
+      "evidence": {
+        "producer_knowledge": "CATALOGUE",
+        "observed_state_source": "TickRecord.blackboard_state",
+        "producer_source": "BehaviorContractProvider",
+        "temporal_resolution": "TICK_LEVEL",
+        "note": "producer_in_tree_never_executed_before_consumer",
+        "structural_unknown_candidate": "precondition: hold(left_hand, outwardgripper)"
+      },
+      "tick": 0,
+      "confidence": 0.8,
+      "status": "MODEL_SUPPORTED",
+      "gap_detected": true,
+      "actual_cause": "UNTESTED",
+      "is_actual_cause": false,
+      "state_role": "UNKNOWN",
+      "semantic_role": "STATE_REQUIREMENT",
+      "linked_gap_ids": [],
+      "temporal_resolution": "TICK_LEVEL"
+    }
+  ],
+  "metrics": {
+    "gap_count": 3,
+    "gap_count_by_type": {
+      "UNSATISFIED_REQUIREMENT": 1,
+      "UNESTABLISHED_REQUIRED_STATE": 1,
+      "PRODUCER_NOT_EXECUTED": 1
+    },
+    "requirements_checked": 2,
+    "requirements_satisfied": 1,
+    "requirements_unsatisfied": 1,
+    "requirements_unknown": 0,
+    "effects_checked": 0,
+    "effects_satisfied": 0,
+    "effects_missing": 0,
+    "effects_unknown": 0,
+    "producer_not_executed_count": 1,
+    "unestablished_state_count": 1,
+    "domain_behaviors_known": 11,
+    "tree_behaviors": 8,
+    "executed_behaviors": 2,
+    "off_tree_producer_candidates": 5,
+    "grounded_producer_candidates": 1,
+    "ambiguous_producer_candidates": 0,
+    "effect_commit_known": 2,
+    "effect_commit_unknown": 2,
+    "confirmed_effect_checks": 0,
+    "insufficient_effect_checks": 0
+  },
+  "coverage": {
+    "analyzable_behaviors": [
+      "precondition: is_empty(outwardgripper)",
+      "precondition: hold(left_hand, outwardgripper)",
+      "action: pick_up(left_hand, outwardgripper, lampshade)",
+      "action: place(left_hand, outwardgripper, lampshade, lampbulb)"
+    ],
+    "unanalyzable_behaviors": [
+      "sequence: pick_up(left_hand, outwardgripper, lampshade)",
+      "selector: place(left_hand, outwardgripper, lampshade, lampbulb)",
+      "selector: pick_up(left_hand, outwardgripper, lampshade)",
+      "sequence: place(left_hand, outwardgripper, lampshade, lampbulb)"
+    ],
+    "analyzable_count": 4,
+    "unanalyzable_count": 4,
+    "coverage_percent": 50.0,
+    "contract_coverage": 50.0
+  },
+  "structural_unknown": [
+    {
+      "structural_unknown_candidate": "precondition: hold(left_hand, outwardgripper)",
+      "related_gaps": [
+        "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, outwardgripper):hold(left_hand, outwardgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, outwardgripper):pick_up:hold(left_hand, outwardgripper):0"
+      ],
+      "counterfactual_outcome": "UNKNOWN"
+    }
+  ],
+  "consumed_by_hp": false,
+  "causal_gap_analysis_available": true,
+  "domain_catalogue_available": true,
+  "populations": {
+    "DOMAIN_BEHAVIORS": [
+      "change_tool",
+      "detach",
+      "insert",
+      "load_tool",
+      "pick_up",
+      "place",
+      "pull",
+      "put_down",
+      "screw",
+      "unload_tool",
+      "unscrew"
+    ],
+    "TREE_BEHAVIORS": [
+      "action: pick_up(left_hand, outwardgripper, lampshade)",
+      "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+      "precondition: hold(left_hand, outwardgripper)",
+      "precondition: is_empty(outwardgripper)",
+      "selector: pick_up(left_hand, outwardgripper, lampshade)",
+      "selector: place(left_hand, outwardgripper, lampshade, lampbulb)",
+      "sequence: pick_up(left_hand, outwardgripper, lampshade)",
+      "sequence: place(left_hand, outwardgripper, lampshade, lampbulb)"
+    ],
+    "EXECUTED_BEHAVIORS": [
+      "precondition: hold(left_hand, outwardgripper)",
+      "precondition: is_empty(outwardgripper)"
+    ],
+    "tree_schema_ids": [
+      "action: pick_up(left_hand, outwardgripper, lampshade)",
+      "action: place(left_hand, outwardgripper, lampshade, lampbulb)",
+      "hold",
+      "is_empty",
+      "pick_up",
+      "place",
+      "precondition: hold(left_hand, outwardgripper)",
+      "precondition: is_empty(outwardgripper)"
+    ],
+    "executed_schema_ids": [
+      "hold",
+      "is_empty",
+      "precondition: hold(left_hand, outwardgripper)",
+      "precondition: is_empty(outwardgripper)"
+    ]
+  },
+  "producer_candidates": [
+    {
+      "behavior": "pick_up",
+      "schema_id": "pick_up",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "in_domain_catalogue": true,
+      "in_current_tree": true,
+      "executed_in_trace": false,
+      "parameter_grounding_status": "PARTIALLY_GROUNDED",
+      "parameter_binding": {
+        "tool": "left_hand",
+        "part": "outwardgripper"
+      },
+      "unbound_parameters": [
+        "hand"
+      ],
+      "populations": [
+        "DOMAIN_BEHAVIORS",
+        "TREE_BEHAVIORS"
+      ]
+    },
+    {
+      "behavior": "detach",
+      "schema_id": "detach",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "in_domain_catalogue": true,
+      "in_current_tree": false,
+      "executed_in_trace": false,
+      "parameter_grounding_status": "PARTIALLY_GROUNDED",
+      "parameter_binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "unbound_parameters": [
+        "hand",
+        "part2"
+      ],
+      "populations": [
+        "DOMAIN_BEHAVIORS"
+      ]
+    },
+    {
+      "behavior": "pull",
+      "schema_id": "pull",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "in_domain_catalogue": true,
+      "in_current_tree": false,
+      "executed_in_trace": false,
+      "parameter_grounding_status": "PARTIALLY_GROUNDED",
+      "parameter_binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "unbound_parameters": [
+        "hand",
+        "part2"
+      ],
+      "populations": [
+        "DOMAIN_BEHAVIORS"
+      ]
+    },
+    {
+      "behavior": "unscrew",
+      "schema_id": "unscrew",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "in_domain_catalogue": true,
+      "in_current_tree": false,
+      "executed_in_trace": false,
+      "parameter_grounding_status": "PARTIALLY_GROUNDED",
+      "parameter_binding": {
+        "tool": "left_hand",
+        "part1": "outwardgripper"
+      },
+      "unbound_parameters": [
+        "hand",
+        "part2"
+      ],
+      "populations": [
+        "DOMAIN_BEHAVIORS"
+      ]
+    },
+    {
+      "behavior": "load_tool",
+      "schema_id": "load_tool",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "in_domain_catalogue": true,
+      "in_current_tree": false,
+      "executed_in_trace": false,
+      "parameter_grounding_status": "GROUNDED",
+      "parameter_binding": {
+        "hand": "left_hand",
+        "tool": "outwardgripper"
+      },
+      "unbound_parameters": [],
+      "populations": [
+        "DOMAIN_BEHAVIORS"
+      ]
+    },
+    {
+      "behavior": "change_tool",
+      "schema_id": "change_tool",
+      "contract_source": "DECLARED_DOMAIN_MODEL",
+      "in_domain_catalogue": true,
+      "in_current_tree": false,
+      "executed_in_trace": false,
+      "parameter_grounding_status": "PARTIALLY_GROUNDED",
+      "parameter_binding": {
+        "hand": "left_hand",
+        "tool2": "outwardgripper"
+      },
+      "unbound_parameters": [
+        "tool1"
+      ],
+      "populations": [
+        "DOMAIN_BEHAVIORS"
+      ]
+    }
+  ],
+  "effect_commit_evidence": [
+    {
+      "behavior": "precondition: is_empty(outwardgripper)",
+      "policy": "UNKNOWN",
+      "commit_observed": false,
+      "commit_tick": null,
+      "confidence": 0.2,
+      "source": "none",
+      "checkable": false,
+      "reason": "policy_unknown_no_independent_commit",
+      "metadata": {}
+    },
+    {
+      "behavior": "precondition: hold(left_hand, outwardgripper)",
+      "policy": "UNKNOWN",
+      "commit_observed": false,
+      "commit_tick": null,
+      "confidence": 0.2,
+      "source": "none",
+      "checkable": false,
+      "reason": "policy_unknown_no_independent_commit",
+      "metadata": {}
+    }
+  ],
+  "qualification_metrics": {
+    "raw_domain_producer_count": 6,
+    "qualified_producer_count": 6,
+    "hard_rejected_count": 0,
+    "fully_grounded_count": 1,
+    "partial_grounded_count": 5,
+    "ambiguous_count": 0,
+    "type_valid": 0,
+    "type_unknown": 6,
+    "type_rejected": 0,
+    "role_valid": 0,
+    "role_unknown": 6,
+    "role_rejected": 0,
+    "immediately_feasible": 0,
+    "requires_additional_state": 5,
+    "unknown_feasibility": 1,
+    "reduction": 0.0,
+    "qualification_counts": {
+      "PARTIAL_GROUNDING": 5,
+      "REQUIRES_ADDITIONAL_STATE": 1
+    }
+  }
+}

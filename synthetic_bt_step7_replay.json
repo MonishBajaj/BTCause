@@ -1,0 +1,554 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-03T16:36:19.958649+00:00",
+    "scenario": "synthetic_sequence_with_blocked_sibling",
+    "ticks": 30,
+    "llm_enabled": false
+  },
+  "tree_structure": [
+    {
+      "name": "root_sequence",
+      "parent": null,
+      "type": "Sequence",
+      "depth": 0,
+      "child_index": 0
+    },
+    {
+      "name": "Navigate",
+      "parent": "root_sequence",
+      "type": "Action",
+      "depth": 1,
+      "child_index": 0
+    },
+    {
+      "name": "PlanPath",
+      "parent": "root_sequence",
+      "type": "Action",
+      "depth": 1,
+      "child_index": 1
+    },
+    {
+      "name": "FollowPath",
+      "parent": "root_sequence",
+      "type": "Action",
+      "depth": 1,
+      "child_index": 2
+    }
+  ],
+  "frames": [
+    {
+      "tick": 0,
+      "nodes": {
+        "root_sequence": "RUNNING",
+        "Navigate": "RUNNING",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 1,
+      "nodes": {
+        "root_sequence": "RUNNING",
+        "Navigate": "RUNNING",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 2,
+      "nodes": {
+        "root_sequence": "RUNNING",
+        "Navigate": "RUNNING",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 3,
+      "nodes": {
+        "root_sequence": "RUNNING",
+        "Navigate": "RUNNING",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 4,
+      "nodes": {
+        "root_sequence": "RUNNING",
+        "Navigate": "RUNNING",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {}
+    },
+    {
+      "tick": 5,
+      "nodes": {
+        "root_sequence": "RUNNING",
+        "Navigate": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [
+        {
+          "tick": 5,
+          "key": "agent_at_goal",
+          "new_value": true,
+          "old_value": null,
+          "writer_node": null
+        }
+      ],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 6,
+      "nodes": {
+        "root_sequence": "RUNNING",
+        "Navigate": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 7,
+      "nodes": {
+        "root_sequence": "RUNNING",
+        "Navigate": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 8,
+      "nodes": {
+        "root_sequence": "RUNNING",
+        "Navigate": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 9,
+      "nodes": {
+        "root_sequence": "RUNNING",
+        "Navigate": "SUCCESS",
+        "PlanPath": "RUNNING",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {},
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 10,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 11,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 12,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 13,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 14,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 15,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 16,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 17,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 18,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 19,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 20,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 21,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 22,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 23,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 24,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 25,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 26,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 27,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 28,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    },
+    {
+      "tick": 29,
+      "nodes": {
+        "root_sequence": "FAILURE",
+        "Navigate": "SUCCESS",
+        "PlanPath": "FAILURE",
+        "FollowPath": "RUNNING"
+      },
+      "failed_children": {
+        "root_sequence": "PlanPath"
+      },
+      "blackboard_updates": [],
+      "blackboard_reads": [],
+      "blackboard_state": {
+        "agent_at_goal": true
+      }
+    }
+  ],
+  "root_cause": "PlanPath",
+  "causal_chain": [
+    [
+      "PlanPath",
+      "FollowPath"
+    ]
+  ],
+  "responsibility": {
+    "PlanPath": 1.0
+  },
+  "merit_composite": 1.0,
+  "chain_ordering": {
+    "topological_order": [
+      "PlanPath"
+    ],
+    "propagation_depth": {
+      "PlanPath": 1
+    },
+    "downstream_chain": {
+      "PlanPath": [
+        "FollowPath"
+      ]
+    }
+  },
+  "frame_count": 30,
+  "max_tick": 29
+}

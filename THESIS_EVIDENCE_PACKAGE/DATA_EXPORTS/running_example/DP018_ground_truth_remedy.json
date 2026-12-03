@@ -1,0 +1,12 @@
+{
+  "scenario_id": "DP018",
+  "intervention": {
+    "kind": "REMOVE_NODE",
+    "target_node_id": "bt:/1/0",
+    "parameters": {
+      "node_name": "precondition: hold(left_hand, parallelgripper)"
+    }
+  },
+  "restores": "clean_tree.json + world_initial.json",
+  "note": "Applying this intervention to the faulted tree reproduces the clean tree."
+}

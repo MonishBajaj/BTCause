@@ -1,0 +1,7 @@
+# Hardware / ROS2 runtime (not required for offline unit tests)
+# py_trees
+# rclpy  (ROS2 Jazzy/Humble site-packages)
+# geometry_msgs
+
+# Optional visual for kinematic dry-run plant
+pygame>=2.5

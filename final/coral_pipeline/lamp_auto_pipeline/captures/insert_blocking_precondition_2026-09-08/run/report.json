@@ -1,0 +1,1718 @@
+{
+  "input": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_2026-09-08/faulty_input.json",
+  "out_dir": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_2026-09-08/run",
+  "status": "SUCCESS",
+  "pybullet_capture": {
+    "gui": true,
+    "start_hold_seconds": 3.0,
+    "final_hold_seconds": 3.0
+  },
+  "contract_coverage": {
+    "passed": true,
+    "node_count": 17,
+    "semantic_contract_count": 11,
+    "structural_semantics_count": 6,
+    "covered_semantic_nodes": [
+      "target: is_screwed_to(lampbulb, lampbase)",
+      "precondition: hold(left_hand, parallelgripper)",
+      "target: hold(left_hand, clampgripper)",
+      "precondition: hold(left_hand, defaultgripper)",
+      "precondition: is_empty(defaultgripper)",
+      "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "target: hold(clampgripper, lampbulb)",
+      "precondition: is_empty(clampgripper)",
+      "precondition: hold(left_hand, clampgripper)",
+      "action: pick_up(left_hand, clampgripper, lampbulb)",
+      "action: screw(left_hand, clampgripper, lampbulb, lampbase)"
+    ],
+    "covered_structural_nodes": [
+      "selector: screw(lampbulb, lampbase, clampgripper, left_hand)",
+      "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+      "selector: change_tool(left_hand, defaultgripper, clampgripper)",
+      "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+      "selector: pick_up(left_hand, clampgripper, lampbulb)",
+      "sequence: pick_up(left_hand, clampgripper, lampbulb)"
+    ],
+    "uncovered_nodes": []
+  },
+  "symbolic_execution": {
+    "result": "failure",
+    "summary": "Behavior tree tick returns failure. The reason could be: A condition failed and an action to satisfy it is not present; An action node failed and no alternative is available; the node is against the definition in domain knowledge; The tree is not well-structured.",
+    "final_node": {
+      "summary": "injected false precondition that blocks the screw plan",
+      "identifier": 1,
+      "name": "precondition: hold(left_hand, parallelgripper)",
+      "conditions": [
+        {
+          "object_name": "left_hand",
+          "property_name": "hold",
+          "property_value": "parallelgripper",
+          "status": true
+        }
+      ]
+    },
+    "world_state": {
+      "objects": [
+        {
+          "name": "clampgripper",
+          "properties": [
+            "is_empty"
+          ]
+        },
+        {
+          "name": "parallelgripper",
+          "properties": [
+            "is_empty"
+          ]
+        },
+        {
+          "name": "inwardgripper",
+          "properties": [
+            "is_empty"
+          ]
+        },
+        {
+          "name": "outwardgripper",
+          "properties": [
+            "is_empty"
+          ]
+        },
+        {
+          "name": "defaultgripper",
+          "properties": [
+            "is_empty"
+          ]
+        },
+        {
+          "name": "lampbase",
+          "properties": []
+        },
+        {
+          "name": "lampshade",
+          "properties": []
+        },
+        {
+          "name": "lampbulb",
+          "properties": []
+        },
+        {
+          "name": "left_hand",
+          "properties": []
+        }
+      ],
+      "constraints": [
+        {
+          "source": "outwardgripper",
+          "name": "can_manipulate",
+          "target": "lampshade"
+        },
+        {
+          "source": "lampshade",
+          "name": "can_place_to",
+          "target": "lampbulb"
+        },
+        {
+          "source": "lampbulb",
+          "name": "can_screw_to",
+          "target": "lampbase"
+        },
+        {
+          "source": "clampgripper",
+          "name": "can_manipulate",
+          "target": "lampbulb"
+        }
+      ],
+      "relations": [
+        {
+          "source": "left_hand",
+          "name": "hold",
+          "target": "defaultgripper"
+        }
+      ]
+    }
+  },
+  "diagnosis": {
+    "diagnosis_id": "k1:lamp_auto_pipeline",
+    "trace_run_id": "coral_pipeline/lamp_auto_pipeline/captures/insert_blocking_precondition_2026-09-08/run/btcause",
+    "final_status": "CONFIRMED",
+    "confirmed_root_cause": {
+      "hypothesis_id": "H3:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "hypothesis_type": "UNEXPECTED_STRUCTURE_CANDIDATE",
+      "cause_type": "BT_STRUCTURE",
+      "subject": "precondition: hold(left_hand, parallelgripper)",
+      "implicated_node": "precondition: hold(left_hand, parallelgripper)",
+      "implicated_state": null,
+      "observed_value": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+      "counterfactual_value": "NodePresence(precondition: hold(left_hand, parallelgripper))=FALSE",
+      "binding": {},
+      "producer": null,
+      "consumer": null,
+      "supporting_gap_ids": [
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):pick_up:hold(left_hand, parallelgripper):0",
+        "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):change_tool:hold(left_hand, parallelgripper):0"
+      ],
+      "causal_status": "CONFIRMED",
+      "btrace_causal_status": null,
+      "guidance_reason": null,
+      "validated_intervention_kind": "REMOVE_NODE",
+      "validated_intervention_payload": {},
+      "repairability": "DIRECTLY_REPAIRABLE",
+      "evidence_summary": "confidence=REPLAY_CONFIRMED; validation_class=EXECUTABLE_REPLAY_CONFIRMED; execution_validation=CONFIRMED",
+      "limitations": [],
+      "provenance": [
+        "BTRACE_DIAGNOSIS",
+        "SEMANTIC_HP",
+        "PHASE11",
+        "EXECUTABLE_REPLAY",
+        "MULTI_STEP_CONTRACT_SIMULATION"
+      ],
+      "cause_id": "semantic:H3:UNEXPECTED_STRUCTURE_CANDIDATE",
+      "display": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+      "replay_status": "CONFIRMS_SYMBOLIC_CAUSE",
+      "execution_validation": "CONFIRMED",
+      "selection_eligibility": "ELIGIBLE",
+      "actual_proposition": "NodePresence(precondition: hold(left_hand, parallelgripper))=TRUE",
+      "counterfactual_repair": "NodePresence(precondition: hold(left_hand, parallelgripper))=FALSE"
+    },
+    "possible_root_causes": [
+      {
+        "hypothesis_id": "H4:REACHABILITY_CANDIDATE",
+        "hypothesis_type": "REACHABILITY_CANDIDATE",
+        "cause_type": null,
+        "subject": "pick_up",
+        "implicated_node": null,
+        "implicated_state": null,
+        "observed_value": null,
+        "counterfactual_value": null,
+        "binding": {
+          "tool": "left_hand",
+          "part": "parallelgripper"
+        },
+        "producer": null,
+        "consumer": null,
+        "supporting_gap_ids": [
+          "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, parallelgripper):hold(left_hand, parallelgripper):0",
+          "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, parallelgripper):hold(left_hand, parallelgripper):0",
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):pick_up:hold(left_hand, parallelgripper):0",
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):change_tool:hold(left_hand, parallelgripper):0"
+        ],
+        "causal_status": "INCONCLUSIVE",
+        "btrace_causal_status": null,
+        "guidance_reason": null,
+        "validated_intervention_kind": "REACHABILITY_REPAIR",
+        "validated_intervention_payload": {},
+        "repairability": "REPAIR_HINT_ONLY",
+        "evidence_summary": "ac_status=INCONCLUSIVE; hyp=UNTESTED",
+        "limitations": [],
+        "provenance": [
+          "BTRACE_DIAGNOSIS",
+          "SEMANTIC_HYPOTHESIS"
+        ],
+        "cause_id": "hypothesis:H4:REACHABILITY_CANDIDATE",
+        "display": "REACHABILITY_CANDIDATE(pick_up)",
+        "replay_status": null,
+        "execution_validation": null,
+        "selection_eligibility": null,
+        "actual_proposition": null,
+        "counterfactual_repair": null
+      },
+      {
+        "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "cause_type": null,
+        "subject": "detach",
+        "implicated_node": null,
+        "implicated_state": null,
+        "observed_value": null,
+        "counterfactual_value": null,
+        "binding": {
+          "tool": "left_hand",
+          "part1": "parallelgripper"
+        },
+        "producer": null,
+        "consumer": null,
+        "supporting_gap_ids": [
+          "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, parallelgripper):hold(left_hand, parallelgripper):0",
+          "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, parallelgripper):hold(left_hand, parallelgripper):0",
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):pick_up:hold(left_hand, parallelgripper):0",
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):change_tool:hold(left_hand, parallelgripper):0"
+        ],
+        "causal_status": "INCONCLUSIVE",
+        "btrace_causal_status": null,
+        "guidance_reason": null,
+        "validated_intervention_kind": "INSERT_BEHAVIOR",
+        "validated_intervention_payload": {},
+        "repairability": "DIRECTLY_REPAIRABLE",
+        "evidence_summary": "ac_status=INCONCLUSIVE; hyp=UNTESTED",
+        "limitations": [],
+        "provenance": [
+          "BTRACE_DIAGNOSIS",
+          "SEMANTIC_HYPOTHESIS"
+        ],
+        "cause_id": "hypothesis:H5:MISSING_BEHAVIOR_CANDIDATE",
+        "display": "MISSING_BEHAVIOR_CANDIDATE(detach)",
+        "replay_status": null,
+        "execution_validation": null,
+        "selection_eligibility": null,
+        "actual_proposition": null,
+        "counterfactual_repair": null
+      },
+      {
+        "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "cause_type": null,
+        "subject": "pull",
+        "implicated_node": null,
+        "implicated_state": null,
+        "observed_value": null,
+        "counterfactual_value": null,
+        "binding": {
+          "tool": "left_hand",
+          "part1": "parallelgripper"
+        },
+        "producer": null,
+        "consumer": null,
+        "supporting_gap_ids": [
+          "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, parallelgripper):hold(left_hand, parallelgripper):0",
+          "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, parallelgripper):hold(left_hand, parallelgripper):0",
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):pick_up:hold(left_hand, parallelgripper):0",
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):change_tool:hold(left_hand, parallelgripper):0"
+        ],
+        "causal_status": "INCONCLUSIVE",
+        "btrace_causal_status": null,
+        "guidance_reason": null,
+        "validated_intervention_kind": "INSERT_BEHAVIOR",
+        "validated_intervention_payload": {},
+        "repairability": "DIRECTLY_REPAIRABLE",
+        "evidence_summary": "ac_status=INCONCLUSIVE; hyp=UNTESTED",
+        "limitations": [],
+        "provenance": [
+          "BTRACE_DIAGNOSIS",
+          "SEMANTIC_HYPOTHESIS"
+        ],
+        "cause_id": "hypothesis:H6:MISSING_BEHAVIOR_CANDIDATE",
+        "display": "MISSING_BEHAVIOR_CANDIDATE(pull)",
+        "replay_status": null,
+        "execution_validation": null,
+        "selection_eligibility": null,
+        "actual_proposition": null,
+        "counterfactual_repair": null
+      },
+      {
+        "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+        "hypothesis_type": "MISSING_BEHAVIOR_CANDIDATE",
+        "cause_type": null,
+        "subject": "unscrew",
+        "implicated_node": null,
+        "implicated_state": null,
+        "observed_value": null,
+        "counterfactual_value": null,
+        "binding": {
+          "tool": "left_hand",
+          "part1": "parallelgripper"
+        },
+        "producer": null,
+        "consumer": null,
+        "supporting_gap_ids": [
+          "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, parallelgripper):hold(left_hand, parallelgripper):0",
+          "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, parallelgripper):hold(left_hand, parallelgripper):0",
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):pick_up:hold(left_hand, parallelgripper):0",
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):change_tool:hold(left_hand, parallelgripper):0"
+        ],
+        "causal_status": "INCONCLUSIVE",
+        "btrace_causal_status": null,
+        "guidance_reason": null,
+        "validated_intervention_kind": "INSERT_BEHAVIOR",
+        "validated_intervention_payload": {},
+        "repairability": "DIRECTLY_REPAIRABLE",
+        "evidence_summary": "ac_status=INCONCLUSIVE; hyp=UNTESTED",
+        "limitations": [],
+        "provenance": [
+          "BTRACE_DIAGNOSIS",
+          "SEMANTIC_HYPOTHESIS"
+        ],
+        "cause_id": "hypothesis:H7:MISSING_BEHAVIOR_CANDIDATE",
+        "display": "MISSING_BEHAVIOR_CANDIDATE(unscrew)",
+        "replay_status": null,
+        "execution_validation": null,
+        "selection_eligibility": null,
+        "actual_proposition": null,
+        "counterfactual_repair": null
+      },
+      {
+        "hypothesis_id": "H9:REACHABILITY_CANDIDATE",
+        "hypothesis_type": "REACHABILITY_CANDIDATE",
+        "cause_type": null,
+        "subject": "change_tool",
+        "implicated_node": null,
+        "implicated_state": null,
+        "observed_value": null,
+        "counterfactual_value": null,
+        "binding": {
+          "hand": "left_hand",
+          "tool2": "parallelgripper",
+          "tool1": "defaultgripper"
+        },
+        "producer": null,
+        "consumer": null,
+        "supporting_gap_ids": [
+          "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, parallelgripper):hold(left_hand, parallelgripper):0",
+          "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, parallelgripper):hold(left_hand, parallelgripper):0",
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):pick_up:hold(left_hand, parallelgripper):0",
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):change_tool:hold(left_hand, parallelgripper):0"
+        ],
+        "causal_status": "INCONCLUSIVE",
+        "btrace_causal_status": null,
+        "guidance_reason": null,
+        "validated_intervention_kind": "REACHABILITY_REPAIR",
+        "validated_intervention_payload": {},
+        "repairability": "REPAIR_HINT_ONLY",
+        "evidence_summary": "ac_status=INCONCLUSIVE; hyp=UNTESTED",
+        "limitations": [],
+        "provenance": [
+          "BTRACE_DIAGNOSIS",
+          "SEMANTIC_HYPOTHESIS"
+        ],
+        "cause_id": "hypothesis:H9:REACHABILITY_CANDIDATE",
+        "display": "REACHABILITY_CANDIDATE(change_tool)",
+        "replay_status": null,
+        "execution_validation": null,
+        "selection_eligibility": null,
+        "actual_proposition": null,
+        "counterfactual_repair": null
+      },
+      {
+        "hypothesis_id": "H3:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "hypothesis_type": "UNEXPECTED_STRUCTURE_CANDIDATE",
+        "cause_type": null,
+        "subject": "precondition: hold(left_hand, parallelgripper)",
+        "implicated_node": null,
+        "implicated_state": null,
+        "observed_value": null,
+        "counterfactual_value": null,
+        "binding": {},
+        "producer": null,
+        "consumer": null,
+        "supporting_gap_ids": [
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):pick_up:hold(left_hand, parallelgripper):0",
+          "PRODUCER_NOT_EXECUTED:precondition: hold(left_hand, parallelgripper):change_tool:hold(left_hand, parallelgripper):0"
+        ],
+        "causal_status": "POSSIBLE",
+        "btrace_causal_status": null,
+        "guidance_reason": null,
+        "validated_intervention_kind": "REMOVE_NODE",
+        "validated_intervention_payload": {},
+        "repairability": "DIRECTLY_REPAIRABLE",
+        "evidence_summary": "ac_status=ACTUAL_CAUSE; hyp=UNTESTED",
+        "limitations": [],
+        "provenance": [
+          "BTRACE_DIAGNOSIS",
+          "SEMANTIC_HYPOTHESIS"
+        ],
+        "cause_id": "hypothesis:H3:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "display": "UNEXPECTED_STRUCTURE_CANDIDATE(precondition: hold(left_hand, parallelgripper))",
+        "replay_status": null,
+        "execution_validation": null,
+        "selection_eligibility": null,
+        "actual_proposition": null,
+        "counterfactual_repair": null
+      }
+    ],
+    "excluded_root_causes": [
+      {
+        "hypothesis_id": "H1:STATE_REQUIREMENT_FAILURE",
+        "hypothesis_type": "STATE_REQUIREMENT_FAILURE",
+        "cause_type": "STATE",
+        "subject": "hold(left_hand, parallelgripper)",
+        "implicated_node": null,
+        "implicated_state": "hold(left_hand, parallelgripper)",
+        "observed_value": "State(hold(left_hand, parallelgripper))=FALSE",
+        "counterfactual_value": "State(hold(left_hand, parallelgripper))=TRUE",
+        "binding": {},
+        "producer": null,
+        "consumer": null,
+        "supporting_gap_ids": [
+          "UNSATISFIED_REQUIREMENT:precondition: hold(left_hand, parallelgripper):hold(left_hand, parallelgripper):0",
+          "UNESTABLISHED_REQUIRED_STATE:precondition: hold(left_hand, parallelgripper):hold(left_hand, parallelgripper):0"
+        ],
+        "causal_status": "CONTRADICTED",
+        "btrace_causal_status": null,
+        "guidance_reason": null,
+        "validated_intervention_kind": "STATE_INITIALIZATION_REPAIR",
+        "validated_intervention_payload": {},
+        "repairability": "REPAIR_HINT_ONLY",
+        "evidence_summary": "confidence=MULTI_STEP_SYMBOLIC_VALIDATED; validation_class=MULTI_STEP_SYMBOLIC_VALIDATED; execution_validation=CONTRADICTED",
+        "limitations": [],
+        "provenance": [
+          "BTRACE_DIAGNOSIS",
+          "SEMANTIC_HP",
+          "PHASE11",
+          "MULTI_STEP_CONTRACT_SIMULATION"
+        ],
+        "cause_id": "semantic:H1:STATE_REQUIREMENT_FAILURE",
+        "display": "State(hold(left_hand, parallelgripper))=FALSE",
+        "replay_status": "CONTRADICTS_SYMBOLIC_CAUSE",
+        "execution_validation": "CONTRADICTED",
+        "selection_eligibility": "REPLAY_CONTRADICTED",
+        "actual_proposition": "State(hold(left_hand, parallelgripper))=FALSE",
+        "counterfactual_repair": "State(hold(left_hand, parallelgripper))=TRUE"
+      }
+    ],
+    "failed_execution_node": {
+      "name": "precondition: hold(left_hand, parallelgripper)",
+      "identifier": 1,
+      "node_type": "precondition",
+      "status": null,
+      "summary": "injected false precondition that blocks the screw plan",
+      "tick": null,
+      "structural_path": null,
+      "raw": {
+        "summary": "injected false precondition that blocks the screw plan",
+        "identifier": 1,
+        "name": "precondition: hold(left_hand, parallelgripper)",
+        "conditions": [
+          {
+            "object_name": "left_hand",
+            "property_name": "hold",
+            "property_value": "parallelgripper",
+            "status": true
+          }
+        ]
+      },
+      "provenance": "RUNTIME_EXECUTION"
+    },
+    "limitations": [],
+    "provenance": [
+      "BTRACE_DIAGNOSIS",
+      "K1_ADAPTER"
+    ],
+    "schema_version": "k1.1.0",
+    "primary_root_cause_v2": "semantic:H3:UNEXPECTED_STRUCTURE_CANDIDATE",
+    "validation_class": "EXECUTABLE_REPLAY_CONFIRMED",
+    "causal_guidance_available": true,
+    "metadata": {
+      "scenario_id": "lamp_auto_pipeline",
+      "cause_type": "BT_STRUCTURE",
+      "note": "failed_execution_node is RUNTIME_EXECUTION context only; causal authority is confirmed_root_cause / possible_root_causes."
+    },
+    "structural_interventions": [
+      {
+        "hypothesis_id": "H3:UNEXPECTED_STRUCTURE_CANDIDATE",
+        "intervention_kind": "REMOVE_NODE",
+        "causal_status": "CONFIRMED",
+        "schema_version": "p8.1.0",
+        "provenance": {
+          "replay_validated": true,
+          "oracle_accessed": false,
+          "validation_source": "executable_replay",
+          "no_reference_tree": true,
+          "confidence_class": "CONFIRMED"
+        },
+        "subject": "precondition: hold(left_hand, parallelgripper)",
+        "structural_target": {
+          "node_name": "precondition: hold(left_hand, parallelgripper)",
+          "structural_path": [
+            1,
+            0
+          ],
+          "parent_name": "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+          "child_index": 0
+        }
+      },
+      {
+        "hypothesis_id": "H4:REACHABILITY_CANDIDATE",
+        "intervention_kind": "REACHABILITY_REPAIR",
+        "causal_status": "INCONCLUSIVE",
+        "schema_version": "p8.1.0",
+        "provenance": {
+          "replay_validated": false,
+          "oracle_accessed": false,
+          "confidence_class": "UNCONFIRMED"
+        },
+        "subject": "pick_up",
+        "binding": {
+          "tool": "left_hand",
+          "part": "parallelgripper"
+        }
+      },
+      {
+        "hypothesis_id": "H5:MISSING_BEHAVIOR_CANDIDATE",
+        "intervention_kind": "INSERT_BEHAVIOR",
+        "causal_status": "INCONCLUSIVE",
+        "schema_version": "p8.1.0",
+        "provenance": {
+          "replay_validated": false,
+          "oracle_accessed": false,
+          "validation_source": "escalation_validation",
+          "confidence_class": "UNCONFIRMED"
+        },
+        "subject": "detach",
+        "binding": {
+          "tool": "left_hand",
+          "part1": "parallelgripper"
+        }
+      },
+      {
+        "hypothesis_id": "H6:MISSING_BEHAVIOR_CANDIDATE",
+        "intervention_kind": "INSERT_BEHAVIOR",
+        "causal_status": "INCONCLUSIVE",
+        "schema_version": "p8.1.0",
+        "provenance": {
+          "replay_validated": false,
+          "oracle_accessed": false,
+          "validation_source": "escalation_validation",
+          "confidence_class": "UNCONFIRMED"
+        },
+        "subject": "pull",
+        "binding": {
+          "tool": "left_hand",
+          "part1": "parallelgripper"
+        }
+      },
+      {
+        "hypothesis_id": "H7:MISSING_BEHAVIOR_CANDIDATE",
+        "intervention_kind": "INSERT_BEHAVIOR",
+        "causal_status": "INCONCLUSIVE",
+        "schema_version": "p8.1.0",
+        "provenance": {
+          "replay_validated": false,
+          "oracle_accessed": false,
+          "validation_source": "escalation_validation",
+          "confidence_class": "UNCONFIRMED"
+        },
+        "subject": "unscrew",
+        "binding": {
+          "tool": "left_hand",
+          "part1": "parallelgripper"
+        }
+      },
+      {
+        "hypothesis_id": "H9:REACHABILITY_CANDIDATE",
+        "intervention_kind": "REACHABILITY_REPAIR",
+        "causal_status": "INCONCLUSIVE",
+        "schema_version": "p8.1.0",
+        "provenance": {
+          "replay_validated": false,
+          "oracle_accessed": false,
+          "confidence_class": "UNCONFIRMED"
+        },
+        "subject": "change_tool",
+        "binding": {
+          "hand": "left_hand",
+          "tool2": "parallelgripper",
+          "tool1": "defaultgripper"
+        }
+      }
+    ]
+  },
+  "kios_repair": {
+    "status": "REPAIR_GENERATED",
+    "repair_run_id": "aa782e226e7e49b191ac85842e39cc63",
+    "metadata": {
+      "diagnosis_id": "k1:lamp_auto_pipeline",
+      "final_status": "CONFIRMED",
+      "guidance_status": "CONFIRMED",
+      "forwarded_hypothesis_ids": [
+        "H3:UNEXPECTED_STRUCTURE_CANDIDATE"
+      ],
+      "causal_statuses": {
+        "H3:UNEXPECTED_STRUCTURE_CANDIDATE": "CONFIRMED"
+      },
+      "intervention_types": {
+        "H3:UNEXPECTED_STRUCTURE_CANDIDATE": "REMOVE_NODE"
+      },
+      "excluded_count": 1,
+      "repair_mode": "BTRACE_ASSISTED_KIOS",
+      "prompt_fingerprint": "48f2e7775e9eb700b82f96ada9c631d170a66645e3e0a2bd54857ac586d7c09c"
+    }
+  },
+  "action_support": {
+    "passed": true,
+    "supported_actions": [
+      "action: change_tool(left_hand, defaultgripper, clampgripper)",
+      "action: pick_up(left_hand, clampgripper, lampbulb)",
+      "action: screw(left_hand, clampgripper, lampbulb, lampbase)"
+    ],
+    "rejected_actions": [],
+    "confirmed_physical_objects": [
+      "lampbase",
+      "lampbulb"
+    ],
+    "confirmed_tools": [
+      "clampgripper",
+      "defaultgripper"
+    ]
+  },
+  "repair_preflight": {
+    "passed": true,
+    "precondition_count": 4,
+    "checked_preconditions": [
+      {
+        "precondition": "precondition: hold(left_hand, defaultgripper)",
+        "predicate": "hold(left_hand, defaultgripper)",
+        "path": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "sources": [
+          "INITIAL_WORLD_STATE"
+        ]
+      },
+      {
+        "precondition": "precondition: is_empty(defaultgripper)",
+        "predicate": "is_empty(defaultgripper)",
+        "path": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "sources": [
+          "INITIAL_WORLD_STATE"
+        ]
+      },
+      {
+        "precondition": "precondition: is_empty(clampgripper)",
+        "predicate": "is_empty(clampgripper)",
+        "path": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "sources": [
+          "INITIAL_WORLD_STATE"
+        ]
+      },
+      {
+        "precondition": "precondition: hold(left_hand, clampgripper)",
+        "predicate": "hold(left_hand, clampgripper)",
+        "path": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "sources": [
+          "action: change_tool(left_hand, defaultgripper, clampgripper)"
+        ]
+      }
+    ],
+    "missing_producers": []
+  },
+  "execution": {
+    "kios_tree_result": {
+      "result": "success",
+      "summary": "Behavior tree tick returns success",
+      "final_node": null,
+      "world_state": {
+        "objects": [
+          {
+            "name": "clampgripper",
+            "properties": [
+              "is_empty"
+            ]
+          },
+          {
+            "name": "parallelgripper",
+            "properties": [
+              "is_empty"
+            ]
+          },
+          {
+            "name": "inwardgripper",
+            "properties": [
+              "is_empty"
+            ]
+          },
+          {
+            "name": "outwardgripper",
+            "properties": [
+              "is_empty"
+            ]
+          },
+          {
+            "name": "defaultgripper",
+            "properties": [
+              "is_empty"
+            ]
+          },
+          {
+            "name": "lampbase",
+            "properties": []
+          },
+          {
+            "name": "lampshade",
+            "properties": []
+          },
+          {
+            "name": "lampbulb",
+            "properties": []
+          },
+          {
+            "name": "left_hand",
+            "properties": []
+          }
+        ],
+        "constraints": [
+          {
+            "source": "outwardgripper",
+            "name": "can_manipulate",
+            "target": "lampshade"
+          },
+          {
+            "source": "lampshade",
+            "name": "can_place_to",
+            "target": "lampbulb"
+          },
+          {
+            "source": "lampbulb",
+            "name": "can_screw_to",
+            "target": "lampbase"
+          },
+          {
+            "source": "clampgripper",
+            "name": "can_manipulate",
+            "target": "lampbulb"
+          }
+        ],
+        "relations": [
+          {
+            "source": "lampbulb",
+            "name": "is_screwed_to",
+            "target": "lampbase"
+          },
+          {
+            "source": "left_hand",
+            "name": "hold",
+            "target": "clampgripper"
+          }
+        ]
+      }
+    },
+    "pybullet_snapshot": {
+      "current_tool": "clampgripper",
+      "tcp_position": [
+        0.45665693465107854,
+        0.14019189187529088,
+        0.4721537112747699
+      ],
+      "actual_tcp_position": [
+        0.45666801591869444,
+        0.14018880878575146,
+        0.4721723347902298
+      ],
+      "tcp_tracking_error": 2.1889158530379077e-05,
+      "lampbulb_position": [
+        0.4582084194883492,
+        0.14438194282173478,
+        0.3422189335938462
+      ],
+      "lampbase_position": [
+        0.4577471412088044,
+        0.14481611021382101,
+        0.3222289699729451
+      ],
+      "bulb_base_distance": 0.019999998113511924,
+      "gripper_open": true,
+      "rpc_count": 29
+    },
+    "rpc_sequence": [
+      {
+        "method": "stop_task",
+        "request": {
+          "raise_exception": false,
+          "recover": false,
+          "empty_queue": false
+        }
+      },
+      {
+        "method": "stop_task",
+        "request": {
+          "raise_exception": false,
+          "recover": false,
+          "empty_queue": false
+        }
+      },
+      {
+        "method": "change_tool",
+        "request": {
+          "EE_T_TCP": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "EE_finger_width_max": 0.08,
+          "EE_finger_width_min": 0.01,
+          "tool_mass": 0.0
+        }
+      },
+      {
+        "method": "start_task",
+        "request": {
+          "task": "GenericTask",
+          "parameters": {
+            "parameters": {
+              "skill_names": [
+                "load_tool"
+              ],
+              "skill_types": [
+                "KiosLoadTool"
+              ],
+              "as_queue": false
+            },
+            "skills": {
+              "load_tool": {
+                "skill": {
+                  "objects": {
+                    "Tool": "clampgripper"
+                  },
+                  "MoveAbove": {
+                    "dX_d": [
+                      0.5,
+                      1.2
+                    ],
+                    "ddX_d": [
+                      0.3,
+                      1
+                    ],
+                    "DeltaX": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "K_x": [
+                      1500,
+                      1500,
+                      1500,
+                      600,
+                      600,
+                      600
+                    ]
+                  },
+                  "MoveIn": {
+                    "dX_d": [
+                      0.2,
+                      0.4
+                    ],
+                    "ddX_d": [
+                      0.1,
+                      0.1
+                    ],
+                    "DeltaX": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "K_x": [
+                      1500,
+                      1500,
+                      1500,
+                      600,
+                      600,
+                      600
+                    ]
+                  },
+                  "GripperMove": {
+                    "width": 0.04,
+                    "speed": 0.1,
+                    "force": 70,
+                    "K_x": [
+                      1500,
+                      1500,
+                      1500,
+                      100,
+                      100,
+                      100
+                    ],
+                    "eps_in": 0.05,
+                    "eps_out": 0.05
+                  },
+                  "Retreat": {
+                    "dX_d": [
+                      0.4,
+                      0.4
+                    ],
+                    "ddX_d": [
+                      0.1,
+                      0.1
+                    ],
+                    "DeltaX": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "K_x": [
+                      1500,
+                      1500,
+                      1500,
+                      600,
+                      600,
+                      600
+                    ]
+                  }
+                },
+                "control": {
+                  "control_mode": 0
+                }
+              }
+            }
+          },
+          "queue": true
+        }
+      },
+      {
+        "method": "wait_for_task",
+        "request": {
+          "task_uuid": "pybullet-task-0001"
+        }
+      },
+      {
+        "method": "change_tool",
+        "request": {
+          "EE_T_TCP": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.085,
+            1.0
+          ],
+          "EE_finger_width_max": 0.04,
+          "EE_finger_width_min": 0.01,
+          "tool_mass": 0.5
+        }
+      },
+      {
+        "method": "stop_task",
+        "request": {
+          "raise_exception": false,
+          "recover": false,
+          "empty_queue": false
+        }
+      },
+      {
+        "method": "stop_task",
+        "request": {
+          "raise_exception": false,
+          "recover": false,
+          "empty_queue": false
+        }
+      },
+      {
+        "method": "start_task",
+        "request": {
+          "task": "GenericTask",
+          "parameters": {
+            "parameters": {
+              "skill_names": [
+                "cartesian_move"
+              ],
+              "skill_types": [
+                "KiosCartesianMove"
+              ],
+              "as_queue": false
+            },
+            "skills": {
+              "cartesian_move": {
+                "skill": {
+                  "p0": {
+                    "dX_d": [
+                      0.5,
+                      1
+                    ],
+                    "ddX_d": [
+                      0.3,
+                      1
+                    ],
+                    "K_x": [
+                      1500,
+                      1500,
+                      1500,
+                      150,
+                      150,
+                      150
+                    ],
+                    "T_T_EE_g": [
+                      0.6693656531274602,
+                      0.7428706093837956,
+                      -0.008580619336939682,
+                      0.0,
+                      0.7429010068767224,
+                      -0.6693866880946819,
+                      0.0005501676047767354,
+                      0.0,
+                      -0.005335151734134956,
+                      -0.006742943865703702,
+                      -0.9999630337487471,
+                      0.0,
+                      0.4509811181044872,
+                      -0.20295108652071348,
+                      0.4633093443406885,
+                      1.0
+                    ]
+                  }
+                },
+                "control": {
+                  "control_mode": 0
+                }
+              }
+            }
+          },
+          "queue": true
+        }
+      },
+      {
+        "method": "wait_for_task",
+        "request": {
+          "task_uuid": "pybullet-task-0001"
+        }
+      },
+      {
+        "method": "start_task",
+        "request": {
+          "task": "GenericTask",
+          "parameters": {
+            "parameters": {
+              "skill_names": [
+                "cartesian_move"
+              ],
+              "skill_types": [
+                "KiosCartesianMove"
+              ],
+              "as_queue": false
+            },
+            "skills": {
+              "cartesian_move": {
+                "skill": {
+                  "p0": {
+                    "dX_d": [
+                      0.5,
+                      1
+                    ],
+                    "ddX_d": [
+                      0.3,
+                      1
+                    ],
+                    "K_x": [
+                      1500,
+                      1500,
+                      1500,
+                      150,
+                      150,
+                      150
+                    ],
+                    "T_T_EE_g": [
+                      0.6693656531274602,
+                      0.7428706093837956,
+                      -0.008580619336939682,
+                      0.0,
+                      0.7429010068767224,
+                      -0.6693866880946819,
+                      0.0005501676047767354,
+                      0.0,
+                      -0.005335151734134956,
+                      -0.006742943865703702,
+                      -0.9999630337487471,
+                      0.0,
+                      0.450180845344367,
+                      -0.20396252810056903,
+                      0.3133148892783764,
+                      1.0
+                    ]
+                  }
+                },
+                "control": {
+                  "control_mode": 0
+                }
+              }
+            }
+          },
+          "queue": true
+        }
+      },
+      {
+        "method": "wait_for_task",
+        "request": {
+          "task_uuid": "pybullet-task-0001"
+        }
+      },
+      {
+        "method": "grasp",
+        "request": {
+          "width": 0.01,
+          "speed": 0.2,
+          "force": 50,
+          "epsilon_inner": 0.05,
+          "epsilon_outer": 0.05
+        }
+      },
+      {
+        "method": "start_task",
+        "request": {
+          "task": "GenericTask",
+          "parameters": {
+            "parameters": {
+              "skill_names": [
+                "cartesian_move"
+              ],
+              "skill_types": [
+                "KiosCartesianMove"
+              ],
+              "as_queue": false
+            },
+            "skills": {
+              "cartesian_move": {
+                "skill": {
+                  "p0": {
+                    "dX_d": [
+                      0.5,
+                      1
+                    ],
+                    "ddX_d": [
+                      0.3,
+                      1
+                    ],
+                    "K_x": [
+                      1500,
+                      1500,
+                      1500,
+                      150,
+                      150,
+                      150
+                    ],
+                    "T_T_EE_g": [
+                      0.6693656531274602,
+                      0.7428706093837956,
+                      -0.008580619336939682,
+                      0.0,
+                      0.7429010068767224,
+                      -0.6693866880946819,
+                      0.0005501676047767354,
+                      0.0,
+                      -0.005335151734134956,
+                      -0.006742943865703702,
+                      -0.9999630337487471,
+                      0.0,
+                      0.4509811181044872,
+                      -0.20295108652071348,
+                      0.4633093443406885,
+                      1.0
+                    ]
+                  }
+                },
+                "control": {
+                  "control_mode": 0
+                }
+              }
+            }
+          },
+          "queue": true
+        }
+      },
+      {
+        "method": "wait_for_task",
+        "request": {
+          "task_uuid": "pybullet-task-0001"
+        }
+      },
+      {
+        "method": "teach_object",
+        "request": {
+          "object": "lampbulb"
+        }
+      },
+      {
+        "method": "stop_task",
+        "request": {
+          "raise_exception": false,
+          "recover": false,
+          "empty_queue": false
+        }
+      },
+      {
+        "method": "stop_task",
+        "request": {
+          "raise_exception": false,
+          "recover": false,
+          "empty_queue": false
+        }
+      },
+      {
+        "method": "start_task",
+        "request": {
+          "task": "GenericTask",
+          "parameters": {
+            "parameters": {
+              "skill_names": [
+                "cartesian_move"
+              ],
+              "skill_types": [
+                "KiosCartesianMove"
+              ],
+              "as_queue": false
+            },
+            "skills": {
+              "cartesian_move": {
+                "skill": {
+                  "p0": {
+                    "dX_d": [
+                      0.5,
+                      1
+                    ],
+                    "ddX_d": [
+                      0.3,
+                      1
+                    ],
+                    "K_x": [
+                      1500,
+                      1500,
+                      1500,
+                      150,
+                      150,
+                      150
+                    ],
+                    "T_T_EE_g": [
+                      -0.021928291022070147,
+                      0.999279612263734,
+                      0.030661922120130438,
+                      0.0,
+                      0.999723498529271,
+                      0.02169443686738099,
+                      0.007938815945123415,
+                      0.0,
+                      0.007268043718172169,
+                      0.03082812225686747,
+                      -0.9994982753454988,
+                      0.0,
+                      0.45665693465107854,
+                      0.14019189187529088,
+                      0.4721537112747699,
+                      1.0
+                    ]
+                  }
+                },
+                "control": {
+                  "control_mode": 0
+                }
+              }
+            }
+          },
+          "queue": true
+        }
+      },
+      {
+        "method": "wait_for_task",
+        "request": {
+          "task_uuid": "pybullet-task-0001"
+        }
+      },
+      {
+        "method": "start_task",
+        "request": {
+          "task": "GenericTask",
+          "parameters": {
+            "parameters": {
+              "skill_names": [
+                "insert"
+              ],
+              "skill_types": [
+                "KiosInsertion"
+              ],
+              "as_queue": false
+            },
+            "skills": {
+              "insert": {
+                "skill": {
+                  "objects": {},
+                  "time_max": 60,
+                  "p0": {
+                    "O_T_TCP": [
+                      -0.021928291022070147,
+                      0.999279612263734,
+                      0.030661922120130438,
+                      0.0,
+                      0.999723498529271,
+                      0.02169443686738099,
+                      0.007938815945123415,
+                      0.0,
+                      0.007268043718172169,
+                      0.03082812225686747,
+                      -0.9994982753454988,
+                      0.0,
+                      0.4577471412088044,
+                      0.14481611021382101,
+                      0.3222289699729451,
+                      1.0
+                    ],
+                    "dX_d": [
+                      0.15,
+                      0.5
+                    ],
+                    "ddX_d": [
+                      0.5,
+                      1
+                    ],
+                    "DeltaX": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "K_x": [
+                      1500,
+                      1500,
+                      1500,
+                      600,
+                      600,
+                      600
+                    ]
+                  },
+                  "p1": {
+                    "dX_d": [
+                      0.05,
+                      0.5
+                    ],
+                    "ddX_d": [
+                      0.1,
+                      0.05
+                    ],
+                    "K_x": [
+                      1500,
+                      1500,
+                      500,
+                      800,
+                      800,
+                      800
+                    ]
+                  },
+                  "p2": {
+                    "search_a": [
+                      10,
+                      10,
+                      1,
+                      1,
+                      1,
+                      0
+                    ],
+                    "search_f": [
+                      1,
+                      1,
+                      1,
+                      1.5,
+                      1.5,
+                      0
+                    ],
+                    "search_phi": [
+                      0,
+                      1.5707963267948966,
+                      0,
+                      1.5707963267948966,
+                      0,
+                      0
+                    ],
+                    "K_x": [
+                      300,
+                      300,
+                      500,
+                      500,
+                      500,
+                      800
+                    ],
+                    "D_x": [
+                      0.7,
+                      0.7,
+                      0.7,
+                      0.7,
+                      0.7,
+                      0.7
+                    ],
+                    "f_push": [
+                      0,
+                      0,
+                      5,
+                      0,
+                      0,
+                      0
+                    ],
+                    "dX_d": [
+                      0.03,
+                      0.3
+                    ],
+                    "ddX_d": [
+                      0.3,
+                      1
+                    ]
+                  },
+                  "p3": {
+                    "dX_d": [
+                      0.1,
+                      0.5
+                    ],
+                    "ddX_d": [
+                      0.5,
+                      1
+                    ],
+                    "f_push": 7,
+                    "K_x": [
+                      500,
+                      500,
+                      0,
+                      800,
+                      800,
+                      800
+                    ]
+                  }
+                },
+                "control": {
+                  "control_mode": 0
+                },
+                "user": {
+                  "env_X": [
+                    0.01,
+                    0.01,
+                    0.002,
+                    0.05,
+                    0.05,
+                    0.05
+                  ],
+                  "env_dX": [
+                    0.001,
+                    0.001,
+                    0.001,
+                    0.005,
+                    0.005,
+                    0.005
+                  ],
+                  "F_ext_contact": [
+                    13.0,
+                    2.0
+                  ]
+                }
+              }
+            }
+          },
+          "queue": true
+        }
+      },
+      {
+        "method": "wait_for_task",
+        "request": {
+          "task_uuid": "pybullet-task-0001"
+        }
+      },
+      {
+        "method": "start_task",
+        "request": {
+          "task": "GenericTask",
+          "parameters": {
+            "parameters": {
+              "skill_names": [
+                "drivein"
+              ],
+              "skill_types": [
+                "KiosDriveIn"
+              ],
+              "as_queue": false
+            },
+            "skills": {
+              "drivein": {
+                "skill": {
+                  "objects": {},
+                  "p0": {
+                    "K_x": [
+                      1500,
+                      1500,
+                      1500,
+                      600,
+                      600,
+                      600
+                    ],
+                    "dq_max": 1.5,
+                    "ddq_max": 1.5,
+                    "tighten_torque": 1.5,
+                    "f_push": [
+                      0,
+                      0,
+                      8,
+                      0,
+                      0,
+                      0
+                    ],
+                    "max_rounds": 4
+                  },
+                  "p1": {
+                    "K_x": [
+                      3000,
+                      3000,
+                      3000,
+                      1200,
+                      1200,
+                      1200
+                    ]
+                  },
+                  "p2": {
+                    "K_x": [
+                      3000,
+                      3000,
+                      3000,
+                      1200,
+                      1200,
+                      1200
+                    ],
+                    "dq_max": 1.5,
+                    "ddq_max": 1.5
+                  },
+                  "p3": {
+                    "grasp_force": 50,
+                    "K_x": [
+                      3000,
+                      3000,
+                      3000,
+                      800,
+                      800,
+                      800
+                    ]
+                  }
+                },
+                "control": {
+                  "control_mode": 1
+                }
+              }
+            }
+          },
+          "queue": true
+        }
+      },
+      {
+        "method": "wait_for_task",
+        "request": {
+          "task_uuid": "pybullet-task-0001"
+        }
+      },
+      {
+        "method": "teach_object_TCP",
+        "request": {
+          "object": "lampbulb"
+        }
+      },
+      {
+        "method": "update_memory_environment",
+        "request": {}
+      },
+      {
+        "method": "move_gripper",
+        "request": {
+          "width": 0.08,
+          "speed": 0.2
+        }
+      },
+      {
+        "method": "start_task",
+        "request": {
+          "task": "GenericTask",
+          "parameters": {
+            "parameters": {
+              "skill_names": [
+                "cartesian_move"
+              ],
+              "skill_types": [
+                "KiosCartesianMove"
+              ],
+              "as_queue": false
+            },
+            "skills": {
+              "cartesian_move": {
+                "skill": {
+                  "p0": {
+                    "dX_d": [
+                      0.5,
+                      1
+                    ],
+                    "ddX_d": [
+                      0.3,
+                      1
+                    ],
+                    "K_x": [
+                      1500,
+                      1500,
+                      1500,
+                      150,
+                      150,
+                      150
+                    ],
+                    "T_T_EE_g": [
+                      -0.021928291022070147,
+                      0.999279612263734,
+                      0.030661922120130438,
+                      0.0,
+                      0.999723498529271,
+                      0.02169443686738099,
+                      0.007938815945123415,
+                      0.0,
+                      0.007268043718172169,
+                      0.03082812225686747,
+                      -0.9994982753454988,
+                      0.0,
+                      0.45665693465107854,
+                      0.14019189187529088,
+                      0.4721537112747699,
+                      1.0
+                    ]
+                  }
+                },
+                "control": {
+                  "control_mode": 0
+                }
+              }
+            }
+          },
+          "queue": true
+        }
+      },
+      {
+        "method": "wait_for_task",
+        "request": {
+          "task_uuid": "pybullet-task-0001"
+        }
+      }
+    ],
+    "success": true
+  }
+}

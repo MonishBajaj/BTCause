@@ -1,0 +1,7 @@
+{
+  "verdict": "exact",
+  "applied_kind": "SET_DECORATOR_PARAMETER",
+  "applied_node_id": "bt:/1/1/1",
+  "ground_truth_kind": "SET_DECORATOR_PARAMETER",
+  "ground_truth_node_id": "bt:/1/1/1"
+}

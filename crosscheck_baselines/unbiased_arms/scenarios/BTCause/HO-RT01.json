@@ -1,0 +1,95 @@
+{
+  "abstain": false,
+  "diagnosis_id": "legacy:action: insert(left_hand, outwardgripper, gear2, shaft2)",
+  "diagnosis_scored": {
+    "cause_type": "BEHAVIOR_EXECUTION",
+    "primary_root_cause": {
+      "actual_proposition": "BehaviorOutcome(action: insert(left_hand, outwardgripper, gear2, shaft2))=FAILURE",
+      "ancestry": [],
+      "causal_position": "PROXIMATE",
+      "cause_id": "legacy:action: insert(left_hand, outwardgripper, gear2, shaft2)",
+      "cause_type": "BEHAVIOR_EXECUTION",
+      "confidence": "STRUCTURALLY_VALIDATED",
+      "counterfactual_repair": "BehaviorOutcome(action: insert(left_hand, outwardgripper, gear2, shaft2))=SUCCESS",
+      "descendants": [],
+      "display": "BehaviorOutcome(action: insert(left_hand, outwardgripper, gear2, shaft2))=FAILURE",
+      "execution_validation": "NOT_REQUIRED",
+      "member_cause_ids": [
+        "legacy:action: insert(left_hand, outwardgripper, gear2, shaft2)"
+      ],
+      "metadata": {
+        "hypothesis_id": null,
+        "legacy_source": true,
+        "node_name": "action: insert(left_hand, outwardgripper, gear2, shaft2)",
+        "replay_outcome": null,
+        "semantic_source": false,
+        "subject": "action: insert(left_hand, outwardgripper, gear2, shaft2)"
+      },
+      "minimality": "singleton",
+      "provenance": [
+        "LEGACY_HP",
+        "STEP4_HP",
+        "STRUCTURAL_COUNTERFACTUAL"
+      ],
+      "replay_status": null,
+      "responsibility": 1.0,
+      "selection_eligibility": "ELIGIBLE",
+      "validation_class": "STRUCTURAL_COUNTERFACTUAL_VALIDATED",
+      "validation_method": "STRUCTURAL_COUNTERFACTUAL",
+      "why_it_matters": "Behavior execution failure is a validated mechanism on the path to mission failure."
+    },
+    "primary_root_cause_v2": "legacy:action: insert(left_hand, outwardgripper, gear2, shaft2)",
+    "primary_root_cause_v2_display": "BehaviorOutcome(action: insert(left_hand, outwardgripper, gear2, shaft2))=FAILURE"
+  },
+  "identity": {
+    "loose_bucket": "CORRECT",
+    "loose_reason": "planted substring of reported",
+    "mapping": "norm(reported)='behavioroutcome(action: insert(left_hand, outwardgripper, gear2, shaft2))=failure' vs norm(planted)='insert(left_hand, outwardgripper, gear2, shaft2)'",
+    "named_a_cause": true,
+    "planted": "action: insert(left_hand, outwardgripper, gear2, shaft2)",
+    "reported": "BehaviorOutcome(action: insert(left_hand, outwardgripper, gear2, shaft2))=FAILURE",
+    "rule": "independent_identity_v1",
+    "strict_bucket": "CORRECT",
+    "strict_reason": "planted substring of reported"
+  },
+  "method": "BTCause",
+  "primary_root_cause": {
+    "display": "BehaviorOutcome(action: insert(left_hand, outwardgripper, gear2, shaft2))=FAILURE",
+    "metadata": {
+      "hypothesis_id": null,
+      "legacy_source": true,
+      "node_name": "action: insert(left_hand, outwardgripper, gear2, shaft2)",
+      "replay_outcome": null,
+      "semantic_source": false,
+      "subject": "action: insert(left_hand, outwardgripper, gear2, shaft2)"
+    },
+    "node_id": "bt:/1/2",
+    "node_name": "BehaviorOutcome(action: insert(left_hand, outwardgripper, gear2, shaft2))=FAILURE"
+  },
+  "primary_root_cause_v2": "legacy:action: insert(left_hand, outwardgripper, gear2, shaft2)",
+  "primary_root_cause_v2_display": "BehaviorOutcome(action: insert(left_hand, outwardgripper, gear2, shaft2))=FAILURE",
+  "scenario_id": "HO-RT01",
+  "scoring": {
+    "convention": "BTRACE-SCORE-003",
+    "loose": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "execution subject",
+      "outcome": "CONFIRMED_CORRECT"
+    },
+    "strict": {
+      "bucket": "CORRECT",
+      "matched": true,
+      "matcher_rule": "execution subject",
+      "outcome": "CONFIRMED_CORRECT"
+    }
+  },
+  "selection_rule": "frozen 18-flag BTCause rediagnose",
+  "timing": {
+    "diagnose_s": 0.080753,
+    "execution_s": 0.00518,
+    "load_s": 0.002675,
+    "n_llm_calls": 0,
+    "total_s": 0.088608
+  }
+}

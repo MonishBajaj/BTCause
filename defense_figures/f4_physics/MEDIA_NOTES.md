@@ -1,0 +1,46 @@
+# F4 physics media
+
+Simulator tag for tlb54: see ENVIRONMENT.json (tl-frozen-v2).
+
+- **DP001** (DEPENDENCY, LAMP). Required physics running example, and the dependency family.
+  - copied 55 files from `coral_pipeline/btrace_outputs/physics/tlb54/scenarios/DP001/media`
+  - clean_media.json: job `DP001__clean__s0`, success True, video `clean.mp4`, role clean_media, seed from job name
+  - faulted_media.json: job `DP001__faulted__s0`, success False, video `faulted.mp4`, role faulted, seed from job name
+  - repaired_det_media.json: job `DP001__repaired_det__s0`, success True, video `repaired_det.mp4`, role repaired, seed from job name
+  - repaired_la_media.json: job `DP001__repaired_la__s0`, success True, video `repaired_la.mp4`, role repaired, seed from job name
+  - repaired_oneshot_media.json: job `DP001__repaired_oneshot__s0`, success True, video `repaired_oneshot.mp4`, role repaired, seed from job name
+- **ST001** (STRUCTURAL, GEAR). Structural family, gear line, ordering; media is stored.
+  - copied 65 files from `coral_pipeline/btrace_outputs/physics/tlb54/scenarios/ST001/media`
+  - clean_media.json: job `ST001__clean__s0`, success True, video `clean.mp4`, role clean_media, seed from job name
+  - faulted_media.json: job `ST001__faulted__s0`, success False, video `faulted.mp4`, role faulted, seed from job name
+  - repaired_det_media.json: job `ST001__repaired_det__s0`, success True, video `repaired_det.mp4`, role repaired, seed from job name
+  - repaired_la_media.json: job `ST001__repaired_la__s0`, success True, video `repaired_la.mp4`, role repaired, seed from job name
+  - repaired_oneshot_media.json: job `ST001__repaired_oneshot__s0`, success True, video `repaired_oneshot.mp4`, role repaired, seed from job name
+- **SM016** (SEMANTIC, CHAIR). Semantic family, chair line, behavior substitution.
+  - copied 64 files from `coral_pipeline/btrace_outputs/physics/tlb54/scenarios/SM016/media`
+  - clean_media.json: job `SM016__clean__s0`, success True, video `clean.mp4`, role clean_media, seed from job name
+  - faulted_media.json: job `SM016__faulted__s0`, success False, video `faulted.mp4`, role faulted, seed from job name
+  - repaired_det_media.json: job `SM016__repaired_det__s0`, success True, video `repaired_det.mp4`, role repaired, seed from job name
+  - repaired_la_media.json: job `SM016__repaired_la__s0`, success True, video `repaired_la.mp4`, role repaired, seed from job name
+  - repaired_oneshot_media.json: job `SM016__repaired_oneshot__s0`, success True, video `repaired_oneshot.mp4`, role repaired, seed from job name
+- **RT017** (RUNTIME, GEAR). Runtime family with a deployed repair (oneshot and LA).
+  - copied 47 files from `coral_pipeline/btrace_outputs/physics/tlb54/scenarios/RT017/media`
+  - clean_media.json: job `RT017__clean__s0`, success True, video `clean.mp4`, role clean_media, seed from job name
+  - faulted_media.json: job `RT017__faulted__s0`, success False, video `faulted.mp4`, role faulted, seed from job name
+  - repaired_la_media.json: job `RT017__repaired_la__s0`, success True, video `repaired_la.mp4`, role repaired, seed from job name
+  - repaired_oneshot_media.json: job `RT017__repaired_oneshot__s0`, success True, video `repaired_oneshot.mp4`, role repaired, seed from job name
+- **IS003** (INITIAL_STATE, CHAIR). Initial-state family, chair line.
+  - copied 59 files from `coral_pipeline/btrace_outputs/physics/tlb54/scenarios/IS003/media`
+  - clean_media.json: job `IS003__clean__s0`, success True, video `clean.mp4`, role clean_media, seed from job name
+  - faulted_media.json: job `IS003__faulted__s0`, success False, video `faulted.mp4`, role faulted, seed from job name
+  - repaired_det_media.json: job `IS003__repaired_det__s0`, success True, video `repaired_det.mp4`, role repaired, seed from job name
+  - repaired_la_media.json: job `IS003__repaired_la__s0`, success True, video `repaired_la.mp4`, role repaired, seed from job name
+  - repaired_oneshot_media.json: job `IS003__repaired_oneshot__s0`, success True, video `repaired_oneshot.mp4`, role repaired, seed from job name
+- **DM005** (DECORATOR_MEMORY, LAMP). Decorator/memory family, lamp line.
+  - copied 62 files from `coral_pipeline/btrace_outputs/physics/tlb54/scenarios/DM005/media`
+  - clean_media.json: job `DM005__clean__s0`, success True, video `clean.mp4`, role clean_media, seed from job name
+  - faulted_media.json: job `DM005__faulted__s0`, success False, video `faulted.mp4`, role faulted, seed from job name
+  - repaired_det_media.json: job `DM005__repaired_det__s0`, success True, video `repaired_det.mp4`, role repaired, seed from job name
+  - repaired_la_media.json: job `DM005__repaired_la__s0`, success True, video `repaired_la.mp4`, role repaired, seed from job name
+  - repaired_oneshot_media.json: job `DM005__repaired_oneshot__s0`, success True, video `repaired_oneshot.mp4`, role repaired, seed from job name
+- **HO-SM16:** no media

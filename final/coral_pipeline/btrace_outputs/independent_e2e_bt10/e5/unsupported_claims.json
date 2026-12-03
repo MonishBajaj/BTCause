@@ -1,0 +1,15 @@
+{
+  "rejected_claims": [
+    "BTRACE repairs behavior trees.",
+    "BTRACE-guided KIOS reliably repairs failures.",
+    "KIOS failed because BTRACE was wrong in all cases.",
+    "Mission success validates causal diagnosis.",
+    "UNKNOWN means BTRACE found nothing.",
+    "11/24 KIOS repairs were correctly translated from BTRACE.",
+    "21/24 repairs succeeded.",
+    "The benchmark proves arbitrary-domain generalization.",
+    "The system autonomously self-heals.",
+    "Structural validity implies functional repair.",
+    "0 strict E2E means BTRACE diagnosis failed."
+  ]
+}

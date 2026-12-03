@@ -1,0 +1,118 @@
+{
+  "children": [
+    {
+      "name": "target: is_screwed_to(lampbulb, lampbase)",
+      "summary": "check the target that lampbulb is screwed to lampbase"
+    },
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "name": "target: hold(left_hand, parallelgripper)",
+              "summary": "check the target that the left hand is holding the parallelgripper"
+            },
+            {
+              "children": [
+                {
+                  "name": "precondition: is_empty(parallelgripper)",
+                  "summary": "check the precondition that the parallelgripper is empty"
+                },
+                {
+                  "name": "precondition: hold(left_hand, parallelgripper)",
+                  "summary": "check the precondition that the left hand is holding the parallelgripper"
+                },
+                {
+                  "name": "action: unload_tool(left_hand, parallelgripper)",
+                  "summary": "the action to unload the parallelgripper from the left hand"
+                }
+              ],
+              "name": "sequence: unload_tool(left_hand, parallelgripper)",
+              "summary": "sequence to unload the parallelgripper from the left hand"
+            }
+          ],
+          "name": "selector: unload_tool(left_hand, parallelgripper)",
+          "summary": "selector to unload the parallelgripper from the left hand"
+        },
+        {
+          "children": [
+            {
+              "name": "target: hold(left_hand, defaultgripper)",
+              "summary": "check the target that the left hand is holding the defaultgripper"
+            },
+            {
+              "children": [
+                {
+                  "name": "precondition: is_empty(left_hand)",
+                  "summary": "check the precondition that the left hand is empty"
+                },
+                {
+                  "name": "action: load_tool(left_hand, defaultgripper)",
+                  "summary": "the action to load the defaultgripper to the left hand"
+                }
+              ],
+              "name": "sequence: load_tool(left_hand, defaultgripper)",
+              "summary": "sequence to load the defaultgripper to the left hand"
+            }
+          ],
+          "name": "selector: load_tool(left_hand, defaultgripper)",
+          "summary": "selector to load the defaultgripper to the left hand"
+        },
+        {
+          "children": [
+            {
+              "name": "precondition: hold(left_hand, defaultgripper)",
+              "summary": "check the precondition that the left hand is holding the defaultgripper"
+            },
+            {
+              "name": "precondition: is_empty(defaultgripper)",
+              "summary": "check the precondition that the defaultgripper is empty"
+            },
+            {
+              "name": "action: change_tool(left_hand, defaultgripper, clampgripper)",
+              "summary": "the action to change the tool in the left hand from defaultgripper to clampgripper"
+            }
+          ],
+          "name": "sequence: change_tool(left_hand, defaultgripper, clampgripper)",
+          "summary": "sequence to change the tool in the left hand from defaultgripper to clampgripper"
+        },
+        {
+          "children": [
+            {
+              "name": "target: hold(clampgripper, lampbulb)",
+              "summary": "check the target that the clampgripper is holding the lampbulb"
+            },
+            {
+              "children": [
+                {
+                  "name": "precondition: is_empty(clampgripper)",
+                  "summary": "check the precondition that the clampgripper is empty"
+                },
+                {
+                  "name": "precondition: hold(left_hand, clampgripper)",
+                  "summary": "check the precondition that the left hand is holding the clampgripper"
+                },
+                {
+                  "name": "action: pick_up(left_hand, clampgripper, lampbulb)",
+                  "summary": "the action to pick_up the lampbulb with the clampgripper in the left hand"
+                }
+              ],
+              "name": "sequence: pick_up(left_hand, clampgripper, lampbulb)",
+              "summary": "sequence to pick_up the lampbulb with the clampgripper in the left hand"
+            }
+          ],
+          "name": "selector: pick_up(left_hand, clampgripper, lampbulb)",
+          "summary": "selector to pick_up the lampbulb with the clampgripper in the left hand"
+        },
+        {
+          "name": "action: screw(left_hand, clampgripper, lampbulb, lampbase)",
+          "summary": "the action to screw the lampbulb into the lampbase with the clampgripper in the left hand"
+        }
+      ],
+      "name": "sequence: screw(lampbulb, lampbase, clampgripper, left_hand)",
+      "summary": "sequence to screw the lampbulb into the lampbase with the clampgripper in the left hand"
+    }
+  ],
+  "name": "selector: screw(lampbulb, lampbase, clampgripper, left_hand)",
+  "summary": "selector to screw the lampbulb into the lampbase with the clampgripper in the left hand"
+}

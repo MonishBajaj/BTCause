@@ -1,0 +1,24 @@
+{
+  "holdout_id": "HO01",
+  "provenance": "FINAL_UNTOUCHED_HOLDOUT",
+  "mutation_operator": "swap_children",
+  "mutation_args": {
+    "parent_name_contains": "sequence: insert(shaft1, gearbase_hole1, clampgripper, left_hand)",
+    "i": 1,
+    "j": 2
+  },
+  "mutation_meta": {
+    "operator": "swap_children",
+    "parent_name": "sequence: insert(shaft1, gearbase_hole1, clampgripper, left_hand)",
+    "i": 1,
+    "j": 2,
+    "child_i": "selector: pick_up(left_hand, clampgripper, shaft1)",
+    "child_j": "selector: change_tool(left_hand, outwardgripper, clampgripper)",
+    "path": [
+      1
+    ]
+  },
+  "runtime_faults": {},
+  "fault_mutation": "swap_children:{\"i\": 1, \"j\": 2, \"parent_name_contains\": \"sequence: insert(shaft1, gearbase_hole1, clampgripper, left_hand)\"}",
+  "oracle_reversal": "Re-swap gear insert sequence children 1\u21942"
+}

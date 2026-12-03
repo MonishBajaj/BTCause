@@ -1,0 +1,37 @@
+{
+  "rows": [
+    {
+      "scenario_name": "vh_symbolic_default",
+      "fault_type": "none",
+      "mission_outcome": "SUCCESS",
+      "tick_count": 12,
+      "unique_node_count": 11,
+      "structure_map_node_count": 33,
+      "structure_map_coverage": 0.9166666666666666,
+      "causal_edge_count": 0,
+      "provenance_edge_count": 11,
+      "changepoint_count": 2,
+      "temporal_signal_detected": true,
+      "merit_score": 1.0,
+      "root_cause": null,
+      "expected_root_cause": null,
+      "root_cause_match": null,
+      "explanation_summary": "outcome=SUCCESS; chain_len=0",
+      "run_metadata": {
+        "generated_at_utc": "2026-05-14T02:09:52.206347+00:00",
+        "scenario": "btpg_virtualhome_symbolic",
+        "goal_str": "IsSwitchedOn_tv & IsSwitchedOn_computer & IsIn_cutlets_microwave & IsClose_microwave ",
+        "btml_path": "/home/myid/mrb19097/Downloads/RE-BT-Espresso-main_fin/RE-BT-Espresso-main/BTPG/test_examples/tree.btml",
+        "tick_records_count": 12,
+        "llm_enabled": false,
+        "headless": true,
+        "structure_map_event_coverage": {
+          "matched_node_events": 11,
+          "total_node_events": 12,
+          "ratio": 0.9166666666666666,
+          "unique_missing_names": 1
+        }
+      }
+    }
+  ]
+}
